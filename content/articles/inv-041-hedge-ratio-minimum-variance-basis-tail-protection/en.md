@@ -321,6 +321,10 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-INV-041-01"></div>
 
+A practical audit also separates the hedging decision from the accounting and liquidity constraints around it. The optimal statistical hedge ratio answers only how much variance was reduced in a chosen sample; the investor still has to check contract expiry, roll yield, margin calls, counterparty exposure and whether the hedge instrument matches the actual asset being protected. If cash is needed during a drawdown or the futures curve moves against the position, forced adjustments can overwhelm the variance reduction estimated in calm periods. Writing these operational constraints beside the hedge ratio keeps a statistical estimate from becoming a false sense of protection.
+
+A hedge programme also needs a clear decision calendar so that ratios are not revised in response to every price move. Before each roll, compare the current exposure, the remaining maturity of the hedge and the budget for basis risk, then record whether the ratio is being kept for statistical reasons or adjusted for a change in the underlying business. Separating routine roll decisions from strategic changes prevents small market fluctuations from generating unnecessary trades, while a formal review after a large currency or rate move lets the team update estimates without hindsight. The written record also gives auditors and colleagues a way to see why a position was held, what risk it was meant to reduce and which operational limits were binding.
+
 ## Sources
 
 1. Bank for International Settlements, *OTC derivatives statistics at end-June 2025*. Bank for International Settlements, accessed 2026-11-05. <https://www.bis.org/publ/otc_hy2512.htm>

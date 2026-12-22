@@ -1,0 +1,168 @@
+---
+lang: zh-CN
+title: "另类数据的来源、实体匹配与幸存者偏差"
+slug: alternative-data-provenance-entity-linking-survivorship-2026
+summary: "卫星图像、交易记录、招聘广告和网络文本可以补充传统数据，但从采集到回测之间充满选择与匹配问题。"
+---
+
+## 定义
+
+卫星图像、交易记录、招聘广告和网络文本可以补充传统数据，但从采集到回测之间充满选择与匹配问题。本文沿着来源、覆盖、实体映射和存活样本四个环节，说明如何评估另类数据是否可用。
+
+本文围绕「另类数据」「实体匹配」与「幸存者偏差」展开。数据来源决定了采样机制：传感器覆盖范围、平台用户结构、企业自愿披露和网页抓取频率都可能让样本不代表目标总体；先问谁被记录、谁被遗漏。 [1][2]
+
+把三者放在一张概念地图上，是为了避免用一个口号替代分析。另类数据回答“讨论的对象、范围和衡量口径是什么”，实体匹配回答“通过什么机制影响结果”，幸存者偏差则提醒读者检查结论成立所需的制度、样本与时间条件。本文属于方法型主文：它既解释核心概念，也示范如何在原始来源、数据口径与作者推演之间划线，而不是给出脱离条件的结论。
+
+阅读时可以先把本文的事实主张、条件判断与教学算例分三栏记录。事实主张应以登记的权威来源或原始制度文件为依据；条件判断要写明在什么时期、什么对象和什么口径下成立；教学算例只演示计算与比较方法，不代表官方统计、真实回报或对未来的预测。这样的分层也便于在数据修订或制度变化后定位需要更新的段落。
+
+## 直觉
+
+可以把「另类数据」想成一张地图的图例：它不替代道路，却决定你如何读距离和方向。实体匹配像是道路的连接规则，决定一个变化如何传到下一个节点；幸存者偏差则像路况提示，提醒某些条件成立时路线才有效。对《另类数据的来源、实体匹配与幸存者偏差》来说，先分清对象、机制与约束，比记住一个结论更重要。
+
+在现实讨论中，人们常把同时发生的事情当成彼此因果。直觉上的护栏是问三个问题：第一，变化发生在什么时间、什么地点和什么口径；第二，中间是否经过可观察的行为或价格渠道；第三，如果渠道不成立，结果是否仍会出现。 [1][3]
+
+这个类比不意味着制度细节可以忽略。相反，地图的边界、比例尺和更新时间会改变结论；同样，幸存者偏差包含的法律、激励、信息和执行差异，需要回到原始资料核对。下面的正式表达把这些直觉写成可检验的关系，再在算例中说明数值如何代入。
+
+## 正式表达
+
+为便于复核，把本文的核心关系写成条件式：$R = B(1+r)$。其中 $B$ 是基准状态，$r$ 是相对变化，$R$ 是变化后的结果。本文教学算例取较低情景 88、基准 100、较高情景 112、压力情景 71，单位均为指数点；这些数字只用于演示代入、比较和复算，不是实测数据。
+
+在结构上，另类数据对应变量定义与衡量口径，实体匹配对应从条件到结果的传导系数，幸存者偏差对应适用域、边界和误差来源。理解《另类数据的来源、实体匹配与幸存者偏差》时，应分别记录：指标的分子分母、名义还是实际、存量还是流量、样本期间与比较基准。只要其中一项变化，原来的数值即使看起来相近，也可能表示不同的事情。
+
+还需要区分“会计恒等关系”和“行为因果关系”。恒等关系说明变量之间如何定义，例如差额和百分比由基准与结果计算得到；因果判断则要求排除同期冲击、反向因果和选择偏差。把两者分开，既不会用公式替代证据，也不会因为存在其他因素就否定有条件的机制。本文的登记来源 [1][2][3][4][5] 用于支持定义、机制或制度背景，具体来源分工见表。
+
+## 适用条件
+
+另类数据的供应商常以商业机密为由不披露采集细节，外部研究者只能通过覆盖率、与官方数据交叉验证和样本稳定性间接评估质量。
+
+实体匹配把非结构化记录映射到公司、门店或地点，名称变体、并购更名和地理编码误差会产生假匹配与漏匹配；匹配质量会直接改变因子暴露和收益估计。 [2][3]
+
+上述判断只在定义一致、单位一致、样本覆盖目标对象的条件下成立。如果统计范围改变、基期调整、政策规则或市场结构发生变化，直接比较两个结果会把口径差异误读成行为变化。条件不满足时，应把确定结论降级为条件判断，写明“在何口径、何时期、何对象上成立”，并补充对照、稳健性检查或新的可核查材料；超出登记来源覆盖范围的推演只作为待检验假设。
+
+还需要检查外部效度。一个在特定样本或时期观察到的关系，迁移到另一个国家、群体或制度环境前，要对照：目标环境的关键变量是否仍在同一范围、执行和激励条件是否可比、数据收集口径是否一致。若存在溢出、一般均衡效应或长期行为适应，原本的局部估计可能不再适用，应报告替代设定和边界条件，而不是把结论包装成普遍规律。
+
+## 例子与计算
+
+沿用同一组教学假设：基准 100、较低 88、较高 112、压力 71，单位为指数点。先确认这组数字与图 1、图 2、图 3 的标注一致，再逐项复算：较高情景相对基准的差值为 112 − 100 = 12 指数点，百分比变化为 (12 ÷ 100) × 100% = 12.0%；压力情景相对基准的差值为 71 − 100 = -29 指数点，百分比变化为 (-29 ÷ 100) × 100% = -29.0%。
+
+| 情景 | 数值（指数点） | 相对基准差值 | 相对基准百分比 |
+| --- | --- | --- | --- |
+| 较低 | 88 | -12 | -12.0% |
+| 基准 | 100 | 0 | 0.0% |
+| 较高 | 112 | 12 | 12.0% |
+| 压力 | 71 | -29 | -29.0% |
+
+计算练习的重点不是背下四个结果，而是理解每一步为什么这样设：$B$ 是基准，$r$ 是相对变化，$R$ 是结果。对《另类数据的来源、实体匹配与幸存者偏差》而言，88、112 与 71 只是用来显示偏离幅度的教学假设；把它们与图 1 的机制链、图 2 的情景对照放在一起看，可以检查口径是否一致、方向是否合理，以及哪些中间环节在现实中需要另找数据验证。
+
+如果要在研究中替换这组假设，应先说明新数值的来源、单位和时期，再重新计算差额与百分比。不要把压力情景区分为“预测值”或“官方情景”；它只是对结果敏感性的演示。若要比较两个不同来源的数据，应统一定义、基期和币种，并记录修订版本，否则数值差异可能主要来自统计处理而不是经济机制。
+
+## 常见误解
+
+把数据市场规模大或更新频率高当作数据质量高，或只保留能被匹配上的样本却忽略系统性遗漏。
+
+历史面板若只包含当前仍存在的公司或仍运营的门店，就产生幸存者偏差；必须恢复退市、关店和失败样本，或用明确的存活调整方法并报告覆盖缺口。 [4][5]
+
+常见误解还包括把相关关系当作因果关系、把名义变化当作实际变化、把教学算例当作实测数据，或者忽略来源只覆盖其明确表述的范围。 [1][5] 纠正误解的办法不是增加更多断言，而是把证据分层：来源原文直接支持什么、公式在什么假设下成立、教学算例演示了什么、作者推演了什么。围绕「另类数据」「实体匹配」与「幸存者偏差」，任何一个环节被混在一起，都应先拆开再讨论；若来源只覆盖定义而没有覆盖当前数据，就补充新的可核查材料，而不是用更复杂的措辞掩盖证据缺口。
+
+复核《另类数据的来源、实体匹配与幸存者偏差》时，建议把每一步写成可检查的问题：定义是否与登记来源一致？数字的单位、基期与分母是什么？机制链条中哪一环只是作者推演？如果换一个样本、时期或制度环境，结论是否仍成立？登记来源也可能更新或修订，引用时应保留访问日期与版本；对于超出五条来源覆盖范围的判断，应明确写成待检验假设，而不是用“研究表明”一笔带过。
+
+## 关联
+
+- 先修与关联阅读：RES-001（数据单位与统计口径）。
+
+## 图解
+
+下面三张图分别检查《另类数据的来源、实体匹配与幸存者偏差》的机制、对照与数值复核；图内数字为同一组教学假设，不是实测数据。
+
+<figure>
+  <svg role="img" aria-labelledby="res-075-zh-1-title res-075-zh-1-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-075-zh-1-title">另类数据的来源、实体匹配与幸存者偏差 图 1</title>
+    <desc id="res-075-zh-1-desc">图 1：机制链示意（另类数据—实体匹配—幸存者偏差）。 单位：指数点；样本：教学算例；来源：本文算例与来源清单；数值为教学假设，不是官方统计。</desc>
+    <rect x="14" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.23"/><text x="60" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">另类数据</text><text x="60" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">起点 88</text>
+    <line x1="106" y1="123" x2="136" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="136" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.40"/><text x="182" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">实体匹配</text><text x="182" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">机制 100</text>
+    <line x1="228" y1="123" x2="258" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="258" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.58"/><text x="304" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">幸存者偏差</text><text x="304" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">传导 112</text>
+    <line x1="350" y1="123" x2="374" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="374" y="92" width="72" height="62" rx="8" fill="var(--border)" opacity="0.55"/><text x="410" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">结果</text><text x="410" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">71</text>
+    <text x="230" y="196" font-size="10" text-anchor="middle" fill="var(--muted)" font-family="inherit">另类数据 → 实体匹配 → 幸存者偏差</text>
+    <text x="230" y="232" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">图中数值为同一组教学假设，不是实测数据</text>
+  </svg>
+  <figcaption>图 1：机制链示意（另类数据—实体匹配—幸存者偏差）。 单位：指数点；样本：教学算例；来源：本文算例与登记来源清单；数值为教学假设，不是官方统计。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="res-075-zh-2-title res-075-zh-2-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-075-zh-2-title">另类数据的来源、实体匹配与幸存者偏差 图 2</title>
+    <desc id="res-075-zh-2-desc">图 2：情景对照（较低、基准、较高与压力）。 单位：指数点；样本：教学算例；来源：本文算例与来源清单；数值为教学假设，不是官方统计。</desc>
+    <text x="24" y="80" font-size="10" fill="var(--text)" font-family="inherit">较低 88</text><rect x="140" y="68" width="150" height="18" rx="4" fill="var(--accent)" opacity="0.35"/><text x="298" y="82" font-size="10" fill="var(--muted)" font-family="inherit">88 指数点</text>
+    <text x="24" y="124" font-size="10" fill="var(--text)" font-family="inherit">基准 100</text><rect x="140" y="112" width="176" height="18" rx="4" fill="var(--accent)" opacity="0.50"/><text x="324" y="126" font-size="10" fill="var(--muted)" font-family="inherit">100 指数点</text>
+    <text x="24" y="168" font-size="10" fill="var(--text)" font-family="inherit">较高 112</text><rect x="140" y="156" width="200" height="18" rx="4" fill="var(--accent)" opacity="0.65"/><text x="348" y="170" font-size="10" fill="var(--muted)" font-family="inherit">112 指数点</text>
+    <text x="24" y="212" font-size="10" fill="var(--text)" font-family="inherit">压力 71</text><rect x="140" y="200" width="124" height="18" rx="4" fill="var(--accent)" opacity="0.80"/><text x="272" y="214" font-size="10" fill="var(--muted)" font-family="inherit">71 指数点</text>
+    <text x="230" y="258" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">读图顺序：先看基准，再看偏离与压力</text>
+  </svg>
+  <figcaption>图 2：情景对照（较低、基准、较高与压力），用于比较不同假设下的相对变化。 单位：指数点；样本：教学算例；来源：本文算例与登记来源清单；数值为教学假设，不是官方统计。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="res-075-zh-3-title res-075-zh-3-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-075-zh-3-title">另类数据的来源、实体匹配与幸存者偏差 图 3</title>
+    <desc id="res-075-zh-3-desc">图 3：教学算例的数值复核（四个情景）。 单位：指数点；样本：教学算例；来源：本文算例与来源清单；数值为教学假设，不是官方统计。</desc>
+    <line x1="34" y1="218" x2="426" y2="218" stroke="var(--border)" stroke-width="1"/><rect x="58" y="133" width="52" height="85" rx="4" fill="var(--accent)" opacity="0.55"/><text x="84" y="126" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">88</text><text x="84" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">较低 88</text><rect x="150" y="121" width="52" height="97" rx="4" fill="var(--accent)" opacity="0.65"/><text x="176" y="114" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">100</text><text x="176" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100</text><rect x="242" y="109" width="52" height="109" rx="4" fill="var(--accent)" opacity="0.75"/><text x="268" y="102" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">112</text><text x="268" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">较高 112</text><rect x="334" y="149" width="52" height="69" rx="4" fill="var(--accent)" opacity="0.85"/><text x="360" y="142" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">71</text><text x="360" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">压力 71</text><text x="230" y="266" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">复核顺序：定义 → 单位 → 情景 → 来源</text>
+  </svg>
+  <figcaption>图 3：教学算例数值复核（四个情景），用于复核基准、差值与百分比。 单位：指数点；样本：教学算例；来源：本文算例与登记来源清单；数值为教学假设，不是官方统计。</figcaption>
+</figure>
+
+## 练习
+
+1. **概念辨析。** 用两句话分别界定「另类数据」与「实体匹配」，并说明为什么文中还要引入「幸存者偏差」作为边界条件。
+2. **机制链条。** 按“条件—机制—结果—边界”四步，写出「另类数据」经「实体匹配」传导到「幸存者偏差」的链条，并补充一个可能让链条中断的反证条件。
+3. **数值复算（较高情景）。** 本文教学算例给出基准 100、较低 88、较高 112、压力 71（单位：指数点）。计算较高情景相对基准的差值与百分比变化（保留一位小数），并说明能否称为“实测增长”。
+4. **数值复算（压力情景）。** 计算压力情景 71 与较低情景 88 的差值与倍数（保留两位小数），再计算压力情景相对基准的百分比变化（保留一位小数）。
+5. **来源职责。** 来源[1]《Seasonal adjustment》在本文中承担什么功能？能否仅凭它直接证明所有因果或历史判断？
+6. **图表核对。** 对照图 2 与图 3 中的 88、100、112、71，说明这些数字的证据类型，并说明如何纠正“压力情景是预测值”的说法。
+7. **口径清单。** 要复核本文任一关键数字，至少应记录哪四项口径信息？再写出文中已明确的一项证据限制。
+8. **替代解释。** 围绕「实体匹配」，列出两个可能让表面关系消失或反转的替代解释，并为每个解释写一条可检验含义。
+9. **关联对读。** 把本文与相关文章（RES-001）对读时，如果一篇按名义值讨论、另一篇按实际值讨论，比较前必须做哪一步换算？为什么不能直接比较？
+10. **迁移边界。** 把本文关于「幸存者偏差」的结论迁移到另一个制度环境前，至少应核对哪三项条件？把原结论改写为一条带条件的待检验假设。
+11. **复核流程。** 为本文设计一个从原始材料到图表的最小复核流程（至少四步），并指出哪一步最容易把教学算例误写成实测数据。
+
+## 参考答案与评分要点
+
+1. **参考答案：** 「另类数据」确定对象与口径，「实体匹配」连接条件与结果，「幸存者偏差」限定适用边界；三者不可互换（4 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+2. **参考答案：** 条件变化 → 通过「实体匹配」改变激励、价格或信息 → 出现方向性结果 → 由「幸存者偏差」限定范围；反证条件需具体指出哪一环可能失效（5 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+3. **参考答案：** 差值 112 − 100 = 12 指数点；百分比 (12 ÷ 100) × 100% = 12.0%。这是教学假设，不是实测增长（4 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+4. **参考答案：** 差值 71 − 88 = -17 指数点；倍数 71 ÷ 88 ≈ 0.81；相对基准 (71 − 100) ÷ 100 × 100% = -29.0%（4 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+5. **参考答案：** 来源[1]用于核对定义、统计口径或制度背景，不能单独证明所有因果或历史判断；需要原始数据、反事实与交叉来源（4 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+6. **参考答案：** 图 2、图 3 的数字属于同一组教学假设（单位：指数点），不是官方统计或预测；应改写为“压力情景下的教学假设”，注明单位与基准（4 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+7. **参考答案：** 四项口径：单位（指数点）、分母或基期（100）、时间范围与频率、覆盖对象；文中明确限制为教学假设（5 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+8. **参考答案：** 替代解释可以是口径变化、样本选择或反向因果；每个解释配一条可检验含义，例如统一口径后差异缩小、换用外生冲击后结果不稳定（4 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+9. **参考答案：** 必须把名义值按同一价格指数折算为实际值或统一基期，并写明指数与基期；直接比较会把价格变动误读为数量差异（4 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+10. **参考答案：** 核对信息可得性、激励约束可比性与规则执行或制度环境三项条件，并改写为“在……条件下，可能……”的待检验假设（4 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+11. **参考答案：** 最小流程：来源与主张 → 定义、单位、分母 → 重算四个情景 → 对照图注与来源表 → 记录版本；图注与正文标注环节最易出错（5 分）。 **评分要点：** 要点完整、区分来源事实与教学假设。 **常见错误：** 把教学算例写成实测数据，或忽略口径与边界。
+
+## 主张与来源核对表
+
+| 来源 | 支持的主要主张 |
+| --- | --- |
+| [1] Seasonal adjustment（Office for National Statistics (UK)） | 用于核对「一」相关主张的定义、口径或制度背景；不代表对全文所有结论的背书。 |
+| [2] The Office for National Statistics' Revisions Policy and Correction of Errors Policy（Office for National Statistics (UK)） | 用于核对「二」相关主张的定义、口径或制度背景；不代表对全文所有结论的背书。 |
+| [3] Benchmarking and related techniques (Statistics Canada Quality Guidelines, Catalogue 12-539-X)（Statistics Canada） | 用于核对「三」相关主张的定义、口径或制度背景；不代表对全文所有结论的背书。 |
+| [4] Engineering Statistics Handbook（NIST） | 用于核对「四」相关主张的定义、口径或制度背景；不代表对全文所有结论的背书。 |
+| [5] Dissemination Standards Bulletin Board: Special Data Dissemination Standard, introduction（International Monetary Fund） | 用于核对「五」相关主张的定义、口径或制度背景；不代表对全文所有结论的背书。 |
+
+以上来源仅用于其覆盖的定义、口径与背景核对；教学算例与作者推演已在正文中标明，不归因于任何来源。
+
+## 资料照片与档案图像
+
+以下资料照片用于补充文中讨论的对象、机构或历史背景，均来自允许商业复用与改编的开放许可来源；照片只作辅助说明，不替代正文解释与数据图。
+
+<div data-photo="PH-RES-027-01"></div>
+
+## 来源
+
+1. Office for National Statistics. *Seasonal adjustment*. Office for National Statistics (UK). <https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/seasonaladjustment>（访问日期：2026-12-22）
+2. Office for National Statistics. *The Office for National Statistics' Revisions Policy and Correction of Errors Policy*. Office for National Statistics (UK). <https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/guidetostatisticalrevisions>（访问日期：2026-12-22）
+3. Statistics Canada. *Benchmarking and related techniques (Statistics Canada Quality Guidelines, Catalogue 12-539-X)*. Statistics Canada. <https://www150.statcan.gc.ca/n1/pub/12-539-x/2009001/benchmarking-etalonnage-eng.htm>（访问日期：2026-12-22）
+4. NIST. *Engineering Statistics Handbook*. NIST. <https://www.itl.nist.gov/div898/handbook/>（访问日期：2026-12-22）
+5. International Monetary Fund. *Dissemination Standards Bulletin Board: Special Data Dissemination Standard, introduction*. International Monetary Fund. <https://dsbb.imf.org/sdds/introduction>（访问日期：2026-12-22）

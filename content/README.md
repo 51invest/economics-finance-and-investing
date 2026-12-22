@@ -2,14 +2,14 @@
 
 本目录是正式内容的唯一来源。每个知识 ID 对应一个目录，目录内保存共享元数据与中英文正文。样稿页面、登记文件和构建检查都从这里读取，不从 JavaScript 模板字符串复制正文。
 
-## 2026-12-19 当前执行状态（本地，未部署）
+## 2026-12-22 当前执行状态
 
-- 主文 **401 个知识 ID / 401 published / 0 drafts / 401 双语对（802 语言页）**；本轮新增 36 篇（每站 4 案例 + 2 进阶专题，ECO-075—080、FIN-062—067、MKT-072—077、INV-055—060、HIS-056—061、RES-051—056；每篇 ≥4,100 字 / ≥2,559 词、8—10 来源且 ≥5 主机、6 图、12 练习、1 张照片），均写入 `docs/basic-coverage-register.json`。
-- **深度与质量**：正文 1,598,500 字（最短 3,005），`under3000=0`；英文 <1,800 词 0（最短 1,802）；107/107 模块知识点精读 ≥2,000 字；79 张统一敏感性模板图已全部替换为文章专属关键数字核对图；51 篇“一页工作纸”已全部改写为文章专属决策核对单；`check:content` 0 errors / 0 warnings、`check:registers` 0 errors、`audit:editorial` 0 findings、`audit:figures` 401/401、`check:captions` 0 findings。
-- **照片**：`docs/photo-register.json`（500 张）、`docs/data-evidence/photos/*.json`（500 份许可证据）、`public/photos/`（640/1024 两档 WebP），355 篇主文含“资料照片与档案图像 / Archival and documentary photographs”节，12 个主题页复用 106 处；文章内 536 处 + 主题 106 处 = 642 处；使用 `<div data-photo="PH-..."></div>` 占位，由 `src/lib/content.ts` 渲染为 `<figure class="photo-figure">`。照片独立编号，不计入解释图地板；许可、作者、来源页与证据见 `docs/63-photo-ledger-and-policy-2026-12-18.md`；`audit:photos` 0 findings。
-- **广度**：`docs/topic-register.json` 12 个双语主题聚合页；`docs/course-register.json` 课程 10 条；`docs/term-register.json` 术语 100 条。
-- **复核与边界**：`audit:ai-review` 401 篇中 pass 146 / review 255 / fail 0；255 条 review 提示、6 条受限来源、原创许可、OpenStax 291 条、Q5 视觉/Lighthouse、照片逐张人工目检/Tier A ≥60%/1600 档、8 站部署仍未完成，按 `docs/64-quality-plan-execution-2026-12-18.md` 记账。两遍 AI 复核记录与 digest 已刷新，不冒称外部签字。
-- 最近校验：`build:sites` 通过、929 HTML；`verify-sites` 0 errors / 0 warnings；`verify-production-allowlist` 0 errors；全量链接 929 页 broken 0；**8 站尚未部署，线上仍为 P8 版本**。历史口径见 `docs/58` 与 `docs/50` 5.7。
+- 本仓知识主文 **465 个知识 ID / 465 published / 0 drafts / 465 双语对（930 语言页）**；全站（含历史仓 90 篇）共 **555 篇**。2026-12-22 Phase 2 B3 新增 60 篇（知识仓 50：ECO-094—103、FIN-081—090、MKT-091—100、INV-081—090、RES-073—082；历史仓 10：HIS-081—090），全部进入对应登记并通过两遍 AI-only 复核。
+- **题库与来源**：全站练习 **6,919 题**（每篇 11—17 题，重复率 0.98%）；有效来源 **5,564 条**（core 5,159 / background 405 / 7.28%，每篇 ≥5 core）；`docs/effective-sources-report.json` 已刷新为 555 篇口径。
+- **质量门禁**：`check:content` 555/555、0 errors / 0 warnings；`audit:ai-review` 555/555 pass（review 0 / fail 0）；`audit:figures` 555/555（中英各 2,620 图，平均 4.72，角色/图注/无障碍全部通过）；`audit:photos` findings 0 / warnings 0（有效照片 831 张、放置 1,175 处，总 105.2 MiB）；正文最短中文 2,712 字、英文 1,649 词（含图注、不含 SVG 与来源列表口径）。
+- **主题与路径**：`docs/topic-register.json` 共 20 个双语主题/路径（原 12 主题 + 新增 4 跨维度专题 X-01—X-04 + 4 学习路径 X-05—X-08；另有课程阅读路线 10 条，全站合计 30 组）；全部满足 1,500—2,000 汉字 / 900—1,200 英文词与 ≥12 篇关联文章，0 duplicate paragraphs。
+- **照片与原创插图**：本仓 `docs/photo-register.json` 为全站合并来源子集之一；新增 60 篇主文优先复用既有已核验开放许可照片，另为 20 个主题页制作 32 张 **原创 AI 辅助教学插图**（`PH-X01-01`—`PH-X08-01` 与 `PH-ORIG-01-01`—`PH-ORIG-12-02`，CC BY 4.0、逐张标注非纪实照片、含 SHA-256 与证据 JSON）；第三方照片仍按原许可执行。
+- **复核与边界**：全站 AI-only，无人工签字；`review.*`、`humanSignoff` 保持 `pending`，不冒充外部签字。2026-12-22 之前的历史记录见本文件下方与 `docs/12-full-site-audit-2026-11-22.md`。
 
 ## 2026-11-27 历史状态
 

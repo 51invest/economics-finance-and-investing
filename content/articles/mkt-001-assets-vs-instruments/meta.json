@@ -1,7 +1,7 @@
 {
   "id": "MKT-001",
   "owner": "markets",
-  "moduleId": null,
+  "moduleId": "MKT-M01",
   "type": "product",
   "level": "foundation",
   "slug": "assets-vs-instruments",
@@ -281,7 +281,7 @@
   ],
   "maintainer": "51invest AI 编辑部",
   "created": "2026-10-30",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "notes": "产品模板样张。MKT-001 为市场站整体导论，按登记使用 moduleId null 和 station-overview 范围；未完成复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-22 用户批准首发：status 由 writing 转为 published，authors/maintainer 记为“51invest AI 编辑部”；发布门槛读 aiReview（ai-only），review.humanSignoff 仍为 pending，本项目没有真人复核。 2026-11-23 用户明确要求 189 篇全量公开；本文纳入全量发布范围，首发日期保留 2026-11-22。复核仍为 AI-only，无真人签字。 [2026-11-26 P7] 通用四栏工作纸改为文章决策单并新增第 5 张数值图；复核记录见 machineReview/aiReview，相关状态仍为 pending。",
   "machineReview": {
     "reviewer": "ai-assisted",

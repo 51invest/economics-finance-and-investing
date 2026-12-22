@@ -5092,7 +5092,7 @@
         "zh-CN": "approved",
         "en": "approved"
       },
-      "moduleId": null,
+      "moduleId": "MKT-M01",
       "scope": "station-overview",
       "prerequisites": [],
       "prerequisiteReview": "not-applicable",

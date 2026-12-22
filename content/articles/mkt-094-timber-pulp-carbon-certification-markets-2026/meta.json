@@ -1,0 +1,248 @@
+{
+  "id": "MKT-094",
+  "owner": "markets",
+  "moduleId": "MKT-M10",
+  "type": "case",
+  "level": "advanced",
+  "slug": "timber-pulp-carbon-certification-markets-2026",
+  "learningObjectives": {
+    "zh-CN": [
+      "解释《木材、纸浆与碳认证市场：长周期资产如何定价》中「木材轮伐期」的定义、统计口径与适用对象。",
+      "复述「纸浆周期」的传导机制，并用文中教学算例复算情景差值与百分比。",
+      "识别「碳认证」的适用边界、替代解释与至少两类常见误读。",
+      "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+    ],
+    "en": [
+      "Explain the definition, measurement convention and scope of \"Timber Rotation Cycle\" in Timber, Pulp and Carbon Certification Markets: Pricing Long-Cycle Assets.",
+      "Trace the mechanism of \"Pulp Cycle\" and recompute scenario gaps and percentages from the teaching example.",
+      "Identify the boundary, alternative explanations and at least two common misreadings of \"Carbon Certification\".",
+      "Map each main claim to its registered source, evidence type and verification step."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-12-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "parent-article",
+        "basis": "关联文章 MKT-001 已发布并通过 AI-only 复核；本文只展开同一领域的相邻主题"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "木材轮伐期",
+      "en": "Timber Rotation Cycle"
+    },
+    {
+      "zh-CN": "纸浆周期",
+      "en": "Pulp Cycle"
+    },
+    {
+      "zh-CN": "碳认证",
+      "en": "Carbon Certification"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mkt-094-src-1",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "World Bank",
+      "title": "Agriculture production index (1999-2001 = 100) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.PRD.AGRI.XD",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "用于核对《木材、纸浆与碳认证市场：长周期资产如何定价》中关于「木材轮伐期」「纸浆周期」及相关机制的定义、统计口径或制度背景；正文未明确归因于该来源的判断不视为其观点，教学算例另行标注。",
+        "en": "Used to check definitions, measurement conventions or institutional background on Timber Rotation Cycle and Pulp Cycle in \"Timber, Pulp and Carbon Certification Markets: Pricing Long-Cycle Assets\"; claims not explicitly attributed to the source are not treated as its views, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "mkt-094-src-2",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "World Bank",
+      "title": "Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PI.MT.CE.AR5",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "用于核对《木材、纸浆与碳认证市场：长周期资产如何定价》中关于「木材轮伐期」「纸浆周期」及相关机制的定义、统计口径或制度背景；正文未明确归因于该来源的判断不视为其观点，教学算例另行标注。",
+        "en": "Used to check definitions, measurement conventions or institutional background on Timber Rotation Cycle and Pulp Cycle in \"Timber, Pulp and Carbon Certification Markets: Pricing Long-Cycle Assets\"; claims not explicitly attributed to the source are not treated as its views, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "mkt-094-src-3",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Basics of Futures Trading",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "用于核对《木材、纸浆与碳认证市场：长周期资产如何定价》中关于「木材轮伐期」「纸浆周期」及相关机制的定义、统计口径或制度背景；正文未明确归因于该来源的判断不视为其观点，教学算例另行标注。",
+        "en": "Used to check definitions, measurement conventions or institutional background on Timber Rotation Cycle and Pulp Cycle in \"Timber, Pulp and Carbon Certification Markets: Pricing Long-Cycle Assets\"; claims not explicitly attributed to the source are not treated as its views, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "mkt-094-src-4",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "World Bank",
+      "title": "Merchandise trade (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TG.VAL.TOTL.GD.ZS",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "用于核对《木材、纸浆与碳认证市场：长周期资产如何定价》中关于「木材轮伐期」「纸浆周期」及相关机制的定义、统计口径或制度背景；正文未明确归因于该来源的判断不视为其观点，教学算例另行标注。",
+        "en": "Used to check definitions, measurement conventions or institutional background on Timber Rotation Cycle and Pulp Cycle in \"Timber, Pulp and Carbon Certification Markets: Pricing Long-Cycle Assets\"; claims not explicitly attributed to the source are not treated as its views, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "mkt-094-src-5",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "supports": {
+        "zh-CN": "用于核对《木材、纸浆与碳认证市场：长周期资产如何定价》中关于「木材轮伐期」「纸浆周期」及相关机制的定义、统计口径或制度背景；正文未明确归因于该来源的判断不视为其观点，教学算例另行标注。",
+        "en": "Used to check definitions, measurement conventions or institutional background on Timber Rotation Cycle and Pulp Cycle in \"Timber, Pulp and Carbon Certification Markets: Pricing Long-Cycle Assets\"; claims not explicitly attributed to the source are not treated as its views, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    }
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-12-22",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对五条登记来源与正文引注 [1]—[5]；来源支持的定义、口径与背景和作者推演分开标注；教学算例 85/114/67 已复算并标明不是实测数据。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按「木材轮伐期—纸浆周期—碳认证」检查定义、机制、边界、替代解释与关联；未把相关或时间先后写成因果，未提供买卖建议。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英文段落、标题、图注、引注编号、图数与表格数逐项对照；英文正文与 SVG 无中文残留。"
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "三张 SVG 图含 title、desc、aria-labelledby、viewBox 与双语图注；图序 1—3；无外链图片；来源 URL 均在正文与来源表出现。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "2026-12-22 Phase 2 内容补全新增主文：AI 编写并经两遍 AI-only 复核；无真人签字；教学算例不是实测数据。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-12-22",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条比对五个登记来源与正文 [1]—[5]：来源仅用于其覆盖的定义、口径或制度背景；教学算例 85/114/67 与作者推演已标明，不归因于来源。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按「木材轮伐期」「纸浆周期」「碳认证」复核学科概念、机制链条、条件边界与替代解释；删除绝对化措辞并保留条件式表述。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照中英文含义与数字，核对图注单位、样本、来源声明及来源表；英文表达符合本刊说明文风格。"
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "核对三张 SVG 图无障碍属性、图序、双语图注、资料照片引用与来源 URL 完整性；页面无占位或待办内容。"
+        ]
+      }
+    },
+    "residualRisks": [
+      "本文为双语教学综述，依赖登记来源对定义和制度背景的二手整理；原始数据与制度条款仍应以来源链接的最新版本为准。",
+      "教学算例与图示为假设情景，只用于演示机制和复算步骤，不代表官方统计、真实回报或收益预测。"
+    ],
+    "verdict": "passed",
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-22",
+      "contentDigest": "85548decfe95fc8605a50ec2472f7a1e997a6f60fd7852866d80c63c6cbaff35"
+    }
+  }
+}

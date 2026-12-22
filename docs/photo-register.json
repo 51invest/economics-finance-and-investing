@@ -177,7 +177,8 @@
       "status": "verified",
       "articleIds": [
         "ECO-004",
-        "FIN-076"
+        "FIN-076",
+        "ECO-102"
       ],
       "topicIds": [],
       "role": "scene",
@@ -568,7 +569,8 @@
       "id": "PH-ECO-009-01",
       "status": "verified",
       "articleIds": [
-        "ECO-009"
+        "ECO-009",
+        "ECO-096"
       ],
       "topicIds": [],
       "role": "scene",
@@ -851,10 +853,12 @@
       "id": "PH-ECO-012-01",
       "status": "verified",
       "articleIds": [
-        "ECO-012"
+        "ECO-012",
+        "ECO-098"
       ],
       "topicIds": [
-        "TOPIC-INFLATION-RATES"
+        "TOPIC-INFLATION-RATES",
+        "TOPIC-X01-BALANCE-SHEET-RATES"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-012-01/",
@@ -911,7 +915,8 @@
         "ECO-013"
       ],
       "topicIds": [
-        "TOPIC-INFLATION-RATES"
+        "TOPIC-INFLATION-RATES",
+        "TOPIC-X01-BALANCE-SHEET-RATES"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-013-01/",
@@ -1201,7 +1206,8 @@
         "INV-074"
       ],
       "topicIds": [
-        "TOPIC-HOUSING-CITIES"
+        "TOPIC-HOUSING-CITIES",
+        "TOPIC-X07-HOUSEHOLD-BALANCE-SHEET"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-016-01/",
@@ -1255,10 +1261,12 @@
       "id": "PH-ECO-017-01",
       "status": "verified",
       "articleIds": [
-        "ECO-017"
+        "ECO-017",
+        "ECO-103"
       ],
       "topicIds": [
-        "TOPIC-AGING-PENSIONS"
+        "TOPIC-AGING-PENSIONS",
+        "TOPIC-X03-ENERGY-COMMODITIES-MACRO"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-017-01/",
@@ -1664,7 +1672,8 @@
       "topicIds": [
         "TOPIC-GOLD-PRECIOUS-METALS",
         "TOPIC-CHINA-FINANCIAL-SYSTEM",
-        "TOPIC-TRADE-SUPPLY-CHAINS"
+        "TOPIC-TRADE-SUPPLY-CHAINS",
+        "TOPIC-X06-CHINA-DIGITAL-PAYMENTS-PATH"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-022-01/",
@@ -2176,7 +2185,8 @@
         "RES-057"
       ],
       "topicIds": [
-        "TOPIC-HOUSING-CITIES"
+        "TOPIC-HOUSING-CITIES",
+        "TOPIC-X07-HOUSEHOLD-BALANCE-SHEET"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-028-01/",
@@ -2577,7 +2587,8 @@
         "ECO-032"
       ],
       "topicIds": [
-        "TOPIC-CHINA-FINANCIAL-SYSTEM"
+        "TOPIC-CHINA-FINANCIAL-SYSTEM",
+        "TOPIC-X06-CHINA-DIGITAL-PAYMENTS-PATH"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-032-01/",
@@ -2807,7 +2818,8 @@
         "ECO-035"
       ],
       "topicIds": [
-        "TOPIC-HOUSING-CITIES"
+        "TOPIC-HOUSING-CITIES",
+        "TOPIC-X07-HOUSEHOLD-BALANCE-SHEET"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-035-01/",
@@ -2861,7 +2873,8 @@
       "id": "PH-ECO-036-01",
       "status": "verified",
       "articleIds": [
-        "ECO-036"
+        "ECO-036",
+        "ECO-100"
       ],
       "topicIds": [
         "TOPIC-BEHAVIOR-INSTITUTIONS"
@@ -3311,7 +3324,8 @@
         "ECO-044"
       ],
       "topicIds": [
-        "TOPIC-HOUSING-CITIES"
+        "TOPIC-HOUSING-CITIES",
+        "TOPIC-X07-HOUSEHOLD-BALANCE-SHEET"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-044-01/",
@@ -3539,7 +3553,8 @@
       ],
       "topicIds": [
         "TOPIC-CHINA-FINANCIAL-SYSTEM",
-        "TOPIC-TRADE-SUPPLY-CHAINS"
+        "TOPIC-TRADE-SUPPLY-CHAINS",
+        "TOPIC-X06-CHINA-DIGITAL-PAYMENTS-PATH"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-048-01/",
@@ -4159,7 +4174,8 @@
         "ECO-059"
       ],
       "topicIds": [
-        "TOPIC-CHINA-FINANCIAL-SYSTEM"
+        "TOPIC-CHINA-FINANCIAL-SYSTEM",
+        "TOPIC-X06-CHINA-DIGITAL-PAYMENTS-PATH"
       ],
       "role": "scene",
       "assetBase": "/photos/PH-ECO-059-01/",
@@ -5348,7 +5364,8 @@
       ],
       "topicIds": [
         "TOPIC-MONEY-BANKING-CENTRAL-BANK",
-        "TOPIC-CHINA-FINANCIAL-SYSTEM"
+        "TOPIC-CHINA-FINANCIAL-SYSTEM",
+        "TOPIC-X06-CHINA-DIGITAL-PAYMENTS-PATH"
       ],
       "role": "institution",
       "assetBase": "/photos/PH-FIN-005-01/",
@@ -5465,7 +5482,8 @@
         "MKT-086"
       ],
       "topicIds": [
-        "TOPIC-CHINA-FINANCIAL-SYSTEM"
+        "TOPIC-CHINA-FINANCIAL-SYSTEM",
+        "TOPIC-X06-CHINA-DIGITAL-PAYMENTS-PATH"
       ],
       "role": "institution",
       "assetBase": "/photos/PH-FIN-006-01/",
@@ -5575,7 +5593,8 @@
       "id": "PH-FIN-007-01",
       "status": "verified",
       "articleIds": [
-        "FIN-007"
+        "FIN-007",
+        "FIN-088"
       ],
       "topicIds": [
         "TOPIC-DIGITAL-MONEY"
@@ -6023,7 +6042,10 @@
         "FIN-012",
         "FIN-065"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X01-BALANCE-SHEET-RATES",
+        "TOPIC-X04-VALUATION-REFLEXIVITY"
+      ],
       "role": "institution",
       "assetBase": "/photos/PH-FIN-012-01/",
       "files": {
@@ -6407,9 +6429,12 @@
       "id": "PH-FIN-016-01",
       "status": "verified",
       "articleIds": [
-        "FIN-016"
+        "FIN-016",
+        "FIN-086"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X04-VALUATION-REFLEXIVITY"
+      ],
       "role": "institution",
       "assetBase": "/photos/PH-FIN-016-01/",
       "files": {
@@ -6627,7 +6652,8 @@
       "id": "PH-FIN-018-01",
       "status": "verified",
       "articleIds": [
-        "FIN-018"
+        "FIN-018",
+        "FIN-081"
       ],
       "topicIds": [],
       "role": "institution",
@@ -6682,9 +6708,12 @@
       "id": "PH-FIN-018-02",
       "status": "verified",
       "articleIds": [
-        "FIN-018"
+        "FIN-018",
+        "FIN-082"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X08-AI-RESEARCH-WORKFLOW"
+      ],
       "role": "institution",
       "assetBase": "/photos/PH-FIN-018-02/",
       "files": {
@@ -7289,9 +7318,12 @@
       "id": "PH-FIN-025-02",
       "status": "verified",
       "articleIds": [
-        "FIN-025"
+        "FIN-025",
+        "FIN-087"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X02-BOOM-BUST-POLICY-ORDER"
+      ],
       "role": "institution",
       "assetBase": "/photos/PH-FIN-025-02/",
       "files": {
@@ -7344,7 +7376,8 @@
       "id": "PH-FIN-026-01",
       "status": "verified",
       "articleIds": [
-        "FIN-026"
+        "FIN-026",
+        "FIN-084"
       ],
       "topicIds": [],
       "role": "institution",
@@ -7399,10 +7432,12 @@
       "id": "PH-FIN-027-01",
       "status": "verified",
       "articleIds": [
-        "FIN-027"
+        "FIN-027",
+        "FIN-085"
       ],
       "topicIds": [
-        "TOPIC-AGING-PENSIONS"
+        "TOPIC-AGING-PENSIONS",
+        "TOPIC-X02-BOOM-BUST-POLICY-ORDER"
       ],
       "role": "institution",
       "assetBase": "/photos/PH-FIN-027-01/",
@@ -7456,7 +7491,8 @@
       "id": "PH-FIN-027-02",
       "status": "verified",
       "articleIds": [
-        "FIN-027"
+        "FIN-027",
+        "FIN-089"
       ],
       "topicIds": [
         "TOPIC-AGING-PENSIONS"
@@ -7513,9 +7549,12 @@
       "id": "PH-FIN-028-01",
       "status": "verified",
       "articleIds": [
-        "FIN-028"
+        "FIN-028",
+        "FIN-090"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X02-BOOM-BUST-POLICY-ORDER"
+      ],
       "role": "institution",
       "assetBase": "/photos/PH-FIN-028-01/",
       "files": {
@@ -7964,7 +8003,8 @@
         "FIN-032"
       ],
       "topicIds": [
-        "TOPIC-HOUSING-CITIES"
+        "TOPIC-HOUSING-CITIES",
+        "TOPIC-X07-HOUSEHOLD-BALANCE-SHEET"
       ],
       "role": "institution",
       "assetBase": "/photos/PH-FIN-032-01/",
@@ -9907,7 +9947,8 @@
         "HIS-076"
       ],
       "topicIds": [
-        "TOPIC-GOLD-PRECIOUS-METALS"
+        "TOPIC-GOLD-PRECIOUS-METALS",
+        "TOPIC-X02-BOOM-BUST-POLICY-ORDER"
       ],
       "role": "archival",
       "assetBase": "/photos/PH-HIS-017-01/",
@@ -10488,9 +10529,14 @@
       "id": "PH-INV-003-01",
       "status": "verified",
       "articleIds": [
-        "INV-003"
+        "INV-003",
+        "INV-088"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X01-BALANCE-SHEET-RATES",
+        "TOPIC-X04-VALUATION-REFLEXIVITY",
+        "TOPIC-X07-HOUSEHOLD-BALANCE-SHEET"
+      ],
       "role": "scene",
       "assetBase": "/photos/PH-INV-003-01/",
       "files": {
@@ -10765,7 +10811,8 @@
       "id": "PH-INV-009-01",
       "status": "verified",
       "articleIds": [
-        "INV-009"
+        "INV-009",
+        "INV-083"
       ],
       "topicIds": [],
       "role": "scene",
@@ -11097,7 +11144,8 @@
       "id": "PH-INV-017-01",
       "status": "verified",
       "articleIds": [
-        "INV-017"
+        "INV-017",
+        "INV-086"
       ],
       "topicIds": [],
       "role": "scene",
@@ -11152,7 +11200,8 @@
       "id": "PH-INV-018-01",
       "status": "verified",
       "articleIds": [
-        "INV-018"
+        "INV-018",
+        "INV-089"
       ],
       "topicIds": [],
       "role": "scene",
@@ -11320,7 +11369,8 @@
       "id": "PH-INV-022-01",
       "status": "verified",
       "articleIds": [
-        "INV-022"
+        "INV-022",
+        "INV-085"
       ],
       "topicIds": [],
       "role": "scene",
@@ -11375,9 +11425,12 @@
       "id": "PH-INV-023-01",
       "status": "verified",
       "articleIds": [
-        "INV-023"
+        "INV-023",
+        "INV-081"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X04-VALUATION-REFLEXIVITY"
+      ],
       "role": "scene",
       "assetBase": "/photos/PH-INV-023-01/",
       "files": {
@@ -11485,7 +11538,8 @@
       "id": "PH-INV-025-01",
       "status": "verified",
       "articleIds": [
-        "INV-025"
+        "INV-025",
+        "INV-084"
       ],
       "topicIds": [],
       "role": "scene",
@@ -11870,9 +11924,12 @@
       "id": "PH-INV-032-01",
       "status": "verified",
       "articleIds": [
-        "INV-032"
+        "INV-032",
+        "INV-090"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X02-BOOM-BUST-POLICY-ORDER"
+      ],
       "role": "scene",
       "assetBase": "/photos/PH-INV-032-01/",
       "files": {
@@ -12201,9 +12258,12 @@
       "id": "PH-MKT-002-02",
       "status": "verified",
       "articleIds": [
-        "MKT-002"
+        "MKT-002",
+        "MKT-092"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X03-ENERGY-COMMODITIES-MACRO"
+      ],
       "role": "object",
       "assetBase": "/photos/PH-MKT-002-02/",
       "files": {
@@ -12256,9 +12316,12 @@
       "id": "PH-MKT-002-03",
       "status": "verified",
       "articleIds": [
-        "MKT-002"
+        "MKT-002",
+        "MKT-094"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X03-ENERGY-COMMODITIES-MACRO"
+      ],
       "role": "object",
       "assetBase": "/photos/PH-MKT-002-03/",
       "files": {
@@ -12480,7 +12543,9 @@
         "MKT-004",
         "MKT-075"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X01-BALANCE-SHEET-RATES"
+      ],
       "role": "object",
       "assetBase": "/photos/PH-MKT-004-01/",
       "files": {
@@ -13813,9 +13878,12 @@
       "id": "PH-MKT-013-01",
       "status": "verified",
       "articleIds": [
-        "MKT-013"
+        "MKT-013",
+        "MKT-099"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X03-ENERGY-COMMODITIES-MACRO"
+      ],
       "role": "object",
       "assetBase": "/photos/PH-MKT-013-01/",
       "files": {
@@ -14473,9 +14541,12 @@
       "id": "PH-MKT-018-01",
       "status": "verified",
       "articleIds": [
-        "MKT-018"
+        "MKT-018",
+        "MKT-093"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X03-ENERGY-COMMODITIES-MACRO"
+      ],
       "role": "object",
       "assetBase": "/photos/PH-MKT-018-01/",
       "files": {
@@ -14583,7 +14654,8 @@
       "id": "PH-MKT-019-01",
       "status": "verified",
       "articleIds": [
-        "MKT-019"
+        "MKT-019",
+        "MKT-100"
       ],
       "topicIds": [],
       "role": "object",
@@ -14748,9 +14820,12 @@
       "id": "PH-MKT-020-01",
       "status": "verified",
       "articleIds": [
-        "MKT-020"
+        "MKT-020",
+        "MKT-091"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X03-ENERGY-COMMODITIES-MACRO"
+      ],
       "role": "object",
       "assetBase": "/photos/PH-MKT-020-01/",
       "files": {
@@ -15903,7 +15978,8 @@
       "id": "PH-MKT-028-01",
       "status": "verified",
       "articleIds": [
-        "MKT-028"
+        "MKT-028",
+        "MKT-097"
       ],
       "topicIds": [],
       "role": "object",
@@ -17060,7 +17136,10 @@
       "articleIds": [
         "MKT-038"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X01-BALANCE-SHEET-RATES",
+        "TOPIC-X04-VALUATION-REFLEXIVITY"
+      ],
       "role": "object",
       "assetBase": "/photos/PH-MKT-038-01/",
       "files": {
@@ -20416,7 +20495,8 @@
         "RES-001"
       ],
       "topicIds": [
-        "TOPIC-DATA-CAUSAL-REPRODUCIBLE"
+        "TOPIC-DATA-CAUSAL-REPRODUCIBLE",
+        "TOPIC-X05-DATA-EVIDENCE-REPRODUCIBLE"
       ],
       "role": "research",
       "assetBase": "/photos/PH-RES-001-01/",
@@ -20473,7 +20553,8 @@
         "RES-002"
       ],
       "topicIds": [
-        "TOPIC-DATA-CAUSAL-REPRODUCIBLE"
+        "TOPIC-DATA-CAUSAL-REPRODUCIBLE",
+        "TOPIC-X05-DATA-EVIDENCE-REPRODUCIBLE"
       ],
       "role": "research",
       "assetBase": "/photos/PH-RES-002-01/",
@@ -20638,7 +20719,8 @@
       "id": "PH-RES-008-01",
       "status": "verified",
       "articleIds": [
-        "RES-008"
+        "RES-008",
+        "RES-081"
       ],
       "topicIds": [
         "TOPIC-DATA-CAUSAL-REPRODUCIBLE"
@@ -20751,7 +20833,8 @@
       "id": "PH-RES-010-01",
       "status": "verified",
       "articleIds": [
-        "RES-010"
+        "RES-010",
+        "RES-074"
       ],
       "topicIds": [],
       "role": "research",
@@ -20862,7 +20945,8 @@
       "id": "PH-RES-012-01",
       "status": "verified",
       "articleIds": [
-        "RES-012"
+        "RES-012",
+        "RES-078"
       ],
       "topicIds": [],
       "role": "research",
@@ -20917,9 +21001,12 @@
       "id": "PH-RES-013-01",
       "status": "verified",
       "articleIds": [
-        "RES-013"
+        "RES-013",
+        "RES-079"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X05-DATA-EVIDENCE-REPRODUCIBLE"
+      ],
       "role": "research",
       "assetBase": "/photos/PH-RES-013-01/",
       "files": {
@@ -21195,7 +21282,8 @@
       "id": "PH-RES-019-01",
       "status": "verified",
       "articleIds": [
-        "RES-019"
+        "RES-019",
+        "RES-076"
       ],
       "topicIds": [],
       "role": "research",
@@ -21250,10 +21338,12 @@
       "id": "PH-RES-020-01",
       "status": "verified",
       "articleIds": [
-        "RES-020"
+        "RES-020",
+        "RES-073"
       ],
       "topicIds": [
-        "TOPIC-DATA-CAUSAL-REPRODUCIBLE"
+        "TOPIC-DATA-CAUSAL-REPRODUCIBLE",
+        "TOPIC-X08-AI-RESEARCH-WORKFLOW"
       ],
       "role": "research",
       "assetBase": "/photos/PH-RES-020-01/",
@@ -21533,9 +21623,13 @@
       "id": "PH-RES-027-01",
       "status": "verified",
       "articleIds": [
-        "RES-027"
+        "RES-027",
+        "RES-075"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X05-DATA-EVIDENCE-REPRODUCIBLE",
+        "TOPIC-X08-AI-RESEARCH-WORKFLOW"
+      ],
       "role": "research",
       "assetBase": "/photos/PH-RES-027-01/",
       "files": {
@@ -21643,9 +21737,12 @@
       "id": "PH-RES-029-01",
       "status": "verified",
       "articleIds": [
-        "RES-029"
+        "RES-029",
+        "RES-081"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X08-AI-RESEARCH-WORKFLOW"
+      ],
       "role": "research",
       "assetBase": "/photos/PH-RES-029-01/",
       "files": {
@@ -22194,7 +22291,8 @@
       "id": "PH-ECO-002-02",
       "status": "verified",
       "articleIds": [
-        "ECO-002"
+        "ECO-002",
+        "ECO-094"
       ],
       "topicIds": [],
       "role": "scene",
@@ -22249,7 +22347,8 @@
       "id": "PH-ECO-003-02",
       "status": "verified",
       "articleIds": [
-        "ECO-003"
+        "ECO-003",
+        "ECO-095"
       ],
       "topicIds": [],
       "role": "scene",
@@ -22915,7 +23014,8 @@
       "id": "PH-ECO-077-01",
       "status": "verified",
       "articleIds": [
-        "ECO-077"
+        "ECO-077",
+        "ECO-099"
       ],
       "topicIds": [],
       "role": "scene",
@@ -23638,7 +23738,8 @@
       "status": "verified",
       "articleIds": [
         "ECO-014",
-        "ECO-090"
+        "ECO-090",
+        "ECO-097"
       ],
       "topicIds": [],
       "role": "scene",
@@ -24416,7 +24517,8 @@
       "status": "verified",
       "articleIds": [
         "ECO-033",
-        "RES-065"
+        "RES-065",
+        "ECO-101"
       ],
       "topicIds": [],
       "role": "scene",
@@ -29006,9 +29108,13 @@
       "id": "PH-INV-025-02",
       "status": "verified",
       "articleIds": [
-        "INV-025"
+        "INV-025",
+        "INV-082"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X04-VALUATION-REFLEXIVITY",
+        "TOPIC-X08-AI-RESEARCH-WORKFLOW"
+      ],
       "role": "scene",
       "assetBase": "/photos/PH-INV-025-02/",
       "files": {
@@ -29227,7 +29333,8 @@
       "id": "PH-INV-019-01",
       "status": "verified",
       "articleIds": [
-        "INV-019"
+        "INV-019",
+        "INV-086"
       ],
       "topicIds": [],
       "role": "scene",
@@ -29392,7 +29499,8 @@
       "id": "PH-INV-048-01",
       "status": "verified",
       "articleIds": [
-        "INV-048"
+        "INV-048",
+        "INV-087"
       ],
       "topicIds": [],
       "role": "scene",
@@ -31768,7 +31876,8 @@
       "id": "PH-MKT-063-03",
       "status": "verified",
       "articleIds": [
-        "MKT-063"
+        "MKT-063",
+        "MKT-096"
       ],
       "topicIds": [],
       "role": "scene",
@@ -32101,7 +32210,8 @@
       "id": "PH-RES-009-02",
       "status": "verified",
       "articleIds": [
-        "RES-009"
+        "RES-009",
+        "RES-082"
       ],
       "topicIds": [],
       "role": "scene",
@@ -32212,9 +32322,13 @@
       "id": "PH-RES-023-01",
       "status": "verified",
       "articleIds": [
-        "RES-023"
+        "RES-023",
+        "RES-080"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X05-DATA-EVIDENCE-REPRODUCIBLE",
+        "TOPIC-X08-AI-RESEARCH-WORKFLOW"
+      ],
       "role": "scene",
       "assetBase": "/photos/PH-RES-023-01/",
       "files": {
@@ -33373,7 +33487,8 @@
       "id": "PH-FIN-056-02",
       "status": "verified",
       "articleIds": [
-        "FIN-056"
+        "FIN-056",
+        "FIN-083"
       ],
       "topicIds": [],
       "role": "scene",
@@ -34754,7 +34869,9 @@
       "articleIds": [
         "RES-004"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X05-DATA-EVIDENCE-REPRODUCIBLE"
+      ],
       "role": "scene",
       "assetBase": "/photos/PH-RES-004-01/",
       "files": {
@@ -35143,7 +35260,8 @@
       "id": "PH-RES-015-02",
       "status": "verified",
       "articleIds": [
-        "RES-015"
+        "RES-015",
+        "RES-077"
       ],
       "topicIds": [],
       "role": "scene",
@@ -35640,7 +35758,8 @@
       "id": "PH-MKT-032-03",
       "status": "verified",
       "articleIds": [
-        "MKT-032"
+        "MKT-032",
+        "MKT-098"
       ],
       "topicIds": [],
       "role": "scene",
@@ -35696,9 +35815,12 @@
       "id": "PH-MKT-046-03",
       "status": "verified",
       "articleIds": [
-        "MKT-046"
+        "MKT-046",
+        "MKT-095"
       ],
-      "topicIds": [],
+      "topicIds": [
+        "TOPIC-X02-BOOM-BUST-POLICY-ORDER"
+      ],
       "role": "scene",
       "assetBase": "/photos/PH-MKT-046-03/",
       "files": {
@@ -36022,6 +36144,1766 @@
         "source": "dd7eaf25b3f38342aafb8127d943c4619175b50e3731e417f49d91be1727cd75"
       },
       "verifiedBy": "AI editorial pass 2026-12-21"
+    },
+    {
+      "id": "PH-X01-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-X01-BALANCE-SHEET-RATES"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-X01-01/",
+      "files": {
+        "640": "PH-X01-01-640.webp",
+        "1024": "PH-X01-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：利率如何穿过整张资产负债表",
+        "pageUrl": "https://51invest.com/topics/x01-rates-balance-sheet-2026/",
+        "fileUrl": "https://51invest.com/photos/PH-X01-01/PH-X01-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-X01-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：利率如何穿过中央银行、银行、企业与家庭四层资产负债表，连接政策利率、融资成本与资产价格。本图为 AI 辅助生成的编辑插图，非纪实照片。",
+        "en": "Original teaching illustration: how interest rates travel through central banks, banks, firms and household balance sheets, linking policy rates, funding costs and asset prices. This is an AI-assisted editorial illustration, not a documentary photograph."
+      },
+      "alt": {
+        "zh": "原创教学示意图：利率如何穿过整张资产负债表",
+        "en": "Original teaching illustration: How Interest Rates Travel Through the Balance Sheet"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "e5cfd97196d5f31a8d92d7d0589f76b7a00d907f204cc175bc13dc014ef7e7a5",
+        "1024": "4e6f7683683a5889109d891596d0140619e7254fabd6f6919035d4a52faba6c9",
+        "source": "0ea29cc65e5775f5e7a780249889de2d56083026943ef9d68efd6a2f8198f320"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-X02-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-X02-BOOM-BUST-POLICY-ORDER"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-X02-01/",
+      "files": {
+        "640": "PH-X02-01-640.webp",
+        "1024": "PH-X02-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：从繁荣到危机：杠杆、流动性与政策顺序",
+        "pageUrl": "https://51invest.com/topics/x02-boom-bust-liquidity-policy-2026/",
+        "fileUrl": "https://51invest.com/photos/PH-X02-01/PH-X02-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-X02-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：杠杆积木、抵押品、流动性水波与政策闸门，表现繁荣、去杠杆与危机处置的顺序。本图为 AI 辅助生成的编辑插图，非纪实照片。",
+        "en": "Original teaching illustration: leverage blocks, collateral, liquidity waves and a policy gate depicting boom, deleveraging and crisis-response sequence. This is an AI-assisted editorial illustration, not a documentary photograph."
+      },
+      "alt": {
+        "zh": "原创教学示意图：从繁荣到危机：杠杆、流动性与政策顺序",
+        "en": "Original teaching illustration: From Boom to Bust: Leverage, Liquidity and the Order of Policy"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "696c0c7f3378926d00c7f48d6fd70c0c5eb952b3d94f2427c443530eca9ae456",
+        "1024": "7b2bb3703be0082be11f9257a9f087218d32d9bfa217c4c53a7865468efa1364",
+        "source": "ea1f17c566db01bb5b7b6be41e6476108e55d72ed0ce14b33e600f44e3a583ce"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-X03-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-X03-ENERGY-COMMODITIES-MACRO"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-X03-01/",
+      "files": {
+        "640": "PH-X03-01-640.webp",
+        "1024": "PH-X03-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：能源与大宗商品：从现货到期货再到宏观",
+        "pageUrl": "https://51invest.com/topics/x03-energy-commodities-macro-2026/",
+        "fileUrl": "https://51invest.com/photos/PH-X03-01/PH-X03-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-X03-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：原油、天然气、谷物、橡胶、仓储、铁路、电力与工厂相连，表现大宗商品从现货到宏观的传导。本图为 AI 辅助生成的编辑插图，非纪实照片。",
+        "en": "Original teaching illustration: oil, gas, grains, rubber, storage, rail, power and factories connected across commodity supply chains from spot to macro. This is an AI-assisted editorial illustration, not a documentary photograph."
+      },
+      "alt": {
+        "zh": "原创教学示意图：能源与大宗商品：从现货到期货再到宏观",
+        "en": "Original teaching illustration: Energy and Commodities: From Spot to Futures to Macro"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "09545c3bcd60fed1d4c70140655e8e97d6f849ca2b3b63b3e574844df23a940b",
+        "1024": "da11c4b3619956f2b3ee4a50727aead2730cd86b86b6901347d4b056c21fbc8b",
+        "source": "3017304cf2dafef24b1dd34730268601390c7e2cc54329aa0e861142b5637fd3"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-X04-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-X04-VALUATION-REFLEXIVITY"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-X04-01/",
+      "files": {
+        "640": "PH-X04-01-640.webp",
+        "1024": "PH-X04-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：估值不是数字：增长、折现率与反身性",
+        "pageUrl": "https://51invest.com/topics/x04-valuation-growth-reflexivity-2026/",
+        "fileUrl": "https://51invest.com/photos/PH-X04-01/PH-X04-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-X04-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：天平、折现率时钟、现金流与放大镜，表现估值假设、风险溢价与反身性反馈。本图为 AI 辅助生成的编辑插图，非纪实照片。",
+        "en": "Original teaching illustration: balance scale, discount-rate clock, cash flows and magnifier depicting valuation assumptions, risk premia and reflexive feedback. This is an AI-assisted editorial illustration, not a documentary photograph."
+      },
+      "alt": {
+        "zh": "原创教学示意图：估值不是数字：增长、折现率与反身性",
+        "en": "Original teaching illustration: Valuation Is Not a Number: Growth, Discount Rates and Reflexivity"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "6da1f0d563d3690081e7a3ab0ae9ed08535ff8d79711004e0f6e760c2b00dbb7",
+        "1024": "404733d9cbaa8a161d28079a1774edd8a8ff071501304a4bdb6206a7a861bda4",
+        "source": "e0fc339c2e35a03a12eca99423f2b0cf49ee5357fedc757cda0f0a6b1c355db2"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-X05-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-X05-DATA-EVIDENCE-REPRODUCIBLE"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-X05-01/",
+      "files": {
+        "640": "PH-X05-01-640.webp",
+        "1024": "PH-X05-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：数据如何变成证据：口径—因果—复现",
+        "pageUrl": "https://51invest.com/topics/x05-data-evidence-reproducible-2026/",
+        "fileUrl": "https://51invest.com/photos/PH-X05-01/PH-X05-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-X05-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：原始数据表与档案经漏斗、卡尺和核对清单转化为可复现图表，并有反馈箭头回到数据源。本图为 AI 辅助生成的编辑插图，非纪实照片。",
+        "en": "Original teaching illustration: raw tables and archives pass through a funnel, calipers and checklist into reproducible charts, with a feedback arrow returning to the source. This is an AI-assisted editorial illustration, not a documentary photograph."
+      },
+      "alt": {
+        "zh": "原创教学示意图：数据如何变成证据：口径—因果—复现",
+        "en": "Original teaching illustration: How Data Become Evidence: Definitions, Causality and Reproducibility"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "8936b1159c028506134d4da6513b4ae81eef61bcc2dc6523f48ed599af7db95f",
+        "1024": "d0938406325b5aef6f043e47a3dbfd8c53124ed76293855807a0fd48d136c224",
+        "source": "fa78f1f530ad8c271fd626c37187d34d2f770fedf07c6586f876aa2dfd6570a6"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-X06-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-X06-CHINA-DIGITAL-PAYMENTS-PATH"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-X06-01/",
+      "files": {
+        "640": "PH-X06-01-640.webp",
+        "1024": "PH-X06-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：中国金融体系与数字支付",
+        "pageUrl": "https://51invest.com/topics/x06-china-digital-payments-path-2026/",
+        "fileUrl": "https://51invest.com/photos/PH-X06-01/PH-X06-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-X06-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：手机二维码支付连接银行网点、商铺、集装箱港口与铁路口岸，背景为支付网络节点与安全盾牌。本图为 AI 辅助生成的编辑插图，非纪实照片。",
+        "en": "Original teaching illustration: mobile QR payments connecting bank branches, shops, container ports and rail gateways, with payment-network nodes and a security shield. This is an AI-assisted editorial illustration, not a documentary photograph."
+      },
+      "alt": {
+        "zh": "原创教学示意图：中国金融体系与数字支付",
+        "en": "Original teaching illustration: China’s Financial System and Digital Payments"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "ce4a67160708b37ff92aaf0138855d2fa44121465f1a0f8f5df3c129282acd4c",
+        "1024": "ef54c46f426abc1b52b6ddfef0a4c70b27f103bbd15ba0b04f4b0b2d8217389d",
+        "source": "2fe4d88553b8331b99a1c594fc35e153d5074f6a6ca2b6a05e718d5c6024791b"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-X07-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-X07-HOUSEHOLD-BALANCE-SHEET"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-X07-01/",
+      "files": {
+        "640": "PH-X07-01-640.webp",
+        "1024": "PH-X07-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：家庭资产负债表：住房、养老与行为",
+        "pageUrl": "https://51invest.com/topics/x07-household-balance-sheet-2026/",
+        "fileUrl": "https://51invest.com/photos/PH-X07-01/PH-X07-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-X07-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：住宅、按揭日历、养老储蓄巢、保险盾牌与行为罗盘沿家庭生命周期时间弧线排列。本图为 AI 辅助生成的编辑插图，非纪实照片。",
+        "en": "Original teaching illustration: housing, mortgage calendar, retirement nest, insurance shield and behaviour compass arranged along a household life-cycle arc. This is an AI-assisted editorial illustration, not a documentary photograph."
+      },
+      "alt": {
+        "zh": "原创教学示意图：家庭资产负债表：住房、养老与行为",
+        "en": "Original teaching illustration: The Household Balance Sheet: Housing, Retirement and Behaviour"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "d08dd6cfacabc59a9b55b43cca55da0759d28193a4161ec951d7e30ab496bf4b",
+        "1024": "3ebdc610fe96406b88332134746c399d0454b39a037b1e26c96c96f739b2c74c",
+        "source": "b2bab470f3a6e7083d48947ec1156cb4165934a1c70afa3a1b4ffdec6ad06b7d"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-X08-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-X08-AI-RESEARCH-WORKFLOW"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-X08-01/",
+      "files": {
+        "640": "PH-X08-01-640.webp",
+        "1024": "PH-X08-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：AI 投研工作流闭环：提问—质询—核验—复盘",
+        "pageUrl": "https://51invest.com/topics/x08-ai-research-workflow-2026/",
+        "fileUrl": "https://51invest.com/photos/PH-X08-01/PH-X08-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-X08-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：提问、反方质询、来源核验与复盘四个节点围绕文档、计算器与放大镜形成研究闭环，AI 助手在旁辅助。本图为 AI 辅助生成的编辑插图，非纪实照片。",
+        "en": "Original teaching illustration: ask, red-team, verify and review nodes form a research loop around documents, a calculator and a magnifier, with an AI assistant at the side. This is an AI-assisted editorial illustration, not a documentary photograph."
+      },
+      "alt": {
+        "zh": "原创教学示意图：AI 投研工作流闭环：提问—质询—核验—复盘",
+        "en": "Original teaching illustration: The AI Investment Research Loop: Ask, Red-Team, Verify and Review"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "a9f961ed26ad3b5168ef7c0ea260ac567874ce8ba491c21b173492e5763c8a7d",
+        "1024": "6cfa1f8369158d54dd6a081ef6c60de0bca97d08e4842d0b7f955d385bfecd61",
+        "source": "bda0f1a2cf6160ae644ef8e4e7f889ce1fdc17385fdebb8cc026e5c91fcbf221"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-01-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-INFLATION-RATES"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-01-01/",
+      "files": {
+        "640": "PH-ORIG-01-01-640.webp",
+        "1024": "PH-ORIG-01-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：通胀与利率（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/inflation-rates/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-01-01/PH-ORIG-01-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-01-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：通胀与利率主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Inflation and interest rates — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：通胀与利率主题导读插图",
+        "en": "Original teaching illustration: Inflation and interest rates topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "6c07b9ab7a020af1cf4c889532be3efbdbf2afa66add73afd31315b3b6ccf9cc",
+        "1024": "292b1de868492f58a6ff2dab3c6db76d81905c96e29855e2c1edb3e5a723c209",
+        "source": "008f1261b3c6ddb717650564f8daa7a44cfb8452a0b9d135fe0d94eb4ab11b41"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-01-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-INFLATION-RATES"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-01-02/",
+      "files": {
+        "640": "PH-ORIG-01-02-640.webp",
+        "1024": "PH-ORIG-01-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：通胀与利率（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/inflation-rates/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-01-02/PH-ORIG-01-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-01-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：通胀与利率机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Inflation and interest rates — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：通胀与利率机制示意插图",
+        "en": "Original teaching illustration: Inflation and interest rates mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "f76c4c4348ce3619b3744bb66a9ac2ab9b1518915844abfc77ea82c7103e91d7",
+        "1024": "f52db4a6e4c8f172ae854dd39a829506abca03d147c456075cfa50c932efbe23",
+        "source": "77c0497a3ddb84e0186b499b5f3b6f664b3ff4cc10cddd9b00fc103b16c3e7a1"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-02-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-MONEY-BANKING-CENTRAL-BANK"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-02-01/",
+      "files": {
+        "640": "PH-ORIG-02-01-640.webp",
+        "1024": "PH-ORIG-02-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：货币、银行与央行（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/money-banking-central-bank/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-02-01/PH-ORIG-02-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-02-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：货币、银行与央行主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Money, banking and the central bank — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：货币、银行与央行主题导读插图",
+        "en": "Original teaching illustration: Money, banking and the central bank topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "e0a439ffd07bb426e12b42026dd3b58777692b5c99828ab90e610f1b7f982713",
+        "1024": "46d141d8d8ef851624e22a143f0912864c8b9ea7f84a52fde4658740a334cf12",
+        "source": "b76a45a46211e3a58fbb9b61cafd1989376799cb3ebb9fa87a25429698f918b5"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-02-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-MONEY-BANKING-CENTRAL-BANK"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-02-02/",
+      "files": {
+        "640": "PH-ORIG-02-02-640.webp",
+        "1024": "PH-ORIG-02-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：货币、银行与央行（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/money-banking-central-bank/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-02-02/PH-ORIG-02-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-02-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：货币、银行与央行机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Money, banking and the central bank — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：货币、银行与央行机制示意插图",
+        "en": "Original teaching illustration: Money, banking and the central bank mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "2a855277d52ebcaed070131046bd4b3b96447e8d45c430c4b0940705e431f2c2",
+        "1024": "893bfe670a7248063e810c03348db9fb10b8ae9e2a4b7cbec86a5c22b7b8c3b2",
+        "source": "7efc38e57733e815f5f4902b5feade1010dec207b04bf6336caf0a62abb76cbb"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-03-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-GOLD-PRECIOUS-METALS"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-03-01/",
+      "files": {
+        "640": "PH-ORIG-03-01-640.webp",
+        "1024": "PH-ORIG-03-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：黄金与贵金属（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/gold-precious-metals/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-03-01/PH-ORIG-03-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-03-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：黄金与贵金属主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Gold and precious metals — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：黄金与贵金属主题导读插图",
+        "en": "Original teaching illustration: Gold and precious metals topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "501f6152affe13be9b88462637491115f5c0aa1f0957948368d3f5d3e8d0a6ff",
+        "1024": "b1c6fa29a2680a2a828f02a78b0f318f664c1612d1593d40b9f83956c60cc63a",
+        "source": "38230933c3c6fbb58dad1871ff90f1e73ab52c847134fbe8aa18462c00a0060c"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-03-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-GOLD-PRECIOUS-METALS"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-03-02/",
+      "files": {
+        "640": "PH-ORIG-03-02-640.webp",
+        "1024": "PH-ORIG-03-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：黄金与贵金属（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/gold-precious-metals/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-03-02/PH-ORIG-03-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-03-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：黄金与贵金属机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Gold and precious metals — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：黄金与贵金属机制示意插图",
+        "en": "Original teaching illustration: Gold and precious metals mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "2a9e39e1b50ba188e20be689b3aa63958a01325d093c91b61c74fd24e2c95ddc",
+        "1024": "90b3c933906f4705b0e11a44a9e0c7637e53503ed53a96dec06a112950d8ba4a",
+        "source": "62a4df5b5889d042c125e5572a54e200261a57594bc78e65271181e8f0c4f194"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-04-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-ENERGY-POWER-TRANSITION"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-04-01/",
+      "files": {
+        "640": "PH-ORIG-04-01-640.webp",
+        "1024": "PH-ORIG-04-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：能源、电力与转型（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/energy-power-transition/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-04-01/PH-ORIG-04-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-04-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：能源、电力与转型主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Energy, power and transition — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：能源、电力与转型主题导读插图",
+        "en": "Original teaching illustration: Energy, power and transition topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "daf53c64f0d24c93900c5168c3b5022cc254e702acc385ab287acab0aa9446a7",
+        "1024": "8eaf9ae45495c1ad7ebc06120792179870654852d7a6df2f9e8624269d6cb471",
+        "source": "9f96da52cbb169c183c7ebe89423d4d94ee9d41f18098a5d680469911af4c940"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-04-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-ENERGY-POWER-TRANSITION"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-04-02/",
+      "files": {
+        "640": "PH-ORIG-04-02-640.webp",
+        "1024": "PH-ORIG-04-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：能源、电力与转型（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/energy-power-transition/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-04-02/PH-ORIG-04-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-04-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：能源、电力与转型机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Energy, power and transition — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：能源、电力与转型机制示意插图",
+        "en": "Original teaching illustration: Energy, power and transition mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "34fe6ec96112c5e7ee9446fbdbeab02d6d452f5397b5d24a2a0f8b6f22d6fe8c",
+        "1024": "6884a42c29ae2cbe415179bbb3df8206d82ecbbcfbd2ae9344988e126652a06a",
+        "source": "fd2b95b09a7ee71ae88f2978369249582d951a40fdea530e3b2b9c73843de040"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-05-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-FINANCIAL-CRISES"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-05-01/",
+      "files": {
+        "640": "PH-ORIG-05-01-640.webp",
+        "1024": "PH-ORIG-05-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：全球金融危机复盘（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/financial-crises/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-05-01/PH-ORIG-05-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-05-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：全球金融危机复盘主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Financial crises in historical perspective — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：全球金融危机复盘主题导读插图",
+        "en": "Original teaching illustration: Financial crises in historical perspective topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "57fc7f4982a4a5887346bbe7523a89c19d18722f1c7c54dda46fab96300f89cc",
+        "1024": "10e371242530bae759a664b2967787a6b3c89d98623764bde687123f5ffbfa41",
+        "source": "b2d055cc01965c7ba68d23c69b455518af1bd3f4f46ee876b2420ff8e0d0eddc"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-05-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-FINANCIAL-CRISES"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-05-02/",
+      "files": {
+        "640": "PH-ORIG-05-02-640.webp",
+        "1024": "PH-ORIG-05-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：全球金融危机复盘（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/financial-crises/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-05-02/PH-ORIG-05-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-05-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：全球金融危机复盘机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Financial crises in historical perspective — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：全球金融危机复盘机制示意插图",
+        "en": "Original teaching illustration: Financial crises in historical perspective mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "841655cdb05e552dd2f51fe896060b659e93697d339e9cc2daf44f5fd3413337",
+        "1024": "d07512c661a2f9379ff909467b5a36a137c2ba3d1dc2ca4e29f4abd99458b7c1",
+        "source": "3f0e1a3d6f0f7deaca33a8c6e2fc5e878be3cd897afc1470cd0f586c76726515"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-06-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-CHINA-FINANCIAL-SYSTEM"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-06-01/",
+      "files": {
+        "640": "PH-ORIG-06-01-640.webp",
+        "1024": "PH-ORIG-06-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：中国金融体系（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/china-financial-system/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-06-01/PH-ORIG-06-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-06-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：中国金融体系主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: China’s financial system — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：中国金融体系主题导读插图",
+        "en": "Original teaching illustration: China’s financial system topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "4d5d9363dbb1b737183e15f4933f66341218f1a5f4b575d00397e4d7635f208c",
+        "1024": "9c8994f40f75d4ad888622b8f10cd92a897baffa94f854eab459b474ebf6dfa3",
+        "source": "003b4bf7c4e3d26ff95d701344416d5161e1773ef8b9f9951789e73d214fb56a"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-06-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-CHINA-FINANCIAL-SYSTEM"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-06-02/",
+      "files": {
+        "640": "PH-ORIG-06-02-640.webp",
+        "1024": "PH-ORIG-06-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：中国金融体系（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/china-financial-system/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-06-02/PH-ORIG-06-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-06-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：中国金融体系机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: China’s financial system — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：中国金融体系机制示意插图",
+        "en": "Original teaching illustration: China’s financial system mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "43760f5c1c5a6f1e373160e12a0c375a79f1120d2e0d0f22f6fe19f28ce6c91f",
+        "1024": "1bbf89f7c326c99fe3482c68b7b39908f4435c4a1ba58b16325089ac5ffb016c",
+        "source": "142887a0c37cd30a5a64223ec6eb85954cdc2a63930a09b506d48994c2e718f3"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-07-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-AGING-PENSIONS"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-07-01/",
+      "files": {
+        "640": "PH-ORIG-07-01-640.webp",
+        "1024": "PH-ORIG-07-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：人口老龄化与养老（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/aging-pensions/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-07-01/PH-ORIG-07-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-07-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：人口老龄化与养老主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Ageing and pensions — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：人口老龄化与养老主题导读插图",
+        "en": "Original teaching illustration: Ageing and pensions topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "2d7e3b12f83392e59d7db8ccc44c242af8400bf18d0b1ed7323e344b80b0809c",
+        "1024": "ef2eca7c3ed3e3d81b49fee0cd4598f16eb8e053e6ff1a5288098ac69adc73c1",
+        "source": "c2d539a86087ec84da5e4855c4f7dd3865c243a415fd2d0a05813739b1641a57"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-07-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-AGING-PENSIONS"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-07-02/",
+      "files": {
+        "640": "PH-ORIG-07-02-640.webp",
+        "1024": "PH-ORIG-07-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：人口老龄化与养老（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/aging-pensions/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-07-02/PH-ORIG-07-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-07-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：人口老龄化与养老机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Ageing and pensions — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：人口老龄化与养老机制示意插图",
+        "en": "Original teaching illustration: Ageing and pensions mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "b6da1a84a1d26951872816ea057deb75e133629049d8a5f5f49370ae32f2bcf2",
+        "1024": "7c81fc648b0827f66909edf8dc77585b7c34facdbd7979ff4c941d11f2071bc4",
+        "source": "1fbf54ba6e72503b3ba4fe600dd6311e2e42693c652592395deb28c4dfe27f08"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-08-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-HOUSING-CITIES"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-08-01/",
+      "files": {
+        "640": "PH-ORIG-08-01-640.webp",
+        "1024": "PH-ORIG-08-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：房地产与城市（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/housing-cities/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-08-01/PH-ORIG-08-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-08-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：房地产与城市主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Housing and cities — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：房地产与城市主题导读插图",
+        "en": "Original teaching illustration: Housing and cities topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "94d94128d52183f70730128cab2927f770f15be3fdda97628beeaac88162d998",
+        "1024": "cae631b2b49af322f3b893e8b41b99782e386acad67701f56e4701aba7bd17b0",
+        "source": "4eacb21e8df01e50b7ba45e8bc7010ce0bf133f4d0e029967b61baa82d9df78a"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-08-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-HOUSING-CITIES"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-08-02/",
+      "files": {
+        "640": "PH-ORIG-08-02-640.webp",
+        "1024": "PH-ORIG-08-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：房地产与城市（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/housing-cities/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-08-02/PH-ORIG-08-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-08-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：房地产与城市机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Housing and cities — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：房地产与城市机制示意插图",
+        "en": "Original teaching illustration: Housing and cities mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "4bd45425da3d6128cfec637506732cbe4571cd0cc697e5d00ac477fbe517cae6",
+        "1024": "b4eff2b22db19111768752df58f60524c9143d61584c7cad02ceada9f0c7cfa0",
+        "source": "0f30c9047a291d7104e3a91677c6d3ab8cad7e8186cab6f0a67b06046c21cbaa"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-09-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-TRADE-SUPPLY-CHAINS"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-09-01/",
+      "files": {
+        "640": "PH-ORIG-09-01-640.webp",
+        "1024": "PH-ORIG-09-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：贸易与供应链（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/trade-supply-chains/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-09-01/PH-ORIG-09-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-09-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：贸易与供应链主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Trade and supply chains — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：贸易与供应链主题导读插图",
+        "en": "Original teaching illustration: Trade and supply chains topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "90cf2286deefa72ccb042cb9c1e76f6e253541f36e92b78e53fde180487f976d",
+        "1024": "d00e5619f181d83e45a9ee2268126918298897ed0d06e3f4c624a8539232bbfa",
+        "source": "6bc6eb84e41382f833fc02388e3d9af6f1fd45342f9d4d0192b27d4940eb34c3"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-09-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-TRADE-SUPPLY-CHAINS"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-09-02/",
+      "files": {
+        "640": "PH-ORIG-09-02-640.webp",
+        "1024": "PH-ORIG-09-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：贸易与供应链（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/trade-supply-chains/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-09-02/PH-ORIG-09-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-09-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：贸易与供应链机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Trade and supply chains — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：贸易与供应链机制示意插图",
+        "en": "Original teaching illustration: Trade and supply chains mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "688711573d527a2e3d625b423f602ac4ca414bed2739018fa8140855e7577b33",
+        "1024": "b6bd7dc82e06e86fee4ef82bb75d7cf8a512dda68ca4c38f8ea37f7e7ec9c8e9",
+        "source": "33cc8d86ccf666433148f324d8a6a9da8cdced9d35fcf501b7027d87c5de7038"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-10-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-DIGITAL-MONEY"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-10-01/",
+      "files": {
+        "640": "PH-ORIG-10-01-640.webp",
+        "1024": "PH-ORIG-10-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：数字资产与支付（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/digital-money/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-10-01/PH-ORIG-10-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-10-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：数字资产与支付主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Digital assets and payments — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：数字资产与支付主题导读插图",
+        "en": "Original teaching illustration: Digital assets and payments topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "7e78a5c1c6be6bfe0883f196de26195b94c1dcf08e761a2a212f30a685ba9694",
+        "1024": "9d0f59c83aa57239d2d2006f6c3566bb146e0bcc05169f25b8785cb9d99db399",
+        "source": "9cbc7411899edc28f6c996553391f678e3055e31122c23a894b118825a1ba392"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-10-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-DIGITAL-MONEY"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-10-02/",
+      "files": {
+        "640": "PH-ORIG-10-02-640.webp",
+        "1024": "PH-ORIG-10-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：数字资产与支付（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/digital-money/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-10-02/PH-ORIG-10-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-10-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：数字资产与支付机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Digital assets and payments — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：数字资产与支付机制示意插图",
+        "en": "Original teaching illustration: Digital assets and payments mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "994e6f3ccad7b6aa858ebab5866383b821a40d1ffbda2f3b257161f3df266323",
+        "1024": "1c46bd529b223ac3aa1f5b624ef10145dc53e930511ad10d95fba2dff5092ea8",
+        "source": "53cea89253799f0b6808831b220191164d6deb8e79b01393918da8de8a35e241"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-11-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-DATA-CAUSAL-REPRODUCIBLE"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-11-01/",
+      "files": {
+        "640": "PH-ORIG-11-01-640.webp",
+        "1024": "PH-ORIG-11-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：数据、因果与可复现（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/data-causal-reproducible/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-11-01/PH-ORIG-11-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-11-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：数据、因果与可复现主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Data, causality and reproducibility — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：数据、因果与可复现主题导读插图",
+        "en": "Original teaching illustration: Data, causality and reproducibility topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "20a109128986dc8b61fec2d0f26c890d92cd140f93eb694979c2f0c2e8dcab68",
+        "1024": "fa24bb9fea9ae84d94824f3d852eed9b70a5a162bda1f5a2d9ebfb3c32d284d9",
+        "source": "98a11cd089596cac7430b15676f5e878cbc2105e383430aedb3cc89a12899975"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-11-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-DATA-CAUSAL-REPRODUCIBLE"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-11-02/",
+      "files": {
+        "640": "PH-ORIG-11-02-640.webp",
+        "1024": "PH-ORIG-11-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：数据、因果与可复现（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/data-causal-reproducible/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-11-02/PH-ORIG-11-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-11-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：数据、因果与可复现机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Data, causality and reproducibility — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：数据、因果与可复现机制示意插图",
+        "en": "Original teaching illustration: Data, causality and reproducibility mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "f1ee79c8d3d7db321475586ce68cc7f46cd503565b270c76720e7f6cf61934e7",
+        "1024": "b3300f198c8d678c384586676b3703ba8ebf3adf67d908e136d33c23653113ee",
+        "source": "1a8b2f224dc33aea55a0a60a1272034a47805227947ec110c53b68c823fa96d2"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-12-01",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-BEHAVIOR-INSTITUTIONS"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-12-01/",
+      "files": {
+        "640": "PH-ORIG-12-01-640.webp",
+        "1024": "PH-ORIG-12-01-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：行为、制度与激励（主题导读插图）",
+        "pageUrl": "https://51invest.com/topics/behavior-institutions/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-12-01/PH-ORIG-12-01-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-12-01.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：行为、制度与激励主题导读插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Behaviour, institutions and incentives — a cover-style concept illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：行为、制度与激励主题导读插图",
+        "en": "Original teaching illustration: Behaviour, institutions and incentives topic cover illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "26ad3a835cd7ae1bb0c988487b458228202a6926416883a904b88101e15cc472",
+        "1024": "c99c3896fd87297ba2d0c942b670b115fad9bb5b611800804710040feda01a97",
+        "source": "ce022e56c4974b1574ff809365036837370dd8e006edfc8a4bffc0bf5d4bec39"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ORIG-12-02",
+      "status": "verified",
+      "articleIds": [],
+      "topicIds": [
+        "TOPIC-BEHAVIOR-INSTITUTIONS"
+      ],
+      "role": "scene",
+      "assetBase": "/photos/PH-ORIG-12-02/",
+      "files": {
+        "640": "PH-ORIG-12-02-640.webp",
+        "1024": "PH-ORIG-12-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "51Invest AI 编辑部",
+        "author": "51Invest AI 编辑部（AI 辅助生成）",
+        "title": "原创教学示意图：行为、制度与激励（机制示意插图）",
+        "pageUrl": "https://51invest.com/topics/behavior-institutions/",
+        "fileUrl": "https://51invest.com/photos/PH-ORIG-12-02/PH-ORIG-12-02-1024.webp",
+        "dateCreated": "2026-12-22",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ORIG-12-02.json",
+        "checkedAt": "2026-12-22"
+      },
+      "credit": {
+        "zh": "原创插图：51Invest AI 编辑部（AI 辅助生成）；许可：CC BY 4.0；已缩放并转为 WebP。",
+        "en": "Original illustration: 51Invest AI Editorial (AI-assisted); licence: CC BY 4.0; resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "原创教学示意图：行为、制度与激励机制示意插图。本图为 AI 辅助生成的编辑插图，非纪实照片，用于帮助理解主题框架与传导关系。",
+        "en": "Original teaching illustration: Behaviour, institutions and incentives — a mechanism and process illustration. This is an AI-assisted editorial illustration, not a documentary photograph, intended to support understanding of the topic framework and transmission links."
+      },
+      "alt": {
+        "zh": "原创教学示意图：行为、制度与激励机制示意插图",
+        "en": "Original teaching illustration: Behaviour, institutions and incentives mechanism illustration"
+      },
+      "changes": "Resized to 640 and 1024 pixels wide and converted to WebP; original aspect ratio preserved.",
+      "rightsNotes": [
+        "Original AI-assisted editorial illustration created for 51Invest on 2026-12-22; no third-party photograph, logo or identifiable person is included; published under CC BY 4.0 with attribution to 51Invest."
+      ],
+      "sha256": {
+        "640": "4af5a49ebdaf5a8e17fb6d72a763eed39bdd904f028dab3f70ab52e01da4d041",
+        "1024": "ca6aaeb7bc6bbdc1c50a3bfd928f90c364ef892917b38fb064233bf260243273",
+        "source": "cb3f78d4e758545ebb56259e642114a53300c24e65ce3680efe76b8a0e17980e"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-22"
     }
   ]
 }

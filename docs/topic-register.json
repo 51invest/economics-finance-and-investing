@@ -81,6 +81,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-01-02",
+        "PH-ORIG-01-01",
         "PH-ECO-011-01",
         "PH-ECO-011-02",
         "PH-ECO-012-01",
@@ -172,6 +174,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-02-02",
+        "PH-ORIG-02-01",
         "PH-FIN-001-01",
         "PH-FIN-001-02",
         "PH-FIN-002-01",
@@ -259,6 +263,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-03-02",
+        "PH-ORIG-03-01",
         "PH-ECO-022-01",
         "PH-HIS-017-01",
         "PH-HIS-017-02",
@@ -347,6 +353,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-04-02",
+        "PH-ORIG-04-01",
         "PH-ECO-029-01",
         "PH-ECO-029-02",
         "PH-ECO-045-01",
@@ -436,6 +444,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-05-02",
+        "PH-ORIG-05-01",
         "PH-ECO-053-01",
         "PH-FIN-038-01",
         "PH-FIN-055-01",
@@ -525,6 +535,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-06-02",
+        "PH-ORIG-06-01",
         "PH-ECO-022-01",
         "PH-ECO-032-01",
         "PH-ECO-032-02",
@@ -613,6 +625,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-07-02",
+        "PH-ORIG-07-01",
         "PH-ECO-014-01",
         "PH-ECO-015-01",
         "PH-ECO-015-02",
@@ -700,6 +714,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-08-02",
+        "PH-ORIG-08-01",
         "PH-ECO-016-01",
         "PH-ECO-018-01",
         "PH-ECO-028-01",
@@ -788,6 +804,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-09-02",
+        "PH-ORIG-09-01",
         "PH-ECO-021-01",
         "PH-ECO-021-02",
         "PH-ECO-022-01",
@@ -876,6 +894,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-10-02",
+        "PH-ORIG-10-01",
         "PH-FIN-001-01",
         "PH-FIN-001-02",
         "PH-FIN-007-01",
@@ -966,6 +986,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-11-02",
+        "PH-ORIG-11-01",
         "PH-RES-001-01",
         "PH-RES-002-01",
         "PH-RES-008-01",
@@ -1056,6 +1078,8 @@
         }
       ],
       "photoIds": [
+        "PH-ORIG-12-02",
+        "PH-ORIG-12-01",
         "PH-ECO-025-01",
         "PH-ECO-025-02",
         "PH-ECO-030-01",
@@ -1065,6 +1089,700 @@
         "PH-ECO-036-01",
         "PH-ECO-042-01",
         "PH-ECO-046-01"
+      ]
+    },
+    {
+      "id": "TOPIC-X01-BALANCE-SHEET-RATES",
+      "slug": "x01-rates-balance-sheet-2026",
+      "owner": "economics",
+      "kind": "专题",
+      "titleZh": "利率如何穿过整张资产负债表",
+      "titleEn": "How Interest Rates Travel Through the Balance Sheet",
+      "summaryZh": "从政策利率与收益率曲线出发，追踪利率如何经过银行、企业、家庭和资产价格，最后回到储蓄与投资决策。",
+      "summaryEn": "Trace how policy rates and yield curves move through banks, firms, households and asset prices before returning to saving and investment decisions.",
+      "overviewZh": [
+        "利率不是新闻里的一个孤立数字，而是一套横跨期限、币种、信用和主体的价格体系。央行设定短期政策利率，市场通过预期、期限溢价和风险溢价把它传到国债曲线、贷款利率、企业债、抵押贷款和汇率。读这个专题先要区分名义利率与实际利率、政策利率与市场利率、固定利率与浮动利率；只要其中一项口径不同，同一个加息幅度对资产负债表的影响就可能方向相反。",
+        "沿着银行资产负债表看，利率上升首先改变存款定价、债券估值和净息差。银行持有的长期债券会出现账面损失，存款人可能把资金转向货币市场工具；若批发融资占比高，抵押品折扣和回购成本会进一步收紧流动性。资本监管与流动性压力测试决定了银行能否吸收这些变化，还是不得不收缩信贷。利率传导从来不是央行降息或加息按钮直达企业的直线，而是银行资本、融资结构与风险偏好的联合结果。",
+        "企业层面要看债务期限、固定与浮动比例、现金持有和再融资时间表。利率上升提高资本成本，压低长久期项目估值，也让资本密集企业更依赖内部现金流；在资本预算中，折现率改变会放大终值假设的影响，实物期权和分阶段投资因此更有价值。反过来，利率下降并不自动带来投资扩张：如果需求前景弱、盈利预期差或融资渠道受阻，低利率也可能只是降低企业持有的现金收益。",
+        "家庭资产负债表把利率冲击分成收入效应、财富效应和再融资效应。浮动贷款利率上升会直接挤压可支配收入，固定利率房贷家庭的月供短期不变，但新购房者和到期再融资者承担更高成本；存款收益提高则有利于净储蓄者。若住房是主要抵押品，房价变化还会通过抵押品价值影响消费和信贷可得性。养老账户与长久期负债对折现率尤其敏感，资产价格下跌和提取需求叠加，会形成退休阶段的收益顺序风险。",
+        "把视角放到市场和历史，利率通过估值、套期保值与风险偏好连接所有资产。长久期债券对收益率变化更敏感，股票估值受盈利与折现率共同驱动，房地产和基础设施同时受融资成本与租金预期影响；跨境投资还要考虑汇率对冲成本与利差。历史上，不同汇率制度、债务结构和能源环境下的加息周期效果差异很大。阅读这个专题时，建议把每个结论写成“哪个主体、哪种利率、多长期限、在什么条件下”的条件式，再用登记数据与压力情景复核，而不是记住“利率升、某资产跌”的口号。",
+        "再把利率变化拆成水平、斜率和信用利差三个维度。整条曲线同步上移与短端上行、长端不动对银行和企业的含义完全不同：前者压缩长久期资产估值，后者更直接改变短期融资成本和存款竞争。收益率曲线倒挂常被当作衰退信号，但它同时反映预期、期限溢价与政策路径，不能脱离通胀和信用条件单独解读。读数据时应记录期限点、报价来源和日期，并区分国债曲线、掉期曲线与银行最优惠贷款利率。",
+        "银行净息差不是利率的单变量函数。资产端重新定价速度、负债端存款粘性、活期与定期存款比例、批发融资占比和债券投资久期共同决定息差方向；加息初期资产收益可能快于存款成本，随后存款竞争上升会压缩优势。贷款损失准备与抵押品价值也会滞后变化，因此银行盈利与信贷供给在周期不同阶段可能背离。分析银行时必须看净息差、资本充足率、流动性覆盖率与资产质量的组合，而不是只看一个季度的利润增速。",
+        "企业层面的另一条渠道是养老金义务与租赁负债。折现率上升会降低养老金负债现值，却可能同时压低债券和成长股持仓价值；拥有大量浮动利率债务的企业在加息中现金流更快收紧，而现金充裕、债务固定的企业反而受益于利息收入。租赁、供应链融资和项目融资的期限结构也应纳入同一张到期表。把这些项目按重定价日排列，可以直观看出企业在未来几个季度真正的利息支出压力，而不是只看平均债务成本。",
+        "对投资者和家庭而言，利率环境改变的是风险预算，而不是一个买卖信号。利率高企时，现金和短期债券提供更高的无风险收益率，股票的股权风险溢价需要更合理地补偿期限与波动；利率下降时，长久期资产受益，但信用风险和再投资风险上升。用情景分析同时移动利率、信用利差与汇率，再计入税费、交易成本和流动性折价，能避免把某一宏观预测直接变成组合决策。把结果写成条件式，并在新数据发布后按同一张表复算。",
+        "从政策沟通到市场定价，还需要经过预期形成这一层。央行声明中的措辞、点阵图和资产负债表操作会改变市场对未来政策路径的预期，进而推动整条收益率曲线重新定价。若投资者认为央行会在通胀回落前保持高利率，长端期限溢价和短期利率预期会同时上升；若央行提前释放宽松信号，曲线可能在政策利率尚未变动时已经下移。家庭和企业随后根据新的融资条件调整储蓄、投资与再融资，因此利率研究要把政策反应函数、市场预期和实际利率结果放在同一张时间线上观察。"
+      ],
+      "overviewEn": [
+        "An interest rate is not one isolated number in the news but a family of prices spanning maturities, currencies, credit and sectors. A central bank sets a short-term policy rate, and markets transmit it through expectations, term premia and risk premia into government curves, bank lending rates, corporate bonds, mortgages and exchange rates. Start by separating nominal from real rates, policy from market rates, and fixed from floating rates; changing one of those definitions can reverse the balance-sheet effect of the same rate move.",
+        "On a bank balance sheet, higher rates first reprice deposits, devalue long-duration securities and shift net interest margins. Lenders holding long bonds may face book losses, depositors can move cash into money-market instruments, and banks reliant on wholesale funding face higher repo costs and haircuts. Capital regulation and liquidity stress tests determine whether banks absorb these changes or cut credit. Transmission is never a straight wire from a policy announcement to a firm; it is a joint outcome of bank capital, funding structure and risk appetite.",
+        "At the firm level, inspect debt maturity, the fixed-versus-floating mix, cash holdings and refinancing dates. Higher rates raise the cost of capital, compress long-duration project values and push capital-intensive firms towards internal cash; in capital budgeting, a higher discount rate magnifies terminal-value assumptions and makes staged investment and real options more valuable. Lower rates do not automatically lift investment: weak demand, poor profit expectations or financing constraints can leave cheaper borrowing unused while cash earns less.",
+        "Household balance sheets split the rate shock into income, wealth and refinancing effects. Floating-rate debt cuts disposable income immediately, while fixed-rate mortgage households pay the same monthly amount until refinancing; new buyers and maturing loans face higher costs. Higher deposit rates help net savers. Where housing is the main collateral, price changes feed back into consumption and credit access. Pension accounts and long-duration liabilities are sensitive to discount rates, and when falling asset prices meet withdrawals, sequence-of-returns risk rises in retirement.",
+        "Finally, rates connect assets through valuation, hedging and risk appetite. Long-duration bonds are more sensitive to yield changes, equity valuations combine earnings and discount rates, and real estate and infrastructure respond to both financing costs and rent expectations; cross-border investors also carry hedging costs and interest differentials. Historically, tightening cycles produced different outcomes under different exchange-rate regimes, debt structures and energy systems. Write every conclusion as a conditional statement about the sector, rate type, maturity and setting, then check it with registered data and stress scenarios rather than repeating a slogan that rates up means one asset down.",
+        "Split a rate move further into level, slope and credit spread. A parallel upward shift of the whole curve and a rise at the short end with a steady long end mean different things for banks and firms: the first presses long-duration asset values, while the second directly changes short-term funding costs and deposit competition. An inverted curve is often read as a recession signal, yet it combines expectations, term premium and the policy path and should not be interpreted apart from inflation and credit conditions. Record the maturity point, quote source and date, and separate government, swap and bank prime rates.",
+        "Bank net interest margins are not a one-variable function of policy rates. Asset repricing speed, deposit stickiness, the share of current versus time deposits, wholesale funding and bond-portfolio duration jointly determine margins; early in a tightening cycle asset yields may reprice faster than deposit costs, before competition erodes the gain. Loan-loss provisions and collateral values adjust with a lag, so bank profits and credit supply can diverge across the cycle. Read net interest margin, capital adequacy, liquidity coverage and asset quality together rather than one quarter’s profit growth alone.",
+        "At the corporate level, pension liabilities and lease obligations form another channel. Higher discount rates reduce the present value of pension liabilities while also lowering bond and growth-equity holdings; firms with large floating-rate debt face faster cash-flow tightening, while cash-rich firms with fixed debt earn more interest income. Leases, supply-chain finance and project debt belong on the same maturity ladder. Sort obligations by repricing date to see the true interest burden over the next few quarters instead of relying on average debt cost.",
+        "For investors and households, the rate environment changes the risk budget rather than giving a buy or sell signal. When rates are high, cash and short bonds offer a higher risk-free return, so equity risk premia must justify duration and volatility; when rates fall, long-duration assets gain while credit and reinvestment risks rise. Move rates, credit spreads and exchange rates together in scenarios, then account for taxes, trading costs and liquidity discounts, so one macro forecast does not become a portfolio decision by default. State the result conditionally and recompute with the same table when new data arrive.",
+        "Communication adds an expectations layer between policy and market pricing. A central bank’s wording, projections and balance-sheet operations shift the expected policy path and reprice the whole curve. If investors expect rates to stay high until inflation falls, both near-term policy expectations and term premium may rise; if easing is signalled early, the curve can move before the policy rate changes at all. Households and firms then revise saving, investment and refinancing plans. Rate research therefore places the policy reaction function, market expectations and realised borrowing costs on one timeline rather than treating each announcement as a separate event. A final caution is that average rate effects hide large differences across borrowers, collateral and contract terms. The same policy move can raise profits at one bank and trigger a liquidity problem at another, reward savers while squeezing floating-rate borrowers, and reprice long-duration assets faster than short-duration ones. Building a table of who reprices when, and which contractual or regulatory constraints bind, is more useful than applying one elasticity to the whole economy."
+      ],
+      "sections": [
+        {
+          "titleZh": "利率口径、收益率曲线与资产定价",
+          "titleEn": "Rate definitions, yield curves and asset pricing",
+          "bodyZh": "先区分政策利率、短端与长端收益率、名义与实际利率，再用久期和风险溢价理解市场定价。",
+          "bodyEn": "Separate policy rates, short and long yields, and nominal versus real rates before using duration and risk premia to read market pricing.",
+          "articleIds": [
+            "ECO-013",
+            "ECO-012",
+            "FIN-012",
+            "MKT-004",
+            "MKT-038",
+            "INV-003"
+          ]
+        },
+        {
+          "titleZh": "银行与企业资产负债表传导",
+          "titleEn": "Transmission through bank and corporate balance sheets",
+          "bodyZh": "沿着贷款定价、债券估值、存款分流、再融资和资本预算，看利率如何改变银行和企业的现金流与投资。",
+          "bodyEn": "Follow loan pricing, bond valuations, deposit shifts, refinancing and capital budgeting to see how rates alter bank and corporate cash flows and investment.",
+          "articleIds": [
+            "FIN-085",
+            "FIN-081",
+            "FIN-086",
+            "FIN-090",
+            "FIN-087",
+            "ECO-099"
+          ]
+        },
+        {
+          "titleZh": "家庭、养老与跨资产压力",
+          "titleEn": "Households, retirement and cross-asset stress",
+          "bodyZh": "把住房贷款、储蓄收益、养老金久期与收益顺序风险放在同一张家庭资产负债表上，并检查组合在利率与信用联合冲击下的表现。",
+          "bodyEn": "Put mortgages, deposit income, pension duration and sequence risk on one household balance sheet, then test portfolios against joint rate and credit shocks.",
+          "articleIds": [
+            "INV-088",
+            "INV-083",
+            "INV-090",
+            "MKT-099",
+            "ECO-053"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-X01-01",
+        "PH-ECO-013-01",
+        "PH-ECO-012-01",
+        "PH-FIN-012-01",
+        "PH-MKT-004-01",
+        "PH-MKT-038-01",
+        "PH-INV-003-01"
+      ]
+    },
+    {
+      "id": "TOPIC-X02-BOOM-BUST-POLICY-ORDER",
+      "slug": "x02-boom-bust-liquidity-policy-2026",
+      "owner": "history",
+      "kind": "专题",
+      "titleZh": "从繁荣到危机：杠杆、流动性与政策顺序",
+      "titleEn": "From Boom to Bust: Leverage, Liquidity and the Order of Policy",
+      "summaryZh": "把资产繁荣、杠杆扩张、流动性错配与危机处置放在一条时间线上，比较历史案例和现代金融监管的应对顺序。",
+      "summaryEn": "Put asset booms, leverage expansion, liquidity mismatch and crisis resolution on one timeline, comparing historical episodes with modern regulatory responses.",
+      "overviewZh": [
+        "繁荣到危机的转变很少由单一原因触发。更常见的结构是：低融资成本与乐观预期推动资产价格和抵押品价值上升，银行与非银行机构同时扩张杠杆，风险在市场繁荣时被低估；当利率、盈利或政策预期发生变化，价格回调和保证金追缴迫使机构去杠杆，资产抛售又削弱抵押品价值。泡沫叙事容易只盯着最后阶段的群体狂热，却忽略了信贷供给、发行准入、信息质量和金融创新等制度条件。",
+        "杠杆把价格变化放大到资产负债表上。银行通过短期存款和批发融资支持长期资产，非银行机构通过回购、基金份额和衍生品增加敞口；当抵押品折扣上升或赎回加速，机构必须在流动性最好的市场卖出资产，形成价格下跌、保证金不足、进一步抛售的链条。利率上升不仅是融资成本变化，也提高折现率和久期风险，使长久期资产和依赖再融资的项目最先承压。",
+        "流动性错配与偿付能力不足需要分开判断，却会在现实中互相强化。如果资产长期价值足以覆盖负债，临时流动性支持可以阻止自我实现的挤兑；如果资产已经资不抵债，单纯注入流动性只会拖延损失确认。央行最后贷款人需要合格抵押品与偿付能力评估，存款保险保护小额存款人却不覆盖所有批发融资；监管者还必须处理系统重要性机构、跨境分支和非银行杠杆，避免风险在监管边界之间转移。",
+        "政策顺序决定了危机会不会从金融体系扩散到实体部门。危机初期，流动性支持、存款保险承诺和支付系统连续性优先于长期结构改革；随后需要有序处置损失、补充资本、清理不良资产并恢复信贷。若同时过快收紧财政、货币与监管，可能放大信贷收缩和失业；若长期容忍道德风险，则会积累下一轮脆弱性。历史经验显示，同样的政策工具在不同汇率制度、债务结构和政治条件下效果差异很大。",
+        "比较历史案例时，应核对危机前的制度环境、杠杆与期限结构、冲击来源、政策反应和事后修复五个维度。早期银行恐慌、战间期通缩、滞胀与开放经济危机、现代跨境金融危机都有各自的货币与财政约束，不能只凭价格图形或危机名称直接类推。这个专题把现代风险机制与历史案例并排阅读，目的不是寻找一个万能药方，而是训练在时间压力下分清流动性、偿付能力、政策可信度和分配后果的能力。",
+        "繁荣阶段的信贷结构往往比总量更重要。若新增融资集中在商业地产、高杠杆并购、非银机构或外币负债，即使总杠杆率看起来平稳，局部脆弱性也可能迅速累积。期限错配、抵押品集中度和融资来源的稳定性决定冲击会停留在个别机构，还是沿同业敞口扩散。监管者需要看借款人现金流、抵押品估值、再融资墙和表外敞口，而不能只依赖静态资本充足率；同理，投资者观察信用周期时也应把发行利差、杠杆贷款条款与影子银行数据放在一起。",
+        "危机中的信息问题会让流动性冲击被放大。存款人、交易对手和投资者在短时间内难以区分一家机构是暂时缺流动性还是已经资不抵债，最谨慎的选择就是先撤资；评级下调、追加保证金和抵押品折扣上调会同时发生，使原本有偿付能力的机构也面临现金缺口。存款保险、透明披露、定期压力测试和可信的处置框架通过减少信息不对称来稳定预期，但这些工具需要提前建立并在平时就具备可信度，临时宣布往往效果有限。",
+        "财政政策与货币政策在危机中的分工需要明确。央行可以提供流动性、稳定支付体系和充当最后贷款人，但损失分配、资本注入和财政担保通常需要财政部门参与；如果市场怀疑央行会被迫为赤字融资，通胀预期和长期利率可能上升，反过来削弱政策空间。历史案例中，战争融资、金本位承诺与央行独立性相互制约；现代危机则受汇率制度、外债结构和跨境银行网络影响。分析任何救助方案，都要问清损失由谁承担、财政成本和退出机制是什么。",
+        "危机后的修复不只是让价格回到原位。企业去杠杆、家庭资产负债表受损和银行不良贷款会压低潜在供给，使复苏慢于预期；若监管在危机后一次性大幅收紧，也可能造成信贷长期萎缩。更稳健的修复路径通常包括资产重组、有序破产、补充资本、支持重组而不是保护僵尸企业，以及提高透明度和市场竞争。复盘时把事前制度、事中干预和事后修复分栏记录，可以避免只凭“救没救”判断成败，也能为下一次冲击留下可检验的经验。",
+        "风险在危机前的积累往往伴随金融创新和监管边界的变化。新工具、新中介和新投资者进入市场时，监管数据可能暂时看不到完整敞口，资本规则与流动性规则之间的缝隙也会被利用。跨境银行分支、货币市场基金和衍生品集中清算把风险带到新的节点，日常监测应把杠杆、期限错配、抵押品集中度和跨境关联放在同一张仪表盘中，而不是只检查单家银行的资本充足率。危机经验只有转化为常态化的监测指标和可执行的处置预案，才真正进入制度。"
+      ],
+      "overviewEn": [
+        "The turn from boom to bust rarely has a single cause. A more common structure is that low funding costs and optimism lift asset prices and collateral values, banks and non-bank institutions expand leverage together, and risk is underpriced during the upswing; when rates, earnings or policy expectations change, price declines and margin calls force deleveraging, asset sales weaken collateral and the process feeds itself. Bubble stories that focus only on late-stage crowd euphoria miss the institutional conditions of credit supply, issuance access, information quality and financial innovation.",
+        "Leverage transmits price moves onto balance sheets. Banks fund long assets with short deposits and wholesale borrowing, while non-banks add exposure through repo, fund shares and derivatives; when haircuts rise or redemptions accelerate, institutions sell the most liquid assets first, producing a chain of falling prices, margin shortfalls and further sales. Higher interest rates are not just a funding-cost change: they raise discount rates and duration risk, hitting long-duration assets and projects dependent on refinancing first.",
+        "Liquidity mismatch and insolvency must be distinguished even though they reinforce each other in practice. If long-run asset value covers liabilities, temporary liquidity support can stop a self-fulfilling run; if assets are already impaired, injecting liquidity alone delays loss recognition. A lender of last resort needs eligible collateral and a solvency assessment, deposit insurance protects small depositors but not all wholesale funding, and supervisors must handle systemically important institutions, cross-border branches and non-bank leverage so risk does not migrate outside the perimeter.",
+        "The order of policy responses shapes whether a crisis spreads from finance to the real economy. At the onset, liquidity support, deposit guarantees and payment-system continuity take priority over long-run structural reform; later, there must be orderly loss allocation, recapitalisation, bad-asset cleanup and credit recovery. Tightening fiscal, monetary and regulatory policy at once can deepen credit contraction and unemployment, while tolerating moral hazard for too long stores up the next fragility. Historical episodes show that the same tools behave differently under different exchange-rate regimes, debt structures and political conditions.",
+        "When comparing cases, check five dimensions: the pre-crisis institutional setting, leverage and maturity structure, shock source, policy sequence and post-crisis repair. Early bank panics, interwar deflation, stagflation and open-economy crises, and modern cross-border financial crises each faced different monetary and fiscal constraints; similar price charts or crisis labels do not establish the same mechanism. This hub reads modern risk mechanisms alongside historical episodes not to find a universal cure but to practise separating liquidity, solvency, policy credibility and distributional consequences under time pressure.",
+        "The composition of credit matters more than its total during a boom. If new borrowing concentrates in commercial real estate, leveraged buyouts, non-banks or foreign-currency debt, local fragility can build even when aggregate leverage looks stable. Maturity mismatch, collateral concentration and funding stability decide whether a shock stays with one institution or travels through interbank exposures. Supervisors need borrower cash flow, collateral valuations, refinancing walls and off-balance-sheet exposure rather than static capital ratios alone; investors reading the credit cycle should pair issuance spreads and leveraged-loan terms with shadow-banking data.",
+        "Information problems amplify liquidity shocks in a crisis. Depositors, counterparties and investors struggle to tell whether a firm lacks cash or is insolvent, so the cautious choice is to withdraw first; rating downgrades, margin calls and higher collateral haircuts arrive together and leave even solvent institutions short of cash. Deposit insurance, transparent disclosure, regular stress tests and a credible resolution framework stabilise expectations by reducing asymmetry, yet these tools must be built and trusted beforehand; announcing them only during a panic is less effective.",
+        "Fiscal and monetary roles need clarity during a crisis. A central bank can supply liquidity, keep payments running and act as lender of last resort, while loss allocation, capital injections and state guarantees usually require the treasury; if markets suspect the central bank will monetise deficits, inflation expectations and long rates may rise and erode policy space. In historical cases, war finance, gold-standard commitments and central-bank independence constrained each other; modern episodes depend on exchange-rate regimes, external debt and cross-border banking links. Ask who bears losses, what the fiscal cost is and how support will exit.",
+        "Post-crisis repair is not just returning prices to old levels. Corporate deleveraging, damaged household balance sheets and non-performing loans lower potential supply and slow recovery; a large simultaneous regulatory tightening can also leave credit depressed for years. More durable repair often combines asset restructuring, orderly insolvency, recapitalisation, support for viable borrowers rather than zombie firms, and stronger transparency and competition. Record pre-crisis rules, crisis intervention and post-crisis repair in separate columns so evaluation does not judge success solely by whether a rescue occurred, and lessons remain testable for the next shock.",
+        "Fragility before a crisis often builds alongside financial innovation and shifts in the regulatory perimeter. When new instruments, intermediaries and investors enter, supervisory data may temporarily miss exposures and gaps between capital and liquidity rules can be exploited. Cross-border branches, money-market funds and central clearing move risk to new nodes, so regular monitoring should place leverage, maturity mismatch, collateral concentration and cross-border links on one dashboard rather than inspecting single-bank capital ratios alone. Crisis lessons enter institutions only when they become routine indicators and executable resolution plans. For an analyst, the practical test is a reverse stress scenario: identify which combination of funding-cost increases, collateral haircuts and withdrawals would exhaust an institution’s liquid assets, then trace how fire sales would feed back into other balance sheets. This turns a broad crisis narrative into specific exposures, buffers and policy triggers, and makes clear why the same headline event can leave one bank solvent and another unable to meet its next payment."
+      ],
+      "sections": [
+        {
+          "titleZh": "杠杆、抵押品与流动性错配",
+          "titleEn": "Leverage, collateral and liquidity mismatch",
+          "bodyZh": "从银行期限转换、非银行杠杆、抵押品折扣和压力测试入手，拆解繁荣期积累的脆弱性。",
+          "bodyEn": "Start with bank maturity transformation, non-bank leverage, collateral haircuts and stress tests to unpack the fragility built up during the boom.",
+          "articleIds": [
+            "FIN-090",
+            "MKT-095",
+            "INV-090",
+            "FIN-085",
+            "FIN-087"
+          ]
+        },
+        {
+          "titleZh": "危机机制与历史复盘",
+          "titleEn": "Crisis mechanisms and historical reviews",
+          "bodyZh": "把资产泡沫、银行挤兑、金本位约束与跨境传播放在比较历史中，看制度差异如何改变危机路径。",
+          "bodyEn": "Compare asset bubbles, bank runs, gold-standard constraints and cross-border transmission to see how institutions alter crisis paths.",
+          "articleIds": [
+            "HIS-081",
+            "HIS-089",
+            "HIS-085",
+            "ECO-053",
+            "FIN-057",
+            "HIS-018"
+          ]
+        },
+        {
+          "titleZh": "政策顺序、监管与事后修复",
+          "titleEn": "Policy sequencing, regulation and repair",
+          "bodyZh": "讨论最后贷款人、存款保险、资本监管、财政货币互动与网络溢出，比较短期止血和长期修复的顺序。",
+          "bodyEn": "Discuss lender-of-last-resort support, deposit insurance, capital rules, fiscal-monetary interaction and network spillovers, comparing short-run stabilisation with long-run repair.",
+          "articleIds": [
+            "ECO-099",
+            "RES-076",
+            "RES-077",
+            "MKT-100",
+            "FIN-058",
+            "HIS-020"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-X02-01",
+        "PH-FIN-028-01",
+        "PH-MKT-046-03",
+        "PH-INV-032-01",
+        "PH-FIN-027-01",
+        "PH-FIN-025-02",
+        "PH-HIS-017-01"
+      ]
+    },
+    {
+      "id": "TOPIC-X03-ENERGY-COMMODITIES-MACRO",
+      "slug": "x03-energy-commodities-macro-2026",
+      "owner": "markets",
+      "kind": "专题",
+      "titleZh": "能源与大宗商品：从现货到期货再到宏观",
+      "titleEn": "Energy and Commodities: From Spot to Futures to Macro",
+      "summaryZh": "从成本曲线、库存与基差出发，理解期货套保、电价协议和大宗商品如何进入通胀、贸易与转型政策。",
+      "summaryEn": "Start from cost curves, inventories and basis, then follow futures hedging, power contracts and commodities into inflation, trade and transition policy.",
+      "overviewZh": [
+        "大宗商品价格不是在真空中形成的，而是由矿区或农田的供给条件、运输与仓储、加工产能和终端需求共同决定。原油、天然气、煤炭、谷物、橡胶与化工品的短期供给弹性各不相同：有些受钻井和装置周期约束，有些受天气和种植周期约束，还有些受出口政策与航运瓶颈约束。价格变化会先改变库存和贸易流，再通过成本传导进入下游利润与消费者价格，因此看商品不能只看期货报价，还要看现货升贴水、基差和库存位置。",
+        "期货市场把未来交割的价格风险集中交易，也为生产商、贸易商和消费企业提供套期保值工具。基差是现货价格与期货价格之差，包含品质、地点、时间和交割规则；套保可以把绝对价格风险转成基差风险，却不能消除产量、保证金、现金流和交易对手风险。期限结构同样重要：近月紧张时现货升水，远期曲线反映库存成本和供给预期；期限结构反转到贴水时，持有库存的收益和融资成本都会改变。",
+        "能源市场具有特殊的价格形成机制。电力难以廉价储存，价格由瞬时负荷、边际机组成本、输电拥堵和辅助服务共同决定，风光资源强时可能出现现货价格低迷与弃电，而高峰时段价格又非常高。购电协议、差价合约和储能通过分配现货风险与套取峰谷价差影响投资；天然气、煤炭和碳排放约束则把一次能源价格连接到电力成本与工业竞争力。评估能源转型项目时，平均电价不足以说明现金流，必须看小时级曲线与容量机制。",
+        "从宏观层面，大宗商品是通胀、贸易条件和汇率的重要传导渠道。能源和食品价格上涨会先冲击居民实际收入，再经企业成本和工资谈判扩散；对进口国来说，贸易条件恶化会压制增长并施压汇率，对出口国则可能带来财政顺风，但也会强化资源依赖。商品价格与美元、实际利率和风险偏好互相影响，套息交易和跨境投资还会把商品风险带入金融体系。判断一次涨价是暂时供给冲击还是持续需求变化，要核对库存、产能、替代品与政策反应。",
+        "转型政策让商品市场更复杂。碳定价、能效标准和绿色补贴会改变长期需求与投资，却也带来价格波动、碳泄漏与分配争议；锂、铜、铝等关键矿产的供给瓶颈和化工材料路线选择，会把能源转型传导到制造业与地缘贸易。这个专题建议按“现货与成本—期货与基差—电价与协议—宏观与政策”的顺序阅读，把每一个判断写成具体的商品、产地、合约月份和政策条件，而不是把“大宗商品”当成一个同质风向标。",
+        "商品市场的库存数据需要结合期货期限结构一起看。商业库存下降可能反映需求强劲，也可能只是贸易商把库存转移到异地或调整套保头寸；交易所库存、战略储备和隐性库存的统计口径不同，容易出现数字背离。近月合约升水、曲线陡峭和仓单变化能提供额外线索，但也要警惕交割规则、多头逼仓和流动性不足造成的技术性扭曲。分析者应把产量、进口、出口、消费和库存放在一张平衡表里，注明每一项的来源、频率与修订情况，而不是仅凭一个库存周报下结论。",
+        "成本传导的时滞与议价能力决定涨价如何分配。上游原料涨价时，中游加工企业若产能过剩、产品同质化，往往只能吸收部分成本；若行业集中度高、库存低或下游需求旺盛，涨价更容易转嫁给消费者。长期合同、价格指数挂钩、套期保值比例和汇率变化会进一步改变现金流节奏。研究一家企业或一个行业，应同时看原料成本占比、产品提价历史、客户集中度和合约条款，区分“成本推动的毛利压缩”与“供需改善带来的利润扩张”。",
+        "能源转型并不是简单地从化石能源切换到可再生能源，而是整个系统重新配置资本与风险。风电和光伏的建设周期较短，但输出波动大，需要储能、灵活气电、电网扩容和需求响应配套；关键矿产的矿山开发周期长，供给可能跟不上电池与电网投资。政策补贴、碳价和并网排队会改变项目收益，而融资成本上升又会提高资本密集型项目的门槛。评估转型资产时，要看全生命周期现金流、政策退出风险和技术学习曲线，而不是只按装机容量或名义电价排序。",
+        "对宏观与组合投资者来说，商品价格既是通胀输入，也是风险溢价的来源。商品期货的展期收益、抵押品收益和现货变动共同构成总回报，长期持有商品基金不等同于长期持有现货；不同商品之间的相关性在供给冲击、地缘冲突与衰退阶段会显著变化。将商品与通胀挂钩债券、能源股票和汇率一起做压力测试，比单独预测油价更可靠。政策分析同样需要区分暂时的供给冲击与需求变化，明确对核心通胀、贸易条件和财政收支的不同影响，再讨论政策响应。",
+        "商品交易的合约细节会直接影响风险与收益的解释。交割等级、品质升贴水、仓储地点、最小变动价位和保证金规则，决定了现货与期货的收敛方式，也决定了企业套保效果与投机者承担的风险。临近交割月的流动性下降、强制平仓和移仓成本，可能让纸面收益与可实现收益出现差距；新兴市场外汇管制和出口配额又会把可交易价格分割成不同区域市场。阅读行情时保留合约月份、市场地点和报价币种，是把商品研究与宏观叙事区分开来的基本功。"
+      ],
+      "overviewEn": [
+        "Commodity prices are not formed in a vacuum: mine or farm supply, transport and storage, processing capacity and end demand jointly set them. Crude oil, gas, coal, grains, rubber and chemicals differ in short-run supply elasticity: some face drilling and plant cycles, some weather and planting cycles, and others export policy or shipping bottlenecks. Price moves first change inventories and trade flows, then feed through costs into downstream margins and consumer prices, so reading a futures quote alone is insufficient without spot spreads, basis and inventory positions.",
+        "Futures concentrate future delivery price risk and give producers, traders and consumers hedging tools. Basis is the gap between spot and futures, containing quality, location, time and delivery rules; hedging converts absolute price risk into basis risk but leaves volume, margin calls, cash flow and counterparty risk. Term structure matters too: when nearby supply is tight, spot trades at a premium, while the forward curve reflects storage costs and supply expectations; when the curve swings to backwardation or contango, inventory returns and financing costs change accordingly.",
+        "Power markets have a distinct price mechanism. Electricity is hard to store cheaply, so prices reflect instantaneous load, marginal plant cost, transmission congestion and ancillary services; strong wind and solar can depress spot prices and cause curtailment while peak hours are expensive. Power purchase agreements, contracts for difference and storage allocate spot risk and capture peak–off-peak spreads; gas, coal and carbon constraints link fuel prices to power costs and industrial competitiveness. Average annual power prices are a poor guide to project cash flows without hourly profiles and capacity mechanisms.",
+        "At the macro level, commodities transmit through inflation, terms of trade and exchange rates. Higher energy and food prices hit household real income first, then spread through business costs and wage bargaining; for importers, worse terms of trade weigh on growth and the currency, while exporters may receive a fiscal tailwind that also deepens resource dependence. Commodity prices interact with the dollar, real rates and risk appetite, and carry trades plus cross-border investment bring commodity risk into finance. Distinguishing a temporary supply shock from a persistent demand shift requires checking inventories, capacity, substitutes and policy responses.",
+        "Transition policy complicates commodity markets further. Carbon pricing, efficiency standards and green subsidies alter long-run demand and investment but bring volatility, leakage and distributional disputes; bottlenecks in copper, aluminium, lithium and other critical materials, plus feedstock choices in chemicals, carry the energy transition into manufacturing and geopolitics. Read this hub in the order spot and cost, futures and basis, power and contracts, macro and policy, and state every claim with a specific commodity, origin, contract month and policy condition instead of treating commodities as one homogeneous signal.",
+        "Read commodity inventories alongside the futures term structure. A fall in commercial stocks may reflect strong demand or simply traders moving stocks across locations and adjusting hedges; exchange stocks, strategic reserves and hidden inventories use different definitions and can diverge. Nearby backwardation, curve steepness and warehouse receipts add clues, but delivery rules, squeezes and thin liquidity can distort them. Put production, imports, exports, consumption and stocks on one balance sheet with source, frequency and revision noted for each item rather than drawing a conclusion from one weekly inventory report.",
+        "Pass-through lags and bargaining power determine how a cost shock is shared. When upstream inputs rise, midstream processors facing excess capacity and homogeneous products absorb part of the cost; where concentration is high, inventories are low or demand is strong, more passes to customers. Long-term contracts, indexation, hedge ratios and exchange rates change cash-flow timing further. For a firm or industry, examine feedstock cost share, past pricing behaviour, customer concentration and contract terms, separating cost-driven margin compression from demand-driven profit expansion.",
+        "The energy transition is not a simple switch from fossil fuels to renewables but a reallocation of capital and risk across the system. Wind and solar build quickly yet output fluctuates, requiring storage, flexible gas, grid expansion and demand response; critical minerals face long mine-development cycles, so supply may trail battery and grid investment. Subsidies, carbon prices and grid queues change project returns, while higher financing costs raise hurdles for capital-intensive projects. Assess transition assets through lifecycle cash flow, policy-exit risk and learning curves, not installed capacity or headline power prices alone.",
+        "For macro and portfolio investors, commodity prices are both an inflation input and a source of risk premium. Futures total return combines roll yield, collateral return and spot moves, so holding a commodity fund is not the same as holding the physical asset; correlations shift sharply during supply shocks, geopolitical conflict and recessions. Stress-testing commodities alongside inflation-linked bonds, energy equities and exchange rates is more reliable than forecasting oil alone. Policy analysis should distinguish temporary supply shocks from demand shifts and state effects on core inflation, terms of trade and fiscal balances before debating the response.",
+        "Contract details shape how commodity risk and return should be interpreted. Deliverable grades, quality premiums, warehouse locations, tick sizes and margin rules determine how spot and futures converge, and they also decide hedging outcomes and speculative exposures. Falling liquidity near expiry, forced liquidations and roll costs can separate paper returns from realisable returns; FX controls and export quotas in emerging markets split tradable prices across regions. Recording contract month, location and quote currency is basic discipline when separating commodity research from a macro narrative. Policymakers face the same complexity on a different horizon. A temporary energy spike may call for targeted support to vulnerable households without a permanent demand stimulus, whereas a persistent supply shift requires investment, diversification, storage and efficiency measures. Distinguishing shock duration and the transmission into expectations and wages is essential; otherwise a short-run relief decision can worsen inflation or leave the economy less resilient when the next disruption arrives."
+      ],
+      "sections": [
+        {
+          "titleZh": "现货、成本曲线与库存",
+          "titleEn": "Spot markets, cost curves and inventories",
+          "bodyZh": "从石化、橡胶、谷物与木材等行业的供给条件、库存和基差理解商品价格的形成。",
+          "bodyEn": "Understand commodity price formation through supply conditions, inventories and basis in petrochemicals, rubber, grains and timber.",
+          "articleIds": [
+            "MKT-091",
+            "MKT-092",
+            "MKT-093",
+            "MKT-094",
+            "ECO-103"
+          ]
+        },
+        {
+          "titleZh": "期货、套期保值与电力协议",
+          "titleEn": "Futures, hedging and power contracts",
+          "bodyZh": "比较期货套保、期限结构、基差、购电协议与储能如何管理价格与现金流风险。",
+          "bodyEn": "Compare futures hedging, term structure, basis, power purchase agreements and storage in managing price and cash-flow risk.",
+          "articleIds": [
+            "MKT-099",
+            "MKT-007",
+            "MKT-011",
+            "MKT-012",
+            "MKT-033",
+            "MKT-051"
+          ]
+        },
+        {
+          "titleZh": "宏观、贸易与能源转型",
+          "titleEn": "Macro, trade and energy transition",
+          "bodyZh": "把商品价格连接到通胀、贸易条件、汇率与转型政策，并检查历史能源冲击的条件差异。",
+          "bodyEn": "Connect commodity prices to inflation, terms of trade, exchange rates and transition policy, checking how historical energy shocks differed in their conditions.",
+          "articleIds": [
+            "ECO-029",
+            "ECO-045",
+            "ECO-056",
+            "ECO-070",
+            "MKT-013",
+            "HIS-017"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-X03-01",
+        "PH-MKT-020-01",
+        "PH-MKT-002-02",
+        "PH-MKT-018-01",
+        "PH-MKT-002-03",
+        "PH-ECO-017-01",
+        "PH-MKT-013-01"
+      ]
+    },
+    {
+      "id": "TOPIC-X04-VALUATION-REFLEXIVITY",
+      "slug": "x04-valuation-growth-reflexivity-2026",
+      "owner": "invest",
+      "kind": "专题",
+      "titleZh": "估值不是数字：增长、折现率与反身性",
+      "titleEn": "Valuation Is Not a Number: Growth, Discount Rates and Reflexivity",
+      "summaryZh": "把现金流折现、盈余质量、融资条件与价格反馈放在一起，理解估值既是假设的集合，也是会影响基本面的信号。",
+      "summaryEn": "Bring discounted cash flow, earnings quality, financing conditions and price feedback together to see valuation as both a set of assumptions and a signal that shapes fundamentals.",
+      "overviewZh": [
+        "估值模型把未来现金流折算为今天的价格，但模型输出并不是客观事实。现金流预测、终值增长率、折现率和风险溢价都包含判断，终值往往占总价值的大部分；改变其中一个假设，结论就会大幅移动。估值的第一层纪律是写出假设而不是只给目标价：收入增速依赖什么、利润率能否维持、资本开支与营运资本占用多少、终值为什么合理。敏感性分析能揭示结果的脆弱点，比单点数字更有信息量。",
+        "折现率把宏观金融条件带进估值。名义无风险利率、通胀预期、信用风险溢价和股权风险溢价共同构成要求回报率；在低利率和充裕流动性环境下，同样的现金流会被赋予更高估值，而利率或风险偏好变化会迅速压缩估值倍数。长久期成长资产对折现率尤其敏感，稳定现金流资产提供较低的久期暴露。跨市场比较估值时，还要考虑税制、会计规则、增长阶段、股权集中度与公司治理差异，不能把不同制度下的市盈率直接并排排名。",
+        "盈余质量决定估值所用的数字是否可靠。应计利润与经营现金流的背离、应收和存货增长、费用资本化、减值与准备转回，都可能让短期利润比真实经济收益好看。商业模式变化、渠道库存和并购也会扭曲营运资本周期；分析者需要把利润表、资产负债表和现金流量表一起读，回到审计意见、报表附注和分部数据。只有把会计口径与真实现金流分开，估值模型才有意义，否则精确的公式只会放大输入的误差。",
+        "估值还会反过来改变基本面，这就是反身性。高估值降低企业股权融资成本，支持并购、扩张、研发和人才招聘，反过来实现增长预期；低估值或信用收紧会提高再融资成本，迫使企业削减投资和出售资产，使悲观预期自我实现。反身性在依赖外部资本、以资产价格作为抵押品或增长依赖叙事的行业更明显，但并非所有价格变化都来自基本面反馈。分析时需要区分估值变化来自折现率、盈利预期还是情绪与资金流，并检查融资约束和资产负债表能否支撑正反馈。",
+        "把这个专题转化为可操作的研究流程：先写商业假设与现金流，再做估值敏感性，接着用报表质量检查验证利润，最后考察市场反馈和压力情景。投资者还要用仓位管理、行为日志和组合压力测试约束自己的乐观偏差，避免把“好公司”自动等同于“好价格”。估值不是给未来贴上一个数字标签，而是把关于增长、资本成本、执行与不确定性的判断显式化，并在新证据出现时知道该修改哪一条假设。",
+        "不同估值方法回答不同问题。现金流折现适合现金流可预测、资本结构清晰的成熟企业；相对估值通过可比公司倍数快速观察市场定价，却依赖可比样本、会计口径和市场情绪；剩余收益模型把账面价值与未来超额收益连接起来，适合金融企业和资产较重的公司。资产基础法在清算或资源类资产中有用，但容易忽略无形资产与增长机会。成熟研究者会并用多种方法并说明分歧来源，而不是挑选最支持自己结论的那一个数字。",
+        "跨市场和跨行业比较必须调整商业模式差异。资本开支强度高的企业自由现金流低于净利润，轻资产公司的资本开支少但可能需要大量营销与研发费用；租赁、股权激励和并购会计处理会改变息税折旧摊销前利润与净利润的关系。周期性行业在利润高峰时市盈率可能很低，在低谷时市盈率很高，用静态倍数直接排名会得出反向结论。比较时至少统一报表口径、资本结构和周期位置，并把增长率与再投资需求放在同一框架中。",
+        "治理与少数股东权益也会改变估值。控股股东与小股东的利益一致性、关联交易、董事会独立性、信息披露质量和资本配置纪律，会反映在投资者要求的风险溢价中；复杂的控股结构、双重股权和交叉持股可能让现金流流向少数股东或使估值折价持续存在。环境、员工和监管风险若影响未来现金流与资本成本，也应进入假设，而不是单独贴在报告末尾。治理改善可能释放价值，但它能否实现取决于具体制度安排和可验证的执行。",
+        "最后要接受估值的不确定性和更新规则。合理估值通常是一个区间，而不是一个精确数字；研究记录应写明哪些假设属于事实、哪些是推算、哪些只是情景，以及在什么新证据出现时会提高或降低估值。财报公布、利率变化、竞争格局或管理层资本配置发生改变时，要按事先写好的变量逐项更新，而不是先有结论再找理由。对投资者来说，知道自己在什么条件下会认错，比给出一个看似准确的目标价更有价值。",
+        "估值中的叙事与数字需要相互校验，而不是彼此替代。一个关于技术替代、消费习惯或监管变化的故事，只有落到用户增长、单价、成本曲线、资本开支和最终现金流的路径上，才有可比较的经济含义；反过来，纯粹的现金流外推如果不解释竞争格局和再投资回报，也容易在结构变化时失效。把叙事转化为可观测的里程碑和证伪条件，再把数字拆成基准、乐观与压力情景，可以帮助研究者在新证据出现时判断是修正参数、改变故事，还是承认原来的估值逻辑不成立。"
+      ],
+      "overviewEn": [
+        "A valuation model converts future cash flows into a price today, yet its output is not objective fact. Cash-flow forecasts, terminal growth, discount rates and risk premia all embed judgement, and terminal value often dominates; changing one assumption shifts the conclusion significantly. The first discipline is writing assumptions instead of giving a target price: what supports revenue growth, can margins persist, how much capital and working capital are required, and why is the terminal assumption reasonable? Sensitivity analysis exposes fragile links better than a single number.",
+        "The discount rate brings macro-financial conditions into valuation. Nominal risk-free rates, inflation expectations, credit premia and equity risk premia jointly set the required return; in low-rate, abundant-liquidity settings the same cash flow receives a higher value, while changes in rates or risk appetite compress multiples quickly. Long-duration growth assets are particularly sensitive, while stable cash-flow assets carry less duration exposure. Cross-market valuation comparison also needs tax, accounting, growth-stage, ownership and governance differences; ranking price-to-earnings ratios across institutional regimes is misleading.",
+        "Earnings quality determines whether the inputs into valuation are trustworthy. Persistent gaps between accrual profit and operating cash flow, fast receivables and inventory growth, capitalised expenses, and changes in provisions or impairments can make short-run profit look better than economic return. Business-model shifts, channel inventories and acquisitions distort working-capital cycles; analysts should read the income statement, balance sheet and cash-flow statement together and return to audit opinions, notes and segment data. Separating accounting conventions from cash generation is essential, or a precise formula just amplifies input error.",
+        "Valuation also reshapes fundamentals through reflexivity. A high valuation lowers equity financing costs, supporting acquisitions, expansion, R&D and hiring that can validate growth expectations; low valuations or tight credit raise refinancing costs and force firms to cut investment or sell assets, making bearish expectations self-fulfilling. Reflexivity is stronger where firms depend on external capital, asset prices serve as collateral or growth relies on narrative, though not every price move comes from fundamental feedback. Separate whether a re-rating reflects discount rates, earnings expectations or flows, and check financing constraints and balance sheets for a feedback channel.",
+        "Turn the hub into a workable research process: write business assumptions and cash flows, run valuation sensitivities, audit reported earnings and then examine market feedback and stress scenarios. Use position sizing, an investment journal and portfolio stress tests to constrain optimism bias so a good company is not automatically treated as a good price. Valuation is not a precise label for the future; it makes judgements about growth, cost of capital, execution and uncertainty explicit, and tells the reader which assumption to revise when new evidence arrives.",
+        "Different valuation methods answer different questions. Discounted cash flow suits mature firms with predictable cash flow and clear capital structure; relative valuation uses peer multiples to read market pricing quickly but depends on the peer set, accounting definitions and sentiment; residual income links book value with future excess returns and fits financial firms and asset-heavy companies. Asset-based valuation helps in liquidation or resource cases but tends to miss intangibles and growth options. Experienced analysts combine methods and explain divergences instead of selecting the one number that supports a preferred conclusion.",
+        "Cross-market and cross-industry comparison must adjust for business-model differences. Capital-intensive firms report free cash flow below net income; asset-light firms spend less on capex but may require heavy marketing and R&D; leases, share-based pay and acquisition accounting change the bridge from EBITDA to net income. Cyclical firms can show low price-to-earnings ratios at peak profits and high ratios at troughs, so ranking on a static multiple may invert the truth. At minimum harmonise accounting definitions, capital structure and cycle position, and put growth and reinvestment in one framework.",
+        "Governance and minority interests also alter value. Alignment between controlling and minority shareholders, related-party dealings, board independence, disclosure quality and capital-allocation discipline show up in the risk premium investors demand; complex holding structures, dual-class shares and cross-holdings can divert cash flow or sustain a valuation discount. Environmental, workforce and regulatory risks belong in cash-flow and cost-of-capital assumptions when they affect the business rather than in an appended note. Governance improvement can unlock value, but realisation depends on specific institutions and verifiable execution.",
+        "Finally, accept uncertainty and write update rules. A reasonable valuation is a range, not a precise number; research notes should mark which assumptions are facts, calculations or scenarios and what new evidence would raise or lower value. When results, rates, competition or management capital allocation change, update the pre-written variables one by one rather than starting from the conclusion and looking for reasons. Knowing under which conditions you would admit an error is more useful than a precise-looking target price.",
+        "Narrative and numbers need to check each other rather than replace each other. A story about technology substitution, consumption habits or regulatory change becomes economically comparable only when translated into users, prices, cost curves, capital spending and eventual cash flow; conversely, pure cash-flow extrapolation without competition or returns on reinvestment fails when structure shifts. Convert the story into observable milestones and falsifiers, then split numbers into base, optimistic and stress scenarios. This helps a researcher decide when new evidence arrives whether to change a parameter, revise the narrative or admit the valuation logic no longer holds. One useful discipline is to write a short pre-mortem before finalising a valuation: assume the investment has failed over the next few years and list the most plausible reasons. Then attach observable indicators to each failure path, such as margin compression, refinancing stress, slowing unit growth or a re-rating of peers. This connects valuation assumptions to monitoring and exit conditions, and reduces the chance that a compelling story quietly survives evidence that contradicts it."
+      ],
+      "sections": [
+        {
+          "titleZh": "估值框架与资本成本",
+          "titleEn": "Valuation framework and cost of capital",
+          "bodyZh": "从现金流折现、终值、实物期权与折现率变化理解估值假设的敏感性。",
+          "bodyEn": "Understand how DCF, terminal value, real options and discount-rate shifts drive valuation sensitivity.",
+          "articleIds": [
+            "INV-081",
+            "FIN-086",
+            "INV-003",
+            "MKT-038",
+            "FIN-012"
+          ]
+        },
+        {
+          "titleZh": "盈余质量与信息验证",
+          "titleEn": "Earnings quality and information checks",
+          "bodyZh": "用应计、现金流、营运资本和会计判断检查估值输入是否可靠。",
+          "bodyEn": "Check whether valuation inputs are reliable using accruals, cash flow, working capital and accounting judgement.",
+          "articleIds": [
+            "INV-082",
+            "FIN-081",
+            "FIN-082",
+            "MKT-004",
+            "RES-080"
+          ]
+        },
+        {
+          "titleZh": "反身性、行为与组合约束",
+          "titleEn": "Reflexivity, behaviour and portfolio constraints",
+          "bodyZh": "把价格反馈、仓位管理、交易成本和压力测试纳入研究，避免把叙事当估值。",
+          "bodyEn": "Bring price feedback, position sizing, trading costs and stress tests into the research process so narrative does not replace valuation.",
+          "articleIds": [
+            "INV-084",
+            "INV-085",
+            "INV-087",
+            "INV-083",
+            "HIS-089"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-X04-01",
+        "PH-INV-023-01",
+        "PH-FIN-016-01",
+        "PH-INV-003-01",
+        "PH-MKT-038-01",
+        "PH-FIN-012-01",
+        "PH-INV-025-02"
+      ]
+    },
+    {
+      "id": "TOPIC-X05-DATA-EVIDENCE-REPRODUCIBLE",
+      "slug": "x05-data-evidence-reproducible-2026",
+      "owner": "research",
+      "kind": "路径",
+      "titleZh": "数据如何变成证据：口径—因果—复现",
+      "titleEn": "How Data Become Evidence: Definitions, Causality and Reproducibility",
+      "summaryZh": "沿口径与版本、因果识别、回测与复现三步，把原始数据变成可审计、可更新、可被他人复核的经济金融证据。",
+      "summaryEn": "Move from definitions and vintages through causal identification to backtesting and reproducibility, turning raw data into auditable and updatable evidence.",
+      "overviewZh": [
+        "数据不会自动成为证据。第一步是确认数据衡量的是什么：价格指数是同比还是环比、季调还是未季调，GDP 是支出法还是收入法，企业收入是合并口径还是母公司口径，样本覆盖哪些地区和群体。统计机构会在首次发布后修订数据，实时数据库保存的不同版本代表当时可见的信息；如果把最终修订值用于历史预测评估，就会把未来信息带进过去。口径、单位、基期和版本四项记录，是任何复核的起点。",
+        "第二步是区分描述、相关与因果。时间序列的共同趋势、反向因果、遗漏变量和选择偏差会制造看似稳定的关系；双重差分、合成控制、工具变量和断点回归等方法各有识别假设，不能只看显著系数。交错政策、异质性处理效应和弱工具会进一步改变估计的含义；研究设计应在看到结果前固定主要假设、样本与检验规则，并报告替代设定和失败条件。因果结论的强度取决于识别策略能否排除竞争性解释，而不是模型复杂度。",
+        "第三步是验证与复现。回测必须避免前视偏差、幸存者偏差和多重检验：滚动前推优化、参数稳定性、去偏夏普比率和未查看测试集能减少事后拟合，但仍要检查交易成本、容量和数据修订。预注册、完整复现包、环境与随机种子记录，使他人可以从原始数据重新生成表格和图表；如果数据受隐私或商业许可限制，应提供受限访问协议、变量字典和处理日志。只有结果能被独立重跑，研究才算完成。",
+        "这条路径也 connects 到替代数据与复杂系统。卫星图像、交易记录、网页文本和网络连接能补充传统统计，却带来实体匹配、覆盖偏差、传感器误差和共同风险等问题；网络中心性可能把共同冲击误读成传染。评估新数据时，先问谁被记录、谁被遗漏、匹配质量如何、样本是否只保留幸存者，再用官方数据或独立来源交叉验证。数据量增长不会自动降低偏差，反而可能让虚假精确更隐蔽。",
+        "最后要把证据放回决策与公共讨论。研究报告应清楚列出主要主张、支持来源、证据类型、反例和仍待检验的假设；图表要写清单位、样本和来源，政策建议要说明适用条件与分配后果。这个学习路径按“口径与版本—因果识别—回测与复现”组织文章，适合依次阅读，也适合作为研究项目的方法检查表。当新数据、制度变化或竞争性研究出现时，可复现的证据体系能够指出应更新哪一步，而不是推倒重来或固守结论。",
+        "数据清洗本身也是研究决策，而不是技术杂务。缺失值删除、缩尾处理、异常值替换、价格折算和样本筛选都会改变估计结果；如果处理规则在看到结果后反复调整，就会产生隐性多重检验。稳健做法是在分析前写下清洗规则，保留原始数据与处理日志，报告不同缩尾阈值、缺失处理方式和样本窗口下的敏感性。对于调查和行政数据，还要检查问卷措辞、抽样权重、无回答偏差和地区边界变化，避免把统计制度变化误读成经济行为变化。",
+        "统计图表和描述性分析承担着连接数据与读者的责任。同一组数据选择不同纵轴起点、时间窗口或分组方式，可能给人完全不同的趋势印象；图表应标明单位、样本、频率、季调状态和来源，避免把相关性画成因果箭头。表格应保留分母、缺失值和总计口径，文字结论要区分“水平”“变化率”“占比”和“贡献度”。当数据修订时，图表与正文必须同步更新，并在方法说明中保留旧版本与更新时间，让读者知道哪些结论对版本敏感。",
+        "研究伦理与透明度同样属于证据链。使用人类受试者数据、个人交易记录或商业机密数据时，要遵守知情同意、最小必要和去标识化原则；利益冲突、资金支持和数据提供方关系应披露。预注册不意味着不能探索，而是要求把确认性检验与探索性发现分开写清。对于没有显著结果的研究，清楚报告估计值、不确定性、样本限制和原始检验次数，能减少发表偏差，也为后续元分析和政策评估提供更完整的基础。",
+        "把证据变成决策支持时，要用概率和条件而不是口号。政策或投资建议若声称某个措施会带来确定收益，应说明其依赖的行为假设、执行能力、时滞、成本、分配效应和失败案例。多个研究结果不一致时，先检查样本、定义、识别方法和时间段是否可比，再看机制是否稳定；如果证据仍然薄弱，就缩小结论范围、列出监测指标或开展新数据验证。可复现的证据体系并不消除不确定性，它的价值在于让不确定性可见、可讨论、可在新证据下修正。",
+        "合作研究与公共数据基础设施能够降低复核成本，也会带来新的治理问题。共享数据字典、接口、代码仓库和计算环境可以让不同团队在同一口径上工作，但数据许可、访问权限、隐私保护和版本冻结必须事先约定；如果每个人都在不同版本上修改样本，表面上的复现会掩盖实质分歧。良好的研究档案应同时保存原始来源、清洗脚本、分析代码、输出结果和失败尝试，并让外部审稿人能够按文档逐步重跑。透明度不是为了增加形式，而是为了让错误更早暴露、让修正更便宜。"
+      ],
+      "overviewEn": [
+        "Data do not become evidence automatically. First ask what is being measured: is a price index year-on-year or month-on-month, seasonally adjusted or not; is GDP measured by expenditure or income; is corporate revenue consolidated or parent-only; which regions and groups are covered? Statistical agencies revise releases, and vintage databases preserve what was visible at the time; using final revised values to evaluate historical forecasts injects future information into the past. Recording definition, unit, base and vintage is the starting point for any audit.",
+        "Second, distinguish description, correlation and causation. Common trends, reverse causality, omitted variables and selection create stable-looking relations; difference-in-differences, synthetic control, instrumental variables and regression discontinuity each rest on identification assumptions and cannot be judged by significance alone. Staggered adoption, heterogeneous treatment effects and weak instruments alter what estimates mean; fix primary hypotheses, samples and test rules before seeing results, and report alternative specifications and failure conditions. Causal strength depends on ruling out rivals, not on model complexity.",
+        "Third, validate and reproduce. Backtests must avoid look-ahead bias, survivorship bias and multiple testing: walk-forward optimisation, parameter stability, deflated Sharpe ratios and a genuinely unseen test set reduce ex-post fitting, yet trading costs, capacity and data revisions still need checks. Pre-registration and a complete replication package with environment and random seeds let others regenerate tables and figures from raw inputs; where privacy or commercial licences restrict access, provide restricted-access protocols, variable dictionaries and processing logs. Research is complete only when results can be rerun independently.",
+        "The path also connects to alternative data and complex systems. Satellite imagery, transaction records, web text and network links complement official statistics while adding entity-matching error, coverage bias, sensor noise and common shocks; network centrality can misread a shared shock as contagion. When assessing new data, ask who is recorded and omitted, how accurate the matching is and whether the sample keeps only survivors, then cross-check with official or independent sources. More data do not automatically reduce bias and can hide false precision behind volume.",
+        "Finally, return evidence to decisions and public debate. A study should list main claims, supporting sources, evidence types, counterexamples and open hypotheses; charts should state unit, sample and source; policy advice should state scope conditions and distributional consequences. This learning path organises articles into definitions and vintages, causal identification, and backtesting and reproducibility; read in sequence or use it as a methods checklist for a project. When new data, institutional changes or rival studies arrive, a reproducible evidence system shows which step to update rather than forcing either a complete restart or stubborn defence of old conclusions.",
+        "Data cleaning is a research decision, not clerical housekeeping. Dropping missing values, winsorising, replacing outliers, deflating prices and filtering samples all change estimates; repeatedly adjusting rules after seeing results creates hidden multiple testing. Write cleaning rules before analysis, keep raw files and processing logs, and report sensitivity across winsorising thresholds, missing-data rules and sample windows. For surveys and administrative data, also check question wording, sampling weights, non-response and changing geographic boundaries so statistical changes are not mistaken for behavioural change.",
+        "Charts and descriptive analysis carry responsibility for connecting data to readers. Changing the vertical axis, time window or grouping can tell a different story from the same data; charts should state unit, sample, frequency, seasonal treatment and source, and avoid drawing causal arrows over correlations. Tables should keep denominators, missing values and total definitions, while text separates levels, growth rates, shares and contributions. When data are revised, update charts and prose together and keep old versions and dates in the methods note so readers know which conclusions are vintage-sensitive.",
+        "Research ethics and transparency also belong in the evidence chain. Human-subject data, personal transaction records and commercial secrets require consent, minimal use and de-identification; disclose conflicts, funding and data-provider relationships. Pre-registration does not forbid exploration; it separates confirmatory tests from exploratory findings. Clearly reporting estimates, uncertainty, sample limits and the number of tests even when results are insignificant reduces publication bias and improves the base for later meta-analysis and policy evaluation.",
+        "Turning evidence into decisions uses probabilities and conditions, not slogans. A policy or investment recommendation claiming definite benefit should state behavioural assumptions, implementation capacity, lags, costs, distributional effects and failure cases. When studies disagree, first check whether samples, definitions, identification and periods are comparable, then whether mechanisms are stable; if evidence remains thin, narrow the claim, list monitoring indicators or test new data. A reproducible evidence system does not abolish uncertainty; it makes uncertainty visible, debatable and revisable when new evidence arrives.",
+        "Collaborative research and public data infrastructure lower replication costs while creating new governance tasks. Shared data dictionaries, APIs, code repositories and computing environments help teams work from the same definitions, but data licences, access rights, privacy protection and version freezes must be agreed in advance; if everyone edits samples on different versions, apparent replication can hide real disagreement. A sound research archive stores primary sources, cleaning scripts, analysis code, outputs and failed attempts so an external reviewer can rerun each step from documentation. Transparency is not paperwork: it exposes errors earlier and makes correction cheaper. Readers should also expect uncertainty to be reported honestly. An estimate without a confidence interval, sample size or caveat about identification invites overconfidence; a study that reports its failures, alternative specifications and data limitations is more useful than one polished number. Over time, a public record of what was checked, revised and rejected becomes a shared asset, allowing researchers and readers to distinguish durable findings from claims that depended on one fragile dataset or specification."
+      ],
+      "sections": [
+        {
+          "titleZh": "口径、版本与替代数据",
+          "titleEn": "Definitions, vintages and alternative data",
+          "bodyZh": "先确认数据来源、衡量口径、修订版本与匹配质量，再讨论数据说明了什么。",
+          "bodyEn": "Confirm source, definition, vintage and match quality before asking what the data show.",
+          "articleIds": [
+            "RES-080",
+            "RES-075",
+            "RES-079",
+            "RES-001",
+            "RES-004",
+            "RES-002",
+            "RES-015",
+            "RES-020"
+          ]
+        },
+        {
+          "titleZh": "因果识别与外推边界",
+          "titleEn": "Causal identification and transport boundaries",
+          "bodyZh": "比较多期双重差分、合成控制、测量误差和异质性处理效应，检查识别假设与外部效度。",
+          "bodyEn": "Compare staggered difference-in-differences, synthetic control, measurement error and heterogeneous effects, checking assumptions and external validity.",
+          "articleIds": [
+            "RES-077",
+            "RES-078",
+            "RES-082",
+            "RES-023",
+            "RES-024",
+            "RES-044"
+          ]
+        },
+        {
+          "titleZh": "回测、验证与复现",
+          "titleEn": "Backtesting, validation and reproducibility",
+          "bodyZh": "用滚动前推、多重检验校正、预注册和复现包，把研究结果变成可审计的证据。",
+          "bodyEn": "Use walk-forward testing, multiple-testing adjustment, pre-registration and replication packages to turn findings into auditable evidence.",
+          "articleIds": [
+            "RES-073",
+            "RES-074",
+            "RES-081",
+            "RES-048",
+            "RES-049",
+            "RES-050"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-X05-01",
+        "PH-RES-023-01",
+        "PH-RES-027-01",
+        "PH-RES-013-01",
+        "PH-RES-001-01",
+        "PH-RES-004-01",
+        "PH-RES-002-01"
+      ]
+    },
+    {
+      "id": "TOPIC-X06-CHINA-DIGITAL-PAYMENTS-PATH",
+      "slug": "x06-china-digital-payments-path-2026",
+      "owner": "finance",
+      "kind": "路径",
+      "titleZh": "中国金融体系与数字支付",
+      "titleEn": "China’s Financial System and Digital Payments",
+      "summaryZh": "沿银行信用、支付清算、数字金融与对外开放四层结构，理解中国金融体系的运行机制、创新与监管边界。",
+      "summaryEn": "Follow bank credit, payment clearing, digital finance and external opening to understand how China’s financial system works, innovates and is regulated.",
+      "overviewZh": [
+        "理解中国金融体系，先要把银行中介、资本市场与政策工具分开看。银行通过存款和贷款连接居民储蓄与企业投资，国有大行、股份行、城商行和农村金融机构的客户结构与资金成本不同；资本市场为股权和债券融资提供渠道，但直接融资占比、信息披露与投资者结构仍在演化。货币政策通过准备金、利率、信贷政策和宏观审慎工具影响流动性，财政与地方政府融资平台的关系也会改变信用扩张的节奏。",
+        "支付清算体系是资金流动的基础设施。银行卡、移动支付、网联平台、央行支付系统与商业银行账户分工协作，使零售支付便利性和大额清算效率提高；支付机构掌握的交易数据也成为信贷评分和营销的投入。数字货币和稳定币讨论常把不同的技术方案混在一起：央行数字货币是公共负债，代币化存款仍是银行负债，支付型稳定币则由私人发行并依赖储备资产。比较它们时，要看信用基础、赎回安排、匿名性与监管边界。",
+        "数字金融改变了信贷可得性与风险结构。移动支付和替代数据可以降低小额普惠金融的获客与核验成本，也可能通过代理变量、算法反馈和顺周期额度收紧放大不平等与波动；贷款营销、消费者保护、数据隐私和反垄断都需要在鼓励创新与防范风险之间取得平衡。支付清算的时滞、流动性安排与跨境代理行链条也会影响企业现金流，尤其在跨境贸易、跨境电商和供应链金融中，技术与合规成本同样重要。",
+        "对外开放把中国金融体系连接到全球资本市场。人民币国际化不仅是贸易结算增加，还涉及离岸市场流动性、跨境债券投资、托管清算、汇率预期和资本账户管理；离岸与在岸市场的利差、掉期和套利限制会影响跨境资金流。出口结构升级、供应链重组和外汇套期保值则改变企业对汇率风险的管理方式。跨境资本流动需要宏观审慎与透明度，资本管制、汇率弹性和外汇储备之间的组合没有一刀切答案。",
+        "这个学习路径按“银行与信用—支付与数字金融—开放与外部”组织文章，训练读者从制度、资产负债表和技术基础设施三个角度分析问题。阅读时建议把每种金融安排写清四项信息：谁承担最终信用风险、资金如何结算、受哪些监管约束、压力时谁提供流动性。只有把支付便利与信用风险分开，把代币账本与储备资产分开，才能避免把新技术当作解决金融问题的同义词，也才能正确理解数字支付和金融开放的实际边界。",
+        "理解金融体系的资金流向，需要区分银行表内信贷、债券融资和影子银行通道。企业融资难、抵押品不足时，融资租赁、保理、信托和供应链金融会填补部分缺口，但其期限错配、信用链条和资本占用与银行贷款不同。地方融资平台、房地产和中小企业融资对政策信号敏感，信贷扩张既可以支持投资，也可能积累期限与信用风险。分析金融数据时，应核对社会融资规模、银行贷款、债券发行与表外融资的口径和重叠关系，避免把同一笔资金重复计算。",
+        "支付系统的效率与安全需要同时评估。零售移动支付降低了交易成本，也把支付数据集中在少数平台，带来数据隐私、市场支配力和系统脆弱性问题；大额支付系统的参与者更多依赖日内流动性和抵押品安排，一旦某家银行延迟支付，排队可能传导到其他机构。备付金集中存管、反洗钱审查、备灾切换和消费者申诉机制是支付基础设施可信度的组成部分。讨论数字货币时，应区分支付效率改进、货币政策传导和金融稳定三类目标，它们并不必然同时实现。",
+        "普惠金融与数字信贷的评价要看结果质量。账户覆盖率和移动支付使用率提高不等于居民获得可负担、合适的金融服务；借款成本、还款期限、过度负债、投诉处理和脱离贫困的能力才是最终指标。数字评分依赖历史交易数据，缺乏记录的人群可能被排除，某些代理变量也可能造成不公平；平台既放贷又掌握流量，存在利益冲突。监管沙盒、披露要求、利率上限和公平信贷审查需要在保护消费者和鼓励创新之间明确边界。",
+        "开放条件下的金融政策需要处理三元约束。资本自由流动、汇率稳定和货币政策独立性之间往往不能同时完全实现；不同阶段选择不同组合，会影响离岸人民币流动性、跨境套利和企业套保成本。外汇储备可以提供缓冲，却不能替代稳健的银行体系、可信的宏观政策与清晰的规则；资本管制也可以作为临时工具，但长期依赖会带来行政成本与扭曲。分析人民币国际化和跨境资金流时，要把贸易结算、金融投资、储备配置与制度安排分开讨论，并持续核对最新数据与政策变化。",
+        "金融科技公司的角色需要放在与银行的关系中理解。支付平台从通道向信贷、理财和保险导流时，既与银行合作获取资金和牌照，又在数据、客户和入口上形成竞争；联合贷款的分担比例、风控责任与资本占用决定了风险最终落在哪一方。监管要求平台断开不当支付链接、规范联合贷款和征信业务，是为了把信用风险与数据使用纳入可审查的框架。分析商业模式时，应区分技术服务费、利息收入、担保责任和客户资产存管，不能只看交易规模或用户数，也不能把科技投入自动等同于风险降低。"
+      ],
+      "overviewEn": [
+        "To understand China’s financial system, separate bank intermediation, capital markets and policy tools. Banks connect household savings to corporate investment through deposits and loans, and large state-owned banks, joint-stock banks, city commercial banks and rural institutions differ in customers and funding costs. Capital markets channel equity and bond finance, while direct-finance shares, disclosure and investor structure continue to evolve. Monetary policy affects liquidity through reserves, interest rates, credit policy and macroprudential tools, and the fiscal relationship with local government financing vehicles also changes the pace of credit expansion.",
+        "The payment and clearing system is the infrastructure beneath money flows. Bank cards, mobile payments, the clearing platform, central-bank systems and commercial bank accounts divide labour to make retail payments convenient and large-value clearing efficient; transaction data held by payment institutions also feed credit scoring and marketing. Discussions of digital currency and stablecoins often mix different technical designs: central-bank digital currency is a public liability, tokenised deposits remain bank liabilities, and payment stablecoins are privately issued and rest on reserve assets. Compare them on credit base, redemption, anonymity and regulatory perimeter.",
+        "Digital finance changes credit access and risk structure. Mobile payments and alternative data can lower acquisition and verification costs in small-ticket inclusive finance, yet proxy variables, algorithmic feedback and procyclical limits can amplify inequality and volatility; loan marketing, consumer protection, data privacy and competition policy must balance innovation against risk. Payment lags, intraday liquidity and correspondent chains also affect corporate cash flow, especially in trade, cross-border e-commerce and supply-chain finance, where technology and compliance costs both matter.",
+        "Opening connects China’s financial system to global capital markets. Renminbi internationalisation is more than more trade invoicing: it involves offshore liquidity, cross-border bond investment, custody and clearing, exchange-rate expectations and capital-account management, while onshore–offshore rate gaps, swaps and arbitrage limits shape flows. Export upgrading, supply-chain reconfiguration and FX hedging change how firms manage currency risk. Cross-border flows need macroprudential tools and transparency, and there is no universal recipe combining capital controls, exchange-rate flexibility and reserves.",
+        "This learning path organises articles as banks and credit, payments and digital finance, and opening and external links, training readers to analyse institutions, balance sheets and technology infrastructure together. For each arrangement, write down four facts: who bears final credit risk, how funds settle, which rules apply, and who supplies liquidity in stress. Keeping payment convenience separate from credit risk and ledger technology separate from reserve assets prevents treating new technology as a synonym for solving finance, and clarifies the real boundaries of digital payments and opening.",
+        "To trace funding flows, separate on-balance-sheet bank credit, bond finance and shadow-banking channels. When firms lack collateral or access to banks, leasing, factoring, trusts and supply-chain finance fill part of the gap, but their maturity mismatch, credit chains and capital use differ from bank loans. Local government financing vehicles, property and small firms respond strongly to policy signals; credit expansion can support investment yet build maturity and credit risk. When reading financial data, check definitions and overlaps among total social financing, bank loans, bond issuance and off-balance-sheet finance so the same funds are not counted twice.",
+        "Payment-system efficiency and safety must be assessed together. Retail mobile payments cut transaction costs but concentrate data in a few platforms, raising privacy, market-power and system-fragility issues; participants in large-value systems rely on intraday liquidity and collateral rules, and a delayed payment by one bank can queue through others. Segregated reserve accounts, anti-money-laundering checks, disaster recovery and complaint channels are part of trustworthy infrastructure. When debating digital currency, separate payment efficiency, monetary transmission and financial stability: the objectives do not automatically move together.",
+        "Evaluating inclusive finance and digital lending requires outcome quality. Higher account coverage and mobile-payment use do not guarantee affordable, suitable services; borrowing cost, tenor, over-indebtedness, complaint handling and the ability to escape poverty are the final measures. Digital scores rely on historical transactions, may exclude people with thin records and can encode unfair proxies; platforms that lend and control traffic face conflicts of interest. Regulatory sandboxes, disclosure, rate caps and fair-lending review need clear boundaries between consumer protection and innovation.",
+        "Open-economy finance faces a trilemma among free capital flows, exchange-rate stability and monetary independence. Different combinations across stages shape offshore renminbi liquidity, cross-border arbitrage and corporate hedging costs. Reserves provide a buffer but cannot replace a sound banking system, credible macro policy and clear rules; capital controls can serve as temporary tools, though long reliance brings administrative costs and distortions. When analysing renminbi internationalisation and cross-border flows, separate trade invoicing, portfolio investment, reserve allocation and institutional arrangements, and keep checking the latest data and policy changes.",
+        "The role of fintech firms makes sense only in relation to banks. When payment platforms channel users into credit, wealth and insurance, they partner with banks for funding and licences while competing on data, customers and gateways; risk-sharing ratios, underwriting duties and capital charges in joint loans determine who ultimately bears loss. Rules that separate payment links, standardise joint lending and regulate credit reporting bring credit risk and data use into an auditable framework. When analysing the business model, separate technology fees, interest income, guarantee obligations and client-asset custody rather than looking at transaction volume or user counts alone, and do not assume that technology spending automatically lowers risk. Finally, financial inclusion should be judged by resilience as well as access. A household that uses digital payments but borrows at high cost, lacks emergency savings or cannot understand product fees has not gained durable financial health. Consumer education, transparent disclosure, complaint resolution and basic social protection complement technology. The most useful reading question is not how many people adopted a new app, but whether the change reduced transaction costs, improved risk sharing and left households better able to absorb shocks."
+      ],
+      "sections": [
+        {
+          "titleZh": "银行、信用与政策传导",
+          "titleEn": "Banks, credit and policy transmission",
+          "bodyZh": "从银行中介、信用扩张与宏观审慎工具理解金融体系的资金供给。",
+          "bodyEn": "Understand funding supply through bank intermediation, credit expansion and macroprudential tools.",
+          "articleIds": [
+            "ECO-022",
+            "ECO-032",
+            "ECO-048",
+            "ECO-059",
+            "FIN-005",
+            "FIN-006",
+            "FIN-030"
+          ]
+        },
+        {
+          "titleZh": "支付清算与数字金融",
+          "titleEn": "Payments, clearing and digital finance",
+          "bodyZh": "比较支付基础设施、稳定币、代币化、数字信贷与消费者保护。",
+          "bodyEn": "Compare payment infrastructure, stablecoins, tokenisation, digital lending and consumer protection.",
+          "articleIds": [
+            "FIN-083",
+            "FIN-084",
+            "FIN-088",
+            "MKT-095",
+            "MKT-096",
+            "FIN-007",
+            "FIN-029"
+          ]
+        },
+        {
+          "titleZh": "开放、人民币与跨境金融",
+          "titleEn": "Opening, the renminbi and cross-border finance",
+          "bodyZh": "把贸易升级、离岸人民币、非银行杠杆与汇率套保放进开放经济的框架。",
+          "bodyEn": "Place export upgrading, offshore renminbi, non-bank leverage and FX hedging in an open-economy framework.",
+          "articleIds": [
+            "ECO-096",
+            "ECO-097",
+            "MKT-100",
+            "FIN-090",
+            "FIN-036",
+            "FIN-031"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-X06-01",
+        "PH-ECO-022-01",
+        "PH-ECO-032-01",
+        "PH-ECO-048-01",
+        "PH-ECO-059-01",
+        "PH-FIN-005-01",
+        "PH-FIN-006-01"
+      ]
+    },
+    {
+      "id": "TOPIC-X07-HOUSEHOLD-BALANCE-SHEET",
+      "slug": "x07-household-balance-sheet-2026",
+      "owner": "economics",
+      "kind": "路径",
+      "titleZh": "家庭资产负债表：住房、养老与行为",
+      "titleEn": "The Household Balance Sheet: Housing, Retirement and Behaviour",
+      "summaryZh": "把住房、按揭、养老储蓄、长寿风险和行为偏差放在同一张家庭资产负债表上，理解决策如何跨越数十年。",
+      "summaryEn": "Put housing, mortgages, retirement saving, longevity risk and behavioural biases on one household balance sheet to understand decisions spanning decades.",
+      "overviewZh": [
+        "家庭资产负债表把一辈子的收入、支出、资产、负债和不确定性排在同一张表上。住房通常是最大的资产，按揭则是最长的负债；人力资本是年轻时最大的资产，随着年龄增长逐渐转化为金融资产和养老金权益。理解家庭决策，先要区分实物资产与金融资产、流动性高与低的财富、固定利率与浮动利率负债，以及名义现金流与实际购买力。许多看似矛盾的家庭行为，在这张表上都有对应的期限与流动性约束。",
+        "住房决策同时是消费、投资和抵押品选择。首付比例、按揭利率、月供收入比、房产税与交易成本决定可负担性；房价上涨会提高家庭净财富和抵押借款能力，却也可能推高租金和年轻人进入门槛。住房资产高度集中、交易成本高，遇到收入下降或搬家需求时难以迅速变现；因此把全部储蓄压在自住房上会降低分散度。租房与购房的比较要考虑期限、通勤、学区、维修和税费，而不能只看月供与租金的高低。",
+        "养老储蓄与长寿风险要求跨越积累和提取两个阶段。工作期需要决定缴费率、资产配置和是否参与雇主或公共养老金；临近退休时，资产转换为稳定收入、保留流动缓冲与应对医疗支出同样重要。退休初期遭遇市场下跌会造成收益顺序风险，因为固定提取会锁定损失；年金、延迟领取和动态提取规则可以分担长寿风险，却各有流动性、信用和通胀成本。长寿不是单一数字，而是概率分布，家庭需要按不同寿命和通胀情景做压力测试。",
+        "行为因素会改变最优计划能否被执行。现时偏好、损失厌恶、过度自信、从众和确认偏差会让人延迟储蓄、频繁交易或追逐热门资产；复杂产品、默认选项和信息过载会放大这些偏差。自动加入养老金、默认配置、冷却期、投资日志和独立复核可以降低行为成本，但规则过细也可能削弱对特殊情况的判断。家庭面对重大决策时，应把目标、约束、反方理由和退出条件写下来，并在新信息出现后按预设规则复盘。",
+        "把机会不平等与制度环境放进家庭资产负债表，可以看到不同起点的家庭面对不同信贷、教育、医疗和住房机会。社区、学校、家庭财富与代际传递会影响人力资本和风险承受能力；公共养老金、医疗保障、住房政策和金融教育则决定家庭能否把风险分散到更长时间和更多工具。这个学习路径把住房、养老、行为和机会的文章放在一起，适合家庭制定长期计划，也适合研究人员理解微观决策如何累积为宏观结果。",
+        "家庭风险承受能力不能只看年龄或收入，还要看现金流稳定性和负债结构。双职工家庭、社会保障覆盖、应急储蓄、保险保障和可调整支出决定了家庭承受失业、疾病或市场下跌的能力；高杠杆按揭与消费贷会在收入下降时迅速压缩预算。风险测评问卷只是起点，真正的压力测试应模拟收入中断、利率上升、医疗支出和房价下跌同时发生时的现金流缺口。把流动性资产、稳定收入和保险分层，再决定风险资产比例，通常比按一个年龄公式配置更符合实际。",
+        "家庭资产配置需要考虑相关性之外的目标分层。短期要用的应急资金、几年内购房或教育支出、退休后几十年的生活费和遗产目标，在期限和风险上并不相同；如果把所有目标放在同一个高风险组合里，短期下跌可能迫使家庭在最差时点卖出。目标导向的分层账户、自动再平衡和定期储蓄可以提高执行率，但要避免过度细分带来的费用和复杂度。税费、账户类型、提前支取罚金和通胀也需要进入测算，名义收益看起来高不代表购买力同步增长。",
+        "老年阶段的医疗、长期照护和认知能力下降会显著改变家庭资产负债表。医疗支出具有低频高额和不确定性，长期照护可能持续多年；若缺少保险或公共支持，家庭需要保留更多流动资产，或依赖子女和住房反向抵押。认知退化还会增加金融剥削、诈骗和投资错误风险，授权委托、共同账户、警报设置和简化投资组合可以降低操作风险。养老规划不应只算平均寿命，而要把健康情景、家庭支持和长期护理成本放在多个概率路径中评估。",
+        "最后，家庭决策离不开制度与信息环境。金融产品复杂度、销售佣金、默认选项、税收优惠和雇主养老金设计会系统性影响储蓄与投资选择；金融素养和咨询质量则决定家庭能否识别费用、风险与适当性。政策制定者可以通过自动加入、低成本默认基金、清晰披露和消费者保护降低行为成本，同时保留个人选择空间。对家庭自己来说，定期检查预算、保险、受益人、遗嘱和资产配置，并在重大生活变化后更新计划，比追求一次完美的财务决策更重要。",
+        "家庭规划还需要处理不确定性与家庭内部协商。收入增长、房价、医疗费用和寿命都难以准确预测，夫妻或代际之间对风险、消费和照护责任的偏好也可能不同；如果财务计划由一人独断，遇到失业、离婚、继承或健康冲击时容易失效。把重要决定写成家庭共同确认的预算、应急规则和授权安排，定期回顾保险受益人、遗嘱和账户权限，能降低信息不对称与操作风险。专业顾问的作用是提供选择、说明费用与后果，而不是替家庭承担最终决策责任。"
+      ],
+      "overviewEn": [
+        "A household balance sheet places a lifetime of income, spending, assets, liabilities and uncertainty on one page. Housing is often the largest asset and a mortgage the longest liability; human capital is the largest asset early in life and gradually converts into financial assets and pension rights. Start by separating real from financial assets, liquid from illiquid wealth, fixed from floating-rate debt, and nominal cash flow from real purchasing power. Many apparently contradictory household choices make sense once maturity and liquidity constraints are visible.",
+        "Housing decisions combine consumption, investment and collateral. Down-payment ratios, mortgage rates, payment-to-income limits, property taxes and transaction costs determine affordability; rising home prices raise net wealth and borrowing capacity yet can price out younger households. Housing is concentrated, costly to trade and hard to sell when income falls or relocation is needed, so holding all saving in an owner-occupied home reduces diversification. Renting versus buying depends on horizon, commuting, schooling, maintenance and taxes, not simply monthly payment versus rent.",
+        "Retirement saving and longevity risk span accumulation and decumulation. During work, households choose contribution rates, asset allocation and participation in employer or public pensions; near retirement, converting assets into stable income while keeping a liquidity buffer and preparing for health costs matters alongside returns. An early-retirement market fall creates sequence risk because fixed withdrawals lock in losses; annuities, delayed claiming and dynamic withdrawal rules share longevity risk but carry liquidity, credit and inflation costs. Longevity is a distribution rather than one number, so households should stress-test several lifespan and inflation paths.",
+        "Behavioural factors shape whether an optimal plan is carried out. Present bias, loss aversion, overconfidence, herding and confirmation bias delay saving, increase trading or drive chasing returns; complexity, defaults and information overload amplify these biases. Automatic enrolment, default portfolios, cooling-off periods, a journal and independent review can reduce behavioural costs, though overly detailed rules can weaken judgement in unusual situations. For major decisions, write down objectives, constraints, the bear case and exit conditions, then review against those criteria when new information arrives.",
+        "Adding inequality of opportunity and institutions shows how households with different starting points face different access to credit, education, health care and housing. Neighbourhoods, schools, family wealth and intergenerational transmission shape human capital and risk tolerance; public pensions, health insurance, housing policy and financial education determine how far families can spread risk across time and tools. This learning path places housing, retirement, behaviour and opportunity articles together for household planning and for understanding how micro decisions aggregate into macro outcomes.",
+        "Household risk capacity depends not only on age or income but on cash-flow stability and debt structure. Dual incomes, social protection, emergency savings, insurance and adjustable spending determine how a family absorbs job loss, illness or a market fall; high mortgage and consumer leverage quickly squeeze budgets when income drops. Risk questionnaires are a starting point, while a real stress test models the cash shortfall when income stops, rates rise, medical costs appear and house prices fall at once. Layer liquid assets, stable income and insurance before setting risky-asset share rather than following one age formula.",
+        "Household allocation also needs goals separated by horizon beyond correlation. Emergency cash, a house or education expense due in a few years, decades of retirement spending and bequest goals differ in horizon and risk; putting all goals in one high-risk portfolio may force sales at the worst time. Goal-based sub-accounts, automatic rebalancing and regular saving improve follow-through but can add fees and complexity. Include taxes, account types, early-withdrawal penalties and inflation: a higher nominal return does not mean purchasing power grows in step.",
+        "Health costs, long-term care and cognitive decline in old age materially change the household balance sheet. Medical spending is infrequent, large and uncertain, and care can last years; without insurance or public support, families keep more liquid wealth or rely on children and home equity release. Cognitive impairment raises the risk of financial exploitation, scams and investment errors, while powers of attorney, joint accounts, alerts and simpler portfolios reduce operational risk. Retirement planning should model health states, family support and care costs across probability paths rather than one average lifespan.",
+        "Finally, household decisions sit inside institutions and information. Product complexity, sales commissions, defaults, tax incentives and employer pension design systematically shape saving and investing, while financial literacy and advice quality affect whether families see fees, risks and suitability. Policymakers can lower behavioural costs through automatic enrolment, low-cost default funds, clear disclosure and consumer protection while preserving choice. For households, regularly reviewing budgets, insurance, beneficiaries, wills and allocation after major life changes matters more than making one perfect financial decision.",
+        "Household planning also has to handle uncertainty and negotiation within the family. Income growth, house prices, medical costs and lifespan are hard to forecast, and partners or generations may disagree on risk, spending and care responsibilities; a plan written by one person can fail under job loss, divorce, inheritance or a health shock. Turning major choices into a shared budget, emergency rules and authorisations, and reviewing insurance beneficiaries, wills and account permissions regularly, reduces information gaps and operational risk. A professional adviser should explain options, costs and consequences rather than take final decision responsibility away from the household. Household planning also benefits from separating reversible and irreversible decisions. Trying a new budget rule or rebalancing within a tax-sheltered account is easy to change; buying a house, claiming benefits early or choosing a lifelong annuity is much harder to undo. Slower decisions deserve more scenario work, independent questions and a written record of assumptions, while reversible choices can be adjusted as evidence arrives. Matching the speed of a decision to its reversibility protects a family from committing irreversibly under temporary emotions or forecasts."
+      ],
+      "sections": [
+        {
+          "titleZh": "住房、按揭与家庭资产",
+          "titleEn": "Housing, mortgages and household assets",
+          "bodyZh": "把住房可负担性、抵押借款、家庭净值与流动性约束放在同一张表上。",
+          "bodyEn": "Put housing affordability, mortgage borrowing, net worth and liquidity constraints on one balance sheet.",
+          "articleIds": [
+            "ECO-016",
+            "ECO-028",
+            "ECO-035",
+            "ECO-044",
+            "FIN-032",
+            "INV-088"
+          ]
+        },
+        {
+          "titleZh": "养老、长寿风险与保险",
+          "titleEn": "Retirement, longevity risk and insurance",
+          "bodyZh": "比较积累与提取、年金化、公共养老金与个人账户的期限和风险配置。",
+          "bodyEn": "Compare accumulation and decumulation, annuitisation, public pensions and personal accounts across horizons and risks.",
+          "articleIds": [
+            "ECO-033",
+            "ECO-066",
+            "ECO-015",
+            "FIN-027",
+            "FIN-035",
+            "FIN-089"
+          ]
+        },
+        {
+          "titleZh": "行为、机会与制度支持",
+          "titleEn": "Behaviour, opportunity and institutional support",
+          "bodyZh": "用行为日志、机会不平等和制度背景解释家庭为何偏离理想计划，以及如何改进流程。",
+          "bodyEn": "Use journals, inequality of opportunity and institutional context to explain deviations from ideal plans and how to improve the process.",
+          "articleIds": [
+            "ECO-101",
+            "INV-087",
+            "ECO-025",
+            "ECO-034",
+            "RES-082",
+            "FIN-054"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-X07-01",
+        "PH-ECO-016-01",
+        "PH-ECO-028-01",
+        "PH-ECO-035-01",
+        "PH-ECO-044-01",
+        "PH-FIN-032-01",
+        "PH-INV-003-01"
+      ]
+    },
+    {
+      "id": "TOPIC-X08-AI-RESEARCH-WORKFLOW",
+      "slug": "x08-ai-research-workflow-2026",
+      "owner": "invest",
+      "kind": "路径",
+      "titleZh": "AI 投研工作流闭环：提问—质询—核验—复盘",
+      "titleEn": "The AI Investment Research Loop: Ask, Red-Team, Verify and Review",
+      "summaryZh": "把 AI 工具放回严谨的投研流程：先写完整提问，再攻击自己的假设，逐条核验输出，最后用日志和组合复盘约束行为。",
+      "summaryEn": "Put AI tools inside a disciplined research process: frame the question, attack your assumptions, verify every claim, then use journals and portfolio reviews to constrain behaviour.",
+      "overviewZh": [
+        "AI 可以加快资料整理、代码草拟和反方提问，但它生成的文字流畅、引用看似完整，并不保证事实或计算正确。把 AI 放进投研流程，第一步是明确边界：哪些任务适合让模型做整理、比较和质询，哪些必须由研究者完成原始文件核对、数据下载与计算复算。涉及账户、持仓数量、未公开资料或个人身份信息的内容不要输入在线工具；涉及实时行情和交易执行的任务应交给专门的合规系统，而不是让聊天模型猜测。",
+        "提问环节要把研究对象、时间视角、任务类型、输出格式和禁止事项写完整。比如研究一家公司时，明确是理解商业模式、核对年报、比较同业还是检查估值假设；要求模型把事实、推算、假设和观点分开，每个关键数字标注来源、单位、币种、报告期与计算方法，并列出至少两条反例。结构化提示词可以减少模糊回答，但研究者仍需先自己写出核心问题，避免把思考外包给模板。",
+        "拿到初稿后，先做反方质询而不是立刻总结。把核心结论压缩成若干条关键假设，逐条改写成可观测指标、阈值和时间窗口；对催化剂做延迟、减半和落空情景测试；检查哪些观点无法转成指标，哪些需要回到年报页码、监管文件、官方统计或历史失败案例。反方质询的目标不是形式上的平衡，而是暴露叙事中的薄弱环节，并为后续核验生成清单。",
+        "核验环节要把 AI 输出的数字和主张逐条送进来源检查表：原文是否真的说了这句话、年份与单位是否一致、同比与环比是否混用、样本是否覆盖目标对象、引用链接是否可打开、计算能否复算。对于表格或回测代码，应在本地或受控环境运行并检查输入数据版本；对于图表，核对坐标轴、图例、单位和样本。无法核实的条目要留在信息缺口清单中，而不是让下一轮模型继续补全。",
+        "最后是复盘与行为约束。投资日志记录原始假设、估值、反方证据、退出条件和决策时可得的信息；复盘时按过程质量而不是单次结果评价决策，区分能力与运气。AI 可以辅助整理日志、生成检查清单和总结访谈，但不能替代责任判断。这个学习路径把研究方法、估值与行为文章串成一个闭环，配合 AI 站的 T1—T7 工具使用：工具负责结构化任务，研究者负责提问、核验、记录和承担最终判断。",
+        "在使用任何 AI 工具前，先区分内容类型与保密边界。公开年报、政策文件和已发表研究可以用于整理摘要，但要保留原文链接与页码；涉及未公开交易、客户名单、个人账户、持仓明细或受合同约束的数据，不应粘贴到在线模型或未经批准的第三方服务。研究团队应建立工具清单、数据分级和审批流程，记录模型名称、版本、提示词、输出和复核人。AI 的便利不能替代机构的合规责任，尤其是投资建议、适当性管理和跨境数据传输等受监管活动。",
+        "提示词工程的核心是界定任务和评分标准，而不是堆叠形容词。一个可复用的提问包应说明：模型扮演审慎研究助理而非投资顾问，研究对象与时间视角，需要回答的问题与不想要的内容，事实、推算、假设和观点的分栏格式，每个数字的来源、单位、时期和公式要求，以及反例和证伪条件。对于长文档，可以先让模型列出结构与关键表格，再由研究者指定页码核对；对于计算任务，要求模型展示步骤并自行用表格或脚本复算。",
+        "评估 AI 输出质量需要固定检查表。事实性检查看原始来源是否支持该句，口径检查看单位、币种、报告期和统计定义，数字一致性检查看中英文与图表是否一致，逻辑检查看前提是否足够、结论是否超出证据，风格检查看是否出现空洞套话或不当确定性。对每个发现的问题，记录是删除、补充来源、改写为条件句还是留作待检验假设。把常见错误积累成团队知识库，比每次重新怀疑或盲目信任模型更能提升长期效率。",
+        "AI 工具的正确位置是放大研究者的判断力，而不是取代责任。它可以快速生成多维度的提问清单、整理访谈记录、草拟代码框架和做反方角色扮演，但最终的事实核验、数据计算、风险判断和授权决策必须由人完成。使用日志、版本管理和复核记录，可以在出现错误时追溯到哪一步、哪条假设或哪条来源。把 AI 工作流与组合压力测试、投资日志和合规审查连接起来，才能真正形成可重复、可停止、可问责的投研闭环。",
+        "把 AI 纳入组织流程还要考虑激励与责任边界。如果只考核产出数量而不检查来源与复核记录，研究者会倾向于复制模型生成的流畅文本；如果工具由供应商按使用量收费，也可能诱导更多交互而非更严谨的验证。组织应把来源可追溯性、计算复现和错误记录纳入绩效与质量检查，给复核留出足够时间，并明确谁对最终报告签字负责。当模型更新或停用时，保存的对话、提示词和导出文件能帮助复核历史结论。AI 带来的是流程重构，而不是把原来的人工判断简单替换掉。"
+      ],
+      "overviewEn": [
+        "AI can speed up document organisation, code drafting and counterargument generation, yet fluent text and plausible citations do not guarantee accurate facts or calculations. Putting AI into investment research starts with boundaries: which tasks fit model-assisted summarising, comparison and questioning, and which require primary-document checks, data downloads and recomputation by the researcher. Do not enter accounts, position sizes, non-public materials or personal identity into online tools; real-time quotes and trade execution belong to dedicated compliant systems rather than a chat model’s guesses.",
+        "The question stage specifies the subject, horizon, task, output format and prohibitions. For a company, say whether the task is understanding the business model, checking annual reports, comparing peers or testing valuation assumptions; require the model to separate facts, calculations, assumptions and opinions, attach source, unit, currency, reporting period and method to every key number, and list at least two counterexamples. Structured prompts reduce vague answers, yet the researcher should first write the core question rather than outsource thinking to a template.",
+        "After the first draft, red-team it before summarising. Compress the thesis into key assumptions, rewrite each as an observable indicator, threshold and time window; stress-test catalysts with delay, halved impact and complete miss; identify opinions that cannot become indicators and gaps needing annual-report pages, regulatory filings, official statistics or historical failures. Red-teaming is not cosmetic balance: it exposes weak links and creates the checklist for verification.",
+        "Verification puts every AI-generated number and claim into a source table: does the original document actually say this, do year and unit match, are year-on-year and month-on-month mixed, does the sample cover the target, does the link resolve and can the calculation be reproduced? Run spreadsheets and backtest code locally or in a controlled environment and check input data vintages; for charts, check axes, legends, units and samples. Items that cannot be verified remain on an information-gap list rather than being handed to another model round to complete.",
+        "Finally comes review and behavioural discipline. An investment journal records the original thesis, valuation, contrary evidence, exit conditions and what was knowable at the time; reviews judge process quality rather than one outcome, separating skill from luck. AI can help organise journals, checklists and interview notes but cannot replace accountability. This learning path connects research-method, valuation and behaviour articles into a loop and pairs with tools T1–T7 on the AI site: tools structure tasks, while the researcher frames questions, verifies claims, records decisions and owns the final judgement.",
+        "Before using any AI tool, separate content type and confidentiality. Public annual reports, policy documents and published research can be summarised, but keep original links and page numbers; non-public transactions, client lists, personal accounts, holdings or contract-restricted data should not be pasted into online models or unapproved third-party services. Research teams need a tool inventory, data classification and approval process recording model name, version, prompt, output and reviewer. Convenience does not replace institutional compliance, especially in regulated activities such as investment advice, suitability and cross-border data transfer.",
+        "Prompt design should define the task and rubric rather than pile on adjectives. A reusable prompt pack states that the model acts as a cautious research assistant not an investment adviser, specifies subject and horizon, the questions and unwanted outputs, a four-way format for facts, calculations, assumptions and opinions, source, unit, period and formula for every number, and counterexamples plus falsification conditions. For long documents, first list structure and key tables, then have the researcher point to pages for checking; for calculations, require steps and recompute independently with a spreadsheet or script.",
+        "Evaluating AI output needs a fixed checklist. Factual review asks whether the primary source supports the sentence, definition review checks unit, currency, reporting period and statistical convention, consistency review compares Chinese, English, tables and charts, logic review asks whether premises suffice and conclusions exceed evidence, and style review flags empty filler or misplaced certainty. For each issue, record deletion, added source, rewriting as a conditional or retention as a hypothesis. Turning recurring mistakes into a team knowledge base improves long-run efficiency more than either blind trust or permanent suspicion.",
+        "AI belongs in a supporting role that amplifies judgement rather than replacing accountability. It can rapidly generate multi-angle questions, organise interview notes, draft code skeletons and play devil’s advocate, while final source checks, calculations, risk judgement and authorisation remain human. Logs, version control and review records let a future error be traced to the step, assumption or source involved. Linking AI workflows to portfolio stress tests, investment journals and compliance review is what turns the loop into a repeatable, stoppable and accountable research process.",
+        "Embedding AI in an organisation also raises incentive and accountability questions. If output volume is rewarded without checking sources and review records, researchers drift towards copying fluent model text; if vendors charge by usage, more interaction may be encouraged instead of more rigorous verification. Organisations should include traceability, reproducible calculations and error logs in quality reviews, protect time for checking and name who signs the final report. When a model is updated or retired, stored conversations, prompts and exported files allow past conclusions to be audited. AI brings process redesign, not a simple substitution for judgement. Teams should also review whether AI use changes the quality of questions over time. If the model always supplies a polished framework, researchers may stop doing the hard work of deciding what matters; if it is used mainly to save time on routine drafting and data shaping, more attention can go to source verification and judgement. The right measure is not how much text the system produces but whether decisions become better documented, easier to challenge and less dependent on a single person or model output."
+      ],
+      "sections": [
+        {
+          "titleZh": "提问、数据与来源核验",
+          "titleEn": "Asking, data and source verification",
+          "bodyZh": "从问题界定、数据口径、来源追溯到文档与数字核验，建立可审计的输入。",
+          "bodyEn": "Build auditable inputs through question framing, data definitions, source tracing and document plus number checks.",
+          "articleIds": [
+            "RES-075",
+            "RES-080",
+            "RES-081",
+            "FIN-082",
+            "INV-082",
+            "RES-073"
+          ]
+        },
+        {
+          "titleZh": "假设、估值与反方质询",
+          "titleEn": "Assumptions, valuation and red-teaming",
+          "bodyZh": "把估值假设、因子拥挤、因果识别与迁移边界放进反方测试，形成可检验的假设清单。",
+          "bodyEn": "Put valuation assumptions, factor crowding, causal identification and transport boundaries into a bear-case review that yields testable hypotheses.",
+          "articleIds": [
+            "INV-081",
+            "INV-083",
+            "INV-084",
+            "RES-077",
+            "RES-082",
+            "FIN-086"
+          ]
+        },
+        {
+          "titleZh": "复盘、执行与组合约束",
+          "titleEn": "Review, execution and portfolio constraints",
+          "bodyZh": "用日志、交易成本、压力测试与顶层治理把研究结论落到可执行且可停止的纪律上。",
+          "bodyEn": "Use journals, trading costs, stress tests and stewardship to turn research conclusions into executable and stoppable discipline.",
+          "articleIds": [
+            "INV-087",
+            "INV-089",
+            "INV-090",
+            "FIN-090",
+            "MKT-095",
+            "RES-074"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-X08-01",
+        "PH-RES-027-01",
+        "PH-RES-023-01",
+        "PH-RES-029-01",
+        "PH-FIN-018-02",
+        "PH-INV-025-02",
+        "PH-RES-020-01"
       ]
     }
   ]

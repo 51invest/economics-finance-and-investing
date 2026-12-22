@@ -341,6 +341,8 @@ RES-023｜来源怎么用：完整出处见文末来源。这条来自NIST/SEMAT
 
 <div data-photo="PH-RES-023-01"></div>
 
+在复核多重检验时，还应把探索性分析与确认性检验分开记录。探索阶段可以广泛尝试变量、样本区间和模型设定，但必须保留试验清单与失败结果；确认阶段则应把主要假设、检验指标和停止规则提前固定，并在未参与选择的新数据或新市场上复核。若只报告最终最优结果，读者无法判断显著性门槛是否被选择效应抬高，也无法区分稳定的经济机制与偶然的样本内拟合。对于使用同一公开数据集的多篇研究，还应核对样本期、变量定义和异常值处理是否一致，避免把不同口径的结果误当作独立证据。
+
 ## 来源
 
 1. NIST/SEMATECH. *e-Handbook of Statistical Methods*, “7.4.6.3 Bonferroni's method.” U.S. Government work (public domain). <https://www.itl.nist.gov/div898/handbook/prc/section4/prc463.htm>（访问日期：2026-10-30）

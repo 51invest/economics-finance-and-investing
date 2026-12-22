@@ -20642,6 +20642,3486 @@
       ],
       "courseIds": [],
       "courseCoverage": "complete"
+    },
+    {
+      "id": "ECO-094",
+      "owner": "economics",
+      "titleZh": "产权保护、合同执行与投资激励",
+      "titleEn": "Property Rights, Contract Enforcement and Investment Incentives",
+      "moduleId": "ECO-M21",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "property-rights-contract-enforcement-investment-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "产权保护",
+        "合同执行",
+        "交易成本"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "ECO-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "ECO-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《产权保护、合同执行与投资激励》中「产权保护」的定义、统计口径与适用对象。",
+          "复述「合同执行」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「交易成本」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Property Rights Protection\" in Property Rights, Contract Enforcement and Investment Incentives.",
+          "Trace the mechanism of \"Contract Enforcement\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Transaction Costs\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "产权保护",
+          "en": "Property Rights Protection"
+        },
+        {
+          "zh-CN": "合同执行",
+          "en": "Contract Enforcement"
+        },
+        {
+          "zh-CN": "交易成本",
+          "en": "Transaction Costs"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "ECO-095",
+      "owner": "economics",
+      "titleZh": "平台反垄断与执法边界：市场界定、网络效应与救济设计",
+      "titleEn": "Platform Antitrust and Enforcement Boundaries: Market Definition, Network Effects and Remedy Design",
+      "moduleId": "ECO-M21",
+      "type": "method",
+      "level": "advanced",
+      "slug": "platform-antitrust-enforcement-boundaries-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "平台反垄断",
+        "网络效应",
+        "救济设计"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "ECO-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "ECO-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《平台反垄断与执法边界：市场界定、网络效应与救济设计》中「平台反垄断」的定义、统计口径与适用对象。",
+          "复述「网络效应」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「救济设计」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Platform Antitrust\" in Platform Antitrust and Enforcement Boundaries: Market Definition, Network Effects and Remedy Design.",
+          "Trace the mechanism of \"Network Effects\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Remedy Design\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "平台反垄断",
+          "en": "Platform Antitrust"
+        },
+        {
+          "zh-CN": "网络效应",
+          "en": "Network Effects"
+        },
+        {
+          "zh-CN": "救济设计",
+          "en": "Remedy Design"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "ECO-096",
+      "owner": "economics",
+      "titleZh": "中国出口结构升级与全球价值链位置",
+      "titleEn": "China’s Export Upgrading and Positions in Global Value Chains",
+      "moduleId": "ECO-M22",
+      "type": "case",
+      "level": "systematic",
+      "slug": "china-export-upgrading-global-value-chains-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "出口结构升级",
+        "全球价值链",
+        "国内增加值"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "ECO-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "ECO-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《中国出口结构升级与全球价值链位置》中「出口结构升级」的定义、统计口径与适用对象。",
+          "复述「全球价值链」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「国内增加值」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Export Upgrading\" in China’s Export Upgrading and Positions in Global Value Chains.",
+          "Trace the mechanism of \"Global Value Chains\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Domestic Value Added\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "出口结构升级",
+          "en": "Export Upgrading"
+        },
+        {
+          "zh-CN": "全球价值链",
+          "en": "Global Value Chains"
+        },
+        {
+          "zh-CN": "国内增加值",
+          "en": "Domestic Value Added"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "ECO-097",
+      "owner": "economics",
+      "titleZh": "人民币国际化与离岸市场：结算、储备与资本流动",
+      "titleEn": "Renminbi Internationalization and Offshore Markets: Settlement, Reserves and Capital Flows",
+      "moduleId": "ECO-M22",
+      "type": "concept",
+      "level": "advanced",
+      "slug": "renminbi-internationalization-offshore-markets-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "人民币国际化",
+        "离岸市场",
+        "资本流动"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "ECO-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "ECO-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《人民币国际化与离岸市场：结算、储备与资本流动》中「人民币国际化」的定义、统计口径与适用对象。",
+          "复述「离岸市场」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「资本流动」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Renminbi Internationalization\" in Renminbi Internationalization and Offshore Markets: Settlement, Reserves and Capital Flows.",
+          "Trace the mechanism of \"Offshore Markets\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Capital Flows\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "人民币国际化",
+          "en": "Renminbi Internationalization"
+        },
+        {
+          "zh-CN": "离岸市场",
+          "en": "Offshore Markets"
+        },
+        {
+          "zh-CN": "资本流动",
+          "en": "Capital Flows"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "ECO-098",
+      "owner": "economics",
+      "titleZh": "人口转型、储蓄率与潜在增长",
+      "titleEn": "Demographic Transition, Savings and Potential Growth",
+      "moduleId": "ECO-M09",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "demography-savings-potential-growth-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "人口转型",
+        "储蓄率",
+        "潜在增长"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "ECO-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "ECO-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《人口转型、储蓄率与潜在增长》中「人口转型」的定义、统计口径与适用对象。",
+          "复述「储蓄率」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「潜在增长」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Demographic Transition\" in Demographic Transition, Savings and Potential Growth.",
+          "Trace the mechanism of \"Savings Rate\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Potential Growth\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "人口转型",
+          "en": "Demographic Transition"
+        },
+        {
+          "zh-CN": "储蓄率",
+          "en": "Savings Rate"
+        },
+        {
+          "zh-CN": "潜在增长",
+          "en": "Potential Growth"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "ECO-099",
+      "owner": "economics",
+      "titleZh": "财政货币互动与债务可持续性：利率、增长与通胀的三角约束",
+      "titleEn": "Fiscal–Monetary Interaction and Debt Sustainability: The Interest–Growth–Inflation Triangle",
+      "moduleId": "ECO-M12",
+      "type": "concept",
+      "level": "advanced",
+      "slug": "fiscal-monetary-interaction-debt-sustainability-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "债务可持续性",
+        "财政主导风险",
+        "利率增长差"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "ECO-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "ECO-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《财政货币互动与债务可持续性：利率、增长与通胀的三角约束》中「债务可持续性」的定义、统计口径与适用对象。",
+          "复述「财政主导风险」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「利率增长差」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Debt Sustainability\" in Fiscal–Monetary Interaction and Debt Sustainability: The Interest–Growth–Inflation Triangle.",
+          "Trace the mechanism of \"Fiscal Dominance Risk\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Interest–Growth Differential\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "债务可持续性",
+          "en": "Debt Sustainability"
+        },
+        {
+          "zh-CN": "财政主导风险",
+          "en": "Fiscal Dominance Risk"
+        },
+        {
+          "zh-CN": "利率增长差",
+          "en": "Interest–Growth Differential"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "ECO-100",
+      "owner": "economics",
+      "titleZh": "产业政策与全球供应链重构：补贴、韧性及效率权衡",
+      "titleEn": "Industrial Policy and Global Supply-Chain Reconfiguration: Subsidies, Resilience and Efficiency Trade-offs",
+      "moduleId": "ECO-M17",
+      "type": "case",
+      "level": "systematic",
+      "slug": "industrial-policy-supply-chain-reconfiguration-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "产业政策",
+        "供应链韧性",
+        "效率权衡"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "ECO-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "ECO-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《产业政策与全球供应链重构：补贴、韧性及效率权衡》中「产业政策」的定义、统计口径与适用对象。",
+          "复述「供应链韧性」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「效率权衡」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Industrial Policy\" in Industrial Policy and Global Supply-Chain Reconfiguration: Subsidies, Resilience and Efficiency Trade-offs.",
+          "Trace the mechanism of \"Supply-Chain Resilience\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Efficiency Trade-offs\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "产业政策",
+          "en": "Industrial Policy"
+        },
+        {
+          "zh-CN": "供应链韧性",
+          "en": "Supply-Chain Resilience"
+        },
+        {
+          "zh-CN": "效率权衡",
+          "en": "Efficiency Trade-offs"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "ECO-101",
+      "owner": "economics",
+      "titleZh": "机会不平等与代际流动：测量、机制与政策含义",
+      "titleEn": "Inequality of Opportunity and Intergenerational Mobility: Measurement, Mechanisms and Policy",
+      "moduleId": "ECO-M15",
+      "type": "research",
+      "level": "advanced",
+      "slug": "inequality-of-opportunity-intergenerational-mobility-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "机会不平等",
+        "代际流动",
+        "人力资本投资"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "ECO-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "ECO-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《机会不平等与代际流动：测量、机制与政策含义》中「机会不平等」的定义、统计口径与适用对象。",
+          "复述「代际流动」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「人力资本投资」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Inequality of Opportunity\" in Inequality of Opportunity and Intergenerational Mobility: Measurement, Mechanisms and Policy.",
+          "Trace the mechanism of \"Intergenerational Mobility\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Human Capital Investment\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "机会不平等",
+          "en": "Inequality of Opportunity"
+        },
+        {
+          "zh-CN": "代际流动",
+          "en": "Intergenerational Mobility"
+        },
+        {
+          "zh-CN": "人力资本投资",
+          "en": "Human Capital Investment"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "ECO-102",
+      "owner": "economics",
+      "titleZh": "数字平台、网络效应与市场支配力",
+      "titleEn": "Digital Platforms, Network Effects and Market Power",
+      "moduleId": "ECO-M04",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "digital-platforms-network-effects-market-power-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "数字平台",
+        "网络效应",
+        "市场支配力"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "ECO-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "ECO-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《数字平台、网络效应与市场支配力》中「数字平台」的定义、统计口径与适用对象。",
+          "复述「网络效应」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「市场支配力」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Digital Platforms\" in Digital Platforms, Network Effects and Market Power.",
+          "Trace the mechanism of \"Network Effects\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Market Power\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "数字平台",
+          "en": "Digital Platforms"
+        },
+        {
+          "zh-CN": "网络效应",
+          "en": "Network Effects"
+        },
+        {
+          "zh-CN": "市场支配力",
+          "en": "Market Power"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "ECO-103",
+      "owner": "economics",
+      "titleZh": "气候转型政策组合：碳定价、标准与公共投资",
+      "titleEn": "Climate Transition Policy Mix: Carbon Pricing, Standards and Public Investment",
+      "moduleId": "ECO-M19",
+      "type": "concept",
+      "level": "advanced",
+      "slug": "climate-transition-policy-mix-carbon-pricing-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "碳定价",
+        "转型政策组合",
+        "绿色公共投资"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "ECO-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "ECO-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《气候转型政策组合：碳定价、标准与公共投资》中「碳定价」的定义、统计口径与适用对象。",
+          "复述「转型政策组合」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「绿色公共投资」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Carbon Pricing\" in Climate Transition Policy Mix: Carbon Pricing, Standards and Public Investment.",
+          "Trace the mechanism of \"Transition Policy Mix\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Green Public Investment\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "碳定价",
+          "en": "Carbon Pricing"
+        },
+        {
+          "zh-CN": "转型政策组合",
+          "en": "Transition Policy Mix"
+        },
+        {
+          "zh-CN": "绿色公共投资",
+          "en": "Green Public Investment"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "FIN-081",
+      "owner": "finance",
+      "titleZh": "收入确认与现金转换：利润表与现金流的桥梁",
+      "titleEn": "Revenue Recognition and Cash Conversion: Bridging the Income Statement and Cash Flow",
+      "moduleId": "FIN-M10",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "revenue-recognition-cash-conversion-cycle-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "收入确认",
+        "现金转换周期",
+        "权责发生制"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "FIN-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "FIN-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《收入确认与现金转换：利润表与现金流的桥梁》中「收入确认」的定义、统计口径与适用对象。",
+          "复述「现金转换周期」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「权责发生制」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Revenue Recognition\" in Revenue Recognition and Cash Conversion: Bridging the Income Statement and Cash Flow.",
+          "Trace the mechanism of \"Cash Conversion Cycle\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Accrual Accounting\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "收入确认",
+          "en": "Revenue Recognition"
+        },
+        {
+          "zh-CN": "现金转换周期",
+          "en": "Cash Conversion Cycle"
+        },
+        {
+          "zh-CN": "权责发生制",
+          "en": "Accrual Accounting"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "FIN-082",
+      "owner": "finance",
+      "titleZh": "应计项目、准备与盈余质量：识别财务报表中的弹性空间",
+      "titleEn": "Accruals, Provisions and Earnings Quality: Spotting Judgment in Financial Statements",
+      "moduleId": "FIN-M10",
+      "type": "method",
+      "level": "advanced",
+      "slug": "accruals-provisions-earnings-quality-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "应计项目",
+        "准备与减值",
+        "盈余质量"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "FIN-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "FIN-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《应计项目、准备与盈余质量：识别财务报表中的弹性空间》中「应计项目」的定义、统计口径与适用对象。",
+          "复述「准备与减值」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「盈余质量」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Accruals\" in Accruals, Provisions and Earnings Quality: Spotting Judgment in Financial Statements.",
+          "Trace the mechanism of \"Provisions and Impairments\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Earnings Quality\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "应计项目",
+          "en": "Accruals"
+        },
+        {
+          "zh-CN": "准备与减值",
+          "en": "Provisions and Impairments"
+        },
+        {
+          "zh-CN": "盈余质量",
+          "en": "Earnings Quality"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "FIN-083",
+      "owner": "finance",
+      "titleZh": "稳定币、代币化存款与支付基础设施",
+      "titleEn": "Stablecoins, Tokenised Deposits and Payment Infrastructure",
+      "moduleId": "FIN-M16",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "stablecoins-tokenized-deposits-payment-rails-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "稳定币",
+        "代币化存款",
+        "支付结算"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "FIN-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "FIN-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《稳定币、代币化存款与支付基础设施》中「稳定币」的定义、统计口径与适用对象。",
+          "复述「代币化存款」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「支付结算」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Stablecoins\" in Stablecoins, Tokenised Deposits and Payment Infrastructure.",
+          "Trace the mechanism of \"Tokenised Deposits\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Payment Settlement\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "稳定币",
+          "en": "Stablecoins"
+        },
+        {
+          "zh-CN": "代币化存款",
+          "en": "Tokenised Deposits"
+        },
+        {
+          "zh-CN": "支付结算",
+          "en": "Payment Settlement"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "FIN-084",
+      "owner": "finance",
+      "titleZh": "数字信贷与替代数据评分：效率、公平与稳定性",
+      "titleEn": "Digital Lending and Alternative Credit Scoring: Efficiency, Fairness and Stability",
+      "moduleId": "FIN-M16",
+      "type": "method",
+      "level": "advanced",
+      "slug": "digital-lending-alternative-credit-scoring-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "数字信贷",
+        "替代数据评分",
+        "模型风险"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "FIN-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "FIN-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《数字信贷与替代数据评分：效率、公平与稳定性》中「数字信贷」的定义、统计口径与适用对象。",
+          "复述「替代数据评分」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「模型风险」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Digital Lending\" in Digital Lending and Alternative Credit Scoring: Efficiency, Fairness and Stability.",
+          "Trace the mechanism of \"Alternative Credit Scoring\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Model Risk\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "数字信贷",
+          "en": "Digital Lending"
+        },
+        {
+          "zh-CN": "替代数据评分",
+          "en": "Alternative Credit Scoring"
+        },
+        {
+          "zh-CN": "模型风险",
+          "en": "Model Risk"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "FIN-085",
+      "owner": "finance",
+      "titleZh": "银行流动性风险与存款挤兑：资产折价、融资结构与最后贷款",
+      "titleEn": "Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support",
+      "moduleId": "FIN-M03",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "bank-liquidity-risk-deposit-runs-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "流动性风险",
+        "存款挤兑",
+        "资产折价"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "FIN-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "FIN-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《银行流动性风险与存款挤兑：资产折价、融资结构与最后贷款》中「流动性风险」的定义、统计口径与适用对象。",
+          "复述「存款挤兑」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「资产折价」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Liquidity Risk\" in Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support.",
+          "Trace the mechanism of \"Deposit Runs\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Fire-Sale Discount\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "流动性风险",
+          "en": "Liquidity Risk"
+        },
+        {
+          "zh-CN": "存款挤兑",
+          "en": "Deposit Runs"
+        },
+        {
+          "zh-CN": "资产折价",
+          "en": "Fire-Sale Discount"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "FIN-086",
+      "owner": "finance",
+      "titleZh": "不确定性下的公司投资评估：实物期权、情景与资本约束",
+      "titleEn": "Corporate Investment Appraisal under Uncertainty: Real Options, Scenarios and Capital Constraints",
+      "moduleId": "FIN-M12",
+      "type": "method",
+      "level": "systematic",
+      "slug": "corporate-investment-appraisal-uncertainty-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "投资评估",
+        "实物期权",
+        "资本约束"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "FIN-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "FIN-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《不确定性下的公司投资评估：实物期权、情景与资本约束》中「投资评估」的定义、统计口径与适用对象。",
+          "复述「实物期权」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「资本约束」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Investment Appraisal\" in Corporate Investment Appraisal under Uncertainty: Real Options, Scenarios and Capital Constraints.",
+          "Trace the mechanism of \"Real Options\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Capital Constraints\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "投资评估",
+          "en": "Investment Appraisal"
+        },
+        {
+          "zh-CN": "实物期权",
+          "en": "Real Options"
+        },
+        {
+          "zh-CN": "资本约束",
+          "en": "Capital Constraints"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "FIN-087",
+      "owner": "finance",
+      "titleZh": "资本监管、风险加权资产与损失吸收能力",
+      "titleEn": "Capital Regulation, Risk-Weighted Assets and Loss-Absorbing Capacity",
+      "moduleId": "FIN-M18",
+      "type": "concept",
+      "level": "advanced",
+      "slug": "capital-regulation-risk-weighted-assets-tlac-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "资本充足率",
+        "风险加权资产",
+        "总损失吸收能力"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "FIN-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "FIN-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《资本监管、风险加权资产与损失吸收能力》中「资本充足率」的定义、统计口径与适用对象。",
+          "复述「风险加权资产」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「总损失吸收能力」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Capital Adequacy Ratio\" in Capital Regulation, Risk-Weighted Assets and Loss-Absorbing Capacity.",
+          "Trace the mechanism of \"Risk-Weighted Assets\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Total Loss-Absorbing Capacity\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "资本充足率",
+          "en": "Capital Adequacy Ratio"
+        },
+        {
+          "zh-CN": "风险加权资产",
+          "en": "Risk-Weighted Assets"
+        },
+        {
+          "zh-CN": "总损失吸收能力",
+          "en": "Total Loss-Absorbing Capacity"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "FIN-088",
+      "owner": "finance",
+      "titleZh": "支付清算、结算时滞与日内流动性",
+      "titleEn": "Payment Clearing, Settlement Lags and Intraday Liquidity",
+      "moduleId": "FIN-M05",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "payment-clearing-settlement-liquidity-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "支付清算",
+        "结算时滞",
+        "日内流动性"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "FIN-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "FIN-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《支付清算、结算时滞与日内流动性》中「支付清算」的定义、统计口径与适用对象。",
+          "复述「结算时滞」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「日内流动性」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Payment Clearing\" in Payment Clearing, Settlement Lags and Intraday Liquidity.",
+          "Trace the mechanism of \"Settlement Lag\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Intraday Liquidity\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "支付清算",
+          "en": "Payment Clearing"
+        },
+        {
+          "zh-CN": "结算时滞",
+          "en": "Settlement Lag"
+        },
+        {
+          "zh-CN": "日内流动性",
+          "en": "Intraday Liquidity"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "FIN-089",
+      "owner": "finance",
+      "titleZh": "保险偿付能力与长寿风险转移",
+      "titleEn": "Insurance Solvency and Longevity Risk Transfer",
+      "moduleId": "FIN-M14",
+      "type": "concept",
+      "level": "advanced",
+      "slug": "insurance-solvency-longevity-risk-transfer-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "偿付能力",
+        "长寿风险",
+        "风险转移"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "FIN-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "FIN-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《保险偿付能力与长寿风险转移》中「偿付能力」的定义、统计口径与适用对象。",
+          "复述「长寿风险」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「风险转移」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Solvency\" in Insurance Solvency and Longevity Risk Transfer.",
+          "Trace the mechanism of \"Longevity Risk\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Risk Transfer\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "偿付能力",
+          "en": "Solvency"
+        },
+        {
+          "zh-CN": "长寿风险",
+          "en": "Longevity Risk"
+        },
+        {
+          "zh-CN": "风险转移",
+          "en": "Risk Transfer"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "FIN-090",
+      "owner": "finance",
+      "titleZh": "影子银行与非银行杠杆：期限错配与监管边界",
+      "titleEn": "Shadow Banking and Non-Bank Leverage: Maturity Mismatch and Regulatory Boundaries",
+      "moduleId": "FIN-M17",
+      "type": "concept",
+      "level": "advanced",
+      "slug": "shadow-banking-nonbank-leverage-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "影子银行",
+        "非银行杠杆",
+        "期限错配"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "FIN-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "FIN-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《影子银行与非银行杠杆：期限错配与监管边界》中「影子银行」的定义、统计口径与适用对象。",
+          "复述「非银行杠杆」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「期限错配」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Shadow Banking\" in Shadow Banking and Non-Bank Leverage: Maturity Mismatch and Regulatory Boundaries.",
+          "Trace the mechanism of \"Non-Bank Leverage\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Maturity Mismatch\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "影子银行",
+          "en": "Shadow Banking"
+        },
+        {
+          "zh-CN": "非银行杠杆",
+          "en": "Non-Bank Leverage"
+        },
+        {
+          "zh-CN": "期限错配",
+          "en": "Maturity Mismatch"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "MKT-091",
+      "owner": "markets",
+      "titleZh": "石化价差与原料成本传导：从原油到基础化工品",
+      "titleEn": "Petrochemical Spreads and Feedstock Cost Pass-Through: From Crude Oil to Basic Chemicals",
+      "moduleId": "MKT-M09",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "petrochemical-spreads-feedstock-pass-through-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "石化价差",
+        "原料成本传导",
+        "产能周期"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "MKT-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "MKT-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《石化价差与原料成本传导：从原油到基础化工品》中「石化价差」的定义、统计口径与适用对象。",
+          "复述「原料成本传导」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「产能周期」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Petrochemical Spread\" in Petrochemical Spreads and Feedstock Cost Pass-Through: From Crude Oil to Basic Chemicals.",
+          "Trace the mechanism of \"Feedstock Cost Pass-Through\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Capacity Cycle\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "石化价差",
+          "en": "Petrochemical Spread"
+        },
+        {
+          "zh-CN": "原料成本传导",
+          "en": "Feedstock Cost Pass-Through"
+        },
+        {
+          "zh-CN": "产能周期",
+          "en": "Capacity Cycle"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "MKT-092",
+      "owner": "markets",
+      "titleZh": "天然橡胶供应链与轮胎需求周期",
+      "titleEn": "Natural Rubber Supply Chains and the Tire Demand Cycle",
+      "moduleId": "MKT-M09",
+      "type": "case",
+      "level": "systematic",
+      "slug": "natural-rubber-supply-chain-tire-demand-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "天然橡胶",
+        "橡胶价差",
+        "轮胎需求周期"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "MKT-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "MKT-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《天然橡胶供应链与轮胎需求周期》中「天然橡胶」的定义、统计口径与适用对象。",
+          "复述「橡胶价差」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「轮胎需求周期」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Natural Rubber\" in Natural Rubber Supply Chains and the Tire Demand Cycle.",
+          "Trace the mechanism of \"Rubber Spread\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Tire Demand Cycle\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "天然橡胶",
+          "en": "Natural Rubber"
+        },
+        {
+          "zh-CN": "橡胶价差",
+          "en": "Rubber Spread"
+        },
+        {
+          "zh-CN": "轮胎需求周期",
+          "en": "Tire Demand Cycle"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "MKT-093",
+      "owner": "markets",
+      "titleZh": "谷物库存、天气冲击与基差风险：从田间到交割库",
+      "titleEn": "Grain Stocks, Weather Shocks and Basis Risk: From Farm Gate to Delivery",
+      "moduleId": "MKT-M10",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "grain-stocks-weather-basis-risk-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "谷物库存",
+        "基差风险",
+        "天气冲击"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "MKT-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "MKT-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《谷物库存、天气冲击与基差风险：从田间到交割库》中「谷物库存」的定义、统计口径与适用对象。",
+          "复述「基差风险」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「天气冲击」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Grain Stocks\" in Grain Stocks, Weather Shocks and Basis Risk: From Farm Gate to Delivery.",
+          "Trace the mechanism of \"Basis Risk\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Weather Shock\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "谷物库存",
+          "en": "Grain Stocks"
+        },
+        {
+          "zh-CN": "基差风险",
+          "en": "Basis Risk"
+        },
+        {
+          "zh-CN": "天气冲击",
+          "en": "Weather Shock"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "MKT-094",
+      "owner": "markets",
+      "titleZh": "木材、纸浆与碳认证市场：长周期资产如何定价",
+      "titleEn": "Timber, Pulp and Carbon Certification Markets: Pricing Long-Cycle Assets",
+      "moduleId": "MKT-M10",
+      "type": "case",
+      "level": "advanced",
+      "slug": "timber-pulp-carbon-certification-markets-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "木材轮伐期",
+        "纸浆周期",
+        "碳认证"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "MKT-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "MKT-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《木材、纸浆与碳认证市场：长周期资产如何定价》中「木材轮伐期」的定义、统计口径与适用对象。",
+          "复述「纸浆周期」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「碳认证」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Timber Rotation Cycle\" in Timber, Pulp and Carbon Certification Markets: Pricing Long-Cycle Assets.",
+          "Trace the mechanism of \"Pulp Cycle\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Carbon Certification\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "木材轮伐期",
+          "en": "Timber Rotation Cycle"
+        },
+        {
+          "zh-CN": "纸浆周期",
+          "en": "Pulp Cycle"
+        },
+        {
+          "zh-CN": "碳认证",
+          "en": "Carbon Certification"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "MKT-095",
+      "owner": "markets",
+      "titleZh": "加密资产市场结构：托管、稳定币结算与流动性分层",
+      "titleEn": "Crypto Market Structure: Custody, Stablecoin Settlement and Liquidity Tiers",
+      "moduleId": "MKT-M20",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "crypto-market-structure-custody-stablecoin-liquidity-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "加密资产托管",
+        "稳定币结算",
+        "流动性分层"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "MKT-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "MKT-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《加密资产市场结构：托管、稳定币结算与流动性分层》中「加密资产托管」的定义、统计口径与适用对象。",
+          "复述「稳定币结算」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「流动性分层」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Crypto Custody\" in Crypto Market Structure: Custody, Stablecoin Settlement and Liquidity Tiers.",
+          "Trace the mechanism of \"Stablecoin Settlement\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Liquidity Tiers\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "加密资产托管",
+          "en": "Crypto Custody"
+        },
+        {
+          "zh-CN": "稳定币结算",
+          "en": "Stablecoin Settlement"
+        },
+        {
+          "zh-CN": "流动性分层",
+          "en": "Liquidity Tiers"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "MKT-096",
+      "owner": "markets",
+      "titleZh": "基金与真实资产代币化：赎回、估值与流动性错配",
+      "titleEn": "Tokenisation of Funds and Real Assets: Redemptions, Valuation and Liquidity Mismatch",
+      "moduleId": "MKT-M20",
+      "type": "method",
+      "level": "advanced",
+      "slug": "tokenized-funds-real-assets-redemption-valuation-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "资产代币化",
+        "赎回机制",
+        "估值频率"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "MKT-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "MKT-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《基金与真实资产代币化：赎回、估值与流动性错配》中「资产代币化」的定义、统计口径与适用对象。",
+          "复述「赎回机制」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「估值频率」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Asset Tokenisation\" in Tokenisation of Funds and Real Assets: Redemptions, Valuation and Liquidity Mismatch.",
+          "Trace the mechanism of \"Redemption Mechanism\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Valuation Frequency\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "资产代币化",
+          "en": "Asset Tokenisation"
+        },
+        {
+          "zh-CN": "赎回机制",
+          "en": "Redemption Mechanism"
+        },
+        {
+          "zh-CN": "估值频率",
+          "en": "Valuation Frequency"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "MKT-097",
+      "owner": "markets",
+      "titleZh": "艺术品与收藏品定价：拍卖记录、交易成本与价格指数",
+      "titleEn": "Art and Collectibles Pricing: Auction Records, Transaction Costs and Price Indices",
+      "moduleId": "MKT-M21",
+      "type": "research",
+      "level": "systematic",
+      "slug": "art-collectibles-auction-records-transaction-costs-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "收藏品定价",
+        "拍卖重复销售",
+        "交易成本"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "MKT-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "MKT-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《艺术品与收藏品定价：拍卖记录、交易成本与价格指数》中「收藏品定价」的定义、统计口径与适用对象。",
+          "复述「拍卖重复销售」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「交易成本」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Collectibles Pricing\" in Art and Collectibles Pricing: Auction Records, Transaction Costs and Price Indices.",
+          "Trace the mechanism of \"Auction Repeat Sales\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Transaction Costs\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "收藏品定价",
+          "en": "Collectibles Pricing"
+        },
+        {
+          "zh-CN": "拍卖重复销售",
+          "en": "Auction Repeat Sales"
+        },
+        {
+          "zh-CN": "交易成本",
+          "en": "Transaction Costs"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "MKT-098",
+      "owner": "markets",
+      "titleZh": "葡萄酒、名表与稀缺资产：仓储、真伪与流动性折价",
+      "titleEn": "Wine, Watches and Scarcity Assets: Storage, Authenticity and Liquidity Discounts",
+      "moduleId": "MKT-M21",
+      "type": "case",
+      "level": "systematic",
+      "slug": "wine-watches-scarcity-assets-authenticity-liquidity-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "稀缺资产",
+        "真伪鉴定",
+        "流动性折价"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "MKT-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "MKT-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《葡萄酒、名表与稀缺资产：仓储、真伪与流动性折价》中「稀缺资产」的定义、统计口径与适用对象。",
+          "复述「真伪鉴定」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「流动性折价」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Scarcity Assets\" in Wine, Watches and Scarcity Assets: Storage, Authenticity and Liquidity Discounts.",
+          "Trace the mechanism of \"Authentication\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Liquidity Discount\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "稀缺资产",
+          "en": "Scarcity Assets"
+        },
+        {
+          "zh-CN": "真伪鉴定",
+          "en": "Authentication"
+        },
+        {
+          "zh-CN": "流动性折价",
+          "en": "Liquidity Discount"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "MKT-099",
+      "owner": "markets",
+      "titleZh": "购电协议与电力价格套期保值：基荷、峰谷与可再生能源",
+      "titleEn": "Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables",
+      "moduleId": "MKT-M08",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "power-purchase-agreements-electricity-hedging-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "购电协议",
+        "电价套期保值",
+        "峰谷价差"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "MKT-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "MKT-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《购电协议与电力价格套期保值：基荷、峰谷与可再生能源》中「购电协议」的定义、统计口径与适用对象。",
+          "复述「电价套期保值」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「峰谷价差」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Power Purchase Agreement\" in Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables.",
+          "Trace the mechanism of \"Electricity Hedging\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Peak–Off-Peak Spread\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "购电协议",
+          "en": "Power Purchase Agreement"
+        },
+        {
+          "zh-CN": "电价套期保值",
+          "en": "Electricity Hedging"
+        },
+        {
+          "zh-CN": "峰谷价差",
+          "en": "Peak–Off-Peak Spread"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "MKT-100",
+      "owner": "markets",
+      "titleZh": "外汇套息、对冲成本与利率平价偏离",
+      "titleEn": "FX Carry, Hedging Costs and Deviations from Interest Parity",
+      "moduleId": "MKT-M12",
+      "type": "method",
+      "level": "advanced",
+      "slug": "fx-carry-hedging-cost-interest-parity-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "外汇套息",
+        "对冲成本",
+        "利率平价"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "MKT-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "MKT-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《外汇套息、对冲成本与利率平价偏离》中「外汇套息」的定义、统计口径与适用对象。",
+          "复述「对冲成本」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「利率平价」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"FX Carry\" in FX Carry, Hedging Costs and Deviations from Interest Parity.",
+          "Trace the mechanism of \"Hedging Cost\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Interest Parity\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "外汇套息",
+          "en": "FX Carry"
+        },
+        {
+          "zh-CN": "对冲成本",
+          "en": "Hedging Cost"
+        },
+        {
+          "zh-CN": "利率平价",
+          "en": "Interest Parity"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "INV-081",
+      "owner": "invest",
+      "titleZh": "估值不是数字：增长、折现率与反身性",
+      "titleEn": "Valuation Is Not a Number: Growth, Discount Rates and Reflexivity",
+      "moduleId": "INV-M06",
+      "type": "concept",
+      "level": "advanced",
+      "slug": "valuation-reflexivity-growth-discount-rate-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "内在价值",
+        "折现率",
+        "反身性"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "INV-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "INV-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《估值不是数字：增长、折现率与反身性》中「内在价值」的定义、统计口径与适用对象。",
+          "复述「折现率」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「反身性」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Intrinsic Value\" in Valuation Is Not a Number: Growth, Discount Rates and Reflexivity.",
+          "Trace the mechanism of \"Discount Rate\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Reflexivity\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "内在价值",
+          "en": "Intrinsic Value"
+        },
+        {
+          "zh-CN": "折现率",
+          "en": "Discount Rate"
+        },
+        {
+          "zh-CN": "反身性",
+          "en": "Reflexivity"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "INV-082",
+      "owner": "invest",
+      "titleZh": "盈余质量与营运资本取证：投资者如何识别人为平滑",
+      "titleEn": "Quality of Earnings and Working-Capital Forensics: How Investors Detect Smoothing",
+      "moduleId": "INV-M05",
+      "type": "method",
+      "level": "systematic",
+      "slug": "quality-of-earnings-working-capital-forensics-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "盈余质量",
+        "营运资本",
+        "现金转化"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "INV-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "INV-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《盈余质量与营运资本取证：投资者如何识别人为平滑》中「盈余质量」的定义、统计口径与适用对象。",
+          "复述「营运资本」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「现金转化」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Quality of Earnings\" in Quality of Earnings and Working-Capital Forensics: How Investors Detect Smoothing.",
+          "Trace the mechanism of \"Working Capital\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Cash Conversion\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "盈余质量",
+          "en": "Quality of Earnings"
+        },
+        {
+          "zh-CN": "营运资本",
+          "en": "Working Capital"
+        },
+        {
+          "zh-CN": "现金转化",
+          "en": "Cash Conversion"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "INV-083",
+      "owner": "invest",
+      "titleZh": "情景化仓位管理与凯利约束：从胜率到生存概率",
+      "titleEn": "Scenario-Based Position Sizing and Kelly Constraints: From Hit Rate to Survival Probability",
+      "moduleId": "INV-M11",
+      "type": "method",
+      "level": "systematic",
+      "slug": "scenario-position-sizing-kelly-constraints-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "仓位管理",
+        "凯利准则",
+        "最大回撤"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "INV-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "INV-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《情景化仓位管理与凯利约束：从胜率到生存概率》中「仓位管理」的定义、统计口径与适用对象。",
+          "复述「凯利准则」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「最大回撤」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Position Sizing\" in Scenario-Based Position Sizing and Kelly Constraints: From Hit Rate to Survival Probability.",
+          "Trace the mechanism of \"Kelly Criterion\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Maximum Drawdown\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "仓位管理",
+          "en": "Position Sizing"
+        },
+        {
+          "zh-CN": "凯利准则",
+          "en": "Kelly Criterion"
+        },
+        {
+          "zh-CN": "最大回撤",
+          "en": "Maximum Drawdown"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "INV-084",
+      "owner": "invest",
+      "titleZh": "因子拥挤、容量与策略衰减",
+      "titleEn": "Factor Crowding, Capacity and Strategy Decay",
+      "moduleId": "INV-M08",
+      "type": "research",
+      "level": "advanced",
+      "slug": "factor-crowding-capacity-risk-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "因子拥挤",
+        "策略容量",
+        "收益衰减"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "INV-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "INV-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《因子拥挤、容量与策略衰减》中「因子拥挤」的定义、统计口径与适用对象。",
+          "复述「策略容量」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「收益衰减」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Factor Crowding\" in Factor Crowding, Capacity and Strategy Decay.",
+          "Trace the mechanism of \"Strategy Capacity\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Return Decay\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "因子拥挤",
+          "en": "Factor Crowding"
+        },
+        {
+          "zh-CN": "策略容量",
+          "en": "Strategy Capacity"
+        },
+        {
+          "zh-CN": "收益衰减",
+          "en": "Return Decay"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "INV-085",
+      "owner": "invest",
+      "titleZh": "交易执行、市场冲击与执行成本分析",
+      "titleEn": "Execution Algorithms, Market Impact and Transaction Cost Analysis",
+      "moduleId": "INV-M10",
+      "type": "method",
+      "level": "systematic",
+      "slug": "execution-algorithms-market-impact-tca-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "市场冲击",
+        "执行算法",
+        "交易成本分析"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "INV-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "INV-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《交易执行、市场冲击与执行成本分析》中「市场冲击」的定义、统计口径与适用对象。",
+          "复述「执行算法」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「交易成本分析」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Market Impact\" in Execution Algorithms, Market Impact and Transaction Cost Analysis.",
+          "Trace the mechanism of \"Execution Algorithms\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Transaction Cost Analysis\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "市场冲击",
+          "en": "Market Impact"
+        },
+        {
+          "zh-CN": "执行算法",
+          "en": "Execution Algorithms"
+        },
+        {
+          "zh-CN": "交易成本分析",
+          "en": "Transaction Cost Analysis"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "INV-086",
+      "owner": "invest",
+      "titleZh": "业绩归因：配置、选择与汇率的分离",
+      "titleEn": "Performance Attribution: Separating Allocation, Selection and Currency",
+      "moduleId": "INV-M13",
+      "type": "method",
+      "level": "systematic",
+      "slug": "performance-attribution-allocation-selection-currency-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "业绩归因",
+        "配置效应",
+        "选择效应"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "INV-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "INV-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《业绩归因：配置、选择与汇率的分离》中「业绩归因」的定义、统计口径与适用对象。",
+          "复述「配置效应」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「选择效应」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Performance Attribution\" in Performance Attribution: Separating Allocation, Selection and Currency.",
+          "Trace the mechanism of \"Allocation Effect\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Selection Effect\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "业绩归因",
+          "en": "Performance Attribution"
+        },
+        {
+          "zh-CN": "配置效应",
+          "en": "Allocation Effect"
+        },
+        {
+          "zh-CN": "选择效应",
+          "en": "Selection Effect"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "INV-087",
+      "owner": "invest",
+      "titleZh": "行为事前验尸与投资日志：把偏差写进流程",
+      "titleEn": "Behavioral Pre-Mortem and Investment Journals: Designing Bias Out of the Process",
+      "moduleId": "INV-M14",
+      "type": "method",
+      "level": "foundation",
+      "slug": "behavioral-premortem-investment-journal-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "事前验尸",
+        "投资日志",
+        "确认偏差"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "INV-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "INV-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《行为事前验尸与投资日志：把偏差写进流程》中「事前验尸」的定义、统计口径与适用对象。",
+          "复述「投资日志」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「确认偏差」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Pre-Mortem\" in Behavioral Pre-Mortem and Investment Journals: Designing Bias Out of the Process.",
+          "Trace the mechanism of \"Investment Journal\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Confirmation Bias\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "事前验尸",
+          "en": "Pre-Mortem"
+        },
+        {
+          "zh-CN": "投资日志",
+          "en": "Investment Journal"
+        },
+        {
+          "zh-CN": "确认偏差",
+          "en": "Confirmation Bias"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "INV-088",
+      "owner": "invest",
+      "titleZh": "退休提取与收益顺序风险：从积累到支出的转换",
+      "titleEn": "Retirement Decumulation and Sequence-of-Returns Risk: Moving from Accumulation to Spending",
+      "moduleId": "INV-M15",
+      "type": "method",
+      "level": "systematic",
+      "slug": "retirement-decumulation-sequence-returns-risk-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "退休提取",
+        "收益顺序风险",
+        "支出率"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "INV-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "INV-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《退休提取与收益顺序风险：从积累到支出的转换》中「退休提取」的定义、统计口径与适用对象。",
+          "复述「收益顺序风险」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「支出率」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Retirement Withdrawal\" in Retirement Decumulation and Sequence-of-Returns Risk: Moving from Accumulation to Spending.",
+          "Trace the mechanism of \"Sequence-of-Returns Risk\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Spending Rate\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "退休提取",
+          "en": "Retirement Withdrawal"
+        },
+        {
+          "zh-CN": "收益顺序风险",
+          "en": "Sequence-of-Returns Risk"
+        },
+        {
+          "zh-CN": "支出率",
+          "en": "Spending Rate"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "INV-089",
+      "owner": "invest",
+      "titleZh": "尽责管理、代理投票与参与证据：从声明到可验证影响",
+      "titleEn": "Stewardship, Proxy Voting and Engagement Evidence: From Policy to Verifiable Influence",
+      "moduleId": "INV-M16",
+      "type": "concept",
+      "level": "advanced",
+      "slug": "stewardship-proxy-voting-engagement-evidence-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "尽责管理",
+        "代理投票",
+        "参与证据"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "INV-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "INV-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《尽责管理、代理投票与参与证据：从声明到可验证影响》中「尽责管理」的定义、统计口径与适用对象。",
+          "复述「代理投票」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「参与证据」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Stewardship\" in Stewardship, Proxy Voting and Engagement Evidence: From Policy to Verifiable Influence.",
+          "Trace the mechanism of \"Proxy Voting\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Engagement Evidence\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "尽责管理",
+          "en": "Stewardship"
+        },
+        {
+          "zh-CN": "代理投票",
+          "en": "Proxy Voting"
+        },
+        {
+          "zh-CN": "参与证据",
+          "en": "Engagement Evidence"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "INV-090",
+      "owner": "invest",
+      "titleZh": "组合压力测试：流动性、利率、信用与汇率联动",
+      "titleEn": "Portfolio Stress Testing: Joint Liquidity, Rate, Credit and FX Shocks",
+      "moduleId": "INV-M12",
+      "type": "method",
+      "level": "advanced",
+      "slug": "portfolio-stress-testing-liquidity-rates-credit-fx-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "组合压力测试",
+        "流动性冲击",
+        "风险联动"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "INV-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "INV-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《组合压力测试：流动性、利率、信用与汇率联动》中「组合压力测试」的定义、统计口径与适用对象。",
+          "复述「流动性冲击」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「风险联动」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Portfolio Stress Testing\" in Portfolio Stress Testing: Joint Liquidity, Rate, Credit and FX Shocks.",
+          "Trace the mechanism of \"Liquidity Shock\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Risk Co-movement\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "组合压力测试",
+          "en": "Portfolio Stress Testing"
+        },
+        {
+          "zh-CN": "流动性冲击",
+          "en": "Liquidity Shock"
+        },
+        {
+          "zh-CN": "风险联动",
+          "en": "Risk Co-movement"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "RES-073",
+      "owner": "research",
+      "titleZh": "滚动前推优化与参数稳定性：回测如何减少事后拟合",
+      "titleEn": "Walk-Forward Optimization and Parameter Stability: Reducing Ex-Post Fitting in Backtests",
+      "moduleId": "RES-M11",
+      "type": "method",
+      "level": "systematic",
+      "slug": "walk-forward-optimization-parameter-stability-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "滚动前推优化",
+        "参数稳定性",
+        "样本外回测"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "RES-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "RES-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《滚动前推优化与参数稳定性：回测如何减少事后拟合》中「滚动前推优化」的定义、统计口径与适用对象。",
+          "复述「参数稳定性」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「样本外回测」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Walk-Forward Optimization\" in Walk-Forward Optimization and Parameter Stability: Reducing Ex-Post Fitting in Backtests.",
+          "Trace the mechanism of \"Parameter Stability\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Out-of-Sample Backtest\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "滚动前推优化",
+          "en": "Walk-Forward Optimization"
+        },
+        {
+          "zh-CN": "参数稳定性",
+          "en": "Parameter Stability"
+        },
+        {
+          "zh-CN": "样本外回测",
+          "en": "Out-of-Sample Backtest"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "RES-074",
+      "owner": "research",
+      "titleZh": "多重检验、去偏夏普比率与错误发现",
+      "titleEn": "Multiple Testing, Deflated Sharpe Ratios and False Discovery",
+      "moduleId": "RES-M11",
+      "type": "method",
+      "level": "advanced",
+      "slug": "multiple-testing-deflated-sharpe-false-discovery-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "多重检验",
+        "去偏夏普比率",
+        "错误发现"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "RES-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "RES-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《多重检验、去偏夏普比率与错误发现》中「多重检验」的定义、统计口径与适用对象。",
+          "复述「去偏夏普比率」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「错误发现」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Multiple Testing\" in Multiple Testing, Deflated Sharpe Ratios and False Discovery.",
+          "Trace the mechanism of \"Deflated Sharpe Ratio\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"False Discovery\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "多重检验",
+          "en": "Multiple Testing"
+        },
+        {
+          "zh-CN": "去偏夏普比率",
+          "en": "Deflated Sharpe Ratio"
+        },
+        {
+          "zh-CN": "错误发现",
+          "en": "False Discovery"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "RES-075",
+      "owner": "research",
+      "titleZh": "另类数据的来源、实体匹配与幸存者偏差",
+      "titleEn": "Alternative-Data Provenance, Entity Linking and Survivorship Bias",
+      "moduleId": "RES-M13",
+      "type": "method",
+      "level": "systematic",
+      "slug": "alternative-data-provenance-entity-linking-survivorship-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "另类数据",
+        "实体匹配",
+        "幸存者偏差"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "RES-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "RES-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《另类数据的来源、实体匹配与幸存者偏差》中「另类数据」的定义、统计口径与适用对象。",
+          "复述「实体匹配」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「幸存者偏差」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Alternative Data\" in Alternative-Data Provenance, Entity Linking and Survivorship Bias.",
+          "Trace the mechanism of \"Entity Linking\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Survivorship Bias\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "另类数据",
+          "en": "Alternative Data"
+        },
+        {
+          "zh-CN": "实体匹配",
+          "en": "Entity Linking"
+        },
+        {
+          "zh-CN": "幸存者偏差",
+          "en": "Survivorship Bias"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "RES-076",
+      "owner": "research",
+      "titleZh": "网络溢出与系统性风险测度：连接、中心性与传染",
+      "titleEn": "Network Spillovers and Systemic Risk Measurement: Connections, Centrality and Contagion",
+      "moduleId": "RES-M13",
+      "type": "method",
+      "level": "advanced",
+      "slug": "network-spillovers-systemic-risk-measurement-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "网络溢出",
+        "系统性风险",
+        "中心性指标"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "RES-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "RES-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《网络溢出与系统性风险测度：连接、中心性与传染》中「网络溢出」的定义、统计口径与适用对象。",
+          "复述「系统性风险」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「中心性指标」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Network Spillovers\" in Network Spillovers and Systemic Risk Measurement: Connections, Centrality and Contagion.",
+          "Trace the mechanism of \"Systemic Risk\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Centrality Measures\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "网络溢出",
+          "en": "Network Spillovers"
+        },
+        {
+          "zh-CN": "系统性风险",
+          "en": "Systemic Risk"
+        },
+        {
+          "zh-CN": "中心性指标",
+          "en": "Centrality Measures"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "RES-077",
+      "owner": "research",
+      "titleZh": "多期双重差分与交错采纳：识别、偏误与稳健估计",
+      "titleEn": "Difference-in-Differences with Staggered Adoption: Identification, Bias and Robust Estimation",
+      "moduleId": "RES-M07",
+      "type": "method",
+      "level": "advanced",
+      "slug": "difference-in-differences-staggered-adoption-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "双重差分",
+        "交错采纳",
+        "处理效应异质性"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "RES-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "RES-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《多期双重差分与交错采纳：识别、偏误与稳健估计》中「双重差分」的定义、统计口径与适用对象。",
+          "复述「交错采纳」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「处理效应异质性」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Difference-in-Differences\" in Difference-in-Differences with Staggered Adoption: Identification, Bias and Robust Estimation.",
+          "Trace the mechanism of \"Staggered Adoption\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Treatment-Effect Heterogeneity\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "双重差分",
+          "en": "Difference-in-Differences"
+        },
+        {
+          "zh-CN": "交错采纳",
+          "en": "Staggered Adoption"
+        },
+        {
+          "zh-CN": "处理效应异质性",
+          "en": "Treatment-Effect Heterogeneity"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "RES-078",
+      "owner": "research",
+      "titleZh": "合成控制法：区域政策评估中的反事实构造",
+      "titleEn": "Synthetic Control Methods: Constructing Counterfactuals in Regional Policy Evaluation",
+      "moduleId": "RES-M07",
+      "type": "method",
+      "level": "advanced",
+      "slug": "synthetic-control-regional-policy-case-studies-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "合成控制法",
+        "反事实构造",
+        "安慰剂检验"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "RES-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "RES-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《合成控制法：区域政策评估中的反事实构造》中「合成控制法」的定义、统计口径与适用对象。",
+          "复述「反事实构造」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「安慰剂检验」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Synthetic Control\" in Synthetic Control Methods: Constructing Counterfactuals in Regional Policy Evaluation.",
+          "Trace the mechanism of \"Counterfactual Construction\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Placebo Test\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "合成控制法",
+          "en": "Synthetic Control"
+        },
+        {
+          "zh-CN": "反事实构造",
+          "en": "Counterfactual Construction"
+        },
+        {
+          "zh-CN": "安慰剂检验",
+          "en": "Placebo Test"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "RES-079",
+      "owner": "research",
+      "titleZh": "测量误差、衰减偏误与工具变量",
+      "titleEn": "Measurement Error, Attenuation Bias and Instrumental Variables",
+      "moduleId": "RES-M06",
+      "type": "method",
+      "level": "systematic",
+      "slug": "measurement-error-attenuation-instrumental-variables-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "测量误差",
+        "衰减偏误",
+        "工具变量"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "RES-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "RES-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《测量误差、衰减偏误与工具变量》中「测量误差」的定义、统计口径与适用对象。",
+          "复述「衰减偏误」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「工具变量」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Measurement Error\" in Measurement Error, Attenuation Bias and Instrumental Variables.",
+          "Trace the mechanism of \"Attenuation Bias\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Instrumental Variables\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "测量误差",
+          "en": "Measurement Error"
+        },
+        {
+          "zh-CN": "衰减偏误",
+          "en": "Attenuation Bias"
+        },
+        {
+          "zh-CN": "工具变量",
+          "en": "Instrumental Variables"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "RES-080",
+      "owner": "research",
+      "titleZh": "数据修订、历史版本与实时信息集",
+      "titleEn": "Data Revisions, Vintages and Real-Time Information Sets",
+      "moduleId": "RES-M04",
+      "type": "method",
+      "level": "systematic",
+      "slug": "data-revisions-vintages-real-time-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "数据修订",
+        "历史版本",
+        "实时信息集"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "RES-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "RES-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《数据修订、历史版本与实时信息集》中「数据修订」的定义、统计口径与适用对象。",
+          "复述「历史版本」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「实时信息集」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Data Revision\" in Data Revisions, Vintages and Real-Time Information Sets.",
+          "Trace the mechanism of \"Vintage Data\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Real-Time Information Set\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "数据修订",
+          "en": "Data Revision"
+        },
+        {
+          "zh-CN": "历史版本",
+          "en": "Vintage Data"
+        },
+        {
+          "zh-CN": "实时信息集",
+          "en": "Real-Time Information Set"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "RES-081",
+      "owner": "research",
+      "titleZh": "预注册、复现包与可复现性检查",
+      "titleEn": "Pre-Registration, Replication Packages and Reproducibility Checks",
+      "moduleId": "RES-M12",
+      "type": "method",
+      "level": "systematic",
+      "slug": "preregistration-replication-packages-reproducibility-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "预注册",
+        "复现包",
+        "可复现性"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "RES-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "RES-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《预注册、复现包与可复现性检查》中「预注册」的定义、统计口径与适用对象。",
+          "复述「复现包」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「可复现性」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Pre-Registration\" in Pre-Registration, Replication Packages and Reproducibility Checks.",
+          "Trace the mechanism of \"Replication Package\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Reproducibility\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "预注册",
+          "en": "Pre-Registration"
+        },
+        {
+          "zh-CN": "复现包",
+          "en": "Replication Package"
+        },
+        {
+          "zh-CN": "可复现性",
+          "en": "Reproducibility"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "RES-082",
+      "owner": "research",
+      "titleZh": "外部效度、可迁移性与异质性处理效应",
+      "titleEn": "External Validity, Transportability and Heterogeneous Treatment Effects",
+      "moduleId": "RES-M14",
+      "type": "method",
+      "level": "advanced",
+      "slug": "external-validity-transportability-heterogeneous-effects-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "外部效度",
+        "可迁移性",
+        "异质性处理效应"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "RES-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "RES-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《外部效度、可迁移性与异质性处理效应》中「外部效度」的定义、统计口径与适用对象。",
+          "复述「可迁移性」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「异质性处理效应」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"External Validity\" in External Validity, Transportability and Heterogeneous Treatment Effects.",
+          "Trace the mechanism of \"Transportability\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Heterogeneous Treatment Effects\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "外部效度",
+          "en": "External Validity"
+        },
+        {
+          "zh-CN": "可迁移性",
+          "en": "Transportability"
+        },
+        {
+          "zh-CN": "异质性处理效应",
+          "en": "Heterogeneous Treatment Effects"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "HIS-081",
+      "owner": "history",
+      "titleZh": "比较视野下的货币与银行危机史",
+      "titleEn": "Monetary and Banking Crises in Comparative History",
+      "moduleId": "HIS-M16",
+      "type": "case",
+      "level": "systematic",
+      "slug": "monetary-banking-crises-comparative-history-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "银行挤兑",
+        "金本位约束",
+        "最后贷款人"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "HIS-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "HIS-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《比较视野下的货币与银行危机史》中「银行挤兑」的定义、统计口径与适用对象。",
+          "复述「金本位约束」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「最后贷款人」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Bank Runs\" in Monetary and Banking Crises in Comparative History.",
+          "Trace the mechanism of \"Gold-Standard Constraint\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Lender of Last Resort\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "银行挤兑",
+          "en": "Bank Runs"
+        },
+        {
+          "zh-CN": "金本位约束",
+          "en": "Gold-Standard Constraint"
+        },
+        {
+          "zh-CN": "最后贷款人",
+          "en": "Lender of Last Resort"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "HIS-082",
+      "owner": "history",
+      "titleZh": "关税史与贸易冲突：制度、财政与政治经济",
+      "titleEn": "Tariff History and Trade Conflict: Institutions, Fiscal Needs and Political Economy",
+      "moduleId": "HIS-M08",
+      "type": "case",
+      "level": "systematic",
+      "slug": "tariff-history-trade-wars-comparative-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "关税制度",
+        "贸易冲突",
+        "财政关税"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "HIS-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "HIS-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《关税史与贸易冲突：制度、财政与政治经济》中「关税制度」的定义、统计口径与适用对象。",
+          "复述「贸易冲突」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「财政关税」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Tariff Regime\" in Tariff History and Trade Conflict: Institutions, Fiscal Needs and Political Economy.",
+          "Trace the mechanism of \"Trade Conflict\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Revenue Tariff\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "关税制度",
+          "en": "Tariff Regime"
+        },
+        {
+          "zh-CN": "贸易冲突",
+          "en": "Trade Conflict"
+        },
+        {
+          "zh-CN": "财政关税",
+          "en": "Revenue Tariff"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "HIS-083",
+      "owner": "history",
+      "titleZh": "工业化、铁路与追赶型增长：资本、技术与制度",
+      "titleEn": "Industrialization, Railways and Catch-up Growth: Capital, Technology and Institutions",
+      "moduleId": "HIS-M08",
+      "type": "case",
+      "level": "systematic",
+      "slug": "industrialization-railways-catch-up-growth-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "工业化",
+        "铁路投资",
+        "追赶型增长"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "HIS-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "HIS-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《工业化、铁路与追赶型增长：资本、技术与制度》中「工业化」的定义、统计口径与适用对象。",
+          "复述「铁路投资」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「追赶型增长」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Industrialization\" in Industrialization, Railways and Catch-up Growth: Capital, Technology and Institutions.",
+          "Trace the mechanism of \"Railway Investment\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Catch-up Growth\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "工业化",
+          "en": "Industrialization"
+        },
+        {
+          "zh-CN": "铁路投资",
+          "en": "Railway Investment"
+        },
+        {
+          "zh-CN": "追赶型增长",
+          "en": "Catch-up Growth"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "HIS-084",
+      "owner": "history",
+      "titleZh": "财政国家：税收能力、公共债务与战争融资",
+      "titleEn": "Fiscal States: Tax Capacity, Public Debt and War Finance",
+      "moduleId": "HIS-M13",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "fiscal-states-tax-capacity-public-debt-war-finance-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "财政能力",
+        "公共债务",
+        "战争融资"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "HIS-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "HIS-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《财政国家：税收能力、公共债务与战争融资》中「财政能力」的定义、统计口径与适用对象。",
+          "复述「公共债务」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「战争融资」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Fiscal Capacity\" in Fiscal States: Tax Capacity, Public Debt and War Finance.",
+          "Trace the mechanism of \"Public Debt\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"War Finance\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "财政能力",
+          "en": "Fiscal Capacity"
+        },
+        {
+          "zh-CN": "公共债务",
+          "en": "Public Debt"
+        },
+        {
+          "zh-CN": "战争融资",
+          "en": "War Finance"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "HIS-085",
+      "owner": "history",
+      "titleZh": "央行、最后贷款人与金融监管的兴起",
+      "titleEn": "Central Banks, the Lender of Last Resort and the Rise of Financial Regulation",
+      "moduleId": "HIS-M12",
+      "type": "case",
+      "level": "advanced",
+      "slug": "central-bank-lender-of-last-resort-regulation-history-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "央行制度",
+        "最后贷款人",
+        "金融监管"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "HIS-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "HIS-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《央行、最后贷款人与金融监管的兴起》中「央行制度」的定义、统计口径与适用对象。",
+          "复述「最后贷款人」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「金融监管」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Central Bank Institutions\" in Central Banks, the Lender of Last Resort and the Rise of Financial Regulation.",
+          "Trace the mechanism of \"Lender of Last Resort\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Financial Regulation\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "央行制度",
+          "en": "Central Bank Institutions"
+        },
+        {
+          "zh-CN": "最后贷款人",
+          "en": "Lender of Last Resort"
+        },
+        {
+          "zh-CN": "金融监管",
+          "en": "Financial Regulation"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "HIS-086",
+      "owner": "history",
+      "titleZh": "全球化与去全球化史：企业、移民与贸易网络",
+      "titleEn": "Globalisation and Deglobalisation: Firms, Migration and Trade Networks",
+      "moduleId": "HIS-M08",
+      "type": "case",
+      "level": "systematic",
+      "slug": "globalization-deglobalization-history-corporations-migration-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "全球化",
+        "去全球化",
+        "贸易网络"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "HIS-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "HIS-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《全球化与去全球化史：企业、移民与贸易网络》中「全球化」的定义、统计口径与适用对象。",
+          "复述「去全球化」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「贸易网络」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Globalisation\" in Globalisation and Deglobalisation: Firms, Migration and Trade Networks.",
+          "Trace the mechanism of \"Deglobalisation\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Trade Networks\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "全球化",
+          "en": "Globalisation"
+        },
+        {
+          "zh-CN": "去全球化",
+          "en": "Deglobalisation"
+        },
+        {
+          "zh-CN": "贸易网络",
+          "en": "Trade Networks"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "HIS-087",
+      "owner": "history",
+      "titleZh": "通胀史：价格指数、货币制度与社会经验",
+      "titleEn": "A History of Inflation: Price Indices, Monetary Regimes and Social Experience",
+      "moduleId": "HIS-M11",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "history-of-inflation-measurement-social-experience-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "通胀历史",
+        "价格指数",
+        "货币制度"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "HIS-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "HIS-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《通胀史：价格指数、货币制度与社会经验》中「通胀历史」的定义、统计口径与适用对象。",
+          "复述「价格指数」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「货币制度」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"History of Inflation\" in A History of Inflation: Price Indices, Monetary Regimes and Social Experience.",
+          "Trace the mechanism of \"Price Index\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Monetary Regime\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "通胀历史",
+          "en": "History of Inflation"
+        },
+        {
+          "zh-CN": "价格指数",
+          "en": "Price Index"
+        },
+        {
+          "zh-CN": "货币制度",
+          "en": "Monetary Regime"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "HIS-088",
+      "owner": "history",
+      "titleZh": "农业革命、圈地与农村金融：土地制度如何改变增长",
+      "titleEn": "Agricultural Revolution, Enclosure and Rural Finance: How Land Institutions Shaped Growth",
+      "moduleId": "HIS-M08",
+      "type": "case",
+      "level": "systematic",
+      "slug": "agricultural-revolution-enclosure-rural-finance-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "农业革命",
+        "圈地运动",
+        "农村金融"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "HIS-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "HIS-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《农业革命、圈地与农村金融：土地制度如何改变增长》中「农业革命」的定义、统计口径与适用对象。",
+          "复述「圈地运动」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「农村金融」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Agricultural Revolution\" in Agricultural Revolution, Enclosure and Rural Finance: How Land Institutions Shaped Growth.",
+          "Trace the mechanism of \"Enclosure Movement\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Rural Finance\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "农业革命",
+          "en": "Agricultural Revolution"
+        },
+        {
+          "zh-CN": "圈地运动",
+          "en": "Enclosure Movement"
+        },
+        {
+          "zh-CN": "农村金融",
+          "en": "Rural Finance"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "HIS-089",
+      "owner": "history",
+      "titleZh": "金融危机与泡沫史：郁金香、南海、一九二九与互联网时期的比较",
+      "titleEn": "Financial Bubbles in History: Comparing Tulips, the South Sea, 1929 and the Internet Era",
+      "moduleId": "HIS-M16",
+      "type": "case",
+      "level": "systematic",
+      "slug": "financial-bubbles-comparative-history-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "资产泡沫",
+        "预期与杠杆",
+        "制度与监管"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "HIS-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "HIS-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《金融危机与泡沫史：郁金香、南海、一九二九与互联网时期的比较》中「资产泡沫」的定义、统计口径与适用对象。",
+          "复述「预期与杠杆」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「制度与监管」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Asset Bubble\" in Financial Bubbles in History: Comparing Tulips, the South Sea, 1929 and the Internet Era.",
+          "Trace the mechanism of \"Expectations and Leverage\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Institutions and Regulation\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "资产泡沫",
+          "en": "Asset Bubble"
+        },
+        {
+          "zh-CN": "预期与杠杆",
+          "en": "Expectations and Leverage"
+        },
+        {
+          "zh-CN": "制度与监管",
+          "en": "Institutions and Regulation"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
+    },
+    {
+      "id": "HIS-090",
+      "owner": "history",
+      "titleZh": "会计、审计与股份公司的历史：信任如何制度化",
+      "titleEn": "A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust",
+      "moduleId": "HIS-M14",
+      "type": "concept",
+      "level": "systematic",
+      "slug": "history-accounting-auditing-joint-stock-company-2026",
+      "batch": "Phase2-B3-2026-12-22",
+      "coveragePoints": [
+        "复式簿记",
+        "股份公司",
+        "独立审计"
+      ],
+      "status": "published",
+      "languageVersions": {
+        "zh-CN": "approved",
+        "en": "approved"
+      },
+      "prerequisites": [
+        "HIS-001"
+      ],
+      "prerequisiteReview": "reviewed",
+      "recommendedReading": [
+        "HIS-001"
+      ],
+      "learningObjectives": {
+        "zh-CN": [
+          "解释《会计、审计与股份公司的历史：信任如何制度化》中「复式簿记」的定义、统计口径与适用对象。",
+          "复述「股份公司」的传导机制，并用文中教学算例复算情景差值与百分比。",
+          "识别「独立审计」的适用边界、替代解释与至少两类常见误读。",
+          "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+        ],
+        "en": [
+          "Explain the definition, measurement convention and scope of \"Double-Entry Bookkeeping\" in A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust.",
+          "Trace the mechanism of \"Joint-Stock Company\" and recompute scenario gaps and percentages from the teaching example.",
+          "Identify the boundary, alternative explanations and at least two common misreadings of \"Independent Audit\".",
+          "Map each main claim to its registered source, evidence type and verification step."
+        ]
+      },
+      "topics": [
+        {
+          "zh-CN": "复式簿记",
+          "en": "Double-Entry Bookkeeping"
+        },
+        {
+          "zh-CN": "股份公司",
+          "en": "Joint-Stock Company"
+        },
+        {
+          "zh-CN": "独立审计",
+          "en": "Independent Audit"
+        }
+      ],
+      "courseIds": [],
+      "courseCoverage": "complete"
     }
   ]
 }
