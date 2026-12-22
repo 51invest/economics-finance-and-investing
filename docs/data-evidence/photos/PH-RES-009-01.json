@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-RES-009-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Cubic_dice_versus_binary_lots.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cubic_dice_versus_binary_lots.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Cubic dice versus binary lots.png",
+  "institution": "Wikimedia Commons",
+  "author": "Phil wink",
+  "credit": "Own work",
+  "dateCreated": "2025-04-12",
+  "description": "Comparison of the outcome probabilities of a cast of 2 cubic dice versus a cast of 10 binary lots (both resulting in 11 possible outcomes). Modeled after The Oxford History of Board Games (David Parlett 1999: pp 22-23).",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "ff39f55c11bbfd71a8be4aae27dab6a0360065bc6e32da06e06d7d452d81109b"
+}

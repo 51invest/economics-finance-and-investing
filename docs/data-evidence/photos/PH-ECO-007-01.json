@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-ECO-007-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Empty_shelves_in_Sicily_05.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Empty_shelves_in_Sicily_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Empty shelves in Sicily 05.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Benedetta Licco",
+  "credit": "Own work",
+  "dateCreated": "2026-10-20",
+  "description": "Empty shelves in a supermarket in Ragusa",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "36a43ce7af1c89971373cbc82fdf3e20fb8a00eb08aa1d4ff136fb044dc5d71a"
+}

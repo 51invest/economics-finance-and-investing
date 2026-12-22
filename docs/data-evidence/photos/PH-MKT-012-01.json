@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-012-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Wiki-Uralelectromed_MG19465.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Wiki-Uralelectromed_MG19465.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Wiki-Uralelectromed MG19465.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Вадим Смальков",
+  "credit": "Own work",
+  "dateCreated": "2016-12-08 09:58:33",
+  "description": "In 2012 the company started up a new tank house with design capacity made up 150ths. t of cathode copper per year.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "a821ed5d93238e08321915a659dd65d8bbccc88e3f349f6c082381a39a18e897"
+}

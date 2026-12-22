@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">原油价格与商业原油库存 / Crude oil price and commercial crude oil stocks</title>
+  <desc id="chart-desc">Two separate panels because the units differ: WTI crude oil monthly price in U.S. dollars per barrel, and U.S. commercial crude oil stocks at the last weekly observation inside each calendar month in thousand barrels. Window 2024-01 to 2026-09. Sources: EIA Weekly Petroleum Status Report; World Bank Pink Sheet</desc>
+  <rect width="1000" height="640" fill="#ffffff" />
+  <text x="76" y="32" fill="#172a31" font-size="22" font-weight="700">原油价格与商业原油库存</text>
+  <text x="76" y="54" fill="#61737c" font-size="13">Crude oil price and commercial crude oil stocks · 2024-01 to 2026-09 · 分面显示，两轴单位不同</text>
+  <line x1="76.00" y1="78" x2="76.00" y2="536" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" /><text x="76.00" y="562" text-anchor="middle" fill="#61737c" font-size="12">2024-01</text>
+<line x1="241.75" y1="78" x2="241.75" y2="536" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" /><text x="241.75" y="562" text-anchor="middle" fill="#61737c" font-size="12">2024-07</text>
+<line x1="407.50" y1="78" x2="407.50" y2="536" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" /><text x="407.50" y="562" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
+<line x1="573.25" y1="78" x2="573.25" y2="536" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" /><text x="573.25" y="562" text-anchor="middle" fill="#61737c" font-size="12">2025-07</text>
+<line x1="739.00" y1="78" x2="739.00" y2="536" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" /><text x="739.00" y="562" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
+<line x1="904.75" y1="78" x2="904.75" y2="536" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" /><text x="904.75" y="562" text-anchor="middle" fill="#61737c" font-size="12">2026-07</text>
+<line x1="960.00" y1="78" x2="960.00" y2="536" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" /><text x="960.00" y="562" text-anchor="middle" fill="#61737c" font-size="12">2026-09</text>
+  <rect x="76" y="78" width="884" height="208" fill="none" stroke="#d7dee0" stroke-width="1" />
+<line x1="76" y1="286.00" x2="960" y2="286.00" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="290.00" text-anchor="end" fill="#61737c" font-size="12">50</text>
+<line x1="76" y1="248.18" x2="960" y2="248.18" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="252.18" text-anchor="end" fill="#61737c" font-size="12">60</text>
+<line x1="76" y1="210.36" x2="960" y2="210.36" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="214.36" text-anchor="end" fill="#61737c" font-size="12">70</text>
+<line x1="76" y1="172.55" x2="960" y2="172.55" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="176.55" text-anchor="end" fill="#61737c" font-size="12">80</text>
+<line x1="76" y1="134.73" x2="960" y2="134.73" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="138.73" text-anchor="end" fill="#61737c" font-size="12">90</text>
+<line x1="76" y1="96.91" x2="960" y2="96.91" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="100.91" text-anchor="end" fill="#61737c" font-size="12">100</text>
+<path d="M76.00,195.61 L103.63,185.03 L131.25,170.65 L158.88,155.15 L186.50,177.08 L214.13,176.71 L241.75,170.65 L269.38,189.19 L297.00,211.88 L324.63,204.31 L352.25,211.50 L379.88,211.12 L407.50,191.08 L435.13,205.45 L462.75,218.68 L490.38,236.46 L518.00,244.40 L545.63,219.82 L573.25,220.20 L600.88,232.68 L628.50,234.19 L656.13,247.43 L683.75,249.69 L711.38,256.12 L739.00,247.05 L766.63,230.79 L794.25,130.19 L821.88,102.20 L849.50,100.31 L877.13,165.36 L904.75,174.81 L932.38,162.33 L960.00,108.63" fill="none" stroke="#b42335" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="76" y="66" fill="#172a31" font-size="14" font-weight="700">WTI 原油月度价 · USD per barrel</text>
+<rect x="76" y="328" width="884" height="208" fill="none" stroke="#d7dee0" stroke-width="1" />
+<line x1="76" y1="536.00" x2="960" y2="536.00" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="540.00" text-anchor="end" fill="#61737c" font-size="12">400</text>
+<line x1="76" y1="506.29" x2="960" y2="506.29" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="510.29" text-anchor="end" fill="#61737c" font-size="12">410</text>
+<line x1="76" y1="476.57" x2="960" y2="476.57" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="480.57" text-anchor="end" fill="#61737c" font-size="12">420</text>
+<line x1="76" y1="446.86" x2="960" y2="446.86" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="450.86" text-anchor="end" fill="#61737c" font-size="12">430</text>
+<line x1="76" y1="417.14" x2="960" y2="417.14" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="421.14" text-anchor="end" fill="#61737c" font-size="12">440</text>
+<line x1="76" y1="387.43" x2="960" y2="387.43" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="391.43" text-anchor="end" fill="#61737c" font-size="12">450</text>
+<line x1="76" y1="357.71" x2="960" y2="357.71" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="361.71" text-anchor="end" fill="#61737c" font-size="12">460</text>
+<line x1="76" y1="328.00" x2="960" y2="328.00" stroke="#e7edef" stroke-width="1" stroke-dasharray="3 4" />
+<text x="64" y="332.00" text-anchor="end" fill="#61737c" font-size="12">470</text>
+<path d="M76.00,470.89 L103.63,395.86 L131.25,383.22 L158.88,355.07 L186.50,369.83 L214.13,391.77 L241.75,437.80 L269.38,481.59 L297.00,485.69 L324.63,460.20 L352.25,466.54 L379.88,489.64 L407.50,465.31 L435.13,435.64 L462.75,417.76 L490.38,415.93 L518.00,428.85 L545.63,479.69 L573.25,456.69 L600.88,474.47 L628.50,486.83 L656.13,473.10 L683.75,454.28 L711.38,467.99 L739.00,475.68 L766.63,419.29 L794.25,352.85 L821.88,359.21 L849.50,435.83 L877.13,511.16 L904.75,515.24 L932.38,463.32 L960.00,454.82" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="76" y="316" fill="#172a31" font-size="14" font-weight="700">商业原油库存月末值 · thousand barrels</text>
+  <text x="76" y="620" fill="#61737c" font-size="12">Sources: EIA Weekly Petroleum Status Report; World Bank Pink Sheet · 库存月末值为本站按周取月末的派生列，不做平均</text>
+</svg>

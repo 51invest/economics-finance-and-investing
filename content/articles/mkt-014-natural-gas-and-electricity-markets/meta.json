@@ -1,0 +1,684 @@
+{
+  "id": "MKT-014",
+  "owner": "markets",
+  "moduleId": "MKT-M08",
+  "type": "product",
+  "level": "foundation",
+  "slug": "natural-gas-and-electricity-markets",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用可储存性与实时平衡要求解释天然气与电力在合约设计上的差别",
+      "能说明两者成本结构与价格风险的来源为何不同",
+      "能把天然气、LNG、煤、电力和核燃料放到同一张谱系里，按计价单位、储存性和物流约束比较。",
+      "能复算热值、净回值、merit order 和燃料成本算例，并说明每种对象的失效边界。"
+    ],
+    "en": [
+      "Use storability and real-time balancing to explain why gas and power contracts are designed differently",
+      "Explain why the two have different cost structures and price risks",
+      "Place natural gas, LNG, coal, power and nuclear fuel on one map and compare them by pricing unit, storability and logistics constraint.",
+      "Recompute heat-content, netback, merit-order and fuel-cost examples, and state each object's failure boundary."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-013"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-013",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「原油、成品油、天然气、煤、电力、运输」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-013",
+    "MKT-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "天然气",
+      "en": "natural gas"
+    },
+    {
+      "zh-CN": "电力市场",
+      "en": "electricity markets"
+    },
+    {
+      "zh-CN": "液化天然气",
+      "en": "liquefied natural gas"
+    },
+    {
+      "zh-CN": "季节性与平衡",
+      "en": "seasonality and balancing"
+    },
+    {
+      "zh-CN": "天然气热值与枢纽",
+      "en": "natural gas heat content and hubs"
+    },
+    {
+      "zh-CN": "LNG 液化与净回值",
+      "en": "LNG liquefaction and netback"
+    },
+    {
+      "zh-CN": "煤的热值与运输",
+      "en": "coal heat content and transport"
+    },
+    {
+      "zh-CN": "电力边际成本与辅助服务",
+      "en": "power marginal cost and ancillary services"
+    },
+    {
+      "zh-CN": "核燃料循环与乏燃料储存",
+      "en": "nuclear fuel cycle and spent-fuel storage"
+    }
+  ],
+  "sources": [
+    {
+      "id": "eia-natural-gas-explained",
+      "author": "U.S. Energy Information Administration",
+      "title": "Natural gas explained",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/energyexplained/natural-gas/",
+      "accessed": "2026-10-30",
+      "license": "Public domain (U.S. Government work)",
+      "supports": {
+        "zh-CN": "天然气最大成分是甲烷，可用作燃料和化工原料；以立方英尺或英热单位计量；经管道或以液化天然气形式运输；干气可送入地下储气库；价格受供需等因素影响。",
+        "en": "Methane is the largest component of natural gas, which is used as fuel and to make materials and chemicals; it is measured in cubic feet or British thermal units, moves by pipeline or as liquefied natural gas, can be sent to underground storage, and is priced by supply, demand and other factors."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "EIA"
+      ],
+      "licenseNote": "EIA 页面为美国政府作品，属公有领域；本站只引用天然气成分、计量、运输与储气摘要并链接原页。Checked 2026-11-22.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-electricity-delivery",
+      "author": "U.S. Energy Information Administration",
+      "title": "Electricity explained: Delivery to consumers",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+      "accessed": "2026-10-30",
+      "license": "Public domain (U.S. Government work)",
+      "supports": {
+        "zh-CN": "电网包括变电站、变压器和输电线路；美国区域输电组织同时充当平衡区；平衡区确保电力供需精确平衡，失衡可能导致局部或大范围停电。",
+        "en": "The electric power grid includes substations, transformers and power lines; regional transmission organizations in the United States also act as balancing authorities; a balancing authority ensures electricity demand and supply are precisely balanced, and imbalance can cause local or widespread blackouts."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "EIA 页面为美国政府作品，属公有领域；本站只引用电网、RTO/平衡区与停电风险摘要并链接原页。Checked 2026-11-22.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cme-henry-hub-natural-gas",
+      "author": "CME Group",
+      "title": "Henry Hub Natural Gas Futures (亨利港天然气期货)",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.cn/henryhub/",
+      "accessed": "2026-10-30",
+      "license": "版权所有、保留所有权利；未见允许转载条款（cite-only）",
+      "supports": {
+        "zh-CN": "Henry Hub 天然气期货合约规模为 10,000 MMBtu，报价美元/MMBtu，直接交易最小变动 0.001 美元/MMBtu（每手 10 美元），实物交割，交割地为路易斯安那州 Henry Hub，合约月份覆盖当年及未来 12 年。",
+        "en": "The Henry Hub natural gas futures contract is 10,000 MMBtu, quoted in U.S. dollars per MMBtu, with a direct-trade minimum tick of $0.001 per MMBtu ($10 per contract), physical delivery at Henry Hub, Louisiana, and monthly contracts covering the current year and the next 12 years."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "芝商所中文站页脚（https://www.cmegroup.cn/disclaimer/ 与首页，访问 2026-11-02）逐字：“©2026芝商所版权所有。保留所有权利。”；声明页另称“本平台所发布资料中所含信息仅供参考，并非为了提供建议，且不应被解释为建议。”站点未给出允许转载或再发布的条款，故本站仅引用合约规格并链接原页，不转载其文本或数据表。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-electricity-explained",
+      "author": "U.S. Energy Information Administration",
+      "title": "Electricity explained",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/energyexplained/electricity/",
+      "accessed": "2026-11-21",
+      "license": "Public domain (U.S. Government work)",
+      "supports": {
+        "zh-CN": "电力是二次能源，由煤炭、天然气、核能、太阳能、风能等一次能源转换而来，也可称为能量载体；电力可再转换为机械能或热能。",
+        "en": "Electricity is a secondary energy source produced by converting primary sources such as coal, natural gas, nuclear energy, solar energy and wind energy; it is also called an energy carrier and can be converted into mechanical energy or heat."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "EIA 页面为美国政府作品，属公有领域；本站只引用电力作为二次能源的定义并链接原页。Checked 2026-11-22.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ferc-electric-power-markets",
+      "author": "Federal Energy Regulatory Commission",
+      "title": "Electric Power Markets",
+      "publisher": "Federal Energy Regulatory Commission",
+      "url": "https://ferc.gov/electric-power-markets",
+      "accessed": "2026-11-21",
+      "license": "U.S. Government work; public domain",
+      "supports": {
+        "zh-CN": "美国 ISO/RTO 设有能量与辅助服务市场；CAISO 的市场包括日前与实时能量、辅助服务和阻塞收益权；PJM 的市场包括日前与实时能量、容量和辅助服务；ERCOT 仅有能量市场，含实时、日前和辅助服务。",
+        "en": "U.S. ISOs and RTOs have energy and ancillary-services markets; CAISO markets include day-ahead and real-time energy, ancillary services and congestion revenue rights; PJM markets include day-ahead and real-time energy, capacity and ancillary services; ERCOT operates an energy-only market with real-time, day-ahead and ancillary-service markets."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FERC 页面为美国政府作品，属公有领域；本站只引用 ISO/RTO 的日前、实时、容量与辅助服务市场概述并链接原页。Checked 2026-11-22.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-liquefied-natural-gas",
+      "author": "U.S. Energy Information Administration",
+      "title": "Liquefied natural gas",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php",
+      "accessed": "2026-11-21",
+      "license": "Public domain (U.S. Government work)",
+      "supports": {
+        "zh-CN": "LNG 被冷却到约 -260°F 液化，体积约为气态的 1/600，便于船运和储存；出口终端液化、LNG 船运输，进口终端卸货、储存、再气化后经管道输送；液化过程消耗约 7%–15% 的原料气。",
+        "en": "LNG is natural gas cooled to about -260°F, with a liquid volume about 600 times smaller than its gaseous volume, for shipping and storage; export terminals liquefy, LNG carriers transport, and import terminals offload, store, regasify and send gas by pipeline; liquefaction consumes about 7%–15% of feed gas."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "EIA 页面为美国政府作品，属公有领域；本站只引用 LNG 液化、运输、再气化与原料气消耗摘要并链接原页。Checked 2026-11-22.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-ng-heat-content-faq",
+      "author": "U.S. Energy Information Administration",
+      "title": "How do I convert natural gas prices in dollars per cubic feet to dollars per British thermal unit or therm?",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=45",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "2025 年美国交付到终端用户的天然气平均热值约 1,037 Btu/立方英尺；按此换算，1,000 立方英尺约等于 1.037 MMBtu 或 10.37 therms；热值随地点、用户类型和时间变化。",
+        "en": "In 2025 U.S. natural gas delivered to end users averaged about 1,037 Btu per cubic foot; at that heat content, 1,000 cubic feet equals about 1.037 MMBtu or 10.37 therms; heat content varies by location, customer type and time."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-heat-content-40833",
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA uses the heat content of fossil fuels to compare and aggregate energy sources",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=40833",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "Btu 用于比较不同燃料的热含量；甲烷热值约 1,010 Btu/立方英尺，乙烷和丙烷更高；管道质量标准使美国管道气热值保持相对稳定；煤的热值随煤阶和消费结构变化，无烟煤和烟煤高于褐煤和次烟煤。",
+        "en": "Btu is used to compare heat content across fuels; methane has a heat content of about 1,010 Btu per cubic foot, while ethane and propane are higher; pipeline quality standards keep U.S. pipeline gas heat content relatively stable; coal heat content varies by rank and consumption mix, with anthracite and bituminous above lignite and subbituminous."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-coal-terms",
+      "author": "U.S. Energy Information Administration",
+      "title": "Coal Data Browser: Filter Value Definitions",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/coal/data/browser/data/termsAndDefs.php?rseAvailable=false&showFilterValues=true&showDetail=false&showTransportationMode=false&showPrimeMovers=false&showPlantFuelTypes=false&showMineType=false&showMineStatus=false&topic=33",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "煤按煤阶分为褐煤、次烟煤、烟煤和无烟煤；燃料热值区间为褐煤 10 至 14.5 MMBtu/吨、烟煤 20 至 29 MMBtu/吨、无烟煤 22 至 28 MMBtu/吨；运输方式分铁路、卡车、水路和其他。",
+        "en": "Coal is ranked as lignite, subbituminous, bituminous and anthracite; fuel-value ranges are 10 to 14.5 MMBtu per ton for lignite, 20 to 29 for bituminous and 22 to 28 for anthracite; transport modes include rail, truck, water and other."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-coal-prices",
+      "author": "U.S. Energy Information Administration",
+      "title": "Coal prices and outlook",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/energyexplained/coal/prices-and-outlook.php",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "煤价随煤阶、品位、开采方式和运输变化；次烟煤热值约 8,300 至 13,000 Btu/磅，烟煤约 10,500 至 15,500 Btu/磅；2022 年美国电力部门平均到厂煤价 45.78 美元/短吨，运输费 18.69 美元/短吨，约占 41%；低硫煤因排放约束可能溢价。",
+        "en": "Coal prices vary by rank, grade, mining method and transport; subbituminous coal has about 8,300 to 13,000 Btu per pound and bituminous about 10,500 to 15,500; in 2022 the average delivered coal price to U.S. power plants was USD 45.78 per short ton, with transport at USD 18.69, about 41%; low-sulfur coal can earn a premium under emission limits."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ferc-electric-markets-guide",
+      "author": "Federal Energy Regulatory Commission",
+      "title": "An Introductory Guide to Electricity Markets Regulated by the Federal Energy Regulatory Commission",
+      "publisher": "Federal Energy Regulatory Commission",
+      "url": "https://www.ferc.gov/introductory-guide-electricity-markets-regulated-federal-energy-regulatory-commission",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "RTO/ISO 通常运行日前能源市场、实时能源市场、容量市场和辅助服务市场；日前按次日预测负荷排产，实时每 5 至 15 分钟调整；容量市场为未来可用性付费；FERC 用 A 机组 600 MW、50 美元/MWh 与 B 机组 300 MW、100 美元/MWh 说明按报价从低到高调度、最后一台机组定清算价。",
+        "en": "RTOs/ISOs typically run day-ahead energy, real-time energy, capacity and ancillary-service markets; the day-ahead market schedules against next-day forecast load, the real-time market adjusts every 5 to 15 minutes, and the capacity market pays for future availability; FERC uses Plant A at 600 MW and USD 50/MWh and Plant B at 300 MW and USD 100/MWh to show dispatch from lowest to highest bid with the last unit setting the clearing price."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ferc-ancillary-services",
+      "author": "Federal Energy Regulatory Commission",
+      "title": "Ancillary Services",
+      "publisher": "Federal Energy Regulatory Commission",
+      "url": "https://www.ferc.gov/ancillary-services",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "辅助服务包括调频、运行备用（旋转、非旋转和补充备用）、电压支撑、黑启动和无功功率；这些服务在专门市场按系统稀缺性和运行需要定价，不等于电能量价格。",
+        "en": "Ancillary services include frequency regulation, operating reserves (spinning, non-spinning and supplemental), voltage support, black start and reactive power; they are priced in specialized markets by system scarcity and operational need, not by the energy price alone."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-lng-benchmarks-63804",
+      "author": "U.S. Energy Information Administration",
+      "title": "Global natural gas market may experience a tighter supply-demand balance this winter",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=63804",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "JKM 是东亚 LNG 基准，TTF 是欧洲天然气基准，Henry Hub 是美国基准；三者代表不同区域市场，价差受液化、船运、再气化能力和库存影响，不能直接当作同一桶气的三个报价。",
+        "en": "JKM is the East Asian LNG benchmark, TTF is the European gas benchmark and Henry Hub is the U.S. benchmark; they represent different regional markets, and their spreads reflect liquefaction, shipping, regasification capacity and inventories rather than three quotes for the same molecule."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "doe-nuclear-fuel-cycle",
+      "author": "U.S. Department of Energy",
+      "title": "Nuclear Fuel Cycle",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/ne/nuclear-fuel-cycle",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "核燃料循环分前端和后端；前端包括采矿、水冶、转化、浓缩和组件制造，后端包括乏燃料储存、回收和处置；多数反应堆需把 U-235 浓缩到 3% 至 5%；压水堆通常装 150 至 200 个燃料组件，沸水堆 370 至 800 个；乏燃料先存水池，后转干式储罐。",
+        "en": "The nuclear fuel cycle has a front end and a back end; the front end includes mining, milling, conversion, enrichment and fabrication, while the back end includes spent-fuel storage, recycling and disposal; most reactors need U-235 enriched to 3% to 5%; a pressurized-water reactor typically holds 150 to 200 fuel assemblies and a boiling-water reactor 370 to 800; spent fuel is stored in pools and later in dry casks."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nrc-fuel-cycle-stages",
+      "author": "U.S. Nuclear Regulatory Commission",
+      "title": "Stages of the Nuclear Fuel Cycle",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "url": "https://www.nrc.gov/facilities-safety/fuel-cycle-facilities/stages-of-the-nuclear-fuel-cycle",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "NRC 列出的核燃料循环阶段包括铀回收、转化、浓缩、贫铀脱转化、组件制造、反应堆使用、乏燃料中间储存、后处理和最终处置；美国目前没有商业后处理设施，也没有联邦高放废物处置库，乏燃料处于中间储存。",
+        "en": "NRC lists uranium recovery, conversion, enrichment, depleted-uranium deconversion, fuel fabrication, reactor use, interim spent-fuel storage, reprocessing and final disposition; the United States currently has no commercial reprocessing facility and no federal high-level waste repository, so spent fuel is in interim storage."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-uranium-marketing",
+      "author": "U.S. Energy Information Administration",
+      "title": "Uranium Marketing Annual Report",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/uranium/marketing/",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "EIA 的铀市场报告把 U₃O₈ 交付量与加权均价、浓缩服务 SWU 采购量与均价、装入反应堆的燃料组件分开统计；2025 年美国民用反应堆运营方购买 13 百万 SWU，均价 108.70 美元/SWU；核燃料成本由多个环节分别报价，不是单一铀价。",
+        "en": "EIA's uranium marketing report tracks U₃O₈ deliveries and weighted average price, enrichment SWU purchases and average price, and uranium loaded into reactors separately; U.S. civilian reactor operators bought 13 million SWU in 2025 at an average USD 108.70 per SWU; nuclear fuel cost is quoted at several stages, not as a single uranium price."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-014-portal-17",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-014-portal-18",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data, CC BY 4.0; cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "World Bank"
+      ],
+      "supports": {
+        "zh-CN": "用于提供 1960—2026 年国际大宗商品月度名义美元价格序列；正文中的教学推演与来源事实分开标注。",
+        "en": "Used for the monthly nominal USD international commodity price series from 1960 to 2026; teaching inferences are separated from source facts."
+      },
+      "id": "mkt-014-wb-pink-sheet",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-elc-accs-zs",
+      "author": "World Bank",
+      "title": "Access to electricity (% of population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Access to electricity (% of population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Access to electricity (% of population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.ELC.ACCS.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bm-gsr-tran-zs",
+      "author": "World Bank",
+      "title": "Transport services (% of service imports, BoP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BM.GSR.TRAN.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Transport services (% of service imports, BoP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Transport services (% of service imports, BoP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BM.GSR.TRAN.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bx-gsr-tran-zs",
+      "author": "World Bank",
+      "title": "Transport services (% of service exports, BoP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BX.GSR.TRAN.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Transport services (% of service exports, BoP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Transport services (% of service exports, BoP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BX.GSR.TRAN.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tm-val-tran-zs-wt",
+      "author": "World Bank",
+      "title": "Transport services (% of commercial service imports) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TM.VAL.TRAN.ZS.WT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Transport services (% of commercial service imports)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Transport services (% of commercial service imports)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TM.VAL.TRAN.ZS.WT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "wb-wdi-tx-val-tran-zs-wt",
+      "author": "World Bank",
+      "title": "Transport services (% of commercial service exports) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TX.VAL.TRAN.ZS.WT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Transport services (% of commercial service exports)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Transport services (% of commercial service exports)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TX.VAL.TRAN.ZS.WT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品类草稿；状态 writing、noindex，不进入公开目录。天然气与电力的物理约束、市场结构来自 EIA 与 FERC，Henry Hub 合约条款来自 CME Group，LNG 液化/运输/再气化来自 EIA。练习价格为教学假设，不构成投资建议。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：1 MWh=3,412,142 Btu≈3.412 MMBtu；7,000 Btu/kWh×1,000=7 MMBtu/MWh、×3 美元=21 美元/MWh；10,000×0.001=10 美元/手",
+          "已按 supports 补\"最小变动价位 0.001 美元/MMBtu（直接交易每手 10 美元）\"\"实物交割于路易斯安那州 Henry Hub\"",
+          "2026-11-21 已补 EIA Electricity explained（电力为二次能源）、FERC Electric Power Markets（日前/实时/容量/辅助服务）、EIA LNG（液化/运输/再气化）；CME 中文合约页确认当年及未来 12 年；cmegroup.cn 许可已登记为版权保留、cite-only。",
+          "2026-11-21 补 EIA Electricity explained（电力为二次能源）、FERC Electric Power Markets（ISO/RTO 的日前/实时/容量/辅助服务市场）、EIA LNG（液化、运输、再气化及 7%–15% 原料气消耗）；CME 中文合约页确认 10,000 MMBtu、0.001 美元/MMBtu（每手 10 美元）、Henry Hub 实物交割、当年及未来 12 年。删除重复的 EIA 电网段。",
+          "3 美元/MMBtu、7,000 Btu/kWh、21 美元/MWh 均为教学假设；1 MWh=3.412 MMBtu 已重算；LNG 成本不趋同按液化、运输、再气化环节限定，不写价差数字。机器通过不等于真人签字或发布。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度复核：天然气、LNG、煤、电力与核燃料五节谱系已写入中英正文，逐点给出定义、机制、算例与边界；新增来源的 supports 与正文引用编号已对齐，算例由脚本复算。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "天然气与电力的物理约束、季节性与阻塞机制表述规范，3 美元/MMBtu 已标\"假设\"，无预测",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-02 许可取证：src3@cmegroup.cn — 已写入站点声明逐字引用＋证据 URL＋访问日期，reuse 维持 cite-only",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 学科复核：天然气、LNG、煤、电力与核燃料五节谱系按“定义—机制—例子—边界”组织；不把基准价差写成无风险套利、不把裂解价差写成净利润、不把容量费重复计入电能量价、不把乏燃料储存写成最终处置。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 其余句式已逐段润色：拆分过长的 Seasonality and balancing 段，统一 organizations 拼写，修正 storage、spread、balancing 句法；数字与引文编号复核一致。",
+          "2026-11-21 逐段对照中文完成英文复核：把原合并成一整段“Seasonality and balancing”拆成四段，统一 organizations 拼写，修正 storage、spread、balancing 的句法；所有数字、引文编号、假设标注与中文一致。机器通过不等于真人签字或发布。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 中英对照：天然气、LNG、煤、电力与核燃料五节谱系的标题、数字、算例与边界逐段对照；API 度、含硫量、RVP、运费、热值、净回值、merit order 与 SWU 数字保持一致。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 169 轮实质补写结案：登记的“季节性 与平衡”主题此前只在正文被点名，本轮新增 季节性与平衡（en Seasonality and balancing）一节并中英同步，位置在 交易、持有与退出 之后、成本与风险 之前。内容分工照实标注：储气库与价格受供需影响两句挂在登记来源上（source 1 含“干气可送入地下储气库”“价格受供需等因素影响”）、平衡区与失衡可致停电挂在 source 2（含“平衡区确保电力供需精确平衡”“可能导致局部或大范围停电”），脚本先逐字核对这两条 supports 才写标记；注入—采出节奏、价差并非涨价预期、液化机会成本与季节改变平衡难度等，均在正文里标明属本文表述。该节刻意不写具体月份、库存量或价差数字，并引导读者用公开序列自行核对——季节性幅度本篇没有登记来源支撑，编数字会失真。命名类分句仍按 docs/04 第 26 行裁定。该篇仍因 factual 与 english 未结而整体保持未结。]表头已改\"主要交易对手\"；中文现金流补\"辅助服务\"（原 en 有 zh 漏）；待办：登记主题\"季节性\"正文未展开；模板小节合并问题同 MKT-013（模板命名差异部分已按 docs/04 第 26 行裁定处理）",
+          "2026-11-02 就近归属：在 src3/en、src3/zh 对应句末加编号，句内含该来源登记主张中的原始数字（脚本逐条校验 supports 含同名数值，不匹配即拒插）；本轮涉及 src3=CME Group，src3=CME Group",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 页面复核：新增内容均为正文与来源，不新增图；小节层级、来源编号和列表渲染已检查，图数不变。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：EIA 确认天然气以甲烷为主、按立方英尺或英热单位计量、可经管道或 LNG 运输、干气可入地下储气库；EIA 电力页确认电力是二次能源；FERC 页确认 ISO/RTO 的日前、实时、容量与辅助服务市场；EIA LNG 页确认液化、运输、再气化与 7%–15% 原料气消耗。",
+          "Henry Hub 合约：CME 中文页确认 10,000 MMBtu/手、0.001 美元/MMBtu 最小变动（直接交易每手 10 美元）、Henry Hub 实物交割、覆盖当年及未来 12 年。",
+          "复算：1 MWh=3,412,142 Btu≈3.412 MMBtu；7,000 Btu/kWh=7 MMBtu/MWh，×3 美元=21 美元/MWh；10,000×0.001=10 美元/手。正文把 3 美元/MMBtu 与 7,000 Btu/kWh 标为教学假设。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 来源优先复核：EIA 支撑原油品质阈值、成品油规格、铁路运量、期限结构、天然气热值、煤阶热值与运输占比；FERC 支撑日前/实时/容量/辅助服务与 merit order 算例；DOE 和 NRC 支撑核燃料循环与乏燃料储存；EIA 铀市场报告支撑 U₃O₈ 与 SWU 分开计价。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "文章用“可储存性 vs 实时平衡”解释天然气与电力在合约、成本与风险上的差别：天然气可储、可运输，电力难大量储存、需要平衡区实时调度。",
+          "季节性一节把取暖、空调负荷、检修与储气库联系起来，但没有编造具体月份、库存量或价差数字；极端价格与负电价被解释为局部过剩，不是免费电。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 独立学科复核：天然气、LNG、煤、电力与核燃料五节谱系的每个知识点均能落到正文的具体段落；算例只用于展示数量关系，未写成市场报价；边界段明确基准/交割、规格/季节、运输/运费、地区/可交割、曲线/预测、LNG/管道气、煤阶/锅炉、能量/容量、储存/处置的区别。",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：10,000 MMBtu/0.001 美元/10 美元、3.412 MMBtu、7,000 Btu/kWh/21 美元、7%–15% LNG 消耗全部一致；英文季节性与平衡段保持四段拆分。",
+          "图题、aria desc 与两个方框（天然气、电力）同步；图注由 claims and risks 改为 storability and real-time balancing，去掉“Figure 1”内部编号。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 独立英文复核：逐段对照中英数字与语义，检查标题不是机械直译、算例单位一致、边界句没有漏译；新增来源标题与引用编号一致。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "Henry Hub 合约参数取自 CME 中文产品页，未另取英文规则书；实际保证金、最后交易日与交割程序以交易所最新规则为准。",
+      "EIA/FERC 的市场结构描述以美国为例，不能直接套用到所有辖区；各地电力市场设计差异很大。",
+      "LNG 液化消耗 7%–15% 原料气是 EIA 的区间，具体项目随工艺与船运条件变化；正文未把它当作统一成本。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "新增能源谱系内容以官方教育材料和教学算例说明一般机制；具体原油品质、成品规格、管道/ LNG 合同、煤质、电力市场规则和核燃料合同仍以原件与合约条款为准，未逐笔核验。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "773351eeb56591afba81ea1363fd1ee34c391d31bd51226da2457d1e3b224748"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

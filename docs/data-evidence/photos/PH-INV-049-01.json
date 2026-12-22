@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-INV-049-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:2022_Warszawa_Zak%C5%82ad_Si%C3%B3str_Felicjanek_dla_Chronicznie_Chorych_Kobiet,_1.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/2022_Warszawa_Zak%C5%82ad_Si%C3%B3str_Felicjanek_dla_Chronicznie_Chorych_Kobiet%2C_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:2022 Warszawa Zakład Sióstr Felicjanek dla Chronicznie Chorych Kobiet, 1.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Cybularny",
+  "credit": "Own work",
+  "dateCreated": "2022-03-22 17:14:38",
+  "description": "Zakład Sióstr Felicjanek dla Chronicznie Chorych Kobiet przy ulicy Żywicznej 40 w Warszawie.",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "f5eb216342af016451861a87982f05f29e35200055c3586d6230e9f4189fc10f",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "f5eb216342af016451861a87982f05f29e35200055c3586d6230e9f4189fc10f",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

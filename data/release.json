@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-10-30",
+  "serving": "preview",
+  "checkedAt": "2026-11-24",
+  "note": "serving is preview because the seven production sites are not deployed; all 235 articles and 12 charts are published locally. Dates are copied from the snapshot records (retrievedAt) and from the registers (verifiedAt); rebuilding this file does not re-stamp them. A failed or unchanged check must keep the previous dataThroughAt; see src/lib/dataRelease.ts and npm run check:data-release.",
+  "series": [
+    {
+      "seriesId": "US_CPI",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "us-inflation-policy-rate.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05T00:04:39.953Z",
+      "lastPublishedAt": "2026-11-05T00:04:39.953Z",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "US_UNEMPLOYMENT",
+      "state": "published",
+      "servedSnapshotId": "2026-11-04",
+      "snapshotFile": "us-unemployment.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-04",
+      "lastPublishedAt": "2026-11-04",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "US_INDUSTRIAL_PRODUCTION",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "ip_copper.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": "2026-11-01",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "US_EFFECTIVE_FED_FUNDS",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "eurusd-rate-differential.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05T00:04:37.164Z",
+      "lastPublishedAt": "2026-11-05T00:04:37.164Z",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "US_TREASURY_3M",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "treasury-yield-curve.json",
+      "dataThroughAt": "2026-10-29",
+      "lastCheckedAt": "2026-11-05T00:04:23.802Z",
+      "lastPublishedAt": "2026-11-05T00:04:23.802Z",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "US_TREASURY_2Y",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "treasury-yield-curve.json",
+      "dataThroughAt": "2026-10-29",
+      "lastCheckedAt": "2026-11-05T00:04:23.802Z",
+      "lastPublishedAt": "2026-11-05T00:04:23.802Z",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "US_TREASURY_10Y",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "treasury-yield-curve.json",
+      "dataThroughAt": "2026-10-29",
+      "lastCheckedAt": "2026-11-05T00:04:23.802Z",
+      "lastPublishedAt": "2026-11-05T00:04:23.802Z",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "US_REAL_YIELD_10Y",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "gold-real-yield.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-10-30",
+      "lastPublishedAt": "2026-10-30",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "EA_HICP",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "euro-area-inflation-policy-rate.json",
+      "dataThroughAt": "2025-12",
+      "lastCheckedAt": "2026-11-05T00:04:30.001Z",
+      "lastPublishedAt": "2026-11-05T00:04:30.001Z",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "EA_DEPOSIT_RATE",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "euro-area-inflation-policy-rate.json",
+      "dataThroughAt": "2025-12",
+      "lastCheckedAt": "2026-11-05T00:04:30.001Z",
+      "lastPublishedAt": "2026-11-05T00:04:30.001Z",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "JP_CPI",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "major-economies-cpi.json",
+      "dataThroughAt": "2025-12",
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": "2026-11-01",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "JP_POLICY_RATE",
+      "state": "noData",
+      "servedSnapshotId": null,
+      "snapshotFile": null,
+      "dataThroughAt": null,
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": null,
+      "reason": "registered as allowed",
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "UK_CPI",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "major-economies-cpi.json",
+      "dataThroughAt": "2025-12",
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": "2026-11-01",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "UK_BANK_RATE",
+      "state": "noData",
+      "servedSnapshotId": null,
+      "snapshotFile": null,
+      "dataThroughAt": null,
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": null,
+      "reason": "registered as allowed",
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "CN_CPI",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "major-economies-cpi.json",
+      "dataThroughAt": "2025-12",
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": "2026-11-01",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "CN_NEW_RMB_LOANS",
+      "state": "noData",
+      "servedSnapshotId": null,
+      "snapshotFile": null,
+      "dataThroughAt": null,
+      "lastCheckedAt": null,
+      "lastPublishedAt": null,
+      "reason": "2026-11-01 probes: data",
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "EUR_USD",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "eurusd-rate-differential.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05T00:04:37.164Z",
+      "lastPublishedAt": "2026-11-05T00:04:37.164Z",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "USD_JPY",
+      "state": "noData",
+      "servedSnapshotId": null,
+      "snapshotFile": null,
+      "dataThroughAt": null,
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": null,
+      "reason": "registered as allowed",
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "GOLD_MONTHLY",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "gold-real-yield.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-10-30",
+      "lastPublishedAt": "2026-10-30",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "SILVER_MONTHLY",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "gold-silver.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": "2026-11-01",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "COPPER_MONTHLY",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "ip_copper.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": "2026-11-01",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "CORN_MONTHLY",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "corn-wti.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": "2026-11-01",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "WTI_MONTHLY",
+      "state": "published",
+      "servedSnapshotId": "2026-10-30",
+      "snapshotFile": "corn-wti.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-01",
+      "lastPublishedAt": "2026-11-01",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "US_COMMERCIAL_CRUDE_STOCKS",
+      "state": "published",
+      "servedSnapshotId": "2026-11-04",
+      "snapshotFile": "crude-wti-stocks.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05",
+      "lastPublishedAt": "2026-11-05",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "state": "published",
+      "servedSnapshotId": "2026-11-04",
+      "snapshotFile": "major-economies-cpi.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05",
+      "lastPublishedAt": "2026-11-05",
+      "reason": null,
+      "explanationVersion": null,
+      "chartConfigVersion": 1
+    }
+  ],
+  "derived": [
+    {
+      "seriesId": "IP_INDEX",
+      "kind": "derived-series",
+      "state": "computed",
+      "inputs": [
+        {
+          "input": "US_INDUSTRIAL_PRODUCTION",
+          "dataThroughAt": "2026-09"
+        }
+      ],
+      "dataThroughAt": "2026-09",
+      "formula": "100 * US_INDUSTRIAL_PRODUCTION[month] / US_INDUSTRIAL_PRODUCTION[2024-01]",
+      "snapshots": [
+        "data/snapshots/2026-10-30/ip_copper.json",
+        "data/snapshots/2026-10-30/ip_silver.json"
+      ]
+    },
+    {
+      "seriesId": "COPPER_INDEX",
+      "kind": "derived-series",
+      "state": "computed",
+      "inputs": [
+        {
+          "input": "COPPER_MONTHLY",
+          "dataThroughAt": "2026-09"
+        }
+      ],
+      "dataThroughAt": "2026-09",
+      "formula": "100 * COPPER_MONTHLY[month] / COPPER_MONTHLY[2024-01]",
+      "snapshots": [
+        "data/snapshots/2026-10-30/ip_copper.json"
+      ]
+    },
+    {
+      "seriesId": "SILVER_INDEX",
+      "kind": "derived-series",
+      "state": "computed",
+      "inputs": [
+        {
+          "input": "SILVER_MONTHLY",
+          "dataThroughAt": "2026-09"
+        }
+      ],
+      "dataThroughAt": "2026-09",
+      "formula": "100 * SILVER_MONTHLY[month] / SILVER_MONTHLY[2024-01]",
+      "snapshots": [
+        "data/snapshots/2026-10-30/ip_silver.json",
+        "data/snapshots/2026-10-30/gold-silver.json"
+      ]
+    },
+    {
+      "seriesId": "GOLD_INDEX",
+      "kind": "derived-series",
+      "state": "computed",
+      "inputs": [
+        {
+          "input": "GOLD_MONTHLY",
+          "dataThroughAt": "2026-09"
+        }
+      ],
+      "dataThroughAt": "2026-09",
+      "formula": "100 * GOLD_MONTHLY[month] / GOLD_MONTHLY[2024-01]",
+      "snapshots": [
+        "data/snapshots/2026-10-30/gold-silver.json"
+      ]
+    },
+    {
+      "seriesId": "CORN_INDEX",
+      "kind": "derived-series",
+      "state": "computed",
+      "inputs": [
+        {
+          "input": "CORN_MONTHLY",
+          "dataThroughAt": "2026-09"
+        }
+      ],
+      "dataThroughAt": "2026-09",
+      "formula": "100 * CORN_MONTHLY[month] / CORN_MONTHLY[2024-01]",
+      "snapshots": [
+        "data/snapshots/2026-10-30/corn-wti.json"
+      ]
+    },
+    {
+      "seriesId": "WTI_INDEX",
+      "kind": "derived-series",
+      "state": "computed",
+      "inputs": [
+        {
+          "input": "WTI_MONTHLY",
+          "dataThroughAt": "2026-09"
+        }
+      ],
+      "dataThroughAt": "2026-09",
+      "formula": "100 * WTI_MONTHLY[month] / WTI_MONTHLY[2024-01]",
+      "snapshots": [
+        "data/snapshots/2026-10-30/corn-wti.json"
+      ]
+    },
+    {
+      "seriesId": "GOLD_SILVER_RATIO",
+      "kind": "derived-series",
+      "state": "computed",
+      "inputs": [
+        {
+          "input": "GOLD_MONTHLY",
+          "dataThroughAt": "2026-09"
+        },
+        {
+          "input": "SILVER_MONTHLY",
+          "dataThroughAt": "2026-09"
+        }
+      ],
+      "dataThroughAt": "2026-09",
+      "formula": "GOLD_MONTHLY[month] / SILVER_MONTHLY[month]",
+      "snapshots": [
+        "data/snapshots/2026-10-30/gold-silver.json"
+      ]
+    },
+    {
+      "seriesId": "RATE_DIFFERENTIAL",
+      "kind": "derived-series",
+      "state": "computed",
+      "inputs": [
+        {
+          "input": "US_EFFECTIVE_FED_FUNDS",
+          "dataThroughAt": "2026-09"
+        },
+        {
+          "input": "EA_DEPOSIT_RATE",
+          "dataThroughAt": "2025-12"
+        }
+      ],
+      "dataThroughAt": "2025-12",
+      "formula": "US_EFFECTIVE_FED_FUNDS[month] - EA_DEPOSIT_RATE[month]",
+      "snapshots": [
+        "data/snapshots/2026-10-30/eurusd-rate-differential.json"
+      ]
+    },
+    {
+      "seriesId": "CRUDE_STOCKS_MONTH_END",
+      "kind": "derived-series",
+      "state": "computed",
+      "inputs": [
+        {
+          "input": "US_COMMERCIAL_CRUDE_STOCKS",
+          "dataThroughAt": "2026-09"
+        }
+      ],
+      "dataThroughAt": "2026-09",
+      "formula": "CRUDE_STOCKS_MONTH_END[month] = last weekly value of US_COMMERCIAL_CRUDE_STOCKS (EIA source key WCESTUS1) whose date falls inside the calendar month",
+      "snapshots": [
+        "data/snapshots/2026-11-04/crude-wti-stocks.json"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "chartId": "CHART-001",
+      "state": "published",
+      "servedSnapshotId": "treasury-yield-curve",
+      "snapshotFile": "data/snapshots/2026-10-30/treasury-yield-curve.json",
+      "dataThroughAt": "2026-10-29",
+      "lastCheckedAt": "2026-11-05T00:04:23.802Z",
+      "explanationVersion": "docs/data-verification/CHART-001.md",
+      "designLayout": "shared-axis",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-002",
+      "state": "published",
+      "servedSnapshotId": "us-inflation-policy-rate",
+      "snapshotFile": "data/snapshots/2026-10-30/us-inflation-policy-rate.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05T00:04:39.953Z",
+      "explanationVersion": "docs/data-verification/CHART-002.md",
+      "designLayout": "shared-axis-same-measure",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-003",
+      "state": "published",
+      "servedSnapshotId": "unemployment-inflation",
+      "snapshotFile": "data/snapshots/2026-11-04/unemployment-inflation.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05",
+      "explanationVersion": "docs/data-verification/CHART-003.md",
+      "designLayout": "stacked-panels-different-measure",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-004",
+      "state": "published",
+      "servedSnapshotId": "ip_copper",
+      "snapshotFile": "data/snapshots/2026-10-30/ip_copper.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-01",
+      "explanationVersion": "docs/data-verification/CHART-004.md",
+      "designLayout": "indexed-shared-axis",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-005",
+      "state": "published",
+      "servedSnapshotId": "gold-real-yield",
+      "snapshotFile": "data/snapshots/2026-10-30/gold-real-yield.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-10-30",
+      "explanationVersion": "docs/data-verification/CHART-005.md",
+      "designLayout": "faceted-panels",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-006",
+      "state": "published",
+      "servedSnapshotId": "crude-wti-stocks",
+      "snapshotFile": "data/snapshots/2026-11-04/crude-wti-stocks.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05",
+      "explanationVersion": "docs/data-verification/CHART-006.md",
+      "designLayout": "faceted-panels",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-007",
+      "state": "published",
+      "servedSnapshotId": "eurusd-rate-differential",
+      "snapshotFile": "data/snapshots/2026-10-30/eurusd-rate-differential.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05T00:04:37.164Z",
+      "explanationVersion": "docs/data-verification/CHART-007.md",
+      "designLayout": "faceted-panels",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-008",
+      "state": "published",
+      "servedSnapshotId": "ip_silver",
+      "snapshotFile": "data/snapshots/2026-10-30/ip_silver.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-01",
+      "explanationVersion": "docs/data-verification/CHART-008.md",
+      "designLayout": "indexed-shared-axis",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-009",
+      "state": "published",
+      "servedSnapshotId": "gold-silver",
+      "snapshotFile": "data/snapshots/2026-10-30/gold-silver.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-01",
+      "explanationVersion": "docs/data-verification/CHART-009.md",
+      "designLayout": "faceted-panels",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-010",
+      "state": "published",
+      "servedSnapshotId": "major-economies-cpi",
+      "snapshotFile": "data/snapshots/2026-11-04/major-economies-cpi.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05",
+      "explanationVersion": "docs/data-verification/CHART-010.md",
+      "designLayout": "shared-axis-same-measure",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-011",
+      "state": "published",
+      "servedSnapshotId": "euro-area-inflation-policy-rate",
+      "snapshotFile": "data/snapshots/2026-11-04/euro-area-inflation-policy-rate.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-05T00:37:39.386Z",
+      "explanationVersion": "docs/data-verification/CHART-011.md",
+      "designLayout": "shared-axis-same-measure",
+      "publicationBlock": null
+    },
+    {
+      "chartId": "CHART-012",
+      "state": "published",
+      "servedSnapshotId": "corn-wti",
+      "snapshotFile": "data/snapshots/2026-10-30/corn-wti.json",
+      "dataThroughAt": "2026-09",
+      "lastCheckedAt": "2026-11-01",
+      "explanationVersion": "docs/data-verification/CHART-012.md",
+      "designLayout": "indexed-shared-axis",
+      "publicationBlock": null
+    }
+  ]
+}

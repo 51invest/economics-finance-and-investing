@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-ECO-077-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Alleviate_Consulting_Corporate_Head_Quarters.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Alleviate_Consulting_Corporate_Head_Quarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Alleviate Consulting Corporate Head Quarters.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Clayton Gonzalez",
+  "credit": "Own work",
+  "dateCreated": "2018-11-23",
+  "description": "This is Alleviate Consulting's Office Located At 1835 S Stewart Ave Ste 116, Springfield Mo 65804",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "b4201c02f4bc125e940e271d005c27d1dec3182025307060dd60a2b274daf86e",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "b4201c02f4bc125e940e271d005c27d1dec3182025307060dd60a2b274daf86e",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

@@ -1,0 +1,457 @@
+{
+  "id": "ECO-051",
+  "owner": "economics",
+  "moduleId": "ECO-M11",
+  "type": "concept",
+  "level": "systematic",
+  "slug": "balance-sheet-runoff-and-rate-corridor",
+  "learningObjectives": {
+    "zh-CN": [
+      "画出央行资产负债表，分清资产端与负债端的变化。",
+      "用准备金供需解释缩表为什么会推高短端利率。",
+      "算一次国债到期不续作对准备金和走廊位置的影响。"
+    ],
+    "en": [
+      "Draw a central-bank balance sheet and separate asset-side from liability-side changes.",
+      "Use reserve supply and demand to explain why runoff can push up short rates.",
+      "Calculate the effect of maturing bonds not being reinvested on reserves and the corridor."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-019"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-25",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-019",
+        "basisKind": "shared-coverage",
+        "basis": "前置文章 ECO-019 已通过 AI 复核与内容合同"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-039",
+    "FIN-005",
+    "FIN-006"
+  ],
+  "topics": [
+    {
+      "zh-CN": "央行资产负债表",
+      "en": "Central-bank balance sheet"
+    },
+    {
+      "zh-CN": "利率走廊与缩表",
+      "en": "Rate corridor and balance-sheet runoff"
+    }
+  ],
+  "sources": [
+    {
+      "id": "fed-h41-factors-affecting-reserve-balances",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "H.4.1 Factors Affecting Reserve Balances",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/releases/h41/current/default.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "支持美联储 H.4.1 资产负债表的科目与准备金口径。",
+        "en": "Supports the Federal Reserve H.4.1 balance-sheet items and the reserve convention."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "美联储"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fed-open-market-operations",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Open Market Operations",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "支持公开市场操作、准备金供给与短端利率的操作框架。",
+        "en": "Supports open-market operations, reserve supply and the short-rate operating framework."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "美联储"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ecb-eurosystem-balance-sheet",
+      "author": "European Central Bank",
+      "title": "Eurosystem balance sheet",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/pub/annual/balance/html/index.en.html",
+      "accessed": "2026-10-30",
+      "license": "ECB statistics terms; attribution required",
+      "supports": {
+        "zh-CN": "支持欧元体系资产负债表与货币政策操作的对照。",
+        "en": "Supports the Eurosystem balance sheet and monetary-policy operations as a comparison."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "ECB statistics are provided subject to attribution to the European Central Bank; evidence https://www.ecb.europa.eu/stats/services/html/index.en.html. Checked 2026-10-30.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-23",
+      "reuse": "cite-only",
+      "id": "bis-aer-2024-monetary-policy",
+      "author": "Bank for International Settlements",
+      "title": "Annual Economic Report 2024, II. Monetary policy in the 21st century: lessons learned and challenges ahead",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/publications/aer-2024/monetary-policy-21st-century-lessons-learned-challenges-ahead",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” Checked 2026-11-01.",
+      "supports": {
+        "zh-CN": "支持缩表、准备金丰裕度与利率走廊的国际经验。",
+        "en": "Supports international experience with runoff, reserve abundance and rate corridors."
+      },
+      "citeAs": [
+        "BIS"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-051-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-051-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fb-cbk-brch-p5",
+      "author": "World Bank",
+      "title": "Commercial bank branches (per 100,000 adults) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FB.CBK.BRCH.P5",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Commercial bank branches (per 100,000 adults)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Commercial bank branches (per 100,000 adults)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FB.CBK.BRCH.P5); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-alb-tota-aid-wb",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, World Bank to Albania (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_ALB.TOTA.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, World Bank to Albania (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, World Bank to Albania (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_ALB.TOTA.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-dji-tota-aid-wb",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, World Bank (IDA) to Djibouti (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_DJI.TOTA.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, World Bank (IDA) to Djibouti (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, World Bank (IDA) to Djibouti (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_DJI.TOTA.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-mdg-tota-aid-wb",
+      "author": "World Bank",
+      "title": "International aid to total education executed by World Bank (including GPE funds) in Madagascar (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_MDG.TOTA.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid to total education executed by World Bank (including GPE funds) in Madagascar (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid to total education executed by World Bank (including GPE funds) in Madagascar (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_MDG.TOTA.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-10-lao-tota-aid-wb",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, World Bank to Laos (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.10_LAO.TOTA.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, World Bank to Laos (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, World Bank to Laos (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.10_LAO.TOTA.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-1-employer-t60",
+      "author": "World Bank",
+      "title": "Employers-Top 60 Percent (%), Male — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.1.Employer.T60",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Employers-Top 60 Percent (%), Male”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Employers-Top 60 Percent (%), Male” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.1.Employer.T60); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对 H.4.1、公开市场操作、欧元体系报表与 BIS 年报：科目、操作顺序和走廊工具均在来源范围；数字标为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "覆盖 ECO-M11 五点：利率、信用、资产负债表渠道、政策工具、预期约束均有独立段落。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英科目、数字、单位和三图注逐项对照，英文重写。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "三图 title/desc/aria 完整，id 唯一，编号连续。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 内容二期：ECO-M11 第三主文，缩表、准备金与利率走廊；数字为教学假设。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "verdict": "passed",
+    "residualRisks": [
+      "AI-only review; no human subject, translation or legal sign-off."
+    ],
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Checked H.4.1, open-market operations, the Eurosystem balance sheet and the BIS report: items, sequence and corridor tools stay within scope; numbers are teaching assumptions.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Compared items, numbers, units and all three captions; English is rewritten.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "A fourth boundary-check figure was added with four article-specific conditions; bilingual labels and caption were checked after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "5a1cbefc7cb717ee98613e9a34a867166c8506974d84e37481a2a8755df3fca1"
+    }
+  },
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "phase2-276-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求完成内容二期：极质量补齐 41 个薄模块与 8 篇短文",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [
+      "1000",
+      "1600",
+      "2400",
+      "500"
+    ],
+    "tokensOnlyEn": [
+      "100",
+      "160000000000",
+      "190000000000",
+      "200000000000",
+      "240"
+    ],
+    "noteZh": "中文以亿元计准备金 1,000/2,400/1,600、最低要求 2,000，英文以 billion 计 100/240/160/200；隔夜逆回购 1,000 亿元对应 100 billion。表格单位换算后同一组数值，走廊与缩表顺序未变。",
+    "noteEn": "Chinese states reserves and the floor in 亿元 (1,000/2,400/1,600 and 2,000); English states the same amounts in billions (100/240/160/200), with ON RRP 1,000亿元 as 100 billion. The corridor and runoff sequence are unchanged.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

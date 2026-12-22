@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-INV-026-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Wall-mounted_solar_panels_on_building.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Wall-mounted_solar_panels_on_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Wall-mounted solar panels on building.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "MattWelkeGreen",
+  "credit": "Own work",
+  "dateCreated": "2026-02-16 13:13:16",
+  "description": "Wall-mounted solar panels on commercial building in Toronto, Ontario, Canada",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "7146ed0fe738f172ef976738e91a786218ed5d7efe8e0a05d239df07160d7642"
+}

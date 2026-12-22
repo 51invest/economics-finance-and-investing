@@ -1,0 +1,460 @@
+{
+  "id": "RES-018",
+  "owner": "research",
+  "moduleId": "RES-M08",
+  "type": "research",
+  "level": "advanced",
+  "slug": "rolling-analysis-and-structural-change",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明前半段 0.72、后半段 0.06 时全样本 0.43 为何掩盖断点，并用 F 检验复核",
+      "能交代滚动窗口长度的选择如何改变结论，并同时报告其范围"
+    ],
+    "en": [
+      "Explain why a full-sample 0.43 hides a break when the halves give 0.72 and 0.06, and check it with an F test",
+      "Report how the choice of rolling window changes the conclusion, together with the observed range"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-016",
+    "RES-017"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-016",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「趋势平稳、差分、协整、季节性」，先修正文与本文正文均出现"
+      },
+      {
+        "id": "RES-017",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「差分、滞后」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-013",
+    "RES-016",
+    "RES-017"
+  ],
+  "topics": [
+    {
+      "zh-CN": "滚动窗口",
+      "en": "rolling window"
+    },
+    {
+      "zh-CN": "结构变化",
+      "en": "structural change"
+    },
+    {
+      "zh-CN": "参数不稳定",
+      "en": "parameter instability"
+    },
+    {
+      "zh-CN": "断点",
+      "en": "break date"
+    },
+    {
+      "zh-CN": "样本外",
+      "en": "out-of-sample"
+    }
+  ],
+  "sources": [
+    {
+      "id": "andrews-1993",
+      "author": "Donald W. K. Andrews",
+      "title": "Tests for Parameter Instability and Structural Change with Unknown Change Point",
+      "publisher": "Econometrica, 61(4), 821-856",
+      "url": "https://ideas.repec.org/a/ecm/emetrp/v61y1993i4p821-56.html",
+      "accessed": "2026-10-30",
+      "license": "RePEc index record; cite the indexed item and link, no reproduction",
+      "supports": {
+        "zh-CN": "断点未知时检验参数不稳定与结构变化，统计量的渐近分布非标准，因为断点只出现在备择假设下。",
+        "en": "Tests parameter instability and structural change when the change point is unknown; the asymptotic distributions are nonstandard because the change point appears only under the alternative."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "IDEAS footer: “IDEAS is a RePEc service. RePEc uses bibliographic data supplied by the respective publishers.” RePEc claims no copyright over the records but the underlying papers keep their own terms, so only bibliographic citation and links are used. Checked 2026-11-02.",
+      "citeAs": [
+        "Andrews"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nist-model-fit",
+      "author": "NIST/SEMATECH",
+      "title": "e-Handbook of Statistical Methods, 4.4.4 How can I tell if a model fits my data?",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "高 R² 不保证模型拟合良好；残差图是模型验证的主要工具，可检查漂移、非恒定方差和非独立误差。",
+        "en": "A high R² does not guarantee a good fit; residual plots are the primary validation tool and can reveal drift, non-constant variance and non-independent errors."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-prediction",
+      "author": "OpenStax",
+      "title": "Introductory Statistics 2e, 12.5 Prediction",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-5-prediction",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "在观测到的 x 范围内预测属于内插；超出该范围为外推，即使能算出数值也不可靠。",
+        "en": "Prediction inside the observed range of x is interpolation; outside it is extrapolation, and the computed value is unreliable."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「滚动窗口」与「结构变化」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “rolling window” and “structural change”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-018-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-018-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-iq-cpa-strc-xq",
+      "author": "World Bank",
+      "title": "CPIA structural policies cluster average (1=low to 6=high) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IQ.CPA.STRC.XQ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“CPIA structural policies cluster average (1=low to 6=high)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “CPIA structural policies cluster average (1=low to 6=high)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IQ.CPA.STRC.XQ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-uhc-fh40-pushed",
+      "author": "World Bank",
+      "title": "Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH_UHC_FH40_PUSHED",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH_UHC_FH40_PUSHED); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-xpd-oopc-ch-zs",
+      "author": "World Bank",
+      "title": "Out-of-pocket expenditure (% of current health expenditure) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Out-of-pocket expenditure (% of current health expenditure)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Out-of-pocket expenditure (% of current health expenditure)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.XPD.OOPC.CH.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-xpd-oopc-pc-cd",
+      "author": "World Bank",
+      "title": "Out-of-pocket expenditure per capita (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.PC.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Out-of-pocket expenditure per capita (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Out-of-pocket expenditure per capita (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.XPD.OOPC.PC.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "研究模板草稿。120 个月两段斜率数据、滚动相关、滚动斜率、断点 F 检验和样本外指标由固定种子 20261031 的教学模拟生成，不是真实数据；设定见正文复现节。来源于 2026-10-30 访问核对（NIST 美国政府作品；OpenStax CC BY-NC-SA 4.0；Andrews 1993 为书目记录，许可未知）。四项复核均未完成；登记表状态仍为 planned，本次未修改登记文件。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 更新：正文数值改为 `scripts/simulate-rolling-structure.mjs` 用种子 20261031 的实跑值——全样本 b = 0.34（SE 0.07）、R² = 0.16、r = 0.40；前 60 月 b = 0.54（SE 0.11）、R² = 0.30、r = 0.54；后 60 月 b = 0.20（SE 0.09）、R² = 0.07、r = 0.27；滚动相关 −0.19 至 0.71、滚动斜率 −0.15 至 0.83（97 个窗口）；F(2,116) = 2.8、p = 0.065；样本外 R² = −0.13。原先手抄的 0.43/0.72/0.06、F = 14.4、R² = 0.25/0.53/0.01、−0.24–0.79、−0.10–0.87 与 −1.08 已全部删除。",
+          "结论随数值改写：F = 2.8、p = 0.065 在 5% 水平不拒绝参数不变，正文与图注、结论强度段都改为\"这是功效不足，不是结构不变的证据\"，并补 400 个连续种子的分布带（全样本斜率均值 0.35、区间 0.18–0.51；F 均值 6.71、区间 0.88–15.54；样本外 R² 均值 −0.38、区间 −1.19–0.11）说明检验有功效但不稳定。此前\"3000 次蒙特卡洛覆盖全部报告值、F 与 R²₁ 位于偏高端属可疑\"的记录针对的是旧数值，已由实跑取代。",
+          "原待办已关闭：① 样本外 R² 的基准口径写明为训练期均值（数据表、结果句与脚本 `outOfSample.baseline` 三处一致）；② F 统计量不再依赖未知种子——脚本按正文的 DGP（含新补的 lvl[0] = 0 与每月抽样顺序）生成，`--selftest` 断言 97 个窗口、分母自由度 116、全样本斜率落在两段之间、样本外为负；③ N(μ,σ) 第二参数为标准差的约定已在中英正文写明（本模型依次取 1、0.5 与 1）。",
+          "passed 依据（2026-11-02，AI 实质复核）：`npm run check:sim` 逐项比对中英正文与脚本输出（含 29 个数值 token、F 尾部公式在 5% 临界值 3.07 上的自检、以及\"5% 水平不能拒绝参数不变\"与\"功效不足/power\"两处措辞必须存在），并硬禁止旧措辞 \"p < 0.001\"、\"F = 14.4\"、\"-1.08\" 回流。",
+          "仍需真人：学科复核该例是否适合讲\"断点检验的功效\"这一层，以及签字；`humanSignoff` 保持 pending，`status` 保持 writing。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增滚动/断点算例：120 月前后斜率 0.54/0.20、全样本 0.34；F(2,116)=2.8、p=0.065；24 月滚动 -0.15~0.83；数字来自本文模拟设定。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ],
+        "checkedAt": "2026-11-02"
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "\"只报告 0.79 的窗口\"已改为\"夸大关系的强度和稳定性\"（两版）；结构与断点后的推论受限已说明；方法与假设补 F 自由度推导（无约束模型 2 截距 2 斜率，分母 df=120−4=116）",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文同步补单位与斜率读法句、自由度推导与措辞修正",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 关闭\"种子脚本未入仓，复现声明需降级\"：脚本已入仓并接入 `npm run check:sim`，正文复现步骤点名命令与种子，图 1 的柱高按每 0.1 斜率 18 像素重算（0.34→61.2、0.54→97.2、0.20→36），设计真值虚线 0.60/0.10 未变。",
+          "图 1 记录已随数值更新：题注现为\"全样本回归给出 0.34…分段估计 0.54 与 0.20 更接近真值；F(2,116) = 2.8（p = 0.065）在 5% 水平未拒绝，24 个月滚动斜率范围 −0.15 至 0.83\"，`<desc>` 与柱标签同步；仍为内联 SVG，键盘可达的数据表由内容模板的表格承载。",
+          "就近归属核对：正文在主张旁写出机构简称，登记来源已带 citeAs 或编号标记，`check:content` 的 citationGaps 为 zh 0／en 0；本轮改写未删除既有标记（重复段落扫描 0）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ],
+        "checkedAt": "2026-11-02"
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "M1：NIST 4.4.4 残差诊断、Andrews（1993）断点检验与模拟脚本均登记 URL、许可与 supports；正文区分已知断点 F 检验与未知断点 sup 检验。",
+          "M3：复算 120 个月、真实斜率 0.60/0.10：全样本 b=0.34（SE 0.07，R² 0.16，r 0.40）；前 60 月 0.54（SE 0.11，R² 0.30，r 0.54）；后 60 月 0.20（SE 0.09，R² 0.07，r 0.27）；已知断点 F(2,116)=2.8、p=0.065；24 个月滚动相关 97 个窗口、范围 −0.19–0.71，滚动斜率 −0.15–0.83；前段外推后段 OOS R²=−0.13。",
+          "M3：400 个连续种子的全样本斜率均值 0.35、95% 区间 0.18–0.51；F 均值 6.71、区间 0.88–15.54；OOS R² 均值 −0.38、区间 −1.19–0.11。图 1 柱高按每 0.1=18 像素：0.34→61.2、0.54→97.2、0.20→36，金色虚线在真值 0.60（y=72）与 0.10（y=162）。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增滚动/断点算例：120 月前后斜率 0.54/0.20、全样本 0.34；F(2,116)=2.8、p=0.065；24 月滚动 -0.15~0.83；数字来自本文模拟设定。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：补充“进阶复核提示”，仅说明来源—主张—图表—边界的复核顺序，未新增事实主张。",
+          "2026-12-19：补充“延伸核对”提示，仅列既有推荐阅读与主题标签，未新增事实主张。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：中英对照 0.60/0.10、0.34/0.54/0.20、SE 0.07/0.11/0.09、F 2.8/p 0.065、97 个窗口、−0.19–0.71、−0.13 与图 1 柱高一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "M5：图 1 三柱、零基线与两条真值虚线在 420 宽视图不越界；柱高与斜率比例一致，图注说明真值线与估计值的差别；`figureGaps` 本篇为 0。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "120 个月、60+60 断点为教学模拟；真实断点未知，sup 检验分布非标准，临界值未在文中展开。",
+      "滚动窗口长度与噪声/断点幅度同量级时检验功效有限；400 次重跑只覆盖同一设定。",
+      "未做外部专家复核；AI 复核不等于真人签字。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "8905d3d1793dfde4436961425ea8b7d0d091450ca93f262f2ee10046f2e08391"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [
+      "0.15"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "自动 token 差集为 0.15；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

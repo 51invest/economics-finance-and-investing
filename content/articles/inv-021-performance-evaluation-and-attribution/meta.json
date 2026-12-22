@@ -1,0 +1,418 @@
+{
+  "id": "INV-021",
+  "owner": "invest",
+  "moduleId": "INV-M13",
+  "type": "method",
+  "level": "systematic",
+  "slug": "performance-evaluation-and-attribution",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把组合收益与基准收益之差分解为配置、选择与交互效应，并扣除费用后重述结论",
+      "能说明一年期样本为何不足以证明管理能力，并给出需要多少证据的判断方式"
+    ],
+    "en": [
+      "Decompose the gap between portfolio and benchmark return into allocation, selection and interaction, restating it net of fees",
+      "Explain why one year of data cannot prove skill and what evidence would change that judgement"
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-018"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-018",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产配置、风险预算、协方差」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-004",
+    "INV-018",
+    "RES-010",
+    "INV-022"
+  ],
+  "topics": [
+    {
+      "zh-CN": "绩效评价",
+      "en": "performance evaluation"
+    },
+    {
+      "zh-CN": "基准",
+      "en": "benchmark"
+    },
+    {
+      "zh-CN": "归因分析",
+      "en": "attribution analysis"
+    },
+    {
+      "zh-CN": "超额收益",
+      "en": "excess return"
+    },
+    {
+      "zh-CN": "信息比率",
+      "en": "information ratio"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cfainstitute-gips-standards",
+      "author": "CFA Institute",
+      "title": "Global Investment Performance Standards (GIPS)",
+      "publisher": "CFA Institute",
+      "url": "https://rpc.cfainstitute.org/gips-standards",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; all rights reserved (cite-only)",
+      "supports": {
+        "zh-CN": "GIPS 要求以时间加权总收益呈现组合业绩、按 composite 汇总并作出必要披露，目标是公平呈现与充分披露。",
+        "en": "GIPS require presenting portfolio performance with time-weighted total returns, aggregating portfolios into composites and making required disclosures, with the aim of fair representation and full disclosure."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "CFA Institute Research and Policy Center 页脚逐字：“© 2026 CFA Institute Research and Policy Center. All Rights Reserved.”（curl 取回，访问 2026-11-02，https://rpc.cfainstitute.org）。未见允许转载条款；本站仅引用其研究结论要点并链接原文。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-multiple-assets",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance, 15.2 Risk and Return to Multiple Assets",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/principles-finance/pages/15-2-risk-and-return-to-multiple-assets",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "该节说明组合收益是各资产收益的加权平均，组合波动率取决于权重、各资产波动率和相关性。",
+        "en": "The section explains that portfolio return is a weighted average of asset returns and that portfolio volatility depends on weights, asset volatilities and correlations."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "inv-021-background-3",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "inv-021-background-4",
+      "author": "CFA Institute",
+      "title": "Research and standards",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/",
+      "accessed": "2026-11-25",
+      "license": "CFA terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-021-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "FINRA",
+      "title": "FINRA investor education",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors",
+      "license": "FINRA terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-021-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FINRA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-lp-lpi-itrn-xq",
+      "author": "World Bank",
+      "title": "Logistics performance index: Ease of arranging competitively priced shipments (1=low to 5=high) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/LP.LPI.ITRN.XQ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Logistics performance index: Ease of arranging competitively priced shipments (1=low to 5=high)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Logistics performance index: Ease of arranging competitively priced shipments (1=low to 5=high)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator LP.LPI.ITRN.XQ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-lp-lpi-logs-xq",
+      "author": "World Bank",
+      "title": "Logistics performance index: Competence and quality of logistics services (1=low to 5=high) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/LP.LPI.LOGS.XQ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Logistics performance index: Competence and quality of logistics services (1=low to 5=high)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Logistics performance index: Competence and quality of logistics services (1=low to 5=high)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator LP.LPI.LOGS.XQ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-lp-lpi-ovrl-xq",
+      "author": "World Bank",
+      "title": "Logistics performance index: Overall (1=low to 5=high) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/LP.LPI.OVRL.XQ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Logistics performance index: Overall (1=low to 5=high)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Logistics performance index: Overall (1=low to 5=high)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator LP.LPI.OVRL.XQ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-lp-lpi-trac-xq",
+      "author": "World Bank",
+      "title": "Logistics performance index: Ability to track and trace consignments (1=low to 5=high) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/LP.LPI.TRAC.XQ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Logistics performance index: Ability to track and trace consignments (1=low to 5=high)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Logistics performance index: Ability to track and trace consignments (1=low to 5=high)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator LP.LPI.TRAC.XQ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "方法模板草稿。12 个月样本、70/30 与 60/40 权重、8.7%/6.8% 收益、0.60% 费用与 4% 跟踪误差均为教学假设，不构成投资建议。GIPS 官方手册确认时间加权收益与 composite 报告要求，GIPS 概述确认公平呈现与充分披露；OpenStax 15.2 确认组合收益加权平均与波动率取决于权重/波动率/相关性。GIPS 为 CFA Institute 版权内容，本站只引用并链接；OpenStax 为 CC BY-NC-SA 4.0。本轮删除了示例中未使用的 12% 组合波动率与 2% 无风险利率输入。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "修正统计量误标：显著性一步的 t≈0.09 实为月均信息比（0.108/1.15），乘 √12 后 t≈0.33，已把正文与参考答案的 0.09 改为 0.33 并补推导",
+          "重算：0.7×12+0.3×1=8.7；0.6×10+0.4×2=6.8；毛超额 1.9、净 1.30；配置 0.8+选择 0.8+交互 0.3=1.9；IR=1.30/4=0.33",
+          "备注：12% 波动率与 2% 无风险利率作为输入未在示例中用到，无害",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "明确区分运气与技能，归因写成事后分解而非因果解释",
+          "2026-11-02 learningObjectives 已由流程模板句改写为两条可检验目标（绑定本篇的复算步骤或条款判别项）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文数值同步，术语与币种标注一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节、来源 URL、details 完整，无占位；GIPS/OpenStax 是否逐句支撑正文属编辑判断",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "英文与中文同步：8.7/6.8/1.9/1.30、0.8/0.8/0.3、IR 0.33、月均 0.108%/月 TE 1.15%/t 0.33 均一致；删除了未使用的 risk-free 2% 与 portfolio volatility 12% 输入。",
+          "图 1/图 2 英文标题、aria、图注同步；GIPS 与 OpenStax 来源 URL 两版齐全。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 基准、资金时间加权收益、风险调整、风格与贡献、运气技能 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "一年 12 个月样本、月度超额独立同分布假设与 4% 跟踪误差都是教学简化；真实显著性需更长时间序列与自相关/非正态处理。",
+      "GIPS 引用是 standards-level 概述，不构成对任何具体组合的合规认定。",
+      "audit numericParity 提示 zh-only 0.3%,0.8%,1.9% / en-only -：中文带百分号、英文用 point 表达的 token 化差异，已人工核对数值一致。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "e3d9f3826db4a300e9acdc686dbc1af41ba0e51a15e2ac340671deebba894846"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

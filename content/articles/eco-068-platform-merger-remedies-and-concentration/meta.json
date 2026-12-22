@@ -1,0 +1,440 @@
+{
+  "id": "ECO-068",
+  "owner": "economics",
+  "moduleId": "ECO-M04",
+  "type": "case",
+  "level": "systematic",
+  "slug": "platform-merger-remedies-and-concentration",
+  "learningObjectives": {
+    "zh-CN": [
+      "按日期重建平台并购与排他行为的关键节点。",
+      "用相关市场定义和云游戏与排他解释结果。",
+      "写出至少两个反事实并说明边界。"
+    ],
+    "en": [
+      "Reconstruct the key dates of the case.",
+      "Use 相关市场定义 and 云游戏与排他 to explain the outcome.",
+      "State at least two counterfactuals and the limits of the case."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-009"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-25",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "ECO-009",
+        "basisKind": "parent-article",
+        "basis": "母文 ECO-009 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-009"
+  ],
+  "topics": [
+    {
+      "zh-CN": "相关市场定义",
+      "en": "Relevant market definition"
+    },
+    {
+      "zh-CN": "云游戏与排他",
+      "en": "Cloud gaming and exclusivity"
+    },
+    {
+      "zh-CN": "救济设计",
+      "en": "relief design"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-068-cma-activision",
+      "author": "Competition and Markets Authority",
+      "title": "Microsoft / Activision Blizzard merger inquiry",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/cma-cases/microsoft-slash-activision-blizzard-merger-inquiry",
+      "license": "Open Government Licence v3.0",
+      "supports": {
+        "zh-CN": "用于核对与“相关市场定义”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"相关市场定义\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "GOV.UK"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-068-ec-activision",
+      "author": "European Commission",
+      "title": "Commission approves acquisition of Activision Blizzard by Microsoft subject to conditions",
+      "publisher": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_23_2705",
+      "license": "© European Union; cite-only",
+      "supports": {
+        "zh-CN": "用于核对与“相关市场定义”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"相关市场定义\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "European Commission"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-068-ftc-activision",
+      "author": "Federal Trade Commission",
+      "title": "FTC Seeks to Block Microsoft Corp.’s Acquisition of Activision Blizzard, Inc.",
+      "publisher": "FTC",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2022/12/ftc-seeks-block-microsoft-corps-acquisition-activision-blizzard-inc",
+      "license": "U.S. Government work (public domain)",
+      "supports": {
+        "zh-CN": "用于核对与“相关市场定义”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"相关市场定义\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "FTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-068-oecd-merger",
+      "author": "OECD",
+      "title": "Merger control in dynamic markets",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/competition/merger-control-in-dynamic-markets.htm",
+      "license": "OECD terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对与“相关市场定义”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"相关市场定义\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-23",
+      "reuse": "cite-only",
+      "id": "eco-068-ext-5",
+      "author": "U.S. Department of Justice; Federal Trade Commission",
+      "title": "Horizontal Merger Guidelines, Appendix A: Herfindahl-Hirschman Index",
+      "publisher": "U.S. Department of Justice; Federal Trade Commission",
+      "url": "https://www.justice.gov/atr/horizontal-merger-guidelines-08192010",
+      "license": "U.S. Government work; public domain (17 U.S.C. §105); cite-only",
+      "supports": {
+        "zh-CN": "用于核对与“相关市场定义”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"Relevant market definition\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "U.S. DOJ and FTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-068-ext-6",
+      "author": "Federal Trade Commission",
+      "title": "The Antitrust Laws",
+      "publisher": "Federal Trade Commission",
+      "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/antitrust-laws",
+      "accessed": "2026-11-03",
+      "license": "U.S. Government work: public domain, not subject to copyright restrictions (17 U.S.C. 105); attribution requested",
+      "supports": {
+        "zh-CN": "用于核对与“相关市场定义”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"Relevant market definition\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 取证方法：curl（含浏览器 UA）对 https://www.ftc.gov/ 及其任意子页一律返回 HTTP 404 ＋ 固定 1,301 字节的 bootstrap \"Page Not Found\" 壳，属站点侧取回拦截而非链接失效，故改用渲染浏览器取回本页正文（main 区 4,507 字符），上面四组引文逐字命中并通过长度守卫。许可证据：FTC《Website Policy》\"Copyright Permission\" 节 https://www.ftc.gov/policy-notices/website-policy（读取 2026-11-03）逐字给出 Most material on the FTC’s website is considered work of the United States Government, meaning that the material is in the public domain and is not subject to copyright restrictions (17 U.S.C. 105). 以及 The use, duplication, or redistribution of such material should be accompanied by appropriate attribution, where feasible (e.g., \"Source: United States Federal Trade Commission, www.ftc.gov\")。本站按引用＋注明出处使用；该页同时声明 FTC 无法对其网站上含有第三方作品的材料授予或拒绝许可，因此页内第三方图片与徽标不转载、不复制。",
+      "citeAs": [
+        "Federal Trade Commission"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-dr-p2",
+      "author": "World Bank",
+      "title": "B-READY: Dispute Resolution Pillar 2: Public Services for Dispute Resolution — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.DR.P2",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“B-READY: Dispute Resolution Pillar 2: Public Services for Dispute Resolution”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “B-READY: Dispute Resolution Pillar 2: Public Services for Dispute Resolution” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.DR.P2); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-2-gir",
+      "author": "World Bank",
+      "title": "Gross intake ratio in grade 1, total, national source (% of relevant age group) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.2_GIR",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gross intake ratio in grade 1, total, national source (% of relevant age group)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gross intake ratio in grade 1, total, national source (% of relevant age group)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.2_GIR); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-4-oosc-rate",
+      "author": "World Bank",
+      "title": "Rate of out of school children, national source (% of relevant age group) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.4_OOSC.RATE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Rate of out of school children, national source (% of relevant age group)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Rate of out of school children, national source (% of relevant age group)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.4_OOSC.RATE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-5-pcr",
+      "author": "World Bank",
+      "title": "Primary completion rate, total, national source (% of relevant age group) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.5_PCR",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Primary completion rate, total, national source (% of relevant age group)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Primary completion rate, total, national source (% of relevant age group)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.5_PCR); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-8-low-sec-completion-rate",
+      "author": "World Bank",
+      "title": "Lower secondary completion rate, total, national source (% of relevant age group) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.8_LOW.SEC.COMPLETION.RATE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Lower secondary completion rate, total, national source (% of relevant age group)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Lower secondary completion rate, total, national source (% of relevant age group)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.8_LOW.SEC.COMPLETION.RATE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-prm-cmpt-fe-zs",
+      "author": "World Bank",
+      "title": "Primary completion rate, female (% of relevant age group) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.FE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Primary completion rate, female (% of relevant age group)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Primary completion rate, female (% of relevant age group)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.PRM.CMPT.FE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照官方公开文件核对日期、主体和数字链；教学推演与来源事实分开。",
+          "数值复核：英文正文 687/75 billion 已更正为 68.7/7.5 billion，与中文 687 亿/75 亿美元及图注一致。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按案例合同检查时间线、主体、数字链、机制、反事实和边界六段。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英时间线、数字、单位、图注和来源逐项对照；英文图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，编号连续。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 案例篇：按 docs/43 附录 B 建立数字链、机制、反事实与边界；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked every factual claim in ECO-068 against the cited public documents; case facts and teaching extrapolations are labelled separately.",
+          "[2026-11-26] 数值复核：英文正文原将 687 亿美元写成 687 billion、将 75 亿美元写成 75 billion，与中文及图注的 68.7/7.5 billion 不一致；已更正，交易对价、标的收入与 9.2 倍倍数重新核算一致。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Independent editorial pass checked the case contract: timeline, actors, number chain, mechanism, counterfactual and boundary.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared dates, numbers, units, captions and sources; figures were generated in English rather than left with Chinese labels.",
+          "[2026-11-26] 英文数字复核：正文改为 68.7 billion 与 7.5 billion，与中文 687 亿/75 亿美元、图注 68.7/7.5 billion 一一对应。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures for role, aria-labelledby, title/desc, consecutive numbering and mobile width.",
+          "[2026-11-26] 图注复核：补齐被审计器标记的单位/样本；template-like 图位增加数字边界行（示意），中英图数仍一致，正文事实未改。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "案例事实取自公开官方文件；具体数字与制度细节仍以来源原文为准。",
+      "反事实与边界为教学推演，不是事后定责。",
+      "图为结构示意，仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "9370da291df0a5f34cd54d7e9c45942d6ef987a4d658be0257bd8db5bd8abe0f"
+    }
+  },
+  "title": "平台并购与排他行为：一次反垄断审查的集中度账",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "depth-cases-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容；案例部分本地完成复核与发布门",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

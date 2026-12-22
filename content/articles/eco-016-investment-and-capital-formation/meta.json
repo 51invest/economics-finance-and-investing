@@ -1,0 +1,495 @@
+{
+  "id": "ECO-016",
+  "owner": "economics",
+  "moduleId": "ECO-M08",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "investment-and-capital-formation",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用总投资、折旧与净投资的关系解释资本存量为何可能在不减少投资时下降",
+      "能在国民核算口径下区分固定投资与存货变动"
+    ],
+    "en": [
+      "Use gross investment, depreciation and net investment to explain why the capital stock can fall even while investment stays positive",
+      "Separate fixed investment from the change in inventories within national accounting"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-011",
+    "ECO-015"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-011",
+        "basisKind": "manual-edge-read",
+        "basis": "资本形成是 GDP 支出法的组成部分；本文正文用支出法、折旧与净投资口径，ECO-011 提供核算框架。"
+      },
+      {
+        "id": "ECO-015",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「资本形成」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-017",
+    "FIN-016",
+    "ECO-011",
+    "ECO-015",
+    "ECO-012",
+    "RES-002"
+  ],
+  "topics": [
+    {
+      "zh-CN": "资本形成",
+      "en": "capital formation"
+    },
+    {
+      "zh-CN": "固定投资",
+      "en": "fixed investment"
+    },
+    {
+      "zh-CN": "折旧",
+      "en": "depreciation"
+    },
+    {
+      "zh-CN": "净投资",
+      "en": "net investment"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-growth-components",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 20.3 Components of Economic Growth",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/20-3-components-of-economic-growth",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "物质资本、人力资本与技术是经济增长的组成部分；对它们的投资会带来更高的生产率。 2026-11-03 重取整页核对，物质资本逐字为\"The category of physical capital includes the plant and equipment that firms use as well as things like roads (also called infrastructure).\"，即道路类基础设施计入物质资本；该页不出现 residential／depreciation／inventories 字样，住宅投资与折旧计量不由本来源支撑。",
+        "en": "Physical capital, human capital, and technology are components of economic growth, and investment in them pays off in higher productivity. Re-retrieved 2026-11-03: the page states verbatim \"The category of physical capital includes the plant and equipment that firms use as well as things like roads (also called infrastructure).\", so roads count as physical capital. The words residential, depreciation and inventories never appear on it, so residential investment and depreciation measurement are not supported by this source."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-gross-capital-formation",
+      "author": "World Bank",
+      "title": "Gross capital formation (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "supports": {
+        "zh-CN": "资本形成总额包括为固定资本形成、存货和贵重物品而获得减处置的生产资产，以占 GDP 的百分比表示。 2026-11-03 重取页面，内嵌 sourceNote 逐字为\"Gross capital formation includes acquisitions less disposals of produced assets for purposes of fixed capital formation, inventories or valuables.\"；该页不出现 financial assets／second-hand／used assets 字样，二手资产与金融资产的处理是本文对该逐字定义的理解，不是该页的表述。",
+        "en": "Gross capital formation includes acquisitions less disposals of produced assets for fixed capital formation, inventories, or valuables, expressed as a percentage of GDP. Re-retrieved 2026-11-03: the embedded sourceNote reads verbatim \"Gross capital formation includes acquisitions less disposals of produced assets for purposes of fixed capital formation, inventories or valuables.\". The page never says financial assets, second-hand or used assets, so how resales and financial assets are treated is this article's reading of that sentence, not the page's wording."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank terms: data are made available under CC BY 4.0 with attribution; evidence https://datacatalog.worldbank.org/public-licenses and https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets. Checked 2026-10-30.",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bea-nipa-fixed-investment",
+      "author": "U.S. Bureau of Economic Analysis",
+      "title": "NIPA Handbook: Concepts and Methods of the U.S. National Income and Product Accounts, Chapter 6: Private Fixed Investment",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-06.pdf",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "私人固定投资包括建筑物、设备和知识产权产品；固定投资按扣除折旧前的总增加额计量，净投资等于总投资减折旧。 2026-11-03 取回 PDF 文本层核对（换行已并为空格）：住宅逐字\"In the NIPAs, the construction of a new house (excluding the value of the unimproved land) is treated as an investment\"；折旧逐字\"For a description of the methodology for BEA's estimates of the stocks and depreciation of fixed assets and of the investment flows used to derive them\"（脚注 1）与\"consumption of fixed capital (CFC), which is a measure of capital used up in production\"；旧资产逐字\"The bulk of PFI consists of capital expenditures by private business--including expenditures on new structures, equipment, and intellectual property products; net transactions in used assets\"（其中\"--\"是该 PDF 的破折号写法），即旧资产的净额交易确在私人固定投资之内。本章不出现 infrastructure／straight-line 字样：基础设施一词由 OpenStax 来源支撑，企业直线折旧属业务会计口径。",
+        "en": "Private fixed investment includes structures, equipment, and intellectual property products; it measures gross additions to the capital stock before subtracting depreciation, and net investment equals gross investment minus depreciation. Retrieved 2026-11-03 from the PDF text layer (line wraps joined): \"In the NIPAs, the construction of a new house (excluding the value of the unimproved land) is treated as an investment\"; depreciation as \"For a description of the methodology for BEA's estimates of the stocks and depreciation of fixed assets and of the investment flows used to derive them\" (footnote 1) and \"consumption of fixed capital (CFC), which is a measure of capital used up in production\"; and \"The bulk of PFI consists of capital expenditures by private business--including expenditures on new structures, equipment, and intellectual property products; net transactions in used assets\" (the \"--\" is this PDF's dash), so net transactions in used assets really do sit inside private fixed investment. The words infrastructure and straight-line never appear in this chapter: infrastructure is carried by the OpenStax source, and straight-line depreciation is a business-accounting convention."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bea-glossary-depreciation",
+      "author": "U.S. Bureau of Economic Analysis",
+      "title": "Glossary entry: Depreciation",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/help/glossary/depreciation",
+      "accessed": "2026-11-03",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "折旧口径逐字为\"In business accounting, depreciation is generally measured at historical cost, whereas in the NIPAs, the economic measure of depreciation, “consumption of fixed capital,” is measured at current cost.\"，即业务会计按历史成本、NIPAs 按现时成本计量固定资本消耗，两种口径的数值不可直接混用。该页不出现 estimate／straight-line 字样，折旧的估计方法与资产年限不由本来源给出。",
+        "en": "The entry reads verbatim \"In business accounting, depreciation is generally measured at historical cost, whereas in the NIPAs, the economic measure of depreciation, “consumption of fixed capital,” is measured at current cost.\", so business accounting uses historical cost while the NIPAs measure consumption of fixed capital at current cost and the two figures are not interchangeable. The words estimate and straight-line never appear on the page, so the estimation method and asset lives are not supported by it."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 curl 取回整页核对；页面正文与页脚均未出现 Copyright／All rights reserved 等权利文字（页脚只有联邦政府通用政策链接），按 17 U.S.C. §105 的公务作品基础记为公共领域，仅作引用不复制。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-016-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-016-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-gdi-fprv-cn",
+      "author": "World Bank",
+      "title": "Gross fixed capital formation, private sector (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.GDI.FPRV.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gross fixed capital formation, private sector (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gross fixed capital formation, private sector (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.GDI.FPRV.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-gdi-fprv-zs",
+      "author": "World Bank",
+      "title": "Gross fixed capital formation, private sector (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.GDI.FPRV.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gross fixed capital formation, private sector (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gross fixed capital formation, private sector (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.GDI.FPRV.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-gdi-ftot-cd",
+      "author": "World Bank",
+      "title": "Gross fixed capital formation (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.GDI.FTOT.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gross fixed capital formation (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gross fixed capital formation (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.GDI.FTOT.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-gdi-ftot-cn",
+      "author": "World Bank",
+      "title": "Gross fixed capital formation (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.GDI.FTOT.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gross fixed capital formation (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gross fixed capital formation (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.GDI.FTOT.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-it-mlt-main-p2",
+      "author": "World Bank",
+      "title": "Fixed telephone subscriptions (per 100 people) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IT.MLT.MAIN.P2",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Fixed telephone subscriptions (per 100 people)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Fixed telephone subscriptions (per 100 people)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IT.MLT.MAIN.P2); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。设备 100 万元、10 年直线折旧 10 万元，以及资本存量 4,000 万元、投资 500 万元、折旧 380 万元、净投资 120 万元、资本形成率 5% 均为教学假设；未使用真实统计。未完成事实、学科、英文和页面复核，不得计入正式发布。首发登记中该 ID 状态仍为 planned，本文按要求保存为 writing，内容检查会报告状态不一致。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：100/10=10、100−10=90、0−10=−10、500−380=120、4,000+120=4,120、500/10,000=5%；本轮练习 2 复算 600−450=150、5,000+150=5,150",
+          "修正逻辑错误：原例把单个企业 500 万元投资除以全国 GDP 求\"资本形成率\"，已改为总量口径并另设小型经济体算例",
+          "[待办已由 2026-11-03 逐条回原文结案] 待办：\"基础设施\"、\"折旧是估计值\"、\"新建住宅计入住宅投资\"三处无 supports 对应",
+          "2026-11-03 回原文登记（三处分别处理，逐字引文由脚本从取回件切片，含 320 字符与断词守卫）：①基础设施——OpenStax 20.3 逐字\"The category of physical capital includes the plant and equipment that firms use as well as things like roads (also called infrastructure).\"，登记进 openstax-growth-components 并在定义段就近标记 [1]；②折旧是估计值——BEA 手册脚注 1 逐字\"For a description of the methodology for BEA's estimates of the stocks and depreciation of fixed assets and of the investment flows used to derive them\"，同页把固定资本消耗定义为\"consumption of fixed capital (CFC), which is a measure of capital used up in production\"，正式表达段标记 [3]；③新建住宅——BEA 手册逐字\"In the NIPAs, the construction of a new house (excluding the value of the unimproved land) is treated as an investment\"，常见误解段标记 [3]。三处均取回原文核对，无一由改写复核文字结案。",
+          "2026-11-03 复核新发现并实改：原适用条件 2\"购买旧设备或股票只是所有权转移，不生产新的资本品\"过宽——BEA 手册逐字把\"The bulk of PFI consists of capital expenditures by private business--including expenditures on new structures, equipment, and intellectual property products; net transactions in used assets\"列为私人固定投资的组成。正文改为按世界银行逐字定义\"Gross capital formation includes acquisitions less disposals of produced assets for purposes of fixed capital formation, inventories or valuables.\"表述，并写明\"转手不重复计入\"是本文对该句的理解、BEA 的旧资产净额交易另是一回事；本条为正文实改并加读回断言，不是复核文字调整。",
+          "2026-11-03 新增来源 bea-glossary-depreciation（正文标记 [4]），逐字为\"In business accounting, depreciation is generally measured at historical cost, whereas in the NIPAs, the economic measure of depreciation, “consumption of fixed capital,” is measured at current cost.\"，用于支撑\"跨口径数字不可直接比较\"；该页无 estimate／straight-line 字样，折旧的估计方法与资产年限仍不作断言。机器复核通过不等于发布许可，真人四类签字仍是前置。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增总投资/净投资算例：资本存量 4,000、投资 500、折旧 380，净投资 120、期末 4,120、形成率 5%；折旧 500 时净投资 0；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（NE.GDI.TOTL.ZS，1970—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 学科裁定与正文改写结案] 待办：直觉段用企业直线折旧，与 NIPA 固定资本消耗口径不同，是否加注属学科判断；练习 2 与例题数字重复",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-03 学科裁定（AI，真人可推翻）：直觉段保留企业直线折旧，但正文显式标注它是业务会计口径，并引 [4] 逐字说明 NIPAs 按现时成本计量固定资本消耗。前提断言：本篇例题与图 1 只演示\"总投资−折旧＝净投资\"的代数关系，不使用任何统计折旧率或资产年限，故口径差异不改变算例结论；跨口径不可比的警示同时写入正式表达段与常见误解。",
+          "2026-11-03 练习 2 数字改为总投资 600、折旧 450、期初存量 5,000（不再与例题 500/380/4,000 重复），参考答案复算 600−450=150、5,000+150=5,150；中英同步，脚本在写入前断言旧数字组合已不存在。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文同步修正口径，等值性已补齐",
+          "2026-11-03 en 与 zh 同步同一批新增（定义段 [1]、直觉段 [4]、正式表达段 [3][4]、适用条件 2 [2][3]、常见误解 [3]）；脚本断言两语言正文标记总数相等、来源清单条目数与 meta.sources 相等，且 en 文件不含中文字符。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (NE.GDI.TOTL.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已补\"关联\"小节与就近引用；表下补口径归属说明",
+          "2026-11-02 已处理（原记录：\"frontmatter summary 仍写\"资本存量的增加\"，与修正后的总量/净额区分不一致（涉发布元数据，未动）\"）：中英 summary 已改为\"资本形成指新增的生产性资本品（按总投资口径计），只有净资本形成才等于资本存量的净增加\"，与正文定义与图 1 说明一致；本轮复跑 check:content 0 错误。",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：资本形成示意——总投资 500 万元（流入）减去折旧 380 万元（流出）得净投资 120 万元，期初资本存量 4,000 万元因此升到期末 4,120 万元。方框与箭头为示意图，不带比例尺度；金额为教学假设。",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 复核通过：summary 已声明净资本形成才等于存量净增加（脚本当场读取 zh/en 正文断言，非人工口头结论）。",
+          "2026-11-02 复核通过：中英 summary 与正文定义一致（脚本当场读取 zh/en 正文断言，非人工口头结论）。",
+          "2026-11-02 状态说明：本类此前的待办（发布元数据 summary、示例币种、图 1 单位说明、来源就近归属）均已执行并通过断言复核；早期待办文字不再作为未结项保留，其内容记录在对应交付记录中。机器复核通过不等于发布许可，真人四类复核与签字仍是前置。",
+          "2026-11-03 来源清单新增第 4 条（BEA 词汇表 Depreciation 页，访问日期 2026-11-03），zh 前导句由 [1][2][3] 改为 [1][2][3][4]；图 1、教学假设标注与关联小节未改动。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（NE.GDI.TOTL.ZS，1970—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "residualRisks": [
+      "World Bank 页只给资本形成定义，不讨论金融资产/二手资产；文中把这两点明确标为对逐字句的理解，并另有 BEA 旧资产净额条目支撑。",
+      "BEA NIPA handbook 为 PDF 章节，未逐页核对所有脚注；只使用与新建住宅、旧资产净额、CFC 直接相关的段落。",
+      "例子为教学假设，V=0、Δ存货=0；真实资本存量还受资产重估、退役、口径变化影响，文中未展开。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "verdict": "passed",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐字核对 [2] World Bank `NE.GDI.TOTL.ZS` sourceNote：gross capital formation includes acquisitions less disposals of produced assets for fixed capital formation, inventories or valuables；因此 summary/定义/公式补上 V，例子设存货变动与 V 均为零。",
+          "[3] BEA NIPA handbook 支撑新建住宅计入私人固定投资、旧资产净额交易、CFC 是生产中用掉的资本；[4] BEA glossary 支撑历史成本/重置成本/市场价值等口径差异；[1] OpenStax 20.3 只支撑物质资本含厂房、设备、道路。",
+          "复算：500−380=120；4,000+120=4,120；500/10,000=5.0%；练习 600−450=150、5,150；V=0 与 Δ存货=0 的假设使 `I_gross=500` 与公式一致。",
+          "`I_gross=I_fixed+ΔInventories+V`、`I_net=I_gross−D`、`K_t=K_{t−1}+I_net` 的符号与例子一致；没有把金融资产或旧资产转手混入新资本形成。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-26] 新增总投资/净投资算例：资本存量 4,000、投资 500、折旧 380，净投资 120、期末 4,120、形成率 5%；折旧 500 时净投资 0；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (NE.GDI.TOTL.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英 summary、定义、公式、V 说明、例子、表格、错误清单逐项对齐；`gross capital formation`/`fixed investment`/`inventories`/`valuables` 用词一致。",
+          "英文 `gross investment +500` 改为右对齐到框前，避免与 `capital stock` 框重叠；底部长句拆两行，无截断。",
+          "数字 500/380/120/4,000/4,120/5.0%/5,150 与中文一致；`V=0`、`inventory change = 0` 已写入正文/图注/aria。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (NE.GDI.TOTL.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (NE.GDI.TOTL.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "9a5c141b29c1b6b68b07454d0f8f1957b31d259c26853860d79f7f2eadca337c"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [
+      "-100000",
+      "100000",
+      "1000000",
+      "100000000",
+      "4500000",
+      "50000000",
+      "6000000",
+      "900000"
+    ],
+    "tokensOnlyEn": [
+      "-10",
+      "100",
+      "90"
+    ],
+    "noteZh": "自动 token 差集为 -100000、100000、1000000、100000000、4500000、50000000、6000000、900000、-10、100、90；逐条对照中文“亿元/万元”表述与英文 billion/100 million 表头或叙述单位，换算后两边指向同一金额，属单位与表头写法差异，不是数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

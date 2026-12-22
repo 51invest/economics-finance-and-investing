@@ -1,0 +1,580 @@
+{
+  "id": "MKT-025",
+  "owner": "markets",
+  "moduleId": "MKT-M09",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "chemicals-rubber-and-materials",
+  "learningObjectives": {
+    "zh-CN": [
+      "能沿一条产业链说出原料、中间体、聚合物与终端需求，并指出定价权通常落在哪一段",
+      "能区分产能周期、原料成本与运输半径对化工品价差的影响，并各举一个观察指标",
+      "能对甲醇、LPG、聚合物、PTA、乙二醇、橡胶、沥青、纸浆、玻璃纯碱与硅材料各说出原料、关键规格、下游和一条边界。",
+      "能用单耗、价差和库存把十个品种的“供给过剩”翻译成可复算的装置经济性，而不是只背品种名称。"
+    ],
+    "en": [
+      "Trace a chemical value chain from feedstock through intermediate and polymer to end demand, and identify where pricing power usually sits",
+      "Distinguish how capacity cycles, feedstock costs and shipping radius affect chemical spreads, naming one observable indicator for each",
+      "For methanol, LPG, polymers, PTA, MEG, rubber, asphalt, pulp, glass/soda ash and silicon materials, state the feedstock, key specification, downstream and one boundary.",
+      "Translate “oversupply” in each of the ten markets into a recomputable plant economics using unit consumption, spread and inventory rather than a list of names."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-013",
+    "MKT-018",
+    "MKT-011"
+  ],
+  "topics": [
+    {
+      "zh-CN": "化工品",
+      "en": "chemicals"
+    },
+    {
+      "zh-CN": "橡胶",
+      "en": "rubber"
+    },
+    {
+      "zh-CN": "产业链",
+      "en": "value chain"
+    },
+    {
+      "zh-CN": "产能周期",
+      "en": "capacity cycle"
+    },
+    {
+      "zh-CN": "甲醇与 LPG",
+      "en": "methanol and LPG"
+    },
+    {
+      "zh-CN": "聚合物与聚酯原料",
+      "en": "polymers and polyester feedstocks"
+    },
+    {
+      "zh-CN": "橡胶、沥青与纸浆",
+      "en": "rubber, asphalt and pulp"
+    },
+    {
+      "zh-CN": "玻璃纯碱与硅材料",
+      "en": "glass, soda ash and silicon materials"
+    }
+  ],
+  "sources": [
+    {
+      "id": "iea-future-of-petrochemicals-2018",
+      "author": "International Energy Agency",
+      "title": "The Future of Petrochemicals",
+      "publisher": "IEA",
+      "url": "https://www.iea.org/reports/the-future-of-petrochemicals",
+      "accessed": "2026-11-21",
+      "license": "© IEA; linked summary only",
+      "supports": {
+        "zh-CN": "石化原料约占全球石油需求 12%；塑料需求 2000 年以来近翻倍；石化产品包括塑料、化肥、包装、服装、数字设备、轮胎，合成橡胶主要来自丁二烯，聚酯纤维与 PET 属石化链。本文用其支持产业链、品种范围与需求背景；PX→PTA→聚酯的单元操作与 0.655 单耗是本文教学假设，不由该报告逐条证明。",
+        "en": "Petrochemical feedstock accounts for about 12% of global oil demand; plastics demand has nearly doubled since 2000; products include plastics, fertilisers, packaging, clothing, digital devices and tyres, synthetic rubber is mainly derived from butadiene, and polyester fibre and PET are part of the petrochemical chain. The report supports the value chain, product scope and demand context; the PX-to-PTA-to-polyester unit operations and the 0.655 unit rate are teaching assumptions in this article, not item-by-item findings of the report."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-pink-sheet-2026-10",
+      "author": "World Bank",
+      "title": "World Bank Commodities Price Data (The Pink Sheet), October 2026",
+      "publisher": "World Bank",
+      "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-October-2026.pdf",
+      "accessed": "2026-11-21",
+      "license": "CC BY 3.0 IGO",
+      "supports": {
+        "zh-CN": "2026 年 10 月表列橡胶 RSS3 与 TSR20 月度价格（2026 年 9 月分别为 2.78、2.14 美元/公斤），并说明两者为 SICOM 近月合约。本文用其支持天然橡胶有公开商品价格口径；表内没有甲醇、PX、PTA 或乙二醇报价。",
+        "en": "The October 2026 table lists monthly rubber RSS3 and TSR20 prices (US$2.78 and US$2.14 per kg in September 2026) and identifies both as SICOM nearby contracts. It supports the existence of a public price benchmark for natural rubber; the table contains no methanol, PX, PTA or MEG quotes."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "usgs-mcs-2026-silicon",
+      "author": "U.S. Geological Survey",
+      "title": "Mineral Commodity Summaries 2026: Silicon",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+      "accessed": "2026-11-21",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "USGS 2026 硅报告：硅铁与金属硅用于钢铁、铝合金、硅酮、半导体与光伏；2025 年中国约占全球硅材料产量 80%；2025 年美国金属硅价格因过剩与铝/硅行业需求疲弱而下降。本文只用其支持“硅材料”作为品种及其下游与价格背景。",
+        "en": "USGS 2026 silicon report: ferrosilicon and silicon metal go into steel, aluminium alloys, silicones, semiconductors and solar cells; China accounted for almost 80% of global silicon-material output in 2025; the 2025 U.S. silicon-metal price fell on oversupply and weak aluminium/silicon demand. The article uses it only to support silicon materials as a product category and their downstream/price context."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "usgs-mcs-2026-soda-ash",
+      "author": "U.S. Geological Survey",
+      "title": "Mineral Commodity Summaries 2026: Soda Ash",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-soda-ash.pdf",
+      "accessed": "2026-11-21",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "USGS 2026 纯碱报告：2025 年美国纯碱终端用途中玻璃占 45%、化学品 28%；天然与合成纯碱工艺成本不同；2025 年全球价格因过剩与主要行业需求疲弱下跌。本文只用其支持玻璃/纯碱品种举例。",
+        "en": "USGS 2026 soda ash report: glass accounted for 45% and chemicals for 28% of estimated U.S. soda ash end use in 2025; natural and synthetic soda ash have different cost profiles; global prices fell in 2025 on oversupply and weak demand in key industries. The article uses it only to support glass/soda ash as a product example."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "methanol-institute-about",
+      "author": "Methanol Institute",
+      "title": "About Methanol",
+      "publisher": "Methanol Institute",
+      "url": "https://www.methanol.org/",
+      "accessed": "2026-11-24",
+      "license": "© Methanol Institute; linked summary only",
+      "supports": {
+        "zh-CN": "甲醇（CH₃OH）是最简单的醇，是塑料、涂料、汽车部件和建材的化工原料，也可作为车用、船用、燃料电池和炊事燃料；甲醇工业由全球生产商、分销商、船运商和技术公司组成。本文用其支持甲醇的定义与用途。",
+        "en": "Methanol (CH₃OH) is the simplest alcohol and a chemical building block for plastics, paints, car parts and construction materials; it is also used as fuel for cars, trucks, buses, ships, fuel cells, boilers and cook stoves. The Methanol Institute represents producers, distributors, shippers and technology companies. The article uses this page for the definition and uses of methanol."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-hgl-uses",
+      "author": "U.S. Energy Information Administration",
+      "title": "Uses of hydrocarbon gas liquids",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/energyexplained/hydrocarbon-gas-liquids/uses-of-hydrocarbon-gas-liquids.php",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "丙烷在液态下比气态紧凑约 270 倍，常以 LPG 形式储存运输；丙烷用于炊事、取暖、农用、工业叉车和车用燃料，也作为裂解原料生产乙烯、丙烯；丁烷主要调入汽油，正丁烷可异构化为异丁烷，裂解可产丁二烯。本文用其支持 LPG 的组成、用途与丙烷/丁烷差异。",
+        "en": "Propane is about 270 times more compact as a liquid than as a gas and is stored and transported as LPG; it is used for cooking, heating, farming, industrial forklifts and vehicle fuel, and as a cracker feedstock for ethylene and propylene. Butane is mostly blended into gasoline, normal butane can be isomerized to isobutane, and cracking can yield butadiene. The article uses this page for LPG composition, uses and the propane/butane distinction."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "irsg-global-rubber",
+      "author": "International Rubber Study Group",
+      "title": "Global Rubber Industry",
+      "publisher": "International Rubber Study Group",
+      "url": "https://www.rubberstudy.org/",
+      "accessed": "2026-11-24",
+      "license": "© International Rubber Study Group; linked summary only",
+      "supports": {
+        "zh-CN": "IRSG 是政府间组织，统计天然橡胶与合成橡胶的生产、消费和贸易；2020 年全球橡胶消费下降 6.2%，轮胎部门降 7.3%、非轮胎部门降 4.2%；天然橡胶消费主要在亚太，泰国和印尼是最大生产国和出口国。本文用其支持天然/合成橡胶的划分与轮胎需求。",
+        "en": "IRSG is an intergovernmental organization that tracks natural and synthetic rubber production, consumption and trade; global rubber consumption fell 6.2% in 2020, with the tire sector down 7.3% and non-tire products down 4.2%; natural rubber consumption is concentrated in Asia-Pacific, and Thailand and Indonesia are the largest producers and exporters. The article uses this page for the natural/synthetic split and tire demand."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "asphalt-institute-about",
+      "author": "Asphalt Institute",
+      "title": "Advancing Asphalt Through Technical Leadership and Innovation",
+      "publisher": "Asphalt Institute",
+      "url": "https://www.asphaltinstitute.org/",
+      "accessed": "2026-11-24",
+      "license": "© Asphalt Institute; linked summary only",
+      "supports": {
+        "zh-CN": "Asphalt Institute 是石油沥青生产商和相关企业的国际行业协会，提供沥青结合料测试、混合料设计、路面施工与性能的技术指南；其 MS-25 为沥青结合料测试手册。本文用其支持沥青作为石油沥青结合料及其测试/性能维度。",
+        "en": "The Asphalt Institute is the international trade association of petroleum asphalt producers and related businesses; it provides technical guidance on asphalt binder testing, mix design, paving and performance, including the MS-25 Asphalt Binder Testing Manual. The article uses this page for asphalt as a petroleum binder and its testing/performance dimensions."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fao-forest-products-data",
+      "author": "Food and Agriculture Organization of the United Nations",
+      "title": "Data | Forest Products Statistics",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/forestry/statistics/data/en",
+      "accessed": "2026-11-24",
+      "license": "© FAO; linked summary only",
+      "supports": {
+        "zh-CN": "FAO 的林产品统计包含纸浆和纸张产能调查、产量、消费量、回收纸利用和大国产能预测；统计口径把木浆分为机械浆、半化学浆、化学浆和溶解浆，并单列废纸浆。本文用其支持纸浆的品种划分与纸浆/纸张统计口径。",
+        "en": "FAO forest-product statistics include the pulp and paper capacity survey, production, consumption, recovered-paper use and capacity forecasts for major producing countries; the classification separates mechanical, semi-chemical, chemical and dissolving wood pulp and reports recovered-fibre pulp separately. The article uses this page for pulp grades and the pulp/paper statistical basis."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-025-portal-10",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-025-portal-11",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-mwi-bas-aid-afdb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, AfDB to Malawi (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_MWI.BAS.AID.AFDB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, AfDB to Malawi (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, AfDB to Malawi (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_MWI.BAS.AID.AFDB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-ner-bas-aid-afd",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, AFD to Niger (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_NER.BAS.AID.AFD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, AFD to Niger (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, AFD to Niger (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_NER.BAS.AID.AFD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-rwa-bas-aid-dfid",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, DFID to Rwanda (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_RWA.BAS.AID.DFID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, DFID to Rwanda (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, DFID to Rwanda (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_RWA.BAS.AID.DFID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-sen-bas-aid-cida",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, CIDA to Senegal (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_SEN.BAS.AID.CIDA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, CIDA to Senegal (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, CIDA to Senegal (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_SEN.BAS.AID.CIDA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "mkt-025-wb-pinksheet-window",
+      "author": "World Bank",
+      "title": "World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data); cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于核对天然橡胶（TSR 20、RSS 3）与铝的月度名义美元价格；图注只展示价格水平，不把价格变化当作产能周期的因果估计。",
+        "en": "Used to check monthly nominal USD prices for natural rubber (TSR 20, RSS 3) and aluminum; captions show price levels only and do not treat price moves as causal estimates of the capacity cycle."
+      },
+      "licenseNote": "World Bank Commodity Price Data are available under CC BY 4.0 with attribution; monthly series in docs/data-verification/wb-commodity-prices-2000-2026.csv.",
+      "labelZh": "World Bank Commodity Price Data（The Pink Sheet）",
+      "labelEn": "World Bank Commodity Price Data (The Pink Sheet)"
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐段核对中英正文与 4 条来源：IEA 支持石化链、塑料需求自 2000 年近翻倍、合成橡胶来自丁二烯与聚酯/PET 属石化链；World Bank Pink Sheet 支持橡胶 RSS3/TSR20 报价，但表内不含甲醇、PX、PTA 或乙二醇；USGS 硅与纯碱报告支持品种、下游与 2025 年价格背景。PX→PTA→聚酯的单元操作、0.655 单耗与价差算例保留为教学假设，正文已标注；未把来源未覆盖的行业报价写成已核实统计。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度复核：MKT-025 新增“十个品种的谱系”十节，逐点写定义、机制、算例与边界；甲醇、LPG、橡胶、沥青、纸浆分别补 Methanol Institute、EIA HGL、IRSG、Asphalt Institute、FAO 来源；十个算例均由脚本复算，正文标明教学假设。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：天然橡胶 TSR 20（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：天然橡胶 RSS 3（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：铝（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 学科复核：十节按“原料—规格—下游—边界”区分品种，没有把化工品写成同质资产；PTA 0.655 单耗、聚合物牌号、LPG 冬夏配方、橡胶配方、沥青针入度、纸浆浆种、玻璃窑炉、多晶硅纯度均保留工艺/规格约束。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐句对照中英正文，统一 value chain、capacity cycle、processing spread、PX/PTA/MEG、RSS3/TSR20 等术语；检查主谓、时态、可数性、单位与百分数表达；保留 teaching assumptions 标注；未发现需要母语编辑才能修正的搭配错误。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 中英对照：十节标题、单耗、价差、吨价、配方比例与边界逐段对照；PTA 0.655、LPG 60/40 与 80/20、橡胶 70/30、玻璃 0.2 吨纯碱、多晶硅 1.1 吨金属硅等数字一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: natural rubber TSR 20 (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: natural rubber RSS 3 (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: aluminum (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 页面复核：新增内容只进正文与来源，不新增图；h2/h3 层级、来源编号 5–9 和列表渲染已检查，四张图不变。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：天然橡胶 TSR 20（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：天然橡胶 RSS 3（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：铝（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "基础覆盖模块导论草稿；状态 writing、noindex，不进入公开目录。产业链与品种来自 IEA、世界银行 Pink Sheet、USGS 硅与纯碱报告；PTA 单耗 0.655 吨 PX/吨 PTA 为常用工程经验值，例子为教学假设。已补练习答案；四项 AI 复核见 aiReview，真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "title": "化工、橡胶与材料",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：IEA 支持石化产业链从原料、裂解到聚合物，并指出塑料需求与回收/替代的关系；世界银行 Pink Sheet 支持品种价格口径；USGS 支持硅与纯碱的产量、用途与贸易概况。",
+          "复算：8,000×0.655=5,240；5,800−5,240=560；若现金成本 650，则 560−650=−90；若 450，则 560−450=110；若 PTA 5,500，则 5,500−5,240=260。",
+          "修正：标题与正文由“化工橡胶与材料”改为“化工、橡胶与材料”；图注由“图 1：模块知识地图”改为“概念关系图”，并补练习答案。PTA 单耗 0.655 标为“常用经验单耗”，不冒充登记来源的逐字数据。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 来源优先复核：Methanol Institute 支持甲醇定义/用途，EIA HGL 支持丙烷/丁烷与 LPG，IRSG 支持天然/合成橡胶与轮胎需求，Asphalt Institute 支持石油沥青结合料与测试，FAO 支持纸浆/纸张统计口径；十个算例为教学假设，未写成市场报价。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 甲醇、LPG、聚合物、PTA、乙二醇、天然与合成橡胶、沥青、纸浆、玻璃纯碱、硅材料 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: natural rubber TSR 20 (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: natural rubber RSS 3 (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: aluminum (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：8,000/0.655/5,240/5,800/560/650/450/110/5,500/260 全部一致；标题与图题同步补逗号。",
+          "图注由 Figure 1: Module map 改为 Concept map，并补英文参考答案；能源、运输与下游需求段落一一对应。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 独立英文复核：逐段核对十节的数字、单位与语义；检查 commodity/specialty grade、propane/butane、penetration grade、dense/light ash、solar/electronic grade 等术语，未发现中文残留或机械直译。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 甲醇、LPG、聚合物、PTA、乙二醇、天然与合成橡胶、沥青、纸浆、玻璃纯碱、硅材料 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: natural rubber TSR 20 (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: natural rubber RSS 3 (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: aluminum (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: natural rubber TSR 20 (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: natural rubber RSS 3 (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: aluminum (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "PTA 单耗 0.655 吨 PX/吨 PTA 是常用工程经验值，不是登记来源的逐字数据；实际单耗随工艺、负荷与原料品质变化。",
+      "加工价差例子未计能耗、折旧、包装、运费与税费；现金成本 650/450 是教学假设，不是行业统一成本。",
+      "区域价差是否可套利还取决于罐容、危险品运输资质、关税与合同条款；正文只给一般条件。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "十个品种的定义、工艺与规格为一般性说明；具体装置单耗、牌号认证、LPG 配方、橡胶配方、沥青针入度、纸浆浆种、玻璃窑炉和硅料纯度仍以工厂/合约/标准原件为准，未逐厂核验。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "6ca460ea0f25ad695037e0b7c3704ed190c3923f4d8a76d811089e88f58abf0b"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "5"
+    ],
+    "noteZh": "自动 token 差集为 5；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

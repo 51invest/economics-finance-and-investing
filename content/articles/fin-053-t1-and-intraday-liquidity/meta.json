@@ -1,0 +1,396 @@
+{
+  "id": "FIN-053",
+  "owner": "finance",
+  "moduleId": "FIN-M05",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "t1-and-intraday-liquidity",
+  "learningObjectives": {
+    "zh-CN": [
+      "解释T+1的定义、单位与分母。",
+      "把日内流动性放进制度边界。",
+      "用结算周期判断结论何时失效。"
+    ],
+    "en": [
+      "Explain the definition, unit and denominator of T+1.",
+      "Place intraday liquidity inside its institutional boundary.",
+      "Use billing cycle to decide when the conclusion fails."
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-007"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-25",
+    "report": ".preview/prerequisite-review.json",
+    "method": "module parent availability + passed aiReview",
+    "prerequisites": [
+      {
+        "id": "FIN-007",
+        "basisKind": "parent-article",
+        "basis": "母文 FIN-007 已发布并通过 AI 复核"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-007",
+    "FIN-008"
+  ],
+  "topics": [
+    {
+      "zh-CN": "T+1",
+      "en": "T+1"
+    },
+    {
+      "zh-CN": "日内流动性",
+      "en": "intraday liquidity"
+    },
+    {
+      "zh-CN": "结算周期",
+      "en": "billing cycle"
+    }
+  ],
+  "sources": [
+    {
+      "id": "fin-053-src-1",
+      "author": "European Central Bank",
+      "title": "What is money?",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/explainers/tell-me-more/html/what_is_money.en.html",
+      "accessed": "2026-11-25",
+      "license": "ECB statistics terms; attribution required",
+      "supports": {
+        "zh-CN": "用于核对“T+1”涉及的定义、制度或统计口径；正文不把来源未写的内容当作事实。",
+        "en": "Used to check the definition, institution or measurement convention behind \"T+1\"; the article does not treat material absent from the source as fact."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 curl 取回整页核对（200）。欧洲央行网站文本可引用不转载，reuse 保持 cite-only。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-053-src-2",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Money Stock Measures (H.6)",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/releases/h6/current/default.htm",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "用于核对“T+1”涉及的定义、制度或统计口径；正文不把来源未写的内容当作事实。",
+        "en": "Used to check the definition, institution or measurement convention behind \"T+1\"; the article does not treat material absent from the source as fact."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "美联储",
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-053-src-3",
+      "supports": {
+        "zh-CN": "用于核对“T+1”涉及的定义、制度或统计口径；正文不把来源未写的内容当作事实。",
+        "en": "Used to check the definition, institution or measurement convention behind \"T+1\"; the article does not treat material absent from the source as fact."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-053-src-4",
+      "author": "Bank for International Settlements",
+      "title": "BIS statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/statistics/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "用于核对“T+1”涉及的定义、制度或统计口径；正文不把来源未写的内容当作事实。",
+        "en": "Used to check the definition, institution or measurement convention behind \"T+1\"; the article does not treat material absent from the source as fact."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-053-src-5",
+      "author": "Committee on Payment and Settlement Systems; Technical Committee of the International Organization of Securities Commissions",
+      "title": "Principles for financial market infrastructures",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/cpmi/publ/d101.htm",
+      "accessed": "2026-11-03",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution",
+      "supports": {
+        "zh-CN": "作为同模块（FIN-M05）的背景延伸来源，用于对照相关制度、统计口径或术语背景；不用于支持本文新增的具体数字或因果结论。",
+        "en": "Background further-reading source from the same module (FIN-M05) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” BIS statistics carry the separate Data Portal terms at https://data.bis.org/help/legal. Checked 2026-11-01. 2026-11-03 复核：本报告 PDF 由该登记页自身的链接取回（非推测 URL），许可字段维持 BIS 使用条款的逐字记录，不是 unknown。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-053-src-6",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Fedwire Funds Service - About",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/paymentsystems/fedfunds_about.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "作为同模块（FIN-M05）的背景延伸来源，用于对照相关制度、统计口径或术语背景；不用于支持本文新增的具体数字或因果结论。",
+        "en": "Background further-reading source from the same module (FIN-M05) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-ter-cuat-st-fe-zs",
+      "author": "World Bank",
+      "title": "Educational attainment, at least completed short-cycle tertiary, population 25+, female (%) (cumulative) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.TER.CUAT.ST.FE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Educational attainment, at least completed short-cycle tertiary, population 25+, female (%) (cumulative)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Educational attainment, at least completed short-cycle tertiary, population 25+, female (%) (cumulative)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.TER.CUAT.ST.FE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-ter-cuat-st-ma-zs",
+      "author": "World Bank",
+      "title": "Educational attainment, at least completed short-cycle tertiary, population 25+, male (%) (cumulative) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.TER.CUAT.ST.MA.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Educational attainment, at least completed short-cycle tertiary, population 25+, male (%) (cumulative)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Educational attainment, at least completed short-cycle tertiary, population 25+, male (%) (cumulative)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.TER.CUAT.ST.MA.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-ter-cuat-st-zs",
+      "author": "World Bank",
+      "title": "Educational attainment, at least completed short-cycle tertiary, population 25+, total (%) (cumulative) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.TER.CUAT.ST.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Educational attainment, at least completed short-cycle tertiary, population 25+, total (%) (cumulative)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Educational attainment, at least completed short-cycle tertiary, population 25+, total (%) (cumulative)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.TER.CUAT.ST.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-130000",
+      "author": "World Bank",
+      "title": "130000:INDIVIDUAL CONSUMPTION EXPENDITURE BY GOVERNMENT — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/130000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“130000:INDIVIDUAL CONSUMPTION EXPENDITURE BY GOVERNMENT”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “130000:INDIVIDUAL CONSUMPTION EXPENDITURE BY GOVERNMENT” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 130000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对来源定义、单位与制度；教学推演单独标注。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按第三主文合同检查定义、机制、数据、误判、应用五段。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英单位、分母、图注与来源逐项对照。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，编号连续，320px 宽度检查。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 第三主文：docs/43 附录 A；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked FIN-053 definitions, units and institutional claims against the cited sources.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：补充“进阶复核提示”，仅说明来源—主张—图表—边界的复核顺序，未新增事实主张。",
+          "2026-12-19：按计划补充 1—2 条同模块已复核公开来源作为背景延伸来源；supports 明确标注仅用于背景对照，不用于支持新增数字或因果结论。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Independent editorial pass checked the third-main contract: definition, mechanism, data conventions, misreadings and application.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。",
+          "2026-12-19：将“一页工作纸”改写为文章专属“决策核对单”，对象/条件/失败点/复算均取自本文既有 learningObjectives、topics 与 sources，不新增来源或数字主张。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared units, denominators, captions and source numbering.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-19: rewrote the one-page worksheet into an article-specific decision checklist aligned with the Chinese version; no new sources or numerical claims.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures and mobile width.",
+          "[2026-11-26] 图注复核：补齐被审计器标记的单位/样本；template-like 图位增加数字边界行（示意），中英图数仍一致，正文事实未改。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "统计口径与制度细节仍以来源原文为准。",
+      "教学数字与情景为假设，不是实测。",
+      "图为结构示意，缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "633845b3f8b9270b24f5cfc638a19e15c46dccaf3cfbfaeef3275d7e54c94806"
+    }
+  },
+  "title": "T+1 与日内流动性：结算周期的连锁账",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "third-main-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

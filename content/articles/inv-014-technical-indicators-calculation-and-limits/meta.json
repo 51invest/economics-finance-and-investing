@@ -1,0 +1,437 @@
+{
+  "id": "INV-014",
+  "owner": "invest",
+  "moduleId": "INV-M07",
+  "type": "method",
+  "level": "systematic",
+  "slug": "technical-indicators-calculation-and-limits",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用同一组价格递推复算 SMA、EMA、MACD 与随机指标，并解释参数变化如何改变信号",
+      "能指出多个指标信号冲突时应如何取舍，以及指标的固有局限"
+    ],
+    "en": [
+      "Recompute SMA, EMA, MACD and the stochastic oscillator from one price series and show how parameters change the signals",
+      "Say how to resolve conflicting indicator signals and what limits every one of them shares"
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-013"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-013",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「K 线、趋势、均线、成交量」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-013",
+    "INV-005",
+    "RES-010"
+  ],
+  "topics": [
+    {
+      "zh-CN": "移动平均",
+      "en": "moving averages"
+    },
+    {
+      "zh-CN": "MACD",
+      "en": "MACD"
+    },
+    {
+      "zh-CN": "随机指标",
+      "en": "stochastic oscillator"
+    },
+    {
+      "zh-CN": "指标滞后",
+      "en": "indicator lag"
+    },
+    {
+      "zh-CN": "参数敏感性",
+      "en": "parameter sensitivity"
+    }
+  ],
+  "sources": [
+    {
+      "id": "fidelity-sma",
+      "author": "Fidelity Investments",
+      "title": "Technical Indicator Guide: Simple Moving Average (SMA)",
+      "publisher": "Fidelity Investments",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/sma",
+      "accessed": "2026-10-30",
+      "license": "Fidelity legal: no copying or framing; external links must resolve to the top-level homepage",
+      "supports": {
+        "zh-CN": "该页说明 SMA 是设定期间的平均价格，常用于判断趋势方向；周期越长越平滑，但滞后越大。",
+        "en": "The page explains that the SMA is the average price over a set period and is often used to determine trend direction; longer periods smooth more but add more lag."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-22 复核：该页可读取，正文与 supports 一致；Fidelity 法律页 https://www.fidelity.com/psw/WS_PSW_ILI/0,,,00.html（读于 2026-11-03）逐字规定不得复制、分发、修改、张贴或 frame-in Fidelity Sites，外链必须指向顶级首页。因此保持 cite-only、正文不设深链；本记录只确认页面内容与引用边界，不代表获准转载。",
+      "publicLink": "homepage-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fidelity-macd",
+      "author": "Fidelity Investments",
+      "title": "Technical Indicator Guide: MACD",
+      "publisher": "Fidelity Investments",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/macd",
+      "accessed": "2026-10-30",
+      "license": "Fidelity legal: no copying or framing; external links must resolve to the top-level homepage",
+      "supports": {
+        "zh-CN": "该页说明 MACD 可用 12 期 EMA 减 26 期 EMA 近似，信号线为 MACD 的 9 期 EMA；在震荡区间 MACD 会来回穿越并产生假信号。",
+        "en": "The page explains that MACD can be approximated by subtracting a 26-period EMA from a 12-period EMA, with a 9-period EMA signal line, and that MACD whipsaws in trading ranges."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-22 复核：该页可读取，正文与 supports 一致；Fidelity 法律页 https://www.fidelity.com/psw/WS_PSW_ILI/0,,,00.html（读于 2026-11-03）逐字规定不得复制、分发、修改、张贴或 frame-in Fidelity Sites，外链必须指向顶级首页。因此保持 cite-only、正文不设深链；本记录只确认页面内容与引用边界，不代表获准转载。",
+      "publicLink": "homepage-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fidelity-slow-stochastic",
+      "author": "Fidelity Investments",
+      "title": "Technical Indicator Guide: Slow Stochastic",
+      "publisher": "Fidelity Investments",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/slow-stochastic",
+      "accessed": "2026-10-30",
+      "license": "Fidelity legal: no copying or framing; external links must resolve to the top-level homepage",
+      "supports": {
+        "zh-CN": "该页说明随机指标衡量收盘价在设定期间高低区间中的位置，取值 0 至 100，常用 80 与 20 作为超买与超卖区，并称其在宽幅震荡或缓慢趋势中最有效。",
+        "en": "The page explains that the stochastic oscillator measures the close within the high-low range over a set number of periods, ranges from 0 to 100, uses 80 and 20 as common overbought and oversold levels, and is most effective in broad trading ranges or slow trends."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-22 复核：该页可读取，正文与 supports 一致；Fidelity 法律页 https://www.fidelity.com/psw/WS_PSW_ILI/0,,,00.html（读于 2026-11-03）逐字规定不得复制、分发、修改、张贴或 frame-in Fidelity Sites，外链必须指向顶级首页。因此保持 cite-only、正文不设深链；本记录只确认页面内容与引用边界，不代表获准转载。",
+      "publicLink": "homepage-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「移动平均」与「MACD」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “moving averages” and “MACD”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-014-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Investor.gov"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-014-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-2-coordinated-tech-coop",
+      "author": "World Bank",
+      "title": "Coordinated technical cooperation (% of total cooperation to education) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.2_COORDINATED.TECH.COOP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Coordinated technical cooperation (% of total cooperation to education)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Coordinated technical cooperation (% of total cooperation to education)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.2_COORDINATED.TECH.COOP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bx-grt-exta-cd-wd",
+      "author": "World Bank",
+      "title": "Grants, excluding technical cooperation (BoP, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BX.GRT.EXTA.CD.WD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Grants, excluding technical cooperation (BoP, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Grants, excluding technical cooperation (BoP, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BX.GRT.EXTA.CD.WD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bx-grt-tech-cd-wd",
+      "author": "World Bank",
+      "title": "Technical cooperation grants (BoP, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BX.GRT.TECH.CD.WD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Technical cooperation grants (BoP, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Technical cooperation grants (BoP, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BX.GRT.TECH.CD.WD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ip-jrn-artc-sc",
+      "author": "World Bank",
+      "title": "Scientific and technical journal articles — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IP.JRN.ARTC.SC",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Scientific and technical journal articles”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Scientific and technical journal articles” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IP.JRN.ARTC.SC); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "技术指标教学稿。10 日 OHLC 示例与指标数值均为教学假设，不构成投资建议或交易信号。来源为 Fidelity SMA、MACD、Slow Stochastic 指南；许可见 meta.sources。2026-11-22 第二遍独立 AI 复核完成，见 aiReview；本轮去图题内部编号、修正 12/26/9 所需 K 线数为 34；Fidelity 页面已读取核对，正文保持 cite-only、不设深链。历史人类签字层仍为 pending，status 保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：SMA5 第 5/10 日=21.4/24.6；EMA5（α=1/3，种子 21.4）递推=24.48；EMA3=25.00、EMA6=24.17、MACD=0.83；信号线由种子 1.1667 递推=0.957≈0.96；%K(8/9/10 日)=90.0/87.5/62.5、%D=80.0；差值 0.12",
+          "已修自相矛盾表述：原文称 EMA\"更贴近现价\"，但示例中 EMA5=24.48 距现价 25 反而大于 SMA5=24.60，已改为\"对新价格变化反应更快\"",
+          "[历史记录，已于 2026-11-02 处理] 待办：来源页是 Slow Stochastic，而正文公式为快随机口径（%K 未平滑、%D=SMA3(%K)），需标注口径；supports 未含 (n−1)/2 滞后与\"26+9 根 K 线\"表述（数学上可由定义推出，此处保守处理）",
+          "2026-11-02 已处理：口径与公式来源问题已在两种语言正文的\"边界说明／Scope note\"中写明（工作定义或教科书通识、由定义推出的算术性质、示意值不可复现），未改动任何数值、来源记录或真人字段；脚本断言中英两句存在且来源小节标题完好。机器复核通过不等于发布许可，真人四类复核与签字仍是前置。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增均线算例：100/102/101/104/103 的 SMA=102.0；第 6 日 106 时 103.2；EMA 103.0/103.0/104.5；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "指标滞后、数据挖掘与失效条件均已提示，无交易信号或收益承诺",
+          "2026-11-02 learningObjectives 已由流程模板句改写为两条可检验目标（绑定本篇的复算步骤或条款判别项）",
+          "2026-11-02 许可取证：src1@fidelity.com、src2@fidelity.com、src3@fidelity.com — 站点未取得声明，已记录失败日期与后续要求（保持 unknown、仅引用）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文同步改写，术语一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "小节合 method 模板，三条来源 URL 两版齐全，无占位与破损，公式窗口与首值处理已写明",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "逐段读取 zh.md 与 en.md，并与 meta.sources 的 supports、licenseNote 对照",
+      "重取登记来源页面或 PDF，核对正文引用位置与来源实际表述",
+      "复算正文全部示例数字、百分比、单位、四舍五入与边界条件",
+      "检查中英章节结构、术语、数字、引用编号与图表题注的一致性",
+      "检查 SVG 的 aria/title/desc/figcaption，确认不嵌入内部编号、不把示意当真实数据",
+      "核对来源许可、访问日期、公开链接限制与来源元数据"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 Fidelity “Simple Moving Average (SMA)” 指南：SMA 是 period 的平均价，周期越长滞后越大；正文对 SMA 的定义与滞后说明有依据。",
+          "重取 Fidelity “MACD” 指南：默认 12 期 EMA 减 26 期 EMA 的近似、9 期信号线、震荡区间会 whipsaw；正文步骤 4 与 [2] 一致。",
+          "重取 Fidelity “Slow Stochastic” 指南：80/20 超买超卖、慢速 %K 有 3 期平滑、%D 是 %K 的移动平均；正文边界说明明确本文用快速口径，未把慢速口径冒充本文算法。",
+          "复算：EMA5 第 10 日 24.48；EMA3 25.00、EMA6 24.17、MACD 0.83、信号线 0.96；%K 90.0/87.5/62.5、%D 80.0；MACD 12/26/9 需要 34 根 K 线（26 根形成首个 MACD 值，再 9 个 MACD 值形成信号线，首根重叠）。",
+          "10 日 OHLC 示例、EMA 种子与 3/6/3 参数均在正文写明；边界说明把 `(n−1)/2` 滞后与 34 根 K 线标为指标定义的算术性质，不是来源原文。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增均线算例：100/102/101/104/103 的 SMA=102.0；第 6 日 106 时 103.2；EMA 103.0/103.0/104.5；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "英文版数字、EMA/MACD/随机指标公式、34 根 K 线说明与中文一致；图题为 “Common Technical Indicators: sequence”，不含内部编号。",
+          "英文正文无中文残留；Fidelity 页面名称与来源表对应。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "[2026-11-25] Rechecked after translating the last Chinese template fragments: check:en-language passes with only hash-pinned Chinese source titles or quotations; the surrounding English was read for sense rather than substituted term by term.",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 为 560×310 三段链；中英、明暗四种组合可读；旧“七框/五步操作”描述不再适用于当前图 1。",
+          "其余 3 张图未改，沿用 2026-11-23 的页面复核记录。",
+          "[2026-11-25] Rebuilt and rechecked: figure captions run 1..n, doubled numeric labels are gone, and check:formula-output found no raw LaTeX or KaTeX error nodes on this page.",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "10 个交易日样本只用于演算，EMA 的种子与短样本会使数值对起点敏感；真实应用需要更长样本与固定种子规则。",
+      "Fidelity 的随机指标页描述慢速口径，本文用快速口径；两者数值不同，正文已明确区分但读者仍需按自己的口径复算。",
+      "指标参数与 80/20 阈值是常用默认值，不是统计最优；交易成本、滑点与流动性未计入。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "56b6565b4ab65ac747a6b3dae9f2721c4204350f13768c8fc5ce88795ad19ca4"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

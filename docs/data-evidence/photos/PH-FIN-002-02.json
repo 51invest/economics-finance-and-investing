@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-FIN-002-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Dominion_Bank_Vault.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dominion_Bank_Vault.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Dominion Bank Vault.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Dominion Bank",
+  "credit": "https://www.onekingwest.com/wp-content/uploads/popup-vault-3.png",
+  "dateCreated": "1914",
+  "description": "Dominion Bank Vault",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "d49059a85506fa0310a45d50991ba908ebe33975472ce0cd38e36c05c1c6bb78"
+}

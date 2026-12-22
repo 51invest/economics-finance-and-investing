@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-016-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Sunset-over-the-wheat-field-featured.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sunset-over-the-wheat-field-featured.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Sunset-over-the-wheat-field-featured.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Dreamy Pixel",
+  "credit": "http://dreamypixel.com/sunset-in-the-field/",
+  "dateCreated": "2013-02-27",
+  "description": "Sunset over the wheat field featured.",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 4.0\"; UsageTerms = \"Creative Commons Attribution 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "b717ee209bdf3b0d665d77ac29b5d3041d0eee5433c75d717855135fa84ce817"
+}

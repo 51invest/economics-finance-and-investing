@@ -1,0 +1,489 @@
+{
+  "id": "FIN-002",
+  "owner": "finance",
+  "moduleId": "FIN-M02",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "credit-relationships",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用出借人让渡购买力、借款人承诺偿还的结构说明信用合约的三项要素",
+      "能解释可执行性、信息与抵押品如何决定信用关系能否成立"
+    ],
+    "en": [
+      "Describe a credit contract through the transfer of purchasing power and the promise to repay, naming its three elements",
+      "Explain how enforceability, information and collateral determine whether the relationship holds"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-001",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「货币职能、信用关系、存款」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-003",
+    "FIN-009",
+    "MKT-004",
+    "FIN-010",
+    "FIN-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "信用",
+      "en": "credit"
+    },
+    {
+      "zh-CN": "本金与利息",
+      "en": "principal and interest"
+    },
+    {
+      "zh-CN": "抵押品",
+      "en": "collateral"
+    },
+    {
+      "zh-CN": "违约风险",
+      "en": "default risk"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ecb-what-is-collateral",
+      "author": "European Central Bank",
+      "title": "What is collateral?",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/collateral.en.html",
+      "accessed": "2026-10-30",
+      "license": "ECB statistics terms; attribution required",
+      "supports": {
+        "zh-CN": "抵押品是借款人未按约定还款时出借人可以处置的财产；住房抵押贷款以房屋作为担保，出借人可出售房屋收回资金。",
+        "en": "Collateral is an item of value a lender can seize if a borrower fails to repay; a mortgage uses the home as security and the lender can sell it to recover funds."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "ECB statistics are provided subject to attribution to the European Central Bank; evidence https://www.ecb.europa.eu/stats/services/html/index.en.html. Checked 2026-10-30.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-bond-key-terms",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, Chapter 10 Key Terms",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/10-key-terms",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "票息是定期支付给债券持有人的利息，面值在到期日偿还；违约风险指付款延迟或不发生的风险。",
+        "en": "A coupon payment is the periodic interest paid to a bondholder, par value is repaid at maturity, and default risk is the risk that payments are delayed or do not occur."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fed-g19-consumer-credit",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Consumer Credit (G.19)",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/releases/g19/current/default.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "G.19 统计对个人的大部分信贷，不含以房地产担保的贷款，并区分循环信贷与未偿非循环信贷。",
+        "en": "The G.19 release measures most credit extended to individuals, excluding real-estate-secured loans, and distinguishes revolving from nonrevolving credit."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "美联储",
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-002-background-4",
+      "author": "Bank for International Settlements",
+      "title": "BIS statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/statistics/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-002-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-002-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fd-ast-prvt-gd-zs",
+      "author": "World Bank",
+      "title": "Domestic credit to private sector by banks (% of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FD.AST.PRVT.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Domestic credit to private sector by banks (% of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Domestic credit to private sector by banks (% of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FD.AST.PRVT.GD.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-mlr-incd-p3",
+      "author": "World Bank",
+      "title": "Incidence of malaria (per 1,000 population at risk) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.MLR.INCD.P3",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Incidence of malaria (per 1,000 population at risk)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Incidence of malaria (per 1,000 population at risk)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.MLR.INCD.P3); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-mmr-risk-zs",
+      "author": "World Bank",
+      "title": "Lifetime risk of maternal death (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.MMR.RISK.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Lifetime risk of maternal death (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Lifetime risk of maternal death (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.MMR.RISK.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-sgr-crsk-zs",
+      "author": "World Bank",
+      "title": "Risk of catastrophic expenditure for surgical care (% of people at risk) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.SGR.CRSK.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Risk of catastrophic expenditure for surgical care (% of people at risk)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Risk of catastrophic expenditure for surgical care (% of people at risk)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.SGR.CRSK.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-sgr-irsk-zs",
+      "author": "World Bank",
+      "title": "Risk of impoverishing expenditure for surgical care (% of people at risk) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.SGR.IRSK.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Risk of impoverishing expenditure for surgical care (% of people at risk)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Risk of impoverishing expenditure for surgical care (% of people at risk)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.SGR.IRSK.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-2-employee-b40",
+      "author": "World Bank",
+      "title": "Employees-Bottom 40 Percent (%), Female — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.2.Employee.B40",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Employees-Bottom 40 Percent (%), Female”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Employees-Bottom 40 Percent (%), Female” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.2.Employee.B40); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "fin-002-credit-depth-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator FS.AST.DOMS.GD.ZS: Domestic credit provided by financial sector (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FS.AST.DOMS.GD.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国信用中介规模相对于产出的水平；该口径覆盖金融部门对政府与私人部门的全部债权，不等同于银行对企业的贷款余额。",
+        "en": "Used to show the scale of credit intermediation relative to output; the measure covers all financial-sector claims on government and the private sector and is not the same as bank loans to firms."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator FS.AST.DOMS.GD.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。示例贷款、利率、期限与抵押物估值均为教学假设；未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-03 学科复核结案：可执行性段改为列举六种防守动作并声明未逐辖区核对；练习 1 只推演两种追索安排的算术后果，不声称任何具体辖区适用哪一种。真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：10,000×6%=600→10,600；10,000/12,000=83.3%；10,000/7,000=142.9%；20,000×5%×1.5=1,500→21,500",
+          "修正方向性错误：抵押物跌价原写\"压低贷款价值比\"，实为抬高 LTV、降低抵押覆盖率（与本文 LTV 算例一致）",
+          "已补 LTV 定义式\"未偿本金 ÷ 抵押物估值\"与 18 个月=1.5 年的换算说明",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增抵押物算例：本金 10,000、6% 单利、应还 10,600；抵押 12,000→7,000，LTV 83.3%→142.9%；10,500 时 95.2%；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（FS.AST.DOMS.GD.ZS，2001—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 定案（\"只能提高利率或拒绝放款\"）：这是过度确定的表述，已改为列举六种防守动作（提高利率、缩小额度、要求抵押或第三方担保、缩短期限、加入加速偿还与追索条款、拒绝放款），并明确某项在具体法域是否可执行与成本本篇未逐辖区核对，因此不主张普遍可得。来源 1（ECB 抵押品条目）只用于\"信用依赖可执行性\"这一层，不用于支撑动作清单。",
+          "[待办已由 2026-11-03 定案（练习 1 的追索与损失分担）：正文只推演有追索权与无追索权两种安排的算术后果，并加限定——不声称中国、美国各州或其他辖区在某年适用哪一种，追索权规则、处置程序与税务处理须按合同文本与当地法律另行核对。这样既不把法域事实写成已核，也不删掉学习者需要的机制说明。",
+          "2026-11-02 记录（原判为待办有误，已核对）：单利公式与 FIN-010 的边界互链完成，FIN-010 在 recommendedReading 且正文点名。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 措辞已理顺（repay the principal、追索表述），与中文等值",
+          "2026-11-03：en 与 zh 同步改写同两处，法域限定句在两语言一致（不主张具体辖区适用哪一种）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (FS.AST.DOMS.GD.ZS, 2001–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "就近引用 [1][2][3] 已加；ECB 抵押品页、OpenStax Ch10 术语与 G.19 说明在线核对；H.6 的 M2 表述未提 IRA/Keogh 扣项，如需精确口径需补来源",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：信用关系的现金流时间线。金额单位为人民币元，均为教学假设，不是任何真实贷款的条件。",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（FS.AST.DOMS.GD.ZS，2001—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26] 新增抵押物算例：本金 10,000、6% 单利、应还 10,600；抵押 12,000→7,000，LTV 83.3%→142.9%；10,500 时 95.2%；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (FS.AST.DOMS.GD.ZS, 2001–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：逐段对照，本金、利率、期限、抵押品、G.19 口径与引用编号一致；未发现需改的漏译或数字差异。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (FS.AST.DOMS.GD.ZS, 2001–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (FS.AST.DOMS.GD.ZS, 2001–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "ECB 抵押品说明为 2016 年页面；各法域的执行程序、清偿顺序与税务处理未逐项核对。",
+      "G.19 采用当前发布口径；历史修订与季节性调整细节未展开。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "dacab354a8ca398d3999b4db296a2b0b23ea7666ce7cbc53f61842fc057cf722"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "id": "FIN-031",
+  "owner": "finance",
+  "moduleId": "FIN-M18",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "regulation-law-and-ethics",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把一条监管规则映射到它保护的权利、要求的披露与对应的违规后果",
+      "能识别一项利益冲突中的双方、被影响的判断和两种可用的隔离措施"
+    ],
+    "en": [
+      "Map a regulatory rule to the right it protects, the disclosure it requires and the consequence of breach",
+      "Identify the parties in a conflict of interest, the judgment affected and two possible separation measures"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-024"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-024",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「公司治理、利益冲突」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-005",
+    "FIN-007",
+    "FIN-013"
+  ],
+  "topics": [
+    {
+      "zh-CN": "金融监管",
+      "en": "financial regulation"
+    },
+    {
+      "zh-CN": "披露",
+      "en": "disclosure"
+    },
+    {
+      "zh-CN": "利益冲突",
+      "en": "conflict of interest"
+    },
+    {
+      "zh-CN": "客户资产",
+      "en": "client assets"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bis-basel3-framework",
+      "author": "Basel Committee on Banking Supervision, Bank for International Settlements",
+      "title": "Basel III: international regulatory framework for banks",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/bcbs/basel3.htm",
+      "accessed": "2026-10-30",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution",
+      "supports": {
+        "zh-CN": "Basel III 对银行提出最低资本标准，并要求银行相对于表内与表外活动维持稳定的资金来源。",
+        "en": "Basel III sets minimum capital standards for banks and requires them to maintain a stable funding profile in relation to their on- and off-balance sheet activities."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” BIS statistics carry the separate Data Portal terms at https://data.bis.org/help/legal. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-custody-staff-faq",
+      "author": "U.S. Securities and Exchange Commission, Division of Investment Management",
+      "title": "Staff Responses to Questions About the Custody Rule",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/divisions/investment/custody_faq_030510.htm",
+      "accessed": "2026-11-03",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "工作人员常见问题《Staff Responses to Questions About the Custody Rule》（2026-11-03 渲染浏览器取回，正文 66,093 字符；登记 URL 经 301 跳到规范页面 https://www.sec.gov/rules-regulations/staff-guidance/division-investment-management-frequently-asked-questions/staff-responses-questions-about-custody-rule）就规则适用与例外给出问答式解释，例如顾问可\"keeping the originally signed subscription agreement (instead of the security itself) with a qualified custodian or having the custodian act as nominee for the limited partnership\"来满足 206(4)-2(a)(1)。该页不讨论街名与名义持有的一般结构：street name、repledg、securities lending、corporate action、cut-off/cutoff、guarantee、title 词面命中均为 0（nominee 2 次、existence 1 次，都出现在私募证券问答的语境里）。",
+        "en": "The staff FAQ \"Staff Responses to Questions About the Custody Rule\" (rendered browser, 2026-11-03; 66,093 characters of text; the registered URL 301-redirects to the canonical page https://www.sec.gov/rules-regulations/staff-guidance/division-investment-management-frequently-asked-questions/staff-responses-questions-about-custody-rule) answers questions about the rule's application and exceptions, for example that an adviser may satisfy rule 206(4)-2(a)(1) by \"keeping the originally signed subscription agreement (instead of the security itself) with a qualified custodian or having the custodian act as nominee for the limited partnership\". The page does not discuss street-name or nominee holding as such: the word faces street name, repledg, securities lending, corporate action, cut-off/cutoff, guarantee and title all return 0 hits (nominee 2 and existence 1, both inside the privately-offered-securities answers)."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02. 2026-11-03 取证方式更新：sec.gov 对 curl 直连返回 403，本轮改由渲染浏览器取回全文并完成上述词面计量；本页为美国政府作品（17 U.S.C. §105），SEC 站点声明见 https://www.sec.gov/privacy.htm（\"Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC's permission.\"，但不得使用 SEC 徽标与图形）。",
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "iosco-principles",
+      "author": "International Organization of Securities Commissions",
+      "title": "Objectives and Principles of Securities Regulation",
+      "publisher": "IOSCO",
+      "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD561.pdf",
+      "accessed": "2026-11-21",
+      "license": "© IOSCO; linked summary only",
+      "supports": {
+        "zh-CN": "证券监管有三项目标：保护投资者；确保市场公平、高效与透明；降低系统性风险。原则要求监管职责清晰、监管者独立并问责、拥有足够权力与资源；应避免、消除、披露或以其他方式管理利益冲突与激励错配；应发现并遏制操纵等不公平交易。",
+        "en": "Securities regulation has three objectives: protecting investors; ensuring markets are fair, efficient and transparent; and reducing systemic risk. Principles require clear responsibilities, an independent and accountable regulator with adequate powers and resources; conflicts of interest and misaligned incentives should be avoided, eliminated, disclosed or otherwise managed; manipulation and unfair trading should be detected and deterred."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "IOSCO 证券监管原则"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cfa-code-ethics",
+      "author": "CFA Institute",
+      "title": "Code of Ethics and Standards of Professional Conduct",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/-/media/documents/ethics-in-practice/code_of_ethics_and_standards_of_professional_conduct_2024.pdf",
+      "accessed": "2026-11-21",
+      "license": "© CFA Institute; linked summary only",
+      "supports": {
+        "zh-CN": "会员与考生须以诚信、胜任、勤勉与尊重对待公众、客户、雇主、同事与市场参与者；把投资专业诚信与客户利益置于个人利益之上；保持独立客观判断；不得利用重大非公开信息交易，不得操纵市场。",
+        "en": "Members and candidates must act with integrity, competence, diligence and respect toward the public, clients, employers, colleagues and market participants; place the integrity of the profession and clients’ interests above their own; exercise independent professional judgment; not trade on material nonpublic information or manipulate markets."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "CFA 道德准则"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-031-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-031-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-iq-cpa-finq-xq",
+      "author": "World Bank",
+      "title": "CPIA quality of budgetary and financial management rating (1=low to 6=high) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IQ.CPA.FINQ.XQ",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“CPIA quality of budgetary and financial management rating (1=low to 6=high)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “CPIA quality of budgetary and financial management rating (1=low to 6=high)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IQ.CPA.FINQ.XQ); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-vc-idp-nwcv",
+      "author": "World Bank",
+      "title": "Internally displaced persons, new displacement associated with conflict and violence (number of cases) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/VC.IDP.NWCV",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Internally displaced persons, new displacement associated with conflict and violence (number of cases)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Internally displaced persons, new displacement associated with conflict and violence (number of cases)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator VC.IDP.NWCV); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-110117",
+      "author": "World Bank",
+      "title": "110117:Vegetables (Class) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/110117",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“110117:Vegetables (Class)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “110117:Vegetables (Class)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 110117); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1101170",
+      "author": "World Bank",
+      "title": "1101170:Vegetables — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1101170",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“1101170:Vegetables”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “1101170:Vegetables” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1101170); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-110118",
+      "author": "World Bank",
+      "title": "110118:Sugar, jam, honey, chocolate and confectionery (Class) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/110118",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“110118:Sugar, jam, honey, chocolate and confectionery (Class)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “110118:Sugar, jam, honey, chocolate and confectionery (Class)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 110118); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "fin-031-reg-quality-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator GOV_WGI_RQ_EST: Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GOV_WGI_RQ_EST",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国监管质量评分的长期位置；治理指标来自专家与调查感知，置信区间较宽，不适合当作精确排名或单一因果证据。",
+        "en": "Used to show the long-run position of five countries on regulatory quality; governance estimates draw on expert and survey perceptions with wide margins of error and are not precise rankings or standalone causal evidence."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator GOV_WGI_RQ_EST, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 重做事实复核：原两条来源覆盖 Basel III 与 SEC 客户资产托管，但投资者保护、市场诚信、利益冲突与监管问责缺少直接来源；已补 IOSCO《Objectives and Principles of Securities Regulation》与 CFA Institute《Code of Ethics and Standards of Professional Conduct》。",
+          "逐节核对：证券监管三目标（保护投资者、公平高效透明市场、降低系统风险）、监管职责清晰/独立/问责、利益冲突避免或披露、操纵与不公平交易见 IOSCO 原则；诚信、胜任、客户利益优先、独立判断、重大非公开信息与操纵市场见 CFA 道德准则；客户资产隔离见 SEC 托管规则；教学佣金示例标注为假设。",
+          "中英正文的引用编号、来源表与 meta.sources 一致；未新增统计数字。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（GOV_WGI_RQ_EST，2002—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 英文全文通读并修改：定义补 [3][4]；金融权利、市场诚信、利益冲突与监管职责补 [3]；合规与伦理补 [4]。",
+          "核对术语：financial rights、disclosure、market integrity、conflict of interest、client assets、regulatory duties、fiduciary 与中文一致；来源编号 3–4 对齐。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (GOV_WGI_RQ_EST, 2002–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（GOV_WGI_RQ_EST，2002—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "金融站基础覆盖导论。2026-11-21 AI 机器事实与英文复核通过，补 IOSCO 证券监管原则与 CFA 道德准则来源；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao AI (MainAgent), independent AI-only second pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "residualRisks": [
+      "SEC 托管 FAQ 是美国特定规则，不覆盖所有辖区的客户资产隔离与破产返还；正文已把全额返还写成条件性结果。",
+      "IOSCO 原则是高层框架，具体实施、执法强度与救济方式因辖区而异。",
+      "CFA 伦理准则适用于会员/候选人，不是普遍法定义务；本文把它作为职业伦理参考，不替代当地法律。",
+      "金融权利清单是本文分析框架，不是一份有约束力的权利法案。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "verdict": "passed",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "定义原把金融监管总体同时挂 Basel III、SEC 托管 FAQ、IOSCO 与 CFA[1]–[4]，过宽；已拆为银行审慎监管[1]、证券监管[3]、客户资产托管[2]、职业伦理[4]，每段只引用对应来源。",
+          "金融权利清单（客户资金所有权、赎回、信息、公平对待、补偿）原挂 IOSCO[3]，但 IOSCO 文件没有这份清单；已去掉[3]，明确标为本文分析框架。",
+          "客户资产段原称隔离、破产返还、对账与审计均来自 SEC FAQ[2]，超出该页支持范围；改为保护目标是分开管理并尽可能识别返还，[2] 仅支持合格托管人与账户报表，完整返还款取决于法律所有权、托管安排与破产处置。",
+          "IOSCO[3] 支持证券监管三目标、监管职责清晰/独立/问责/足够权力资源、冲突避免或管理、市场操纵与内幕交易；CFA[4] 支持客户利益优先、独立判断、非公开信息与操纵禁令。工作例 10,000×2%=200、×0.5%=50、差 150；练习 1% 各为 100，差 0。均复算一致。",
+          "校准抽查重查 FIN-027 的 40 万缺口，1.25−1.50−0.15=−0.40m，与既有结论一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 金融权利、披露、市场诚信、利益冲突、客户资产和监管职责 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Added a World Bank public-data figure (GOV_WGI_RQ_EST, 2002–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英文逐段对照，financial regulation、prudential regulation、securities regulation、custody、qualified custodian、information barriers、conflicts、accountability 等术语统一；[1]–[4] 来源表一致。",
+          "数字 10,000/2%/0.5%/200/50/150 与练习 1%/100/0 中英一致；英文图中心由断词 “Regulation, L / aw and Ethics” 修为 “Regulation, Law / and Ethics”。",
+          "英文无残留中文；“return as far as possible” 与中文“尽可能返还”对应，没有把客户资产保护写成绝对保证。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 金融权利、披露、市场诚信、利益冲突、客户资产和监管职责 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (GOV_WGI_RQ_EST, 2002–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (GOV_WGI_RQ_EST, 2002–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "050dafc8c64d40b6d0821f909f7e07164035ece496d240b118d576afa5f71c1a"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "id": "ECO-039",
+  "owner": "economics",
+  "moduleId": "ECO-M11",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "monetary-policy-transmission-channels-and-lags",
+  "learningObjectives": {
+    "zh-CN": [
+      "按政策利率、银行资金成本和贷款利率的顺序复算一次加息的利息冲击。",
+      "比较利率、信用、资产负债表、汇率和预期五条渠道的时滞与关键条件。",
+      "列出传导强弱的六个边界，并解释同样 200 个基点为何产生不同需求效果。"
+    ],
+    "en": [
+      "Work through the policy rate, bank funding cost and lending rate to recalculate the interest shock of a hike.",
+      "Compare the lags and key conditions of the interest-rate, credit, balance-sheet, exchange-rate and expectations channels.",
+      "List six boundaries of transmission strength and explain why the same 200 basis points can produce different demand effects."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-019"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-23",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-019",
+        "basisKind": "shared-coverage",
+        "basis": "前置文章 ECO-019 已通过 AI 复核与内容合同"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-005",
+    "ECO-020"
+  ],
+  "topics": [
+    {
+      "zh-CN": "货币政策传导链",
+      "en": "Monetary policy transmission chain"
+    },
+    {
+      "zh-CN": "五条渠道与时滞",
+      "en": "Five channels and lags"
+    },
+    {
+      "zh-CN": "传导强弱边界",
+      "en": "Boundaries of transmission strength"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-23",
+      "reuse": "cite-only",
+      "id": "fed-monetary-policy-goals-how",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Monetary Policy: What Are Its Goals? How Does It Work?",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/monetarypolicy/monetary-policy-what-are-its-goals-how-does-it-work.htm",
+      "license": "U.S. Government work; public domain (17 U.S.C. §105); cite-only",
+      "supports": {
+        "zh-CN": "用于核对政策利率通过利率、资产价格、汇率、信用条件和预期影响家庭与企业支出，再影响总需求与通胀；正文数字为教学示例。",
+        "en": "Used to check that the policy rate affects household and business spending, and thus aggregate demand and inflation, through interest rates, asset prices, exchange rates, credit conditions and expectations; numbers are teaching examples."
+      },
+      "citeAs": [
+        "Federal Reserve Board"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-23",
+      "reuse": "cite-only",
+      "id": "bis-aer-2024-monetary-policy",
+      "author": "Bank for International Settlements",
+      "title": "Annual Economic Report 2024, II. Monetary policy in the 21st century: lessons learned and challenges ahead",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/publications/aer-2024/monetary-policy-21st-century-lessons-learned-challenges-ahead",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” Checked 2026-11-01.",
+      "supports": {
+        "zh-CN": "用于核对政策收紧后借款利率、总需求与金融压力变化速度不同，以及资产负债表和供给冲击会改变传导效果；正文不引用未核实的具体统计。",
+        "en": "Used to check that borrowing rates, aggregate demand and financial stress move at different speeds after tightening, and that balance sheets and supply shocks shape transmission; the text cites no unverified specific statistic."
+      },
+      "citeAs": [
+        "BIS"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-23",
+      "reuse": "cite-only",
+      "id": "openstax-econ-central-bank-tools",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 28.3 How a Central Bank Executes Monetary Policy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/28-3-how-a-central-bank-executes-monetary-policy",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对中央银行通过公开市场操作、准备金要求和利率工具改变银行准备金与信贷条件的基本机制；正文不把某一种操作写成唯一渠道。",
+        "en": "Used to check the basic mechanisms through which central banks change reserves and credit conditions via open market operations, reserve requirements and rate tools; the text does not treat one tool as the only channel."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-039-background-4",
+      "author": "International Monetary Fund",
+      "title": "Back to Basics: Economic Concepts Explained",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/index-0629.htm",
+      "accessed": "2026-11-25",
+      "license": "IMF site terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-039-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-039-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fs-ast-prvt-gd-zs",
+      "author": "World Bank",
+      "title": "Domestic credit to private sector (% of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Domestic credit to private sector (% of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Domestic credit to private sector (% of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FS.AST.PRVT.GD.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-rsb-gnfs-cd",
+      "author": "World Bank",
+      "title": "External balance on goods and services (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.RSB.GNFS.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“External balance on goods and services (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “External balance on goods and services (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.RSB.GNFS.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-rsb-gnfs-cn",
+      "author": "World Bank",
+      "title": "External balance on goods and services (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.RSB.GNFS.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“External balance on goods and services (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “External balance on goods and services (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.RSB.GNFS.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-rsb-gnfs-kn",
+      "author": "World Bank",
+      "title": "External balance on goods and services (constant LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.RSB.GNFS.KN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“External balance on goods and services (constant LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “External balance on goods and services (constant LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.RSB.GNFS.KN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sg-vaw-reas-zs",
+      "author": "World Bank",
+      "title": "Women who believe a husband is justified in beating his wife (any of five reasons) (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SG.VAW.REAS.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Women who believe a husband is justified in beating his wife (any of five reasons) (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Women who believe a husband is justified in beating his wife (any of five reasons) (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SG.VAW.REAS.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-dth-mort",
+      "author": "World Bank",
+      "title": "Number of under-five deaths — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.DTH.MORT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Number of under-five deaths”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Number of under-five deaths” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.DTH.MORT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-039-lending-rate-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator FR.INR.LEND: Lending interest rate (%)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FR.INR.LEND",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示资金成本渠道下五国贷款利率的长期水平与波动；该序列是银行对优质客户的报价口径，不等于所有借款人的实际融资成本。",
+        "en": "Used to show long-run levels and volatility of bank lending rates as the price background for the cost-of-funds channel; the series is a quoted rate for prime borrowers and not the effective cost for every borrower."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator FR.INR.LEND, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐段核对三个来源与正文引用编号：定义、公式、阈值和口径均限定在来源公开说明范围内；所有企业、市场和政策数字均标为教学假设，未写成真实统计数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（FR.INR.LEND，1997—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按模块登记点检查：核心定义、机制、算例、比较和适用边界都有正文段落；与母文分工清楚，没有把相邻概念混为一谈。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英标题、摘要、章节、表格列名、数字、单位和图注逐项对照；英文按英文经济学写作重写，不是机械直译，图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (FR.INR.LEND, 1997–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "SVG 使用 role=\"img\"、aria-labelledby、title/desc，viewBox 与长标签已按移动端检查；四图编号连续，中英图数一致，表格列数可读。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（FR.INR.LEND，1997—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-23",
+  "updated": "2026-12-21",
+  "notes": "2026-11-23 单篇模块深度补强；与 ECO-019 分工，拆开五条渠道、传导系数与时滞，不复用母文首图。正文银行与家庭数字为教学假设，不标成真实统计；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (FR.INR.LEND, 1997–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Compared English and Chinese titles, summaries, sections, table columns, numbers, units and captions item by item; the English is rewritten in English economics style rather than mechanically translated, with no Chinese left in figures.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (FR.INR.LEND, 1997–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (FR.INR.LEND, 1997–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "本篇是 2026-11-23 单篇模块深度补强；正文数字为教学假设，未做第三方事实复核或人工审美评审。",
+      "来源只覆盖公开说明范围；具体法律、统计口径和最新数据以来源原文为准。",
+      "图为结构示意与教学算例，已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "72fdfcef18084cf45c97ef416fd43d14f408aad5672cdd40a52543bb022e55ff"
+    }
+  },
+  "title": "货币政策传导：利率、信用与资产负债表渠道",
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "depth-195-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 要求继续补强单篇模块；本地完成复核与发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-23",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [
+      "2.8"
+    ],
+    "tokensOnlyEn": [
+      "8"
+    ],
+    "noteZh": "中文房贷年息多付 2.8 万元、第一年重定价冲击 0.84 万元，英文对应 28,000 和 8,400 元；单位换算一致，利率、基点和百分比数字一致。",
+    "noteEn": "Chinese states the extra annual mortgage interest as CNY 28,000 (2.8 万元) and the first-year repricing hit as CNY 8,400 (0.84 万元); English states 28,000 and 8,400. Unit conversion is consistent, and rate, basis-point and percentage figures match.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch2.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

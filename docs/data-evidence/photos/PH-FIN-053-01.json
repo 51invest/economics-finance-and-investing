@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-FIN-053-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Matthew_Moore_House.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Matthew_Moore_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Matthew Moore House.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Kathryn Meyer",
+  "credit": "Own work",
+  "dateCreated": "2014-09-30 15:59:30",
+  "description": "The Matthew Moore house dates back to 1700 according to the sign on the gate, and is nestled in the woods in Moores Springs, N. C.",
+  "licenseName": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 3.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 3.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "5c10c2e309efbae6c743424563784703ce96be61c50726941c043d95655c7038"
+}

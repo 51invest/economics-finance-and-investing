@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-FIN-056-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:2013_Federal_Reserve_Bank_of_New_York_from_west.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/2013_Federal_Reserve_Bank_of_New_York_from_west.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:2013 Federal Reserve Bank of New York from west.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Beyond My Ken",
+  "credit": "Own work",
+  "dateCreated": "2013-04-07",
+  "description": "The Federal Reserve Bank of New York Building at 33 Liberty Street and occupying the full block between Liberty, William and Nassau Streets and Maiden Lane in the Financial District of Manhattan, New York City was built from 1919 through 1924, with an extension to the east built in 1935, all designed by York and Sawyer with decorative ironwork by Samuel Yellin of Philadelphia. (Sources: AIA Guide ",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "786ab68ae67db9e80b0d062e7b88230289068b1d57b78f69d4a64878b6241dcc",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "786ab68ae67db9e80b0d062e7b88230289068b1d57b78f69d4a64878b6241dcc",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

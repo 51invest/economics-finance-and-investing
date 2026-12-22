@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-006-03",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Kathy_at_New_York_Stock_Exchange.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kathy_at_New_York_Stock_Exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Kathy at New York Stock Exchange.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "kathy ireland",
+  "credit": "NYSE",
+  "dateCreated": "2018-08-27 18:48",
+  "description": "NYSE",
+  "licenseName": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 2.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 2.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "217926e5708cb1163eeca076845eb0e72628e1ed98e24e935dbe34ac82b30190"
+}

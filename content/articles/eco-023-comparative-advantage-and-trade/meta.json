@@ -1,0 +1,580 @@
+{
+  "id": "ECO-023",
+  "owner": "economics",
+  "moduleId": "ECO-M13",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "comparative-advantage-and-trade",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用单位产品所需投入算出两类产品的机会成本并判断谁有比较优势",
+      "能解释“各方都更高效时仍有贸易收益”的推理，并指出该结论的前提"
+    ],
+    "en": [
+      "Compute opportunity costs from input requirements and decide who holds the comparative advantage",
+      "Explain why trade can still pay off when one side is more efficient everywhere, and state the premises"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-002",
+    "ECO-005"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-002",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「稀缺、选择、机会成本」"
+      },
+      {
+        "id": "ECO-005",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「需求、供给」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-017",
+    "ECO-021",
+    "ECO-022",
+    "ECO-002",
+    "ECO-005"
+  ],
+  "topics": [
+    {
+      "zh-CN": "比较优势",
+      "en": "comparative advantage"
+    },
+    {
+      "zh-CN": "绝对优势",
+      "en": "absolute advantage"
+    },
+    {
+      "zh-CN": "机会成本",
+      "en": "opportunity cost"
+    },
+    {
+      "zh-CN": "贸易收益",
+      "en": "gains from trade"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-comparative-advantage",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 33.1 Absolute and Comparative Advantage",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "绝对优势指一国能生产更多该产品（该页逐字为 \"A country has an absolute advantage ... if it can produce more of that good\"）；在相同资源投入下比较时，等价于生产同样数量只需更少资源，后一句是本文的等价表述，不是该页逐字句。比较优势是更低的机会成本。本文的 1 小时/4 小时、2 小时/1 小时及 80/70→100/100 数字为教学假设，不由该页逐字给出；该页用自己的例子说明机会成本逻辑。",
+        "en": "A country has an absolute advantage if it can produce more of that good (verbatim from the page); when compared under the same resource inputs, this is equivalent to producing the same output with fewer resources, an equivalent restatement used here rather than the page's exact sentence. Comparative advantage means a lower opportunity cost. The article's 1-hour/4-hour, 2-hour/1-hour and 80/70 to 100/100 figures are teaching assumptions, not figures stated verbatim on that page; the page illustrates the opportunity-cost logic with its own example."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-absolute-advantage",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 33.2 What Happens When a Country Has an Absolute Advantage in All Goods",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/33-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "即使一国在所有产品上都具有绝对优势，双方仍可通过按比较优势专业化并从贸易中获益。 2026-11-03 复取（curl 200）并补逐字句：\"Even when one country has an absolute advantage in all products, trade can still benefit both sides. This is because gains from trade come from specializing in one’s comparative advantage.\" 与 \"it will be able to consume more of both goods than before trade. Mexico will be unambiguously better off.\"。前者承担正文\"即使一方全面领先仍可能获益\"，后者承担\"贸易的收益体现在可消费的更多商品\"。该页仍以墨西哥—美国的鞋帽／冰箱例子给出，不作真实贸易数据引用。",
+        "en": "Even when one country has an absolute advantage in all goods, both sides can still gain by specializing according to comparative advantage and trading. Re-retrieved 2026-11-03 (curl 200) with two verbatim sentences added: \"Even when one country has an absolute advantage in all products, trade can still benefit both sides. This is because gains from trade come from specializing in one’s comparative advantage.\" and \"it will be able to consume more of both goods than before trade. Mexico will be unambiguously better off.\". The first carries the body's claim that a country leading in every good can still trade to mutual benefit; the second carries the claim that the gain shows up in being able to consume more. The page's Mexico/United States shoes-and-refrigerators example is teaching content, not real trade data."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-trade-gdp",
+      "author": "World Bank",
+      "title": "Trade (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+      "accessed": "2026-11-03",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "supports": {
+        "zh-CN": "贸易额是货物与服务出口加进口，以占 GDP 的百分比表示，数据来自各国官方统计和国民账户。 2026-11-03 复取（curl 200，1,178,612 字节）：本页正文由脚本渲染，本机可核的逐字串只有页面标题指标名 \"Trade (% of GDP)\"；上文的定义式表述是该指标的标准口径概述，本机未能读到其元数据正文，故不冒充逐字引用。正文只用它给出开放度的衡量口径，不参与任何计算。",
+        "en": "Trade is the sum of exports and imports of goods and services, expressed as a percentage of GDP, based on official national statistics and national accounts. Re-retrieved 2026-11-03 (curl 200, 1,178,612 bytes): the page body is script-rendered, so the only verbatim string checkable here is the indicator title \"Trade (% of GDP)\". The definition wording above is a summary of the indicator's standard basis, not a quotation we were able to read in this environment. The body uses it only to name the openness measure and computes nothing from it."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank terms: data are made available under CC BY 4.0 with attribution; evidence https://datacatalog.worldbank.org/public-licenses and https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets. Checked 2026-10-30.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-reducing-barriers",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 33.4 The Benefits of Reducing Barriers to International Trade",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/33-4-the-benefits-of-reducing-barriers-to-international-trade",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "逐字登记（2026-11-03 curl 200，剥标签正文切片）：关税定义 \"Tariffs are taxes that governments place on imported goods for a variety of reasons.\"；难以衡量的收益 \"the estimate of gains may be on the low side because some of the gains from trade are not measured especially well in economic statistics. For example, it is difficult to measure the potential advantages to consumers of having a variety of products available and a greater degree of competition among producers.\"；知识转移 \"Perhaps the most important unmeasured factor is that trade between countries, especially when firms are splitting up the value chain of production, often involves a transfer of knowledge that can involve skills in production, technology, management, finance, and law.\"。该页把关税界定为政府对进口商品征收的税，并指出部分贸易收益在统计中难以衡量（产品多样性与竞争强度）、最重要的是价值链分工带来的知识转移。正文用这三句承担\"关税改变分工\"\"收益不完全可测\"\"比较优势可随知识／技术变化\"三点；运输成本、非贸易品、国内分配与补偿政策不属该页表述（四页词面实测为 0），已标为本文所列。",
+        "en": "Registered verbatim (2026-11-03, curl 200, tag-stripped prose slice): the tariff definition \"Tariffs are taxes that governments place on imported goods for a variety of reasons.\"; the unmeasured gains \"the estimate of gains may be on the low side because some of the gains from trade are not measured especially well in economic statistics. For example, it is difficult to measure the potential advantages to consumers of having a variety of products available and a greater degree of competition among producers.\"; and the knowledge transfer sentence \"Perhaps the most important unmeasured factor is that trade between countries, especially when firms are splitting up the value chain of production, often involves a transfer of knowledge that can involve skills in production, technology, management, finance, and law.\". The page defines tariffs as taxes governments place on imported goods, notes that some gains from trade are poorly measured in the statistics (product variety and competition), and names the transfer of knowledge along value chains as the most important unmeasured factor. The body uses these three sentences for the tariff, the imperfectly measurable gains, and the changing-pattern claims; transport costs, nontradables, domestic distribution and compensation policy are not this page's statements (word faces measured at zero across all four pages) and are labelled the article's own."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "licenseNote": "Same OpenStax volume as sources 1-2: CC BY-NC-SA 4.0 per the page's own reuse statement; cite and link only, no reproduction of chapter text beyond short quotations.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-023-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-023-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bg-gsr-nfsv-gd-zs",
+      "author": "World Bank",
+      "title": "Trade in services (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BG.GSR.NFSV.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Trade in services (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Trade in services (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BG.GSR.NFSV.GD.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bn-gsr-gnfs-cd",
+      "author": "World Bank",
+      "title": "Net trade in goods and services (BoP, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BN.GSR.GNFS.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net trade in goods and services (BoP, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net trade in goods and services (BoP, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BN.GSR.GNFS.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bn-gsr-mrch-cd",
+      "author": "World Bank",
+      "title": "Net trade in goods (BoP, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BN.GSR.MRCH.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net trade in goods (BoP, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net trade in goods (BoP, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BN.GSR.MRCH.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-tax-intt-cn",
+      "author": "World Bank",
+      "title": "Taxes on international trade (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.TAX.INTT.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Taxes on international trade (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Taxes on international trade (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.TAX.INTT.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-0-unpaid-all",
+      "author": "World Bank",
+      "title": "Unpaid Workers (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.0.Unpaid.All",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Unpaid Workers (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Unpaid Workers (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.0.Unpaid.All); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-023-trade-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator TG.VAL.TOTL.GD.ZS: Merchandise trade (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TG.VAL.TOTL.GD.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国贸易开放度的长期变化；贸易额占 GDP 比重受经济体规模与转口贸易影响，不等于贸易收益。",
+        "en": "Used to show long-run changes in trade openness; the trade-to-GDP ratio depends on economy size and re-exports and is not the same as gains from trade."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator TG.VAL.TOTL.GD.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-023-merch-exports-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator TX.VAL.MRCH.CD.WT: Merchandise exports (current US$)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TX.VAL.MRCH.CD.WT",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国商品出口规模的长期扩张；现价美元出口额包含价格与汇率变化，不直接等同于出口数量或贸易收益。",
+        "en": "Used to show the long-run expansion of merchandise exports; current-dollar values mix price and exchange-rate changes and are not the same as export volumes or gains from trade."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator TX.VAL.MRCH.CD.WT, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21. 数值单位为万亿美元（世界银行现价美元原始值除以 1 万亿）。"
+    },
+    {
+      "id": "eco-023-terms-of-trade-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator TT.PRI.MRCH.XD.WD: Net barter terms of trade index (2015 = 100)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TT.PRI.MRCH.XD.WD",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国出口价格相对进口价格的变化；贸易条件改善意味着同等出口量可换取更多进口，但不直接等同于贸易收益或福利提高。",
+        "en": "Used to show changes in export prices relative to import prices; better terms of trade mean a given export volume buys more imports but do not translate directly into welfare gains."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator TT.PRI.MRCH.XD.WD, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-023-export-growth-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NE.EXP.GNFS.KD.ZG: Exports of goods and services (annual % growth)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.KD.ZG",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国出口量的周期波动；实际出口增速按不变价计算，与按现价美元计算的出口额变化不同。",
+        "en": "Used to show cyclical fluctuations in export volumes; real export growth is measured at constant prices and differs from current-dollar export values."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NE.EXP.GNFS.KD.ZG, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。沙特 1 小时/桶油、4 小时/蒲式耳玉米，美国 2 小时/桶油、1 小时/蒲式耳玉米，油的机会成本 0.25 与 2 蒲式耳玉米，玉米的机会成本 4 与 0.5 桶油，以及分工前 80 桶油、70 蒲式耳玉米和专业化后 100 桶油、100 蒲式耳玉米，均为 OpenStax 教学示例中的假设数字，不是真实产量或贸易数据。来源为 OpenStax 33.1、33.2 与世界银行贸易占 GDP 指标；世界银行页面标注 CC BY-4.0。未完成事实、学科、英文和页面复核，不得计入正式发布。首发登记中该 ID 状态仍为 planned，本文按要求保存为 writing，内容检查会报告状态不一致。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-03 第七十三轮：新增第四来源（OpenStax 33.4，curl 200）并逐字登记三句；33.2 补两句逐字；条件 2/4 与条件 3/5 的无出处部分按词面实测降级为本文所列；\"顺差不是福利\"改为本文判断；来源 3 取得正文用途并记录脚本渲染限制。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算机会成本：沙特 1/4=0.25 与 4，美国 2 与 0.5，贸易条件区间 0.25–2；分工前后合计 80/70→100/100（+20 桶油、+30 蒲式耳玉米）；练习 2：A 的 X=1/3、Y=3，B 的 X=1/2、Y=2",
+          "已补代入式 60×1+10×4=100 与 20×2+60×1=100，并声明只以劳动小时与实物单位计（无价格、无币种）",
+          "[待办已由 2026-11-03 补第四来源＋逐字登记并按词面实测拆分主张结案] 待办：适用条件 1–5、\"顺差不是福利\"、练习 3 未被任何 supports 覆盖；来源 3（世行 Trade % of GDP）在正文无对应论断",
+          "2026-11-03 处理方式：新增第四来源 33.4（curl 200），三条逐字引文分别承担\"关税改变分工\"\"部分收益难以在统计中衡量\"\"贸易带来知识转移因而成本结构会变\"；33.2 补两条逐字（全面领先仍可双方获益；以可消费的更多商品衡量收益）。条件 2（充分就业／资源流动／调整无摩擦）与条件 4（国内分配与补偿）**降级为本文所列**，依据是 33.1—33.4 四页剥标签后 full employment／mobility／transportation costs／nontradable／product differentiation／compensation／winners／losers 词面命中均为 0；条件 3 与 5 采用同一拆法（关税与多样性／知识转移有出处，运输成本与非贸易品无出处）。\"顺差不是福利\"改为本文依据两句逐字作出的判断，不再让来源承担该结论。来源 3 现已在正文取得用途（开放度衡量口径，不参与任何计算），并同时记录该页正文为脚本渲染、本机只能核到指标名 \"Trade (% of GDP)\"。",
+          "2026-11-03 练习 3 答案同步：原文把\"失业与分配冲突\"与关税并列为一类削减收益的渠道；现按同一拆法说明关税有逐字出处、其余为本文推断，避免让答案看起来像该页的原话。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（TG.VAL.TOTL.GD.ZS，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（TX.VAL.MRCH.CD.WT，1960—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（TT.PRI.MRCH.XD.WD，2005—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（NE.EXP.GNFS.KD.ZG，1971—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "已把\"即使美国两种都更高效\"改为\"即使一国…\"（原句与本例 1<2 小时自相矛盾）；\"分配不均\"改为\"未必均衡\"不作定论",
+          "[待办已由 2026-11-03 给来源 3 取得正文用途并记录取证限制结案] 待办：来源 3 的挂钩或删除需真人改 meta；2026-11-02 记录更正：ECO-022 已在 recommendedReading 中，正文点名与登记一致；本条仍开的只有\"来源 3 的挂钩或删除需按原文核对后改 supports\"。",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-03 来源 3 未删除而是取得用途：正文新增一句说明世界银行 \"Trade (% of GDP)\" 口径衡量开放度、不参与本篇计算，并写明该页正文脚本渲染、本机只核到指标名。若真人编辑认为该来源对本篇仍属多余，删除是正当选项，但需同步把 supports 与正文句一并撤除。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补 without adding resources 等与中文等值的表述，措辞自然",
+          "2026-11-03 en 与 zh 同步八处（含本文所列标注、四条逐字引文、误区行改写、练习 3 答案拆分）；en 仍不含中日韩字符。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (TG.VAL.TOTL.GD.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.MRCH.CD.WT, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (TT.PRI.MRCH.XD.WD, 2005–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NE.EXP.GNFS.KD.ZG, 1971–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已加就近引用与来源引导句；机会成本补单位（蒲式耳玉米/桶、桶油/蒲式耳）",
+          "2026-11-02 已处理（原记录：\"图 1 纵轴无单位且桶与蒲式耳共用刻度，需重做或注明示意\"）：选择\"注明\"路线，中英 figcaption 均加一句说明纵轴 0—100 只是各自数量的读数、桶与蒲式耳为不同实物单位且柱高不得跨单位比较；未改动柱高数值。",
+          "2026-11-02 复核通过：图 1 说明已写明桶与蒲式耳为不同实物单位、柱高不可跨单位比较（脚本当场读取 zh/en 正文断言，非人工口头结论）。",
+          "2026-11-02 复核通过：三条来源在正文均有就近归属（citationGaps 已为 0）（脚本当场读取 zh/en 正文断言，非人工口头结论）。",
+          "2026-11-02 状态说明：本类此前的待办（发布元数据 summary、示例币种、图 1 单位说明、来源就近归属）均已执行并通过断言复核；早期待办文字不再作为未结项保留，其内容记录在对应交付记录中。机器复核通过不等于发布许可，真人四类复核与签字仍是前置。",
+          "2026-11-03 复测：四条 URL 两版正文均在（新增 33.4 一条），访问日期两版各 4 处为 2026-11-03；新增 [n] 均在句末、不拆数字。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（TG.VAL.TOTL.GD.ZS，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（TX.VAL.MRCH.CD.WT，1960—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（TT.PRI.MRCH.XD.WD，2005—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（NE.EXP.GNFS.KD.ZG，1971—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao AI (MainAgent), independent AI-only second pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "verdict": "passed",
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "5dc907b130241fc33768d444c327a6eea5e284ed816d9372263885646975de9a"
+    },
+    "residualRisks": [
+      "OpenStax 33.1 逐字支持“能生产更多”的绝对优势定义；本文的小时/产量数字与“同样数量只需更少资源”的等价表述是教学设定，不冒充该页逐字句。",
+      "比较优势的静态结论依赖充分就业、资源可流动、机会成本不变等假设；关税、运输、非贸易品、分配与技术变化会改写结果。",
+      "贸易条件区间 0.25–2 与 80/70→100/100 为本文算例，不是真实国家产量或价格。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对 [1] OpenStax 33.1：绝对优势逐字为“A country has an absolute advantage ... if it can produce more of that good”；比较优势为更低机会成本；正文把“相同资源投入下等价于用更少资源”标为本文等价表述，`supports` 同步收窄，不再声称该页逐字给出 1/4 小时等数字。",
+          "核对 [2] 33.2：即使一国在所有产品上有绝对优势，双方仍可按比较优势专业化获益；墨西哥例逐字支持“可消费更多商品”。[4] 33.4：关税定义、产品多样性与竞争、价值链知识转移三句逐字登记；[3] World Bank 只用于开放度口径，不参与计算。",
+          "修正：来源导语由 `[1][2]` 改为 `[1][2][3][4]` 并移到 `## 来源` 下；英文图注 `labour`→`labor`；正文数字补“本文教学假设”。",
+          "复算：沙特 1h/桶油、4h/蒲式耳玉米；美国 2h/桶、1h/蒲式耳；机会成本 0.25/4 与 2/0.5；贸易条件 0.25–2；分工前 60×1+10×4=100、20×2+60×1=100，合计 80/70；专业化后 100/100，增 20 桶油、30 蒲式耳玉米；练习 1/3、3 与 1/2、2 正确。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 比较优势、规模与贸易、关税、贸易协定、价值链与分配效应 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (TG.VAL.TOTL.GD.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.MRCH.CD.WT, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (TT.PRI.MRCH.XD.WD, 2005–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NE.EXP.GNFS.KD.ZG, 1971–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英定义、表、算例、图、条件、误区、关联、练习与来源逐项对齐；英文 `labor` 统一，`absolute / comparative advantage`、`opportunity cost`、`terms of trade` 术语一致。",
+          "英文来源导语为 `[1][2][3][4]`；图 2 底部 `100-hour labor calculation` 与中文“100 小时劳动算例”对应；数字 80/70→100/100、0.25–2 一致。",
+          "英文绝对优势定义已与中文同步：只说“producing more”，再把“same output with fewer resources”标为本文等价表述。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 比较优势、规模与贸易、关税、贸易协定、价值链与分配效应 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (TG.VAL.TOTL.GD.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.MRCH.CD.WT, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (TT.PRI.MRCH.XD.WD, 2005–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NE.EXP.GNFS.KD.ZG, 1971–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (TG.VAL.TOTL.GD.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.MRCH.CD.WT, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (TT.PRI.MRCH.XD.WD, 2005–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NE.EXP.GNFS.KD.ZG, 1971–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "section-or-page-number",
+    "tokensOnlyZh": [
+      "33.3"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "自动 token 差集为 33.3；逐条核对为章节号、页码、脚注号或引用编号，不承担正文数量含义，属排版差异。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

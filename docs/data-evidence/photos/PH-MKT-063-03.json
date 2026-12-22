@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-MKT-063-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Centre_de_donn%C3%A9es_de_CloudHQ_%C3%A0_Lisses_(91),_France.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Centre_de_donn%C3%A9es_de_CloudHQ_%C3%A0_Lisses_%2891%29%2C_France.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Centre de données de CloudHQ à Lisses (91), France.png",
+  "institution": "Wikimedia Commons",
+  "author": "Institut national de l'information géographique et forestière",
+  "credit": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
+  "dateCreated": "2024-08-27",
+  "description": "Photographie aérienne du centre de données de CloudHQ à Lisses (91), France, prise le 27/08/2024 par l'IGN",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "b8125975563c3e0ddcb3ea112815e847778a7f707813120365ad83d7560e177a",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "b8125975563c3e0ddcb3ea112815e847778a7f707813120365ad83d7560e177a",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

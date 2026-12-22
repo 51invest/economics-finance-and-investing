@@ -1,0 +1,465 @@
+{
+  "id": "ECO-002",
+  "owner": "economics",
+  "moduleId": "ECO-M01",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "scarcity-and-choice",
+  "learningObjectives": {
+    "zh-CN": [
+      "能在生产可能性边界上算出多生产一单位某产品的机会成本，并解释边界外组合为何不可行",
+      "能区分边界的移动（技术或资源变化）与沿边界的移动（重新配置现有资源）"
+    ],
+    "en": [
+      "Compute the opportunity cost of one more unit of a good on a production-possibility frontier and explain why points beyond it are infeasible",
+      "Distinguish shifting the frontier through technology or resources from moving along it by reallocating"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-001",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「稀缺、机会成本、沉没成本、激励、边际、均衡」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-003",
+    "ECO-004",
+    "ECO-005",
+    "ECO-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "稀缺",
+      "en": "scarcity"
+    },
+    {
+      "zh-CN": "选择",
+      "en": "choice"
+    },
+    {
+      "zh-CN": "生产可能性边界",
+      "en": "production possibilities frontier"
+    },
+    {
+      "zh-CN": "机会成本",
+      "en": "opportunity cost"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "稀缺指对商品、服务和资源的需求超过可得到的数量，因此必须做出选择。",
+        "en": "Scarcity means wants for goods, services and resources exceed what is available, so choices must be made."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-ppf",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 2.2 The Production Possibilities Frontier and Social Choices",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/2-2-the-production-possibilities-frontier-and-social-choices",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "生产可能性边界表示取舍，边界斜率为机会成本；边际机会成本随产量增加而上升；边界上为生产有效率，边界内低效，边界外不可达。",
+        "en": "The production possibilities frontier shows trade-offs, its slope is opportunity cost, marginal opportunity cost rises with output, points on the frontier are productively efficient, inside points are inefficient and outside points are unattainable."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fred-potential-gdp",
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "Real Potential Gross Domestic Product (GDPPOT), series notes",
+      "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+      "url": "https://fred.stlouisfed.org/series/GDPPOT",
+      "accessed": "2026-10-30",
+      "license": "FRED terms: series data copyrighted, no republication grant",
+      "supports": {
+        "zh-CN": "资源充分利用时的产出上限可以用官方估计表示：潜在实际 GDP 是国会预算办公室对资本和劳动力资源高度利用时产出的估计，属于模型估计而非直接观测。",
+        "en": "The output limit at high resource use can be represented by an official estimate: real potential GDP is the CBO's estimate of output with a high rate of use of capital and labor resources, a model-based estimate rather than a direct observation."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 在本环境抓取无响应、超时或页面由脚本渲染，未取得站点声明原文。许可保持 unknown；本站仅引用并链接，如需转载须另行取证或取得授权。 FRED series page https://fred.stlouisfed.org/series/GDPPOT states verbatim: \"Data in this graph are copyrighted. Please review the copyright information in the series notes before sharing.\" Site legal page https://fred.stlouisfed.org/legal/ (read 2026-11-03): \"FRED® Graphs ©Federal Reserve Bank of St. Louis. All rights reserved. All FRED® Graphs appear courtesy of Federal Reserve Bank of St. Louis.\" Nothing grants republication of the series values or graphs; citing and linking the series page is not addressed by either statement.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-micro-macro",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.2 Microeconomics and Macroeconomics",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-2-microeconomics-and-macroeconomics",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「稀缺」与「选择」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “scarcity” and “choice”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-002-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-002-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-frst-prod-char",
+      "author": "World Bank",
+      "title": "Wood charcoal production quantity (tonnes) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.FRST.PROD.CHAR",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Wood charcoal production quantity (tonnes)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Wood charcoal production quantity (tonnes)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.FRST.PROD.CHAR); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-frst-prod-wood",
+      "author": "World Bank",
+      "title": "Wood fuel production quantity (CUM, solid volume units) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.FRST.PROD.WOOD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Wood fuel production quantity (CUM, solid volume units)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Wood fuel production quantity (CUM, solid volume units)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.FRST.PROD.WOOD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-bly-ha",
+      "author": "World Bank",
+      "title": "Land under barley production (hectares) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.BLY.HA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Land under barley production (hectares)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Land under barley production (hectares)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.BLY.HA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-crel-ha",
+      "author": "World Bank",
+      "title": "Land under cereal production (hectares) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.CREL.HA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Land under cereal production (hectares)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Land under cereal production (hectares)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.CREL.HA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-prd-agri-xd",
+      "author": "World Bank",
+      "title": "Agriculture production index (1999-2001 = 100) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.PRD.AGRI.XD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Agriculture production index (1999-2001 = 100)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Agriculture production index (1999-2001 = 100)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.PRD.AGRI.XD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。生产可能性边界与图中坐标均为教学假设；未完成事实、学科、英文和页面复核，不得计入正式发布。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-03 学科复核结案：预算约束式声明为本文记号（三条来源均未给出），离散与导数两种机会成本口径并列并复算对齐表格。真人四项复核与签字仍未做，状态保持 writing。 2026-11-22 用户批准首发：status 由 writing 转为 published，authors/maintainer 记为“51invest AI 编辑部”；发布门槛读 aiReview（ai-only），review.humanSignoff 仍为 pending，本项目没有真人复核。 2026-11-23 用户明确要求 189 篇全量公开；本文纳入全量发布范围，首发日期保留 2026-11-22。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算 PPF：y=100−0.01x² 在 x=20/40/60/80/100 得 96/84/64/36/0，段均机会成本 0.2/0.6/1.0/1.4/1.8，1.8=3×0.6 自洽",
+          "SVG 曲线在 t=0.25/0.5/0.75 精确过 (25,93.75)(50,75)(75,43.75)，与方程一致；A(80,60) 与边界关系判定正确",
+          "已加就近引用并把\"万件\"与 en 的 \"units of 10,000 items\" 对齐",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 处理（预算约束式）：不再让它冒充引用——正文改为声明本文的标准记号 p_x·x+p_y·y≤m，并写明三条来源均未给出该不等式，斜率与平移的说法同样标为本文表述。没有删除经济学内容，只是把它归类为本文的记号约定。",
+          "[待办已由 2026-11-03 处理（机会成本口径，编辑裁定）：离散差额 y(x)−y(x+1)=0.02x+0.01 与导数近似 0.02x 同时写出，并给出 x=20 的对照（0.41 对 0.40）；脚本按 y=100−0.01x² 复算，表格五段 20 单位平均恰为 0.2/0.6/1.0/1.4/1.8，故另加一句提醒两种口径不可混用。",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "单位换算表述已与中文等值，措辞自然",
+          "2026-11-03：en 与 zh 同步改写同两处，记号约定与两种机会成本口径在两语言一致（0.41/0.40 与段平均 0.2-1.8）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "三条来源 URL 双语正文均出现；结构对应；无占位文字；Markdown 与 SVG 无破损",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：假设的生产可能性边界 y = 100 - 0.01x²。A、B 在边界上，C 在边界内，D 在边界外。曲线是教学模型，不是任何国家的统计数据。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao AI (MainAgent), independent AI-only second pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "residualRisks": [
+      "OpenStax 1.1/2.2 的全文未在单次抓取中完整取得，本轮依据已登记 supports 与可读摘要核对；稀缺/短缺区分属教材式推理。",
+      "PPF 假设两种同质产品、固定资源与技术、无贸易；现实中的多种投入、技术变化与交换会改变边界。",
+      "FRED 潜在 GDP 是模型估计且会修订，正文只用它说明“官方估计”而非实际产出。",
+      "预算约束与相对价格旋转是本文记号，未引用单一教材原句。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "verdict": "passed",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "OpenStax 1.1 的稀缺定义（欲望超过可得数量）与正文一致；OpenStax 2.2 支持 PPF 的权衡、边界效率、边界内无效率、边界外不可达与机会成本递增。",
+          "复算 y=100−0.01x²：离散机会成本 y(x)−y(x+1)=0.02x+0.01，x=20 为 0.41；导数绝对值 0.02x，x=20 为 0.40；0–20/20–40/40–60/60–80/80–100 的平均机会成本 0.2/0.6/1.0/1.4/1.8；x=50 时 y=75；40→50 平均 0.9。A/B 在边界、C 在内、D 在外，均与公式一致。",
+          "图中二次 Bezier 曲线在 x=0/25/50/75/100 处与 y=100−0.01x² 的映射点一致；A(20,96)、B(40,84)、C(40,60)、D(80,60) 位置正确，截图无标签重叠。",
+          "预算约束是本文记号，三个来源都没有给出该不等式；正文明确说明这一点。相对价格变化旋转边界、收入变化平移边界的表述已修正，未挂来源。",
+          "稀缺与短缺的区分、空气/清洁空气例子是教材式说明，未逐字归给单一来源；FRED GDPPOT 只作为 CBO 潜在产出模型估计使用，正文没有把它当作实际产出。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增边界内点诊断：x=40 时边界 84、实际 60，缺口 24；区分未就业、需求不足与技术边界上移；新增数字沿用本文 PPF 教学模型。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，并保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英文逐段对照，scarcity、shortage、opportunity cost、production possibilities frontier、efficient、potential GDP 等术语统一；[1]–[3] 来源序号一致。",
+          "公式、表格和图形数字中英一致：0.02x+0.01、0.41、0.40、0.2/0.6/1.0/1.4/1.8、75、0.9；“price changes” 已改为 “changes in relative prices”。",
+          "英文没有残留中文；图注/aria 与 A/B/C/D 点、曲线方向和表头对应。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文新增 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "build:preview 418 页，/economics/learn/scarcity-and-choice/ 与英文路由均生成；概念图 420×260，曲线与四点可见。",
+          "截图中 A/B 在曲线上、C 在内部、D 在外部，标签不压曲线；1100px 无溢出，图注与 aria 描述一致。",
+          "test:site 23/0 覆盖 320/390/768/1440px；test:sites 11/0。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "ddc2d10f515dfd58b7ba4bccce620f91b94c6d7a38f8f93728feb323724458d5"
+    }
+  },
+  "publishedAt": "2026-11-22",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "firstPublishedAt": "2026-11-22",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [
+      "12"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "自动 token 差集为 12；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

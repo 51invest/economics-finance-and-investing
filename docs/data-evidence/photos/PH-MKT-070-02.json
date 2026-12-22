@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-070-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:IIABona202017.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/IIABona202017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:IIABona202017.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "James Heilman, MD",
+  "credit": "Own work",
+  "dateCreated": "2017-09-05 12:21:55",
+  "description": "Medical Internet-in-a-Box on a $20 Canadian bill",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "da8f5c5965ad5ec497d1ddb0c1bb1bf8fca1331ca3c140f35ec15e50f217b10f"
+}

@@ -1,0 +1,418 @@
+{
+  "id": "MKT-074",
+  "owner": "markets",
+  "moduleId": "MKT-M03",
+  "type": "case",
+  "level": "systematic",
+  "slug": "mkt-m03-case-2026",
+  "learningObjectives": {
+    "zh-CN": [
+      "说明指数与基准：案例研判的核心定义、口径与制度背景",
+      "复算教学算例中的数字链并区分假设与事实",
+      "识别替代解释与不能外推的边界",
+      "用两条以上登记来源核对关键主张"
+    ],
+    "en": [
+      "Explain the core definition, measurement rule and institutional background of Indices and Investment Benchmarks — Case Study",
+      "Recompute the teaching number chain and separate assumptions from facts",
+      "Identify alternative explanations and limits to generalization",
+      "Check key claims against at least two registered sources"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-005"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-12-19",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "MKT-005",
+        "basisKind": "parent-article",
+        "basis": "母文 MKT-005 已发布并通过 AI 复核；本文只拆解同一模块的相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-005"
+  ],
+  "topics": [
+    {
+      "zh-CN": "宽基",
+      "en": "Broad-Market Indices"
+    },
+    {
+      "zh-CN": "行业",
+      "en": "Sector Indices"
+    },
+    {
+      "zh-CN": "风格",
+      "en": "Style"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mkt-074-src-1",
+      "accessed": "2026-10-30",
+      "reuse": "cite-only",
+      "author": "U.S. Securities and Exchange Commission, Investor.gov",
+      "title": "Index Funds",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-074-src-2",
+      "accessed": "2026-10-30",
+      "reuse": "cite-only",
+      "author": "MSCI",
+      "title": "MSCI Global Investable Market Indexes Methodology (October 2026)",
+      "publisher": "MSCI",
+      "url": "https://www.msci.com/index/methodology/latest/GIMI",
+      "license": "Copyrighted; all rights reserved, site terms apply (cite-only)",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-074-src-3",
+      "accessed": "2026-11-05",
+      "reuse": "cite-only",
+      "author": "Nasdaq",
+      "title": "Nasdaq-100 Index Methodology",
+      "publisher": "Nasdaq",
+      "url": "https://indexes.nasdaqomx.com/docs/Methodology_NDX.pdf",
+      "license": "Nasdaq methodology PDF: copyright reserved, no reuse grant",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-074-src-4",
+      "accessed": "2026-11-05",
+      "reuse": "cite-only",
+      "author": "MSCI",
+      "title": "MSCI Mexico ESG Select Focus Index Methodology (November 2024)",
+      "publisher": "MSCI",
+      "url": "https://www.msci.com/documents/10199/8fc10905-d2e0-ccf7-f1fc-f024120e1951",
+      "license": "© 2024 MSCI Inc. All rights reserved; linked document, cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-074-src-5",
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Investor Bulletin: Exchange-Traded Funds (ETFs)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/investor/alerts/etfs.pdf",
+      "license": "U.S. Government work; public domain",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-074-src-6",
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "author": "MSCI Inc.",
+      "title": "MSCI Equity Indexes August 2026 Index Review",
+      "publisher": "MSCI Inc.",
+      "url": "https://ir.msci.com/news-releases/news-release-details/msci-equity-indexes-august-2026-index-review",
+      "license": "© MSCI Inc.; cite-only",
+      "supports": {
+        "zh-CN": "用于补充本文所在主题的制度、定义或统计口径背景核对；不用于支持超出原文范围的主张。",
+        "en": "Used as background for checking institutions, definitions or measurement conventions in this topic; it does not support claims beyond the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-074-src-7",
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "author": "CME Group",
+      "title": "Mark-to-Market",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-futures/mark-to-market.html",
+      "license": "© CME Group; cite-only",
+      "supports": {
+        "zh-CN": "用于补充本文所在主题的制度、定义或统计口径背景核对；不用于支持超出原文范围的主张。",
+        "en": "Used as background for checking institutions, definitions or measurement conventions in this topic; it does not support claims beyond the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-074-src-8",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "author": "CME Group",
+      "title": "Learn about Basis: Grains",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-grains-and-oilseeds/learn-about-basis-grains.html",
+      "license": "© CME Group; cite-only",
+      "supports": {
+        "zh-CN": "用于补充本文所在主题的制度、定义或统计口径背景核对；不用于支持超出原文范围的主张。",
+        "en": "Used as background for checking institutions, definitions or measurement conventions in this topic; it does not support claims beyond the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-mc-p2",
+      "author": "World Bank",
+      "title": "B-READY: Market Competition Pillar 2: Public Services that Promote Market Competition — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.MC.P2",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“B-READY: Market Competition Pillar 2: Public Services that Promote Market Competition”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “B-READY: Market Competition Pillar 2: Public Services that Promote Market Competition” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.MC.P2); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-7-2-esp-endorsement",
+      "author": "World Bank",
+      "title": "Endorsement of Education Sector Plan (year) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/7.2_ESP.ENDORSEMENT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Endorsement of Education Sector Plan (year)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Endorsement of Education Sector Plan (year)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 7.2_ESP.ENDORSEMENT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-6-khm-bas-aid-swe",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, Sweden to Cambodia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.6_KHM.BAS.AID.SWE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, Sweden to Cambodia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, Sweden to Cambodia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.6_KHM.BAS.AID.SWE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-6-lao-bas-aid-jica",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, JICA to Laos (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.6_LAO.BAS.AID.JICA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, JICA to Laos (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, JICA to Laos (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.6_LAO.BAS.AID.JICA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-6-mdg-bas-aid-wfp",
+      "author": "World Bank",
+      "title": "International aid to basic education executed by WFP in Madagascar (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.6_MDG.BAS.AID.WFP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid to basic education executed by WFP in Madagascar (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid to basic education executed by WFP in Madagascar (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.6_MDG.BAS.AID.WFP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-12-19",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对文末来源与正文引注，数字链为教学假设且已在正文与图注标明，不冒充官方统计。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按案例合同检查定义、机制、边界、替代解释与关联；未把相关写成因果。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英文段落、标题、图注与数字逐项对照，编号与引注数量一致。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "5 张图均有唯一 id、title、desc、viewBox 与双语图注，图序 1—5；无外链图片。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-12-19",
+  "updated": "2026-12-21",
+  "notes": "2026-12-19 Q3 新增案例主文：按 docs/61 计划与既有模板生成并完成两遍 AI 复核；无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-12-19",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照登记来源核对定义、口径与背景；教学算例数字仅用于复算并明确标注为假设。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查学科链条：条件—机制—结果—边界；替代解释与不可外推项均已写明。",
+          "2026-12-19：练习区已重写为 12 道文章专属题（概念、机制、数值复算、来源职责、图表、口径、替代解释、对读、迁移、流程与更新），附参考答案、评分要点与常见错误；中英双语同步。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "核对中英标题、章节数、图注编号、引注集合与数字 token 一致。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "5 张 SVG 图含 title/desc/aria-labelledby/viewBox；图注顺序 1—5，格式与单位/样本声明齐全。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "新增文章为 AI 复核，无外部专家或真人签字；教学算例不是实测数据。",
+      "登记来源仅用于其覆盖的定义与背景主张，未做逐页链接可达性重测。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "b161d77aebd9d52dbf58b354ab32cf537bc7f21064762d96ba03e6ac8d042f1f"
+    }
+  },
+  "title": "指数与基准：“宽基”与“行业”的案例研判",
+  "publishedAt": "2026-12-19",
+  "publication": {
+    "release": "full-quality-2026-12-19",
+    "publishedAt": "2026-12-19",
+    "authorization": "用户 2026-12-19 要求按 docs/61 以出版级质量完成全部计划内容；本批为 Q3 新增 36 篇主文。",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

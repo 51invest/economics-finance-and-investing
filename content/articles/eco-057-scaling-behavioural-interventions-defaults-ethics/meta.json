@@ -1,0 +1,414 @@
+{
+  "id": "ECO-057",
+  "owner": "economics",
+  "moduleId": "ECO-M20",
+  "type": "concept",
+  "level": "systematic",
+  "slug": "scaling-behavioural-interventions-defaults-ethics",
+  "learningObjectives": {
+    "zh-CN": [
+      "区分默认选项、显著性和社会规范三类干预。",
+      "用效应量×覆盖人数×成本估算规模化后的净效果。",
+      "判断默认选项在什么条件下越界，如何设计可退出机制。"
+    ],
+    "en": [
+      "Distinguish defaults, salience and social-norm interventions.",
+      "Estimate scaled net effect using effect size × reach × cost.",
+      "Judge when a default crosses the line and how to design opt-out."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-030"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-25",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-030",
+        "basisKind": "shared-coverage",
+        "basis": "前置文章 ECO-030 已通过 AI 复核与内容合同"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-046",
+    "RES-031",
+    "FIN-039"
+  ],
+  "topics": [
+    {
+      "zh-CN": "行为干预",
+      "en": "Behavioural interventions"
+    },
+    {
+      "zh-CN": "规模化与伦理",
+      "en": "Scale-up and ethics"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mullainathan-thaler-behavioral-economics",
+      "author": "Sendhil Mullainathan and Richard H. Thaler",
+      "title": "Behavioral Economics",
+      "publisher": "Econlib, The Concise Encyclopedia of Economics",
+      "url": "https://www.econlib.org/library/Enc/BehavioralEconomics.html",
+      "accessed": "2026-10-30",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "支持有限理性、启发式与默认选项的行为经济学框架。",
+        "en": "Supports the behavioural-economics framework of bounded rationality, heuristics and defaults."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. Before any reproduction, Liberty Fund’s reuse statement must be re-checked; this article remains cite-only.",
+      "citeAs": [
+        "Econlib 行为经济学",
+        "Econlib behavioural entry"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "worldbank-wdr-2015-mind-society-behavior",
+      "author": "World Bank",
+      "title": "World Development Report 2015: Mind, Society, and Behavior",
+      "publisher": "World Bank",
+      "url": "https://documents1.worldbank.org/curated/en/645741468339541646/txt/World-development-report-2015-mind-society-and-behavior.txt",
+      "license": "CC BY 3.0 IGO",
+      "supports": {
+        "zh-CN": "支持发展政策中的行为洞察、社会规范与规模化的证据边界。",
+        "en": "Supports behavioural insights, social norms and the evidence boundaries of scale-up in development policy."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "oecd-behavioural-insights-public-policy",
+      "author": "OECD",
+      "title": "Behavioural Insights and Public Policy: Lessons from Around the World",
+      "publisher": "OECD Publishing",
+      "url": "https://www.oecd.org/en/publications/behavioural-insights-and-public-policy_9789264270480-en.html",
+      "license": "OECD publishing terms; citation only",
+      "licenseNote": "仅引用与链接，未转载原文；具体许可以发布页为准。",
+      "supports": {
+        "zh-CN": "支持行为洞察在公共服务中的政策设计与实施经验。",
+        "en": "Supports policy design and implementation experience of behavioural insights in public services."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-23",
+      "reuse": "cite-only",
+      "id": "bit-east-2014",
+      "author": "Behavioural Insights Team",
+      "title": "EAST: Four Simple Ways to Apply Behavioural Insights",
+      "publisher": "Behavioural Insights Team",
+      "url": "https://www.bi.team/publications/east-four-simple-ways-to-apply-behavioural-insights/",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseNote": "仅引用与链接，不转载原文；页面标注 © Behavioural Insights Ltd and licensed under CC BY-NC-SA 4.0：https://www.bi.team/publications/east-four-simple-ways-to-apply-behavioural-insights/（2026-11-23 核对）。正文默认、提醒和成本数字为教学假设。",
+      "supports": {
+        "zh-CN": "支持 EAST 框架（容易、吸引、社会、及时）与低成本干预。",
+        "en": "Supports the EAST framework (easy, attractive, social, timely) and low-cost interventions."
+      },
+      "citeAs": [
+        "Behavioural Insights Team"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-057-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-057-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-hd-hcip-otjl-ma",
+      "author": "World Bank",
+      "title": "Human capital index plus (HCI+): on-the-job learning pillar score, male (scale -30–87) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/HD_HCIP_OTJL_MA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Human capital index plus (HCI+): on-the-job learning pillar score, male (scale -30–87)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Human capital index plus (HCI+): on-the-job learning pillar score, male (scale -30–87)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator HD_HCIP_OTJL_MA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-hd-hcip-otjl-to",
+      "author": "World Bank",
+      "title": "Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30–87) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/HD_HCIP_OTJL_TO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30–87)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30–87)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator HD_HCIP_OTJL_TO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-hd-hcip-ovrl-fe",
+      "author": "World Bank",
+      "title": "Human capital index plus (HCI+): overall score, female (scale 0–325) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/HD_HCIP_OVRL_FE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Human capital index plus (HCI+): overall score, female (scale 0–325)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Human capital index plus (HCI+): overall score, female (scale 0–325)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator HD_HCIP_OVRL_FE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-hd-hcip-ovrl-ma",
+      "author": "World Bank",
+      "title": "Human capital index plus (HCI+): overall score, male (scale 0–325) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/HD_HCIP_OVRL_MA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Human capital index plus (HCI+): overall score, male (scale 0–325)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Human capital index plus (HCI+): overall score, male (scale 0–325)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator HD_HCIP_OVRL_MA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-si-pov-sopo",
+      "author": "World Bank",
+      "title": "Poverty headcount ratio at societal poverty line (% of population) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.POV.SOPO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Poverty headcount ratio at societal poverty line (% of population)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Poverty headcount ratio at societal poverty line (% of population)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SI.POV.SOPO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对行为经济学、WDR 2015、OECD 行为洞察与 BIT EAST：默认、显著性、社会规范与伦理边界均在来源范围；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "覆盖 ECO-M20 五点：有限理性、偏好、实验、行为干预、医疗公共服务均有独立段落。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英术语、数字、单位和三图注逐项对照，英文重写。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "三图 title/desc/aria 完整，id 唯一，编号连续。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 内容二期：ECO-M20 第三主文，行为干预规模化与默认选项伦理；数字为教学假设。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "verdict": "passed",
+    "residualRisks": [
+      "AI-only review; no human subject, translation or legal sign-off."
+    ],
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Checked behavioural economics, WDR 2015, OECD behavioural insights and BIT EAST: defaults, salience, norms and ethics stay within scope; numbers are teaching assumptions.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Compared terms, numbers, units and all three captions; English is rewritten.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "A fourth boundary-check figure was added with four article-specific conditions; bilingual labels and caption were checked after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "64817dcfe48667036f5bfe31686c4e5fe39dc9ce3164d14192afed4e4d0277b5"
+    }
+  },
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "phase2-276-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求完成内容二期：极质量补齐 41 个薄模块与 8 篇短文",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

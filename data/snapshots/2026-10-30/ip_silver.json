@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-10-30",
+  "seriesId": "IP_SILVER",
+  "titleZh": "白银与工业活动",
+  "titleEn": "Silver and industrial activity",
+  "sources": [
+    {
+      "name": "Board of Governors of the Federal Reserve System",
+      "dataset": "G.17 Industrial Production and Capacity Utilization, Industrial Production: Major Industry Groups, Total index (seasonally adjusted)",
+      "url": "https://www.federalreserve.gov/releases/g17/current/default.htm",
+      "file": "https://www.federalreserve.gov/releases/g17/data/FRB_g17_xml.zip",
+      "definition": "Monthly index of total U.S. industrial production, seasonally adjusted, index 2017 = 100.",
+      "license": "U.S. Government work (public domain), 17 U.S.C. 105",
+      "attribution": "Board of Governors of the Federal Reserve System, G.17 Industrial Production and Capacity Utilization."
+    },
+    {
+      "name": "World Bank Commodity Markets",
+      "dataset": "World Bank Commodity Price Data (The Pink Sheet), Monthly Prices",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "file": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "lastUpdated": "2026-10-02",
+      "definition": "Monthly commodity prices, nominal U.S. dollars per unit.",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "attribution": "World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0."
+    }
+  ],
+  "definition": "Monthly U.S. industrial production (G.17 total index, seasonally adjusted) paired with the World Bank Pink Sheet monthly silver price in USD per troy ounce, both also rebased to 2024-01 = 100.",
+  "units": {
+    "US_INDUSTRIAL_PRODUCTION": "index, 2017 = 100",
+    "SILVER_MONTHLY": "USD per troy ounce",
+    "IP_INDEX": "index, 2024-01 = 100",
+    "SILVER_INDEX": "index, 2024-01 = 100"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "industrial production is seasonally adjusted at source; commodity prices are not adjusted",
+  "derived": {
+    "US_INDUSTRIAL_PRODUCTION": "Source monthly observation, no interpolation.",
+    "SILVER_MONTHLY": "Source monthly observation, no interpolation.",
+    "IP_INDEX": "Industrial production divided by the 2024-01 value, times 100.",
+    "SILVER_INDEX": "Silver price divided by the 2024-01 value, times 100."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2026-09"
+  },
+  "retrievedAt": "2026-11-01",
+  "license": {
+    "name": "Combined: U.S. Government work (public domain) and CC BY 4.0 (World Bank)",
+    "attribution": "Board of Governors of the Federal Reserve System, G.17; World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0.",
+    "note": "The snapshot records both source licences. Federal Reserve statistical releases carry no express reuse restriction on the release page; the Board's disclaimer of endorsement still applies. No endorsement is implied. This record is not a legal opinion."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/fed-g17/FRB_g17_xml.zip",
+      "bytes": 8602026,
+      "sha256": "ffce0f80c98dafb677da7ac970523072b83246a02e7a81d0cd8e9fe4bc577c96"
+    },
+    {
+      "file": "data/raw/worldbank/CMO-Historical-Data-Monthly.xlsx",
+      "bytes": 586099,
+      "sha256": "ea1c350827878ea3bbe30e3cda16a13fd3bd5b409b8458940dc94a36b5a33154"
+    }
+  ],
+  "plotSeries": [
+    {
+      "id": "IP_INDEX",
+      "label": "US industrial production",
+      "color": "#077769",
+      "sourceId": "US_INDUSTRIAL_PRODUCTION",
+      "sourceUnit": "index, 2017 = 100",
+      "sourceMin": 99.2223,
+      "sourceMax": 103.9506
+    },
+    {
+      "id": "SILVER_INDEX",
+      "label": "Silver",
+      "color": "#7f8c93",
+      "sourceId": "SILVER_MONTHLY",
+      "sourceUnit": "USD per troy ounce",
+      "sourceMin": 22.7,
+      "sourceMax": 92.1
+    }
+  ],
+  "quality": {
+    "observations": 33,
+    "missingValues": 0,
+    "minDate": "2024-01",
+    "maxDate": "2026-09",
+    "productionMinimum": 99.2223,
+    "productionMaximum": 103.9506,
+    "priceMinimum": 22.7,
+    "priceMaximum": 92.1,
+    "indexMinimum": 99.1266,
+    "indexMaximum": 402.1834
+  },
+  "observations": [
+    {
+      "month": "2024-01",
+      "US_INDUSTRIAL_PRODUCTION": 99.2223,
+      "SILVER_MONTHLY": 22.9,
+      "IP_INDEX": 100.0,
+      "SILVER_INDEX": 100.0
+    },
+    {
+      "month": "2024-02",
+      "US_INDUSTRIAL_PRODUCTION": 100.285,
+      "SILVER_MONTHLY": 22.7,
+      "IP_INDEX": 101.071,
+      "SILVER_INDEX": 99.1266
+    },
+    {
+      "month": "2024-03",
+      "US_INDUSTRIAL_PRODUCTION": 100.4575,
+      "SILVER_MONTHLY": 24.5,
+      "IP_INDEX": 101.2449,
+      "SILVER_INDEX": 106.9869
+    },
+    {
+      "month": "2024-04",
+      "US_INDUSTRIAL_PRODUCTION": 100.2434,
+      "SILVER_MONTHLY": 27.5,
+      "IP_INDEX": 101.0291,
+      "SILVER_INDEX": 120.0873
+    },
+    {
+      "month": "2024-05",
+      "US_INDUSTRIAL_PRODUCTION": 100.863,
+      "SILVER_MONTHLY": 29.4,
+      "IP_INDEX": 101.6536,
+      "SILVER_INDEX": 128.3843
+    },
+    {
+      "month": "2024-06",
+      "US_INDUSTRIAL_PRODUCTION": 100.894,
+      "SILVER_MONTHLY": 29.6,
+      "IP_INDEX": 101.6848,
+      "SILVER_INDEX": 129.2576
+    },
+    {
+      "month": "2024-07",
+      "US_INDUSTRIAL_PRODUCTION": 99.9757,
+      "SILVER_MONTHLY": 29.8,
+      "IP_INDEX": 100.7593,
+      "SILVER_INDEX": 130.131
+    },
+    {
+      "month": "2024-08",
+      "US_INDUSTRIAL_PRODUCTION": 100.4309,
+      "SILVER_MONTHLY": 28.5,
+      "IP_INDEX": 101.2181,
+      "SILVER_INDEX": 124.4541
+    },
+    {
+      "month": "2024-09",
+      "US_INDUSTRIAL_PRODUCTION": 99.8084,
+      "SILVER_MONTHLY": 30.1,
+      "IP_INDEX": 100.5907,
+      "SILVER_INDEX": 131.441
+    },
+    {
+      "month": "2024-10",
+      "US_INDUSTRIAL_PRODUCTION": 99.4695,
+      "SILVER_MONTHLY": 32.4,
+      "IP_INDEX": 100.2491,
+      "SILVER_INDEX": 141.4847
+    },
+    {
+      "month": "2024-11",
+      "US_INDUSTRIAL_PRODUCTION": 99.2925,
+      "SILVER_MONTHLY": 31.1,
+      "IP_INDEX": 100.0708,
+      "SILVER_INDEX": 135.8079
+    },
+    {
+      "month": "2024-12",
+      "US_INDUSTRIAL_PRODUCTION": 100.3273,
+      "SILVER_MONTHLY": 30.8,
+      "IP_INDEX": 101.1137,
+      "SILVER_INDEX": 134.4978
+    },
+    {
+      "month": "2025-01",
+      "US_INDUSTRIAL_PRODUCTION": 100.0647,
+      "SILVER_MONTHLY": 30.4,
+      "IP_INDEX": 100.849,
+      "SILVER_INDEX": 132.7511
+    },
+    {
+      "month": "2025-02",
+      "US_INDUSTRIAL_PRODUCTION": 101.0993,
+      "SILVER_MONTHLY": 32.2,
+      "IP_INDEX": 101.8917,
+      "SILVER_INDEX": 140.6114
+    },
+    {
+      "month": "2025-03",
+      "US_INDUSTRIAL_PRODUCTION": 101.0404,
+      "SILVER_MONTHLY": 33.2,
+      "IP_INDEX": 101.8324,
+      "SILVER_INDEX": 144.9782
+    },
+    {
+      "month": "2025-04",
+      "US_INDUSTRIAL_PRODUCTION": 101.1279,
+      "SILVER_MONTHLY": 32.2,
+      "IP_INDEX": 101.9205,
+      "SILVER_INDEX": 140.6114
+    },
+    {
+      "month": "2025-05",
+      "US_INDUSTRIAL_PRODUCTION": 100.9655,
+      "SILVER_MONTHLY": 32.8,
+      "IP_INDEX": 101.7569,
+      "SILVER_INDEX": 143.2314
+    },
+    {
+      "month": "2025-06",
+      "US_INDUSTRIAL_PRODUCTION": 101.4785,
+      "SILVER_MONTHLY": 36.0,
+      "IP_INDEX": 102.2739,
+      "SILVER_INDEX": 157.2052
+    },
+    {
+      "month": "2025-07",
+      "US_INDUSTRIAL_PRODUCTION": 101.894,
+      "SILVER_MONTHLY": 37.7,
+      "IP_INDEX": 102.6926,
+      "SILVER_INDEX": 164.6288
+    },
+    {
+      "month": "2025-08",
+      "US_INDUSTRIAL_PRODUCTION": 101.6247,
+      "SILVER_MONTHLY": 38.2,
+      "IP_INDEX": 102.4212,
+      "SILVER_INDEX": 166.8122
+    },
+    {
+      "month": "2025-09",
+      "US_INDUSTRIAL_PRODUCTION": 101.668,
+      "SILVER_MONTHLY": 42.8,
+      "IP_INDEX": 102.4649,
+      "SILVER_INDEX": 186.8996
+    },
+    {
+      "month": "2025-10",
+      "US_INDUSTRIAL_PRODUCTION": 101.2195,
+      "SILVER_MONTHLY": 49.4,
+      "IP_INDEX": 102.0129,
+      "SILVER_INDEX": 215.7205
+    },
+    {
+      "month": "2025-11",
+      "US_INDUSTRIAL_PRODUCTION": 101.0344,
+      "SILVER_MONTHLY": 50.4,
+      "IP_INDEX": 101.8263,
+      "SILVER_INDEX": 220.0873
+    },
+    {
+      "month": "2025-12",
+      "US_INDUSTRIAL_PRODUCTION": 101.4941,
+      "SILVER_MONTHLY": 62.3,
+      "IP_INDEX": 102.2896,
+      "SILVER_INDEX": 272.0524
+    },
+    {
+      "month": "2026-01",
+      "US_INDUSTRIAL_PRODUCTION": 101.0388,
+      "SILVER_MONTHLY": 92.1,
+      "IP_INDEX": 101.8307,
+      "SILVER_INDEX": 402.1834
+    },
+    {
+      "month": "2026-02",
+      "US_INDUSTRIAL_PRODUCTION": 101.9053,
+      "SILVER_MONTHLY": 81.9,
+      "IP_INDEX": 102.704,
+      "SILVER_INDEX": 357.6419
+    },
+    {
+      "month": "2026-03",
+      "US_INDUSTRIAL_PRODUCTION": 101.7336,
+      "SILVER_MONTHLY": 77.9,
+      "IP_INDEX": 102.531,
+      "SILVER_INDEX": 340.1747
+    },
+    {
+      "month": "2026-04",
+      "US_INDUSTRIAL_PRODUCTION": 102.5768,
+      "SILVER_MONTHLY": 75.9,
+      "IP_INDEX": 103.3808,
+      "SILVER_INDEX": 331.441
+    },
+    {
+      "month": "2026-05",
+      "US_INDUSTRIAL_PRODUCTION": 102.7232,
+      "SILVER_MONTHLY": 78.0,
+      "IP_INDEX": 103.5283,
+      "SILVER_INDEX": 340.6114
+    },
+    {
+      "month": "2026-06",
+      "US_INDUSTRIAL_PRODUCTION": 102.961,
+      "SILVER_MONTHLY": 66.7,
+      "IP_INDEX": 103.768,
+      "SILVER_INDEX": 291.2664
+    },
+    {
+      "month": "2026-07",
+      "US_INDUSTRIAL_PRODUCTION": 103.2006,
+      "SILVER_MONTHLY": 58.8,
+      "IP_INDEX": 104.0095,
+      "SILVER_INDEX": 256.7686
+    },
+    {
+      "month": "2026-08",
+      "US_INDUSTRIAL_PRODUCTION": 103.2664,
+      "SILVER_MONTHLY": 65.4,
+      "IP_INDEX": 104.0758,
+      "SILVER_INDEX": 285.5895
+    },
+    {
+      "month": "2026-09",
+      "US_INDUSTRIAL_PRODUCTION": 103.9506,
+      "SILVER_MONTHLY": 64.6,
+      "IP_INDEX": 104.7654,
+      "SILVER_INDEX": 282.0961
+    }
+  ]
+}

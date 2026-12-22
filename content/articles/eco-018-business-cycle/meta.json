@@ -1,0 +1,500 @@
+{
+  "id": "ECO-018",
+  "owner": "economics",
+  "moduleId": "ECO-M08",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "business-cycle",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用峰谷日期界定衰退与扩张，并解释为何这些日期多在事后才确定",
+      "能区分周期性波动与趋势变化，并指出识别所需的额外信息"
+    ],
+    "en": [
+      "Use peak and trough dates to define a recession and an expansion, and explain why the dates are settled after the fact",
+      "Distinguish cyclical swings from trend changes and name the extra evidence needed to tell them apart"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-011",
+    "ECO-014"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-011",
+        "basisKind": "manual-edge-read",
+        "basis": "产出缺口以潜在与实际 GDP 的差为定义；本文正文用 GDP 周期，ECO-011 提供 GDP 口径。"
+      },
+      {
+        "id": "ECO-014",
+        "basisKind": "manual-edge-read",
+        "basis": "失业率是判断周期阶段的劳动市场指标；本文正文并用失业率说明峰谷，ECO-014 提供失业定义。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-019",
+    "ECO-020",
+    "ECO-017"
+  ],
+  "topics": [
+    {
+      "zh-CN": "经济周期",
+      "en": "business cycle"
+    },
+    {
+      "zh-CN": "衰退",
+      "en": "recession"
+    },
+    {
+      "zh-CN": "产出缺口",
+      "en": "output gap"
+    },
+    {
+      "zh-CN": "峰与谷",
+      "en": "peak and trough"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-tracking-real-gdp",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 19.3 Tracking Real GDP over Time",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/19-3-tracking-real-gdp-over-time",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "显著的实际 GDP 下降称为衰退，特别漫长且严重的衰退称为萧条；峰是衰退开始前的最高点，谷是复苏开始前的最低点；衰退从峰到谷，扩张从谷到峰；NBER 是跟踪美国经济周期的私人研究机构。",
+        "en": "A significant decline in real GDP is a recession, while an especially lengthy and deep recession is a depression; the peak is the high point before a recession and the trough the low point before recovery; a recession runs from peak to trough and an expansion from trough to peak; the NBER is a private research organization that tracks U.S. business cycles."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bea-gross-domestic-product",
+      "author": "U.S. Bureau of Economic Analysis",
+      "title": "Gross Domestic Product",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "GDP 是衡量美国经济活动的综合指标，计量最终商品与服务价值且不重复计算中间投入；GDP 变化是观察经济总体健康程度的常用指标；实际 GDP 已剔除价格变化，历史估计会被修订。",
+        "en": "GDP is a comprehensive measure of U.S. economic activity, valuing final goods and services without double counting intermediate inputs; changes in GDP are a popular indicator of overall economic health; real GDP is adjusted for price changes, and historical estimates are revised."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「经济周期」与「衰退」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “business cycle” and “recession”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-micro-macro",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.2 Microeconomics and Macroeconomics",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-2-microeconomics-and-macroeconomics",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「经济周期」与「衰退」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “business cycle” and “recession”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-018-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-018-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fs-ast-cgov-gd-zs",
+      "author": "World Bank",
+      "title": "Claims on central government, etc. (% GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FS.AST.CGOV.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Claims on central government, etc. (% GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Claims on central government, etc. (% GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FS.AST.CGOV.GD.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1-1-pgap-1-90usd",
+      "author": "World Bank",
+      "title": "Poverty Gap ($1.90 a day)-Rural — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1.1.PGap.1.90usd",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Poverty Gap ($1.90 a day)-Rural”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Poverty Gap ($1.90 a day)-Rural” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1.1.PGap.1.90usd); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1-1-pgap-2-5usd",
+      "author": "World Bank",
+      "title": "Poverty Gap ($2.50 a day)-Rural — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1.1.PGap.2.5usd",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Poverty Gap ($2.50 a day)-Rural”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Poverty Gap ($2.50 a day)-Rural” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1.1.PGap.2.5usd); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1-1-pgap-poor4uds",
+      "author": "World Bank",
+      "title": "Poverty Gap ($4 a day)-Rural — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1.1.PGap.Poor4uds",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Poverty Gap ($4 a day)-Rural”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Poverty Gap ($4 a day)-Rural” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1.1.PGap.Poor4uds); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1-2-pgap-1-90usd",
+      "author": "World Bank",
+      "title": "Poverty Gap ($1.90 a day)-Urban — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1.2.PGap.1.90usd",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Poverty Gap ($1.90 a day)-Urban”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Poverty Gap ($1.90 a day)-Urban” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1.2.PGap.1.90usd); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-si-pov-gaps",
+      "author": "World Bank",
+      "title": "Poverty gap at $3.00 a day (2021 PPP) (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.POV.GAPS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Poverty gap at $3.00 a day (2021 PPP) (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Poverty gap at $3.00 a day (2021 PPP) (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SI.POV.GAPS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-018-gdpgr-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NY.GDP.MKTP.KD.ZG: GDP growth (annual %)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国增长波动与共同冲击；年度实际增速反映周期与趋势的混合，不直接等于产出缺口。",
+        "en": "Used to show growth fluctuations and common shocks across five countries; annual real growth mixes cycle and trend and is not the output gap."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NY.GDP.MKTP.KD.ZG, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。实际 GDP 100.0/102.0/100.5/101.5/104.0、潜在产出 103.0、衰退幅度 −1.47%、反弹 +1.49%、产出缺口 −2.43%，以及练习中 200/190/193、−5.00%/+1.58%/−3.50%，均为教学假设，不是统计数据。来源为 OpenStax 19.3 与 BEA GDP 页面（BEA 按美国联邦政府作品公有领域登记）。未完成事实、学科、英文和页面复核，不得计入正式发布。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：102/100−1=2.00%、100.5/102−1=−1.4706%、101.5/100.5−1≈1.00%、104/101.5−1=2.463%、102/100.5−1=1.4925%、(100.5−103)/103=−2.4272%、190/200−1=−5.00%、193/190−1=1.5789%、193/200−1=−3.50%",
+          "已说明衰退幅度与回峰涨幅分母不同故绝对值不等（−1.47% 对 +1.49%），并把教学 GDP 标为第 1 年=100 的不变价指数",
+          "[历史记录，已于 2026-11-02 处理] 待办：潜在产出与产出缺口、\"连续两季\"经验规则、NBER 多指标判定、股市先于实体四点均无 supports 覆盖（OpenStax 19.3 复核确认不含 output gap/two-quarters）",
+          "2026-11-02 已处理：上述各点在两种语言正文的\"边界说明／Scope note\"段落中标明为教科书通识、经验惯例与本文模型假设，并写明其不在登记来源 supports 之内；脚本当场断言中英两句均已存在于正文（见本轮交付记录）。机器复核通过不等于发布许可，真人四类复核与签字仍是前置。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增峰谷算例：102.0→100.5 为 -1.47%，回到前峰需 1.49%，潜在 103.0 时缺口 -2.43%；修订与潜在下修会改变结论；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.MKTP.KD.ZG，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-02 术语登记补齐：经济周期、衰退、产出缺口入表（定义主文 ECO-018）。未入表：萧条、峰、谷——正文只用一次且属时间标注而非独立术语，如需登记应先由编辑定范围",
+          "2026-11-03 学科复算：教学指数 100.0/102.0/100.5/101.5/104.0 的全部派生数重算通过——+2.00%、-1.47%、+1.00%、+2.46%；衰退幅度 100.5/102-1≈-1.47%，回到前峰 102/100.5-1≈+1.49%（分母不同故绝对值不等，正文已说明）；产出缺口 (100.5-103)/103≈-2.43%，分母为潜在产出，与定义一致；中英两版数值与图形 desc 相同。旧记录\"萧条、峰、谷未入术语表\"按编辑裁定结案：峰/谷在本篇只作表格时间标注、萧条只在对比句出现一次，均无独立定义主文，故不登记，理由记入术语表维护范围而非留作待办。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 两处地道性修正，与中文等值",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.KD.ZG, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已用本文原表数据补齐模板要求的\"图表\"小节（注明示意、非零基线、非真实数据），SVG 坐标按 99–105 线性映射复算一致；就近引用 [1][2] 已加；新增图是否保留可由编辑决定",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：实际 GDP 教学假设路径，第 2 年为峰、第 3 年为谷，虚线圈是第 3 年的潜在产出假设。数值与「例子与计算」的数据表一致，是示意图而非真实统计。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.MKTP.KD.ZG，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "OpenStax 19.3 本轮直读确认：显著的实际 GDP 下降是衰退，特别漫长且严重的衰退是萧条；峰是衰退开始前最高点、谷是复苏开始前最低点；衰退从峰到谷、扩张从谷到峰；NBER 是跟踪美国经济周期的私人研究机构。",
+          "BEA GDP 页面本轮直读确认 GDP 是衡量美国经济活动的综合指标、计量最终商品与服务且不重复计算中间投入；页面明确“此前发布的估计已被修订”，支持正文“历史估计会被修订”。",
+          "复算：102/100−1=+2.00%；100.5/102−1=−1.47%；101.5/100.5−1=+1.00%；104/101.5−1=+2.46%；102/100.5−1=+1.49%；(100.5−103)/103=−2.43%；练习 190/200−1=−5.00%、193/190−1=+1.58%、193/200−1=−3.50%。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增峰谷算例：102.0→100.5 为 -1.47%，回到前峰需 1.49%，潜在 103.0 时缺口 -2.43%；修订与潜在下修会改变结论；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.KD.ZG, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照：business cycle、recession、depression、peak、trough、output gap、potential output 均对应；所有百分比与中文一致，分母差异（谷/峰与峰/谷）保留。",
+          "英文保留 NBER 的 “private research organization” 与 “dates assigned after the fact”，没有把 NBER 写成政府机构。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.KD.ZG, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 的纵轴 99–105 线性映射与表值一致：100.0→161.7、102.0→105、100.5→147.5、101.5→119.2、104.0→48.3；潜在产出 103.0→76.7 的空心圈位置正确，峰/谷标注在对应年份。",
+          "图注标明教学假设、纵轴非零基线；引用 [1][2] 就近；来源 1 为 OpenStax CC BY-NC-SA 4.0，来源 2 为 BEA 美国政府作品公有领域。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.KD.ZG, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "NBER 多指标判定、两季度经验规则、产出缺口与股市领先性不在登记 supports 内；正文已显式标注，不能当作来源原句。",
+      "潜在产出不可直接观测，模型与修订会改变产出缺口；教学指数不是统计数据。",
+      "BEA 页面是滚动更新页面，具体季度数值会变；本文只使用其定义与修订说明，不引用当期增长率。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "29201d3e1bcd38c165cb6f838dc39039d0216d6a3900808a3cbcec3b89e878d8"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

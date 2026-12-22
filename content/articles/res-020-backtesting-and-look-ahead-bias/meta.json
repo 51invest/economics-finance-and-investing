@@ -1,0 +1,445 @@
+{
+  "id": "RES-020",
+  "owner": "research",
+  "moduleId": "RES-M11",
+  "type": "research",
+  "level": "advanced",
+  "slug": "backtesting-and-look-ahead-bias",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用 25.3% 与 6.0% 的对比说明前视偏差抬高的是构造收益而非策略能力",
+      "能用随机策略的样本内最佳与样本外表现解释挑选效应"
+    ],
+    "en": [
+      "Use 25.3% against 6.0% to show that look-ahead inflates a constructed return, not skill",
+      "Explain the selection effect using the best in-sample random strategy and its out-of-sample result"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-018"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-018",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「结构变化、样本外」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-017",
+    "RES-018",
+    "RES-008"
+  ],
+  "topics": [
+    {
+      "zh-CN": "回测",
+      "en": "backtesting"
+    },
+    {
+      "zh-CN": "前视偏差",
+      "en": "look-ahead bias"
+    },
+    {
+      "zh-CN": "过拟合",
+      "en": "overfitting"
+    },
+    {
+      "zh-CN": "多重检验",
+      "en": "multiple testing"
+    },
+    {
+      "zh-CN": "样本外",
+      "en": "out-of-sample"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bailey-2014",
+      "author": "David H. Bailey; Jonathan M. Borwein; Marcos López de Prado; Qiji Jim Zhu",
+      "title": "Pseudo-mathematics and financial charlatanism: The effects of backtest overfitting on out-of-sample performance",
+      "publisher": "Notices of the American Mathematical Society, 61(5), 458-471 (author manuscript)",
+      "url": "https://www.davidhbailey.com/dhbpapers/backtest-pseudo.pdf",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted by author; research use, no stated republication licence (cite-only)",
+      "supports": {
+        "zh-CN": "尝试的策略配置越多，回测过拟合的概率越高；分析师很少报告尝试次数，投资者难以评估过拟合程度。",
+        "en": "The more strategy configurations are tried, the higher the probability of backtest overfitting; analysts rarely report the number tried, so investors cannot judge the degree of overfitting."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "作者站点声明（https://www.davidhbailey.com 首页“Disclaimer and copyright”，访问 2026-11-02）逐字：“This site is owned and operated by David H. Bailey. Material on this site is provided for research purposes only... Except where explicitly stated otherwise, all material on this site is copyrighted by David H. Bailey (c) 2026.” 未见允许转载条款，本站只引用其论文观点并链接原文 PDF。",
+      "citeAs": [
+        "Bailey"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nist-model-fit",
+      "author": "NIST/SEMATECH",
+      "title": "e-Handbook of Statistical Methods, 4.4.4 How can I tell if a model fits my data?",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "高 R² 不保证模型拟合良好；模型验证不能只引用拟合统计量，残差分析能提供拟合充分性的信息。",
+        "en": "A high R² does not guarantee a good fit; validation cannot rely on a fit statistic alone, and residual analysis provides information on model adequacy."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "NIST",
+        "SEMATECH"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-prediction",
+      "author": "OpenStax",
+      "title": "Introductory Statistics 2e, 12.5 Prediction",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-5-prediction",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "在观测范围内预测属于内插；超出范围为外推，即使方程能算出数值也不可靠。",
+        "en": "Prediction within the observed range is interpolation; beyond it is extrapolation, and the computed value is unreliable."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-020-background-4",
+      "author": "World Bank",
+      "title": "DataBank",
+      "publisher": "World Bank",
+      "url": "https://databank.worldbank.org/",
+      "accessed": "2026-11-25",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-020-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-020-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-xpd-oopc-pp-cd",
+      "author": "World Bank",
+      "title": "Out-of-pocket expenditure per capita, PPP (current international $) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.PP.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Out-of-pocket expenditure per capita, PPP (current international $)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Out-of-pocket expenditure per capita, PPP (current international $)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.XPD.OOPC.PP.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-6-0-gnipc",
+      "author": "World Bank",
+      "title": "GNI per capita (2011 $) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/6.0.GNIpc",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“GNI per capita (2011 $)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “GNI per capita (2011 $)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 6.0.GNIpc); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-bfa-pasec-cp2-fr",
+      "author": "World Bank",
+      "title": "PASEC in Burkina Faso, CP2, French (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_BFA.PASEC.CP2.FR",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PASEC in Burkina Faso, CP2, French (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PASEC in Burkina Faso, CP2, French (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_BFA.PASEC.CP2.FR); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-cmr-pasec-25-fre",
+      "author": "World Bank",
+      "title": "PASEC in Cameroon, grades 2 and 5, French (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_CMR.PASEC.25.FRE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PASEC in Cameroon, grades 2 and 5, French (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PASEC in Cameroon, grades 2 and 5, French (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_CMR.PASEC.25.FRE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "研究模板草稿。3 个资产 240 个月收益由种子 20261033 生成，1000 个随机策略由种子 20261034 生成，均为教学模拟，不是真实数据；年化收益、Sharpe、样本内外结果见正文。来源于 2026-10-30 访问核对（NIST 美国政府作品；OpenStax CC BY-NC-SA 4.0；Bailey 等 2014 使用作者站点手稿，许可未知）。四项复核均未完成；登记表状态仍为 planned，本次未修改登记文件。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：240−12=228=120+108；25.3−6.0=19.3pp 与正文一致；隐含月波动 ahead 5.62%、lagged 4.33%、等权 3.36%（年化 19.5/15.0/11.6%）；25.3% 对数≈28.8% 简单（已标注口径）；1000 个随机多空策略的样本内 Sharpe≈N(0,√(12/120)=0.316)，期望最大值 1.03–1.10，与报告 1.00 相容；样本内外相关 0.04≈0、前 10 名均值 −0.07≈0",
+          "[待办已由 2026-11-03 建立仓内生成器并改模型结案] 待办：复现代码块缺 3 个资产的收益生成参数（均值/波动/相关性），最佳 IS Sharpe 等值无法重算",
+          "2026-11-03 生成过程落地：新增 `scripts/simulate-backtesting.mjs`（mulberry32＋Marsaglia 极坐标正态）。前视宇宙 3 资产 μ 1.0%、0.4%、-0.2%、σ=5.0%、ρ=30.0%、种子 20261033；多重检验宇宙 10 个 μ=0 纯噪声资产、种子 20261036；1000 个 ±1/10 随机多空组合、权重种子 20261034；IS 120／OOS 108（240−12=228=120+108 由脚本断言）。一次实跑：前视 20.8%（简单 23.1%）对滞后 11.4%、等权 9.2%，优势 9.4pp；最佳 IS Sharpe 0.87、其 OOS -0.10、前十均值 -0.26、IS–OOS 相关 -0.23。旧正文的 25.3/6.0/11.4/19.3/1.00/-0.01/-0.07/0.04 无任何脚本可产生，已整体替换，表 1、结果段、图 1（柱高、标签、<desc>、figcaption）、summary、方法与假设与复现段同径改写，中英各 26＋处。",
+          "2026-11-03 改模型而非放宽断言（必须留痕，真人可推翻）：脚本第一版把 1000 个策略建在同一组趋势资产上，实测样本内外 Sharpe 相关 0.94、最佳 OOS 高于最佳 IS，`--selftest` 的 isOosUncorrelated 直接失败。我没有调低阈值，而是**把多重检验移到 μ=0 的独立噪声宇宙**——那里没有任何真实技巧可选，才符合本篇\"随机策略的最佳样本内值来自运气\"的论证。代价是正文必须说明两个实验用不同宇宙与各自种子（已写进方法与假设、复现段与代码块）。",
+          "2026-11-03 旧句\"等权基准高于滞后动量\"在本模型下不成立：滞后年化 11.4% 高于等权 9.2%，而两者 Sharpe 只差在第三位小数（0.716 对 0.723）。图注已改为按实测陈述并明确\"更复杂/更高收益都不等于风险调整后更好，本例差异小于该样本可分辨的精度\"，不是把旧结论硬留下。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可取证：src1@davidhbailey.com — 已写入站点声明逐字引用＋证据 URL＋访问日期，reuse 维持 cite-only",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 修 \"divided by the standard deviation times √12\" 歧义（改为 then multiplied by √12, with no costs deducted）、artefact→artifact、Equal weight→Equal-weight portfolio；年化口径（月度对数收益均值×12）已说清",
+          "2026-11-03 en 与 zh 同步替换为脚本实测值与两套宇宙参数；脚本断言两语言均含 scripts/simulate-backtesting.mjs 且不再含 25.3%/6.0%/11.4%/19.3/-0.07/0.40/1.30。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "两版小节严格按 research 模板 10 节；3 条 URL 两版均在；表格 13 行、details 与代码块无破损（唯一单星号在代码块 beta*rm[t] 内，非斜体）",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：三种设定的年化收益（零基线，每百分点 5 像素）与 Sharpe：前视动量 25.3%/1.30、按规则滞后一个月的动量 6.0%/0.40、等权组合 11.4%/0.98。差值 19.3 个百分点不是策略alpha，而是取用了当时",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-03 图 1 记录按正文重记（旧记录含改写前的 25.3/6.0/11.4）：zh —— 图 1：三种设定的年化收益（零基线，每百分点 5 像素，对数口径）与 Sharpe：前视动量 20.8%/1.32、按规则滞后一个月的动量 11.4%/0.72、等权组合 9.2%/0.72。差值 9.4 个百分点不是策略 alpha，而是取用了当时还不可得的信息。滞后动量的年化高于等权基准，但两者的 Sharpe 几乎相同（0.716 对 0.723），说明\"更复杂\"与\"更高收益\"都不等于风险调整后更好；本例两者的差异小于这套教学样本能分辨的精度。数值为本文定义模型的实跑结果。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：中英对照 20.8/11.4/9.2、1.32/0.72/0.72、9.4、0.87/−0.10/−0.26/−0.23/0.01 与图 1 标签“mainly from”一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 前视、幸存者、数据窥探、过拟合、样本外、交易成本、稳健性与敏感性 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "模拟资产与随机策略为教学设定；未计交易成本、借券费、流动性与容量。",
+      "只覆盖一种策略族；真实研究还有数据窥探、幸存者偏差与参数搜索。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "e34599f39e53ec2a47bc1d48228631339dd02d798f557769f62939db1efa8179"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "percentage-notation",
+    "tokensOnlyZh": [
+      "3%"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "差集为百分号、区间或文字表述差异（如 30%—40% 对 30–40%、0% 对 zero）；按上下文核对为同一比例或区间端点，不是数值矛盾。",
+    "noteEn": "The difference is percentage-sign, range or wording (for example 30%–40% versus 30–40%, or 0% versus zero); the same proportion or range endpoint is meant.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

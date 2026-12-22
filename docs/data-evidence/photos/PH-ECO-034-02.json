@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-ECO-034-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Cauliflower,_winter_cabbage,_and_yellow_onions.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Cauliflower%2C_winter_cabbage%2C_and_yellow_onions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Cauliflower, winter cabbage, and yellow onions.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "USDAgov",
+  "credit": "https://www.flickr.com/photos/41284017@N08/14822622061/",
+  "dateCreated": "2014-02-23 10:46:37",
+  "description": "Cauliflower, winter cabbage, and yellow onions for sale at Jack London Square, in Oakland, CA, on Sunday, March 2, 2014. USDA photo by Lance Cheung.",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "527b384c9b965554acc88799f749c4fddae664d360f85c1a2cab28f2b47e3e51",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "527b384c9b965554acc88799f749c4fddae664d360f85c1a2cab28f2b47e3e51",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

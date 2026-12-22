@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-RES-012-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Lowell_Lecture_Hall_-_Harvard_University_-_Cambridge,_MA_-_DSC02575.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Lowell_Lecture_Hall_-_Harvard_University_-_Cambridge%2C_MA_-_DSC02575.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Lowell Lecture Hall - Harvard University - Cambridge, MA - DSC02575.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Daderot",
+  "credit": "Own work",
+  "dateCreated": "2019-12-21 10:52:05",
+  "description": "A. Lawrence Lowell Lecture Hall - Harvard University - Cambridge, Massachusetts, USA.",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "original file",
+  "downloadedSha256": "05e8d6f7caa0e8c641804491d50f65f474082bcbe74a7d3d7b31868b9a7b66d8",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "05e8d6f7caa0e8c641804491d50f65f474082bcbe74a7d3d7b31868b9a7b66d8",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-ECO-013-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:%22wow%22_price_tag.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/%22wow%22_price_tag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:\"wow\" price tag.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Tessa Bury",
+  "credit": "Own work",
+  "dateCreated": "2025-12-24 13:35:42",
+  "description": "Price tag labels in a Vermont grocery store.",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 4.0\"; UsageTerms = \"Creative Commons Attribution 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "5bc32df4a1aa991c19d713a248e602340fbf81c23f2b14eae3ca4d71a66c6d4c"
+}

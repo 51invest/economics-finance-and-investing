@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-ECO-033-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:2009Dec12_Southeastern_Louisiana_University_Center_commencement.JPG",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/2009Dec12_Southeastern_Louisiana_University_Center_commencement.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:2009Dec12 Southeastern Louisiana University Center commencement.JPG",
+  "institution": "Wikimedia Commons",
+  "author": "Richard David Ramsey",
+  "credit": "Own work",
+  "dateCreated": "2009-12-12",
+  "description": "Graduation ceremony for Southeastern Louisiana University, 2009 December 12, in the University Center, Dr John L. Crain presiding",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "236220d7da3d0ba5ef739a5c11f3d45f708756b71524817bc0cd7f9eae0edc2e",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "236220d7da3d0ba5ef739a5c11f3d45f708756b71524817bc0cd7f9eae0edc2e",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

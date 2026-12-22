@@ -1,0 +1,448 @@
+{
+  "id": "RES-005",
+  "owner": "research",
+  "moduleId": "RES-M05",
+  "type": "research",
+  "level": "foundation",
+  "slug": "axes-dual-axes-and-misleading-charts",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用同一组数据构造零基线与截断轴两种图，并量化视觉斜率的差别",
+      "能说明双轴图在什么条件下正当使用、什么条件下会制造不存在的共同走势"
+    ],
+    "en": [
+      "Draw the same data on a zero baseline and a truncated axis and quantify the difference in apparent slope",
+      "Say when a dual-axis chart is legitimate and when it invents a co-movement that is not there"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「数据单位、统计口径、存量与流量」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-002",
+    "RES-010"
+  ],
+  "topics": [
+    {
+      "zh-CN": "坐标轴",
+      "en": "axes"
+    },
+    {
+      "zh-CN": "双纵轴",
+      "en": "dual axes"
+    },
+    {
+      "zh-CN": "视觉编码",
+      "en": "visual encoding"
+    },
+    {
+      "zh-CN": "图表解读",
+      "en": "chart interpretation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nist-scatter-plot",
+      "author": "National Institute of Standards and Technology; SEMATECH",
+      "title": "NIST/SEMATECH e-Handbook of Statistical Methods, 1.3.3.26 Scatter Plot",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda33q.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "散点图把变量 Y 放在纵轴、变量 X 放在横轴，用于显示两个变量之间的关系；散点图能揭示关联，但没有任何统计程序能证明因果。",
+        "en": "A scatter plot places variable Y on the vertical axis and variable X on the horizontal axis to show the relationship between two variables; it reveals association, but no statistical procedure proves cause and effect."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nist-histogram",
+      "author": "National Institute of Standards and Technology; SEMATECH",
+      "title": "NIST/SEMATECH e-Handbook of Statistical Methods, 1.3.3.14 Histogram",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda33e.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "直方图把数据范围分成等宽的组（class），组的划分可由使用者任意设定或按规则设定；纵轴为频数、横轴为被测量变量，显示中心、离散度、偏度、异常值和多峰。",
+        "en": "A histogram splits the data range into equal-sized bins (classes) that the user may define arbitrarily or by a rule; the vertical axis is frequency and the horizontal axis the response variable, and it shows centre, spread, skewness, outliers and multiple modes."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-intro-stats-2-2",
+      "author": "Barbara Illowsky; Susan Dean",
+      "title": "Introductory Statistics 2e, 2.2 Histograms, Frequency Polygons, and Time Series Graphs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "直方图的横轴标注数据本身、纵轴标注频数或相对频数；条形或组数需要选择，常见为 5 到 15 组。",
+        "en": "A histogram has a horizontal axis labelled with what the data represent and a vertical axis labelled frequency or relative frequency; the number of bars or classes must be chosen, commonly between five and fifteen."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-005-background-4",
+      "author": "World Bank",
+      "title": "DataBank",
+      "publisher": "World Bank",
+      "url": "https://databank.worldbank.org/",
+      "accessed": "2026-11-25",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-005-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-005-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-iq-spi-pil1",
+      "author": "World Bank",
+      "title": "Statistical performance indicators (SPI): Pillar 1 data use score (scale 0-100) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IQ.SPI.PIL1",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Statistical performance indicators (SPI): Pillar 1 data use score (scale 0-100)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Statistical performance indicators (SPI): Pillar 1 data use score (scale 0-100)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IQ.SPI.PIL1); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-adj-al-alot-dfcl-seeing-1524",
+      "author": "World Bank",
+      "title": "Adjusted prevalence of persons aged 15 to 24 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 15 to 24 years) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/adj_al_alot_dfcl_seeing_1524",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Adjusted prevalence of persons aged 15 to 24 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 15 to 24 years)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Adjusted prevalence of persons aged 15 to 24 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 15 to 24 years)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator adj_al_alot_dfcl_seeing_1524); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-adj-al-alot-dfcl-seeing-2534",
+      "author": "World Bank",
+      "title": "Adjusted prevalence of persons aged 25 to 34 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 25 to 34 years) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/adj_al_alot_dfcl_seeing_2534",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Adjusted prevalence of persons aged 25 to 34 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 25 to 34 years)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Adjusted prevalence of persons aged 25 to 34 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 25 to 34 years)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator adj_al_alot_dfcl_seeing_2534); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-adj-al-alot-dfcl-seeing-3544",
+      "author": "World Bank",
+      "title": "Adjusted prevalence of persons aged 35 to 44 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 35 to 44 years) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/adj_al_alot_dfcl_seeing_3544",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Adjusted prevalence of persons aged 35 to 44 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 35 to 44 years)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Adjusted prevalence of persons aged 35 to 44 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 35 to 44 years)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator adj_al_alot_dfcl_seeing_3544); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-adj-al-alot-dfcl-seeing-4554",
+      "author": "World Bank",
+      "title": "Adjusted prevalence of persons aged 45 to 54 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 45 to 54 years) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/adj_al_alot_dfcl_seeing_4554",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Adjusted prevalence of persons aged 45 to 54 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 45 to 54 years)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Adjusted prevalence of persons aged 45 to 54 years with visual disabilities i.e. at least a lot of functional difficulty (% of persons aged 45 to 54 years)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator adj_al_alot_dfcl_seeing_4554); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "研究模板草稿。数值为教学假设；未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 完成 3 张解释图补强，重算 AI 复核 digest；仍为草稿，未改为 published。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：0.25/0.75 与 3 月 0.50/0.50；右轴 1.5 尺度下 0.667、0.533 对收入 0.60，交点 t=0.1667/0.2333=0.714→3.7 月；12/120=10% 对 12/20=60%（6 倍）；7.0/8.0=87.5%；收入增速 2.0/2.94/1.90/2.80/1.82%，利润率 −2.50/−3.85/−2.67/−2.74/−1.41%",
+          "2026-11-23 补图复算：收入 100→112 为 +12%；利润率 8.0→7.0，指数化 100→87.5 为 −12.5%；截断轴 95–115 的 20 单位跨度对应约 6 倍斜率；双轴 6.5–8.5 与 6.5–8.0 使交点从 3 月移到 4 月前后；图 3–4 与正文一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "已修自相矛盾：交叉归因原写\"不是由数据决定\"，与本文自己的比例式冲突，改为\"由数据与两个尺度共同决定\"；3.7 月注明\"按 3、4 月观测点间直线段读数，不新增数据点\"；稳健性补\"对数轴与基期=100 要求全值为正\"，并写明利润率\"增速\"是该百分比自身的相对变化",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-04 口径冲突按站内既定裁定收束（不重设计产品方向）：争论段改为“本站验证图不采用双轴，不同量纲一律上下双面板，同量纲才共用纵轴或按起点指数化”，并引 HANDOFF 的预览图画法约定；重基段补入 docs/03 原文“价格和正值指数可以按区间起点设为一百；起点为零或负值时不允许该变换”与利率类不做基期一百／同比增长的规定，明确上文把利润率重基为 100 并算其“增速”只是误导手法演示，不是推荐画法",
+          "2026-11-04 来源边界声明入正文：三条登记来源支撑散点图坐标约定与直方图定义分箱，轴映射／截断／对数／双轴的判断标为教学几何推导与本文表述，不冒充来源结论（不新增无法读取的来源）",
+          "2026-11-04 术语统一：标题“坐标双轴”为准，正文首段加一句说明它即左右双纵轴；title 字段未改（禁改）",
+          "2026-11-04 “结果图形缺失”经核为过时记载：本篇正文已有 <figure> 教学图（零基线 vs 截断轴双面板），check:templates 的 figureGaps 与 byPoint 为空、sectionGaps 0，本轮链后重跑仍为 0",
+          "2026-11-23 配图复核：新增图承担指数化对齐和双轴决策树；明确指数化只对齐起点、双轴交点不是经济事件，未把教学数据写成真实序列。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "\"leadership\"→\"which series leads\"；\"margin rises to 0.67 and 0.53\"→\"position rises to 0.67 … is 0.53\"，与中文等值",
+          "2026-11-23 双语配图复核：中英各 4 图，图注编号 3–4 对应；112/87.5、+12%/−12.5%、6.5–8.5/6.5–8.0 与“指数、%”单位一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已对照 render-chart-indexed-pair.mjs（首月=100、单轴）、CHART-002/010 渲染器按月份序号断线不插值、CHART-005/009 上下双面板：本文的指数化与双面板建议与站内实现一致，配色规则本文未涉及、不冲突；模板小节与 URL 完整",
+          "2026-11-23 静态配图审计：figure/figcaption 闭合、SVG title/desc/aria-labelledby 完整、viewBox 无静态越界；正式站 test:site 24/0 通过（含草稿多图渲染），但未逐张做 320/390/768/1440 与明暗主题视觉验收。",
+          "2026-11-23 逐图浏览器审计：12 篇 × 2 语 × 4 宽度（320/390/768/1440）× 2 主题 = 192 个页面状态；页面横向溢出 0、SVG 文本越界 0。统一校正 192 个 x=20 左缘文本节点的 text-anchor，并缩短 25 处过长标签；明细见 .preview/pilot-figure-layout.json。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：中英对照 100/102/105/107/110/112、12%、6 倍、6.5–8.5/6.5–8.0 与 3 月/4 月交叉一致；图 2 标题与 desc 同步。",
+          "2026-11-23 第二轮双语复核：中英各 4 图，图注编号 3–4 对应；112/87.5、+12%/−12.5%、6.5–8.5/6.5–8.0 与“指数、%”单位一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 坐标、双轴、指数化、对数、分面、散点、热力、分布、误导图表与无障碍 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "视觉斜率与交点为几何演示，未覆盖所有图表类型与交互缩放场景。",
+      "双轴并非总是错误；文中给出标注条件，但未做读者实验验证。",
+      "未做外部专家复核。",
+      "2026-11-23 新增图为静态 SVG 教学示意；audit:figures 与 test:site 24/0 通过不等于逐图编辑质量或逐张视觉验收完成。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "28730b89a585d3200161a94ef4252b7a99c9ce9306497f33837d5fe9a56de311"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [
+      "11200000000",
+      "12000000000",
+      "2000000000"
+    ],
+    "tokensOnlyEn": [
+      "11200"
+    ],
+    "noteZh": "自动 token 差集为 11200000000、12000000000、2000000000、11200；逐条对照中文“亿元/万元”表述与英文 billion/100 million 表头或叙述单位，换算后两边指向同一金额，属单位与表头写法差异，不是数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

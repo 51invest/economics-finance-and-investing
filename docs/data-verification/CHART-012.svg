@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="chart-012-title chart-012-desc">
+  <title id="chart-012-title">玉米与能源价格 / Corn and energy prices</title>
+  <desc id="chart-012-desc">Maize and WTI crude oil, each rebased to 2024-01 = 100, from 2024-01 to 2026-09. Maize source unit USD per metric ton, range 170.3 to 239.6; WTI crude oil source unit USD per barrel, range 57.9 to 99.1. The index axis runs from 70 to 140. This panel shows co-movement only, not a causal relationship.</desc>
+  <rect width="1000" height="560" fill="#ffffff" />
+  <text x="82" y="32" fill="#172a31" font-size="22" font-weight="700">玉米与能源价格</text>
+  <text x="82" y="54" fill="#61737c" font-size="13">Corn and energy prices · 2024-01 to 2026-09</text>
+  <text x="82" y="82" fill="#a5773b" font-size="13" font-weight="650">Maize, 2024-01 = 100</text>
+<text x="382" y="82" fill="#3b6ea5" font-size="13" font-weight="650">WTI crude oil, 2024-01 = 100</text>
+  <line x1="82" y1="460.00" x2="958" y2="460.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="464.00" text-anchor="end" fill="#61737c" font-size="12">70</text>
+<line x1="82" y1="410.86" x2="958" y2="410.86" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="414.86" text-anchor="end" fill="#61737c" font-size="12">80</text>
+<line x1="82" y1="361.71" x2="958" y2="361.71" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="365.71" text-anchor="end" fill="#61737c" font-size="12">90</text>
+<line x1="82" y1="312.57" x2="958" y2="312.57" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="316.57" text-anchor="end" fill="#61737c" font-size="12">100</text>
+<line x1="82" y1="263.43" x2="958" y2="263.43" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="267.43" text-anchor="end" fill="#61737c" font-size="12">110</text>
+<line x1="82" y1="214.29" x2="958" y2="214.29" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="218.29" text-anchor="end" fill="#61737c" font-size="12">120</text>
+<line x1="82" y1="165.14" x2="958" y2="165.14" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="169.14" text-anchor="end" fill="#61737c" font-size="12">130</text>
+<line x1="82" y1="116.00" x2="958" y2="116.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="120.00" text-anchor="end" fill="#61737c" font-size="12">140</text>
+  <line x1="82.00" y1="116" x2="82.00" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="82.00" y="534" text-anchor="middle" fill="#61737c" font-size="12">2024-01</text>
+<line x1="246.25" y1="116" x2="246.25" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="246.25" y="534" text-anchor="middle" fill="#61737c" font-size="12">2024-07</text>
+<line x1="410.50" y1="116" x2="410.50" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="410.50" y="534" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
+<line x1="574.75" y1="116" x2="574.75" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="574.75" y="534" text-anchor="middle" fill="#61737c" font-size="12">2025-07</text>
+<line x1="739.00" y1="116" x2="739.00" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="739.00" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
+<line x1="903.25" y1="116" x2="903.25" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="903.25" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-07</text>
+<line x1="958.00" y1="116" x2="958.00" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="958.00" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-09</text>
+  <line x1="82" y1="116" x2="82" y2="460" stroke="#53676e" />
+  <line x1="82" y1="460" x2="958" y2="460" stroke="#53676e" />
+  <path d="M82.00,312.57 L109.38,336.08 L136.75,332.37 L164.13,329.65 L191.50,314.55 L218.88,327.67 L246.25,365.03 L273.63,382.60 L301.00,346.22 L328.38,333.11 L355.75,305.89 L383.13,302.67 L410.50,273.47 L437.88,257.39 L465.25,290.80 L492.63,271.99 L520.00,299.46 L547.38,318.76 L574.75,328.90 L602.13,344.99 L629.50,315.54 L656.88,313.81 L684.25,304.16 L711.63,295.00 L739.00,297.97 L766.38,285.35 L793.75,277.68 L821.13,274.46 L848.50,269.02 L875.88,316.28 L903.25,275.95 L930.63,249.72 L958.00,211.12" fill="none" stroke="#a5773b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82.00,312.57 L109.38,293.95 L136.75,268.68 L164.13,241.42 L191.50,279.99 L218.88,279.32 L246.25,268.68 L273.63,301.27 L301.00,341.17 L328.38,327.87 L355.75,340.50 L383.13,339.84 L410.50,304.59 L437.88,329.86 L465.25,353.14 L492.63,384.39 L520.00,398.36 L547.38,355.13 L574.75,355.80 L602.13,377.74 L629.50,380.40 L656.88,403.68 L684.25,407.67 L711.63,418.97 L739.00,403.01 L766.38,374.42 L793.75,197.53 L821.13,148.32 L848.50,144.99 L875.88,259.37 L903.25,276.00 L930.63,254.05 L958.00,159.62" fill="none" stroke="#3b6ea5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="82" y="556" fill="#61737c" font-size="10">World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0. Indexes are this site's arithmetic on source monthly observations. Internal preview; research review pending.</text>
+</svg>

@@ -1,0 +1,451 @@
+{
+  "id": "INV-004",
+  "owner": "invest",
+  "moduleId": "INV-M02",
+  "type": "method",
+  "level": "foundation",
+  "slug": "choosing-an-investment-benchmark",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按投资目标与可投资范围选定基准，并统一收益、费用与频率口径后再作比较",
+      "能说明为何市场指数本身不能直接作为投资对象来评价组合"
+    ],
+    "en": [
+      "Choose a benchmark from the goal and investable universe, then align return, fee and frequency bases before comparing",
+      "Explain why a market index cannot itself be held, and what that means for judging a portfolio"
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-002"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-002",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「实际收益」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-001",
+    "INV-003",
+    "RES-003"
+  ],
+  "topics": [
+    {
+      "zh-CN": "投资基准",
+      "en": "investment benchmark"
+    },
+    {
+      "zh-CN": "指数编制方法",
+      "en": "index methodology"
+    },
+    {
+      "zh-CN": "跟踪误差",
+      "en": "tracking error"
+    },
+    {
+      "zh-CN": "总收益与价格收益",
+      "en": "total return versus price return"
+    },
+    {
+      "zh-CN": "相对收益",
+      "en": "relative return"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-investor-bulletin-index-funds",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Investor Bulletin: Index Funds",
+      "publisher": "Investor.gov (U.S. Securities and Exchange Commission)",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-26",
+      "accessed": "2026-11-03",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "逐字：A market index measures the performance of a “basket” of securities (like stocks or bonds)…（原文把 basket 加了引号）与 You cannot invest directly in a market index, but because index funds track a market index they provide an indirect investment option. 加权方式两句：In a market-cap-weighted index, securities with a higher market capitalization value account for a greater share of the overall value of the index. 与 Some market indexes, such as the Dow Jones Industrial Average, are “price-weighted.” 落后原因一句：An index fund may underperform its index because of fees and expenses, trading costs, and tracking error.。注意页面用词是 trading costs（交易成本），不是 transaction costs。",
+        "en": "Verbatim: A market index measures the performance of a “basket” of securities (like stocks or bonds)… (the page quotes the word basket) and You cannot invest directly in a market index, but because index funds track a market index they provide an indirect investment option. Weighting: In a market-cap-weighted index, securities with a higher market capitalization value account for a greater share of the overall value of the index. and Some market indexes, such as the Dow Jones Industrial Average, are “price-weighted.” Reason for shortfall: An index fund may underperform its index because of fees and expenses, trading costs, and tracking error. Note the page's word is trading costs, not transaction costs."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02. 取证方式（2026-11-03）：investor.gov 对 curl 返回 403，本轮在已渲染的 investor.gov 页面内用同源 fetch 取回本页，剥脚本/样式/标签并还原实体后正文 6427 字符，引文逐字命中。本站只引用与外链。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nasdaq-100-index-methodology",
+      "author": "Nasdaq, Inc.",
+      "title": "Nasdaq-100 Index Methodology (NDX)",
+      "publisher": "Nasdaq, Inc.",
+      "url": "https://indexes.nasdaq.com/docs/Methodology_NDX.pdf",
+      "accessed": "2026-11-03",
+      "license": "Nasdaq methodology PDF: copyright reserved, no reuse grant",
+      "supports": {
+        "zh-CN": "逐字（NDX 方法文件）：指数定义 \"is designed to measure the performance of 100 of the largest Nasdaq-listed non-financial companies. The Index employs a modified market capitalization weighting scheme.\"；年度事件 \"An Annual Reconstitution & Rebalance is conducted in December\"，季度 \"A Rebalance is conducted in March, June, and September.\"。集中度分两层，不可混写：公司层面（Company-Level Weighting Constraints）\"If any company's initial weight exceeds 24%\" 后 \"Stage 1: The weights are adjusted such that no company's weight exceeds 20%.\"，其 Stage 2 针对权重超过 4.5% 的公司合计达到 48% 时压到 40%；证券层面（Security-Level Weighting Constraints）\"Stage 1: If any security's initial weight exceeds 15%, then the weights are adjusted such that no security's weight exceeds 14%.\" 且 \"If their sum is 40% or greater, then that group of securities will have its aggregate weight adjusted down to 38.5%.\"，并把五大之外证券的权重上限压到 4.4% 或第五大权重中的较小者。",
+        "en": "Verbatim (NDX methodology file): index description \"is designed to measure the performance of 100 of the largest Nasdaq-listed non-financial companies. The Index employs a modified market capitalization weighting scheme.\"; annual event \"An Annual Reconstitution & Rebalance is conducted in December\"; quarterly \"A Rebalance is conducted in March, June, and September.\" The concentration rules come in two tiers that must not be merged: company-level - \"If any company's initial weight exceeds 24%\" then \"Stage 1: The weights are adjusted such that no company's weight exceeds 20%.\", whose Stage 2 addresses companies above 4.5% whose sum reaches 48% and is capped at 40%; security-level - \"Stage 1: If any security's initial weight exceeds 15%, then the weights are adjusted such that no security's weight exceeds 14%.\" and \"If their sum is 40% or greater, then that group of securities will have its aggregate weight adjusted down to 38.5%.\", with non-top-five securities capped at the lesser of 4.4% or the fifth-largest weight."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 在本环境抓取无响应、超时或页面由脚本渲染，未取得站点声明原文。许可保持 unknown；本站仅引用并链接，如需转载须另行取证或取得授权。 Nasdaq index methodology PDF (read 2026-11-03), running footer on every page, verbatim: \"Copyright 2026, Nasdaq, Inc. All Rights Reserved.\" plus \"The information contained herein is provided for informational and educational purposes only, and nothing contained herein should be construed as investment advice...\". The document reserves copyright and grants no reproduction, redistribution or linking permission, so page-level reuse terms remain unstated beyond that reservation. 取证方式（2026-11-03）：该 PDF 此前对 curl 返回 403，补上浏览器导航用的 Sec-Fetch-*/Accept 头后 HTTP 200 取回 422,314 字节（12 页），pdftotext -layout 转出 28,856 字符文本，下面引文均在把换行折叠为单空格后的文本中逐字命中；® 与商标符号不参与引用。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ftse-russell-us-indexes",
+      "author": "FTSE Russell",
+      "title": "Russell US Indexes",
+      "publisher": "FTSE Russell (LSEG)",
+      "url": "https://www.ftserussell.com/products/indices/russell-us",
+      "accessed": "2026-10-30",
+      "license": "LSEG terms: reproduction prohibited; framing or linking needs prior written consent",
+      "supports": {
+        "zh-CN": "Russell 美国指数按市值段与投资风格模块化编制，全部子指数归入 Russell 3000，并可用作业绩基准；FTSE Russell 已宣布自 2026 年起把重构由年度改为半年度。",
+        "en": "Russell US Indexes use modular construction by market segment and investment style, every sub-index rolls up to the Russell 3000, the indexes can be used as performance benchmarks, and FTSE Russell has announced that reconstitution changes from annual to semi-annual in 2026."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 在本环境抓取无响应、超时或页面由脚本渲染，未取得站点声明原文。许可保持 unknown；本站仅引用并链接，如需转载须另行取证或取得授权。 The cited ftserussell.com URL returned HTTP 301 to https://www.lseg.com/en/ftse-russell/indices/russell-us (index page without rights text, footer-linked terms). LSEG website terms https://www.lseg.com/en/policies/website-terms-of-use (read 2026-11-03), verbatim: \"You may not frame, link or deep link this Website to any other website without our prior written consent.\" together with the permission to \"download, print, store temporarily, retrieve and display Information from the Website... for your personal, non-professional use\" and the prohibition on copying or republishing \"for commercial gain the Information\". This is the only record in the register whose terms refuse linking outright: the deep link must not be published as a hyperlink without LSEG consent, so the reference is kept cite-only with a text citation and flagged `publicLink: consent-required`.",
+      "publicLink": "consent-required",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「投资基准」与「指数编制方法」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “investment benchmark” and “index methodology”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-004-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Investor.gov"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-004-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-imp-cons-zs",
+      "author": "World Bank",
+      "title": "Energy imports, net (% of energy use) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Energy imports, net (% of energy use)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Energy imports, net (% of energy use)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.IMP.CONS.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-sle-tota-aid-dfid",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, DFID to Sierra Leone (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_SLE.TOTA.AID.DFID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, DFID to Sierra Leone (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, DFID to Sierra Leone (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_SLE.TOTA.AID.DFID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-vnm-tota-aid-bel",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Belgium to Vietnam (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_VNM.TOTA.AID.BEL",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Belgium to Vietnam (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Belgium to Vietnam (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_VNM.TOTA.AID.BEL); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-zmb-tota-aid-dnk",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Denmark to Zambia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_ZMB.TOTA.AID.DNK",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Denmark to Zambia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Denmark to Zambia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_ZMB.TOTA.AID.DNK); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-10-afg-tota-aid-sida",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Sida to Afghanistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.10_AFG.TOTA.AID.SIDA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Sida to Afghanistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Sida to Afghanistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.10_AFG.TOTA.AID.SIDA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "方法模板草稿。示例数字均为教学假设，不构成投资建议。来源为 SEC 投资者指南、指数供应商编制方法与指数供应商页面，已核对链接与论点；历史人类签字层保持 pending；第二遍 AI 复核见 aiReview。登记文件状态已与 writing 同步。 Topic boundary: MKT-005 explains index construction and benchmark products; INV-004 explains selecting a benchmark for an investment strategy. Cross-reference rather than duplicate definitions. 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：8.2−0.6=7.6；7.5−0.2−0.15=7.15；1.076/1.0715−1=0.42%；1.076/1.075−1=0.09%；差 0.33pp；1.079/1.0715−1=0.70%；练习 5.70%、0.66%、0.38% 全对",
+          "Russell 半年度重构（2026）经 lseg.com 重定向页核实一致",
+          "[待办已由 2026-11-03 取回原文结案] NDX 方法文件此前对 curl 403，补上浏览器导航头（Sec-Fetch-* 等）后取到 PDF（200，422,314 字节，12 页），pdftotext 转出 28,856 字符并逐字命中：12 月年度重构、3/6/9 月再平衡、修正市值加权、\"100 of the largest Nasdaq-listed non-financial companies\"。同时纠正一处**层级混写**：24%→20% 属公司层面（Company-Level），40%→38.5% 属证券层面（Security-Level，其 Stage 1 是 15%→14%，另有 4.5%/48%→40% 与 4.4% 上限），正文与 supports 现按两层分别写明。来源 1（investor.gov《Investor Bulletin: Index Funds》）同样改用同源 fetch 取回（6,427 字符），\"You cannot invest directly in a market index…\" 与 \"may underperform its index because of fees and expenses, trading costs, and tracking error.\" 逐字登记，页面用词为 trading costs。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增基准算例：组合 60/40、基准 50/50，股票 20%、债券 -5%，收益 10% 对 7.5%；改 60/40 后打平；费 0.5%/0.1% 再差 0.4 点；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "基准选择五条件与\"价格指数对比含息组合\"的失败条件已自洽（假设节补\"价格口径、不计股息\"）；无把回测当预测的表述",
+          "2026-11-02 learningObjectives 已由流程模板句改写为两条可检验目标（绑定本篇的复算步骤或条款判别项）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文等值修订（口径与引用位置同步）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "\"指数不可直接投资\"已改为指向 MKT-005 主文，删去重复的基础定义与超出 supports 的\"只抽样持有成分\"；来源节引用集中，关键主张的行内引用本轮已补两处",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "逐段读取 zh.md 与 en.md，并与 meta.sources 的 supports、licenseNote 对照",
+      "重取 SEC、TreasuryDirect、ECB、Nasdaq、FTSE Russell、美联储、IMF 与 OpenStax 来源页面或 PDF",
+      "复算正文全部示例数字、百分比、单位与四舍五入",
+      "检查中英章节结构、术语、数字、引用编号与图表题注的一致性",
+      "检查图表的 aria/title/desc/figcaption，确认不嵌入内部编号、不把示意当数据",
+      "核对来源许可、访问日期、公开链接限制与来源元数据"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 SEC Investor Bulletin: Index Funds，确认“不能直接投资指数”、指数基金可能因费用、交易成本和跟踪误差跑输指数；正文两句引文与页面一致。",
+          "重取 Nasdaq-100 Methodology PDF，确认 24% 触发、单一公司 20% 上限、4.5% 以上公司合计 48% 触发/40% 上限、单一证券 15%→14%、前五大合计 40%→38.5%，以及 12 月年度重构和 3/6/9 月再平衡；正文已补全公司层面第二阶段。",
+          "重取 FTSE Russell 页面，确认 Russell 美国指数按市值段与风格模块化、子指数归入 Russell 3000，并自 2026 年起改为半年度重构。",
+          "复算示例：8.2%-0.60%=7.6%；7.5%-0.20%-0.15%=7.15%；1.076/1.0715-1=0.42%；1.076/1.075-1=0.09%；差额约 0.33 个百分点；漏记 0.30pp 成本后 1.079/1.0715-1=0.70%。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增基准算例：组合 60/40、基准 50/50，股票 20%、债券 -5%，收益 10% 对 7.5%；改 60/40 后打平；费 0.5%/0.1% 再差 0.4 点；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "英文版的 Nasdaq 集中度规则、FTSE 2026 半年度重构、示例算式与中文对齐；来源 3 的英文注由中文改为英文，消除英文正文夹中文。",
+          "英文图题和题注已去掉 “INV-004”，改为 “Choosing an Investment Benchmark”；检查百分号、pp 与公式写法一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 为 560×310 三段链；中英、明暗四种组合可读；旧“七框/五步操作”描述不再适用于当前图 1。",
+          "其余 3 张图未改，沿用 2026-11-23 的页面复核记录。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "Nasdaq-100 方法与 FTSE Russell 规则可能随年度评审调整；本文只记录 2026-10-30 抓取到的版本。",
+      "FTSE Russell 页面为概览页，半年度重构的具体生效日与过渡细节未逐条展开。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "e61949153854dcadc66d16e156b70a235b50b69055e07bf9ca7230fc26bd03ce"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

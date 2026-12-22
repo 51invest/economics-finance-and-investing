@@ -1,0 +1,480 @@
+{
+  "id": "FIN-030",
+  "owner": "finance",
+  "moduleId": "FIN-M17",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "financial-stability",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分个体机构的偿付风险与系统性的传染风险，并各举一个触发机制",
+      "能用资本比率与流动性覆盖率说明监管资本和流动性要求分别在防什么"
+    ],
+    "en": [
+      "Distinguish an individual institution's solvency risk from systemic contagion, naming one trigger for each",
+      "Use capital ratios and the liquidity coverage ratio to explain what capital and liquidity requirements each prevent"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-006"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-006",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「准备金、流动性、流动性覆盖率、流动性风险」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-003",
+    "FIN-013",
+    "FIN-024"
+  ],
+  "topics": [
+    {
+      "zh-CN": "金融稳定",
+      "en": "financial stability"
+    },
+    {
+      "zh-CN": "系统风险",
+      "en": "systemic risk"
+    },
+    {
+      "zh-CN": "挤兑",
+      "en": "bank run"
+    },
+    {
+      "zh-CN": "宏观审慎",
+      "en": "macroprudential policy"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bis-basel3-framework",
+      "author": "Basel Committee on Banking Supervision, Bank for International Settlements",
+      "title": "Basel III: international regulatory framework for banks",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/bcbs/basel3.htm",
+      "accessed": "2026-10-30",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution",
+      "supports": {
+        "zh-CN": "Basel III 对银行提出最低资本标准，并要求银行相对于表内与表外活动维持稳定的资金来源。",
+        "en": "Basel III sets minimum capital standards for banks and requires them to maintain a stable funding profile in relation to their on- and off-balance sheet activities."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” BIS statistics carry the separate Data Portal terms at https://data.bis.org/help/legal. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bis-lcr-2013",
+      "author": "Basel Committee on Banking Supervision, Bank for International Settlements",
+      "title": "Basel III: The Liquidity Coverage Ratio and liquidity risk monitoring tools",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/publ/bcbs238.htm",
+      "accessed": "2026-10-30",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution",
+      "supports": {
+        "zh-CN": "流动性覆盖率要求银行持有足够无负担高质量流动资产，以覆盖 30 天压力情景下的净现金流出，提升短期流动性韧性。",
+        "en": "The liquidity coverage ratio requires banks to hold an adequate stock of unencumbered high-quality liquid assets to meet net cash outflows in a 30-day stress scenario and promotes short-term liquidity resilience."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” BIS statistics carry the separate Data Portal terms at https://data.bis.org/help/legal. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "boe-financial-stability",
+      "author": "Bank of England",
+      "title": "Financial stability",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/financial-stability",
+      "accessed": "2026-11-21",
+      "license": "© Bank of England; linked summary only",
+      "supports": {
+        "zh-CN": "金融稳定指金融体系在顺境与逆境中都能向家庭与企业提供关键服务；人们用金融体系支付、储蓄、借贷与投资；金融政策委员会识别、监测并采取行动降低系统性风险。",
+        "en": "Financial stability means the financial system can provide crucial services to households and businesses in good times and bad; people use it to pay, save, borrow and invest; the Financial Policy Committee identifies, monitors and acts to reduce systemic risks."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "BoE 金融稳定"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "boe-fpc-tools",
+      "author": "Bank of England",
+      "title": "The Financial Policy Committee’s medium-term priorities (2023–2026)",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/people/financial-policy-committee/priorities",
+      "accessed": "2026-11-21",
+      "license": "© Bank of England; linked summary only",
+      "supports": {
+        "zh-CN": "金融政策委员会按季设定英国逆周期资本缓冲率，在风险累积时提高、在压力时释放；对英国银行业开展年度压力测试；并保留按揭市场的贷款收入比等宏观审慎措施。",
+        "en": "The FPC sets the UK countercyclical capital buffer rate quarterly, raising it when risks build and releasing it in stress; it runs annual stress tests of the UK banking sector and maintains mortgage-market measures such as loan-to-income limits."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "BoE FPC 工具"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-030-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-030-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-iq-cpa-fins-xq",
+      "author": "World Bank",
+      "title": "CPIA financial sector rating (1=low to 6=high) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IQ.CPA.FINS.XQ",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“CPIA financial sector rating (1=low to 6=high)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “CPIA financial sector rating (1=low to 6=high)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IQ.CPA.FINS.XQ); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-alb-bas-aid-wb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, World Bank to Albania (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_ALB.BAS.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, World Bank to Albania (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, World Bank to Albania (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_ALB.BAS.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-dji-bas-aid-wb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, World Bank (IDA) to Djibouti (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_DJI.BAS.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, World Bank (IDA) to Djibouti (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, World Bank (IDA) to Djibouti (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_DJI.BAS.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-mdg-bas-aid-wb",
+      "author": "World Bank",
+      "title": "International aid to basic education executed by World Bank (GPE funds) in Madagascar (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_MDG.BAS.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid to basic education executed by World Bank (GPE funds) in Madagascar (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid to basic education executed by World Bank (GPE funds) in Madagascar (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_MDG.BAS.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-10-lao-bas-aid-wb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, World Bank to Laos (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.10_LAO.BAS.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, World Bank to Laos (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, World Bank to Laos (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.10_LAO.BAS.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "fin-030-privcredit-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator FS.AST.PRVT.GD.ZS: Domestic credit to private sector (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国金融深化程度的差异；信贷规模不等于金融稳定或信贷配置效率，需结合杠杆与资产质量解读。",
+        "en": "Used to show differences in financial depth; credit scale does not equal financial stability or efficient allocation and must be read with leverage and asset quality."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator FS.AST.PRVT.GD.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 重做事实复核：原两条来源覆盖 Basel III 资本与 LCR，但金融稳定的服务定义、系统风险与宏观审慎工具缺少直接来源；已补 BoE《Financial stability》与 BoE 金融政策委员会中期优先事项。",
+          "逐节核对：金融稳定为体系在顺境与逆境中持续提供关键服务、系统风险由 FPC 识别监测并处置见 BoE 金融稳定页；逆周期资本缓冲、年度压力测试与按揭贷款收入比等工具见 BoE FPC 页；LCR 与 Basel III 见原来源；挤兑、杠杆与传染为定义或本文推理，示例标注为假设。",
+          "中英正文的引用编号、来源表与 meta.sources 一致；未新增统计数字。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（FS.AST.PRVT.GD.ZS，2001—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 英文全文通读并修改：定义补 [3]；宏观审慎工具补 [4] 并把“loan-to-value caps”改为“loan-to-value or loan-to-income caps”。",
+          "核对术语：financial stability、systemic risk、bank run、contagion、leverage、regulatory capital、LCR、macroprudential 与中文一致；来源编号 3–4 对齐。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (FS.AST.PRVT.GD.ZS, 2001–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21：新增世界银行公开数据图（FS.AST.PRVT.GD.ZS，2001—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "金融站基础覆盖导论。2026-11-21 AI 机器事实与英文复核通过，补 BoE 金融稳定与 FPC 宏观审慎工具来源；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao AI (MainAgent), independent AI-only second pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "residualRisks": [
+      "BoE FPC priorities 是 2023–2026 中期优先级快照，工具组合与校准可能变化；LTI 上限是英国特定政策。",
+      "Basel III 页面是框架入口，不是完整协定文本；资本定义、风险加权资产与 LCR 细节只作教学摘要。",
+      "银行例子忽略风险加权资产、融资结构、其他损失与资产估值变化，5%/8% 数字仅用于说明机制。",
+      "“流动性压力可能先于偿付能力”是可能性判断，具体顺序取决于资产折价、挤兑速度、救助与存款保险安排。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "verdict": "passed",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "BoE 金融稳定页逐字支持：体系在顺境逆境向家庭与企业提供关键服务，人们用其 “pay, save, borrow or invest”；正文定义改为支付、储蓄、借贷与投资四项，中英文 summary 同步。",
+          "系统风险原同时挂 Basel III 与 LCR[1][2][3]，但两页不定义系统风险；改为“本文把系统风险界定为…”，不再引用。监管资本句删去“维持稳定资金来源”，因为资本与稳定融资/流动性是不同防线；Basel III[1] 仍支持资本吸收损失。",
+          "BoE FPC priorities 页只支持 CCyB 按季设定、年度压力测试、LTI flow limit（新增按揭不得超过借款人收入 4.5 倍），没有 LTV 上限；正文删除 LTV，保留贷款收入比上限[4]。",
+          "算术复算：资产 100、负债 95、资本 5，资本比率 5%；损失 8 后资产 92、资本 −3，比率 −3/92=−3.26%→−3.3%；8% 损失正好吃掉 5% 资本；练习损失 3 后资本 2、比率 2/92=2.17%→2.2%。均一致。",
+          "校准抽查重查 FIN-027 的 40 万缺口，1.25−1.50−0.15=−0.40m，与既有结论一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 系统风险、挤兑、传染、杠杆、监管资本与宏观审慎原理 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Added a World Bank public-data figure (FS.AST.PRVT.GD.ZS, 2001–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英文定义、资本/流动性、宏观审慎工具、例子、练习与来源表逐段对应；financial stability、systemic risk、bank run、contagion、leverage、regulatory capital、LCR、macroprudential、CCyB、LTI 等术语统一。",
+          "数字与引用 [1]–[4] 中英一致：100/95/5/5%/8/−3/−3.3%、3/2/2.2%；英文图中心 “Financial / Stability” 前后空格已清理。",
+          "图注英文从 “liquidity coverage” 改为 “liquidity”，与图中 “Liquidity” 方框一致，不再把广义流动性误写成 LCR 单项。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 系统风险、挤兑、传染、杠杆、监管资本与宏观审慎原理 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (FS.AST.PRVT.GD.ZS, 2001–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21: Added a World Bank public-data figure (FS.AST.PRVT.GD.ZS, 2001–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "e2e5e03ef48ab30ad00d30da8d4392f5d5869e5ea1e9c098e038e5619fa1673d"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

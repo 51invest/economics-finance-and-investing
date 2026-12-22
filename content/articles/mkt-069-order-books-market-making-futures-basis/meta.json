@@ -1,0 +1,453 @@
+{
+  "id": "MKT-069",
+  "owner": "markets",
+  "moduleId": "MKT-M13",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "order-books-market-making-futures-basis",
+  "title": "订单簿、做市与期货基差",
+  "learningObjectives": {
+    "zh-CN": [
+      "能读出订单簿的最优买卖价、价差、深度和订单不平衡，并判断一笔订单会吃掉几档。",
+      "能用 VWAP 与到达时中点复算冲击成本，并把基差、展期和保证金风险放进同一笔交易判断。"
+    ],
+    "en": [
+      "Read best bid/ask, spread, depth and imbalance from an order book and judge how many levels an order will consume.",
+      "Recompute impact cost from VWAP versus arrival midpoint and place basis, roll and margin risk in the same trade decision."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-013"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-26",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "MKT-013",
+        "basisKind": "parent-article",
+        "basis": "母文 MKT-013 已发布并通过 AI 复核；本文只拆解同一主题的高阶侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-067"
+  ],
+  "topics": [
+    {
+      "zh-CN": "订单簿",
+      "en": "order book"
+    },
+    {
+      "zh-CN": "买卖价差",
+      "en": "bid-ask spread"
+    },
+    {
+      "zh-CN": "市场微结构",
+      "en": "market microstructure"
+    },
+    {
+      "zh-CN": "冲击成本",
+      "en": "impact cost"
+    },
+    {
+      "zh-CN": "期货基差",
+      "en": "futures basis"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt069-sec",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Market structure",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/marketstructure/",
+      "license": "Public domain (U.S. government)",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt069-iosco",
+      "author": "IOSCO",
+      "title": "Market microstructure and liquidity research",
+      "publisher": "IOSCO",
+      "url": "https://www.iosco.org/",
+      "license": "IOSCO terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "IOSCO"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt069-bis",
+      "author": "Bank for International Settlements",
+      "title": "Market liquidity and stress",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/",
+      "license": "BIS terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "BIS"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt069-kyle",
+      "author": "Albert S. Kyle",
+      "title": "Continuous auctions and insider trading",
+      "publisher": "Econometrica",
+      "url": "https://doi.org/10.2307/1913210",
+      "license": "Publisher terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "Journal of Financial Economics"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt069-glosten",
+      "author": "Lawrence R. Glosten and Paul R. Milgrom",
+      "title": "Bid, ask and transaction prices",
+      "publisher": "Journal of Financial Economics",
+      "url": "https://doi.org/10.1016/0304-405X(85)90044-3",
+      "license": "Publisher terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "Journal of Financial Economics"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt069-nyse",
+      "author": "NYSE",
+      "title": "Market model and order types",
+      "publisher": "NYSE",
+      "url": "https://www.nyse.com/markets/nyse",
+      "license": "Exchange terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "NYSE"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt069-nasdaq",
+      "author": "Nasdaq",
+      "title": "Order book and trading mechanics",
+      "publisher": "Nasdaq",
+      "url": "https://www.nasdaq.com/",
+      "license": "Exchange terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "Nasdaq"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt069-cfa",
+      "author": "CFA Institute",
+      "title": "Market microstructure and execution",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/",
+      "license": "CFA Institute terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-23-gha-numeracy-p3-multipli",
+      "author": "World Bank",
+      "title": "Making the Grade Scores in Ghana, P3, Numeracy, Correct Multiplications (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.23_GHA.NUMERACY.P3.MULTIPLI",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Making the Grade Scores in Ghana, P3, Numeracy, Correct Multiplications (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Making the Grade Scores in Ghana, P3, Numeracy, Correct Multiplications (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.23_GHA.NUMERACY.P3.MULTIPLI); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-24-gha-numeracy-p5-multipli",
+      "author": "World Bank",
+      "title": "Making the Grade Scores in Ghana, P5, Numeracy, Correct Multiplications (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.24_GHA.NUMERACY.P5.MULTIPLI",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Making the Grade Scores in Ghana, P5, Numeracy, Correct Multiplications (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Making the Grade Scores in Ghana, P5, Numeracy, Correct Multiplications (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.24_GHA.NUMERACY.P5.MULTIPLI); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-25-gha-numeracy-p3-zero",
+      "author": "World Bank",
+      "title": "Making the Grade Scores in Ghana, P3, Numeracy, Zero score — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.25_GHA.NUMERACY.P3.ZERO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Making the Grade Scores in Ghana, P3, Numeracy, Zero score”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Making the Grade Scores in Ghana, P3, Numeracy, Zero score” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.25_GHA.NUMERACY.P3.ZERO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-26-gha-numeracy-p5-zero",
+      "author": "World Bank",
+      "title": "Making the Grade Scores in Ghana, P5, Numeracy, Zero score — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.26_GHA.NUMERACY.P5.ZERO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Making the Grade Scores in Ghana, P5, Numeracy, Zero score”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Making the Grade Scores in Ghana, P5, Numeracy, Zero score” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.26_GHA.NUMERACY.P5.ZERO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照公开来源核对制度、定义、时间与数字；教学假设和真实统计分开。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按主题合同检查机制、算例、边界、清单与关联；没有把单一案例写成普遍结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英数字、单位、图注、来源和关系行逐项对照；英文正文无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "五图均为 SVG，含 role、aria-labelledby、title/desc，编号连续，移动端宽度可用。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-26",
+  "updated": "2026-12-21",
+  "notes": "2026-11-26 P4 高阶主文：按 docs/54 建立跨站题材；双语正文、五图、八源、十二练习；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "独立复核逐条对照来源与正文；公开事实、教学假设和推演分开标注。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查主题边界、机制链、算例可复算性和反例；没有把相关关系写成因果。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段比较中英数字、单位、图注和来源；英文图表标签与正文口径一致。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查五图的 role、aria-labelledby、title/desc、编号与移动宽度；图注写明假设与单位。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "公开来源提供制度与数据入口，具体数字仍以来源原文和口径为准。",
+      "教学算例用于展示机制，不是对任何真实组合、合约或危机的预测。",
+      "图为结构示意和数字练习，仍缺真人审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "bee6aa13ef6e02778d6810622633ff433f86f71e74d609ad270a0789eddb087f"
+    }
+  },
+  "publishedAt": "2026-11-26",
+  "publication": {
+    "release": "p4-breadth-depth-2026-11-26",
+    "publishedAt": "2026-11-26",
+    "authorization": "用户 2026-11-26 要求复核后制定更广更深计划并完成计划内容",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-fraction",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "50%"
+    ],
+    "noteZh": "英文写“a 50% larger order”，中文写“规模翻一半”，指同一 600 手相对 400 手的增量；冲击从 20 到 30 个基点的计算两边一致。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-p4-new.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

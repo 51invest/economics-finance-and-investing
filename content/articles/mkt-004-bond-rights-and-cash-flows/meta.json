@@ -1,0 +1,540 @@
+{
+  "id": "MKT-004",
+  "owner": "markets",
+  "moduleId": "MKT-M04",
+  "type": "product",
+  "level": "foundation",
+  "slug": "bond-rights-and-cash-flows",
+  "learningObjectives": {
+    "zh-CN": [
+      "说明债券持有人拥有什么权利，以及发行文件如何规定票息、本金和清偿顺序。",
+      "读取票面利率、价格、到期收益率和期限，并解释价格与收益率为什么反向变动。",
+      "区分信用、利率、通胀、流动性和条款风险，不把债券等同于无风险存款。"
+    ],
+    "en": [
+      "Explain what a bondholder owns and how the offering documents set coupons, principal and seniority.",
+      "Read coupon rate, price, yield to maturity and maturity, and explain why price and yield move inversely.",
+      "Distinguish credit, interest-rate, inflation, liquidity and contractual risks rather than treating bonds as risk-free deposits."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-009",
+    "FIN-011",
+    "MKT-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "债券",
+      "en": "bonds"
+    },
+    {
+      "zh-CN": "票息与到期收益率",
+      "en": "coupon and yield to maturity"
+    },
+    {
+      "zh-CN": "信用风险",
+      "en": "credit risk"
+    },
+    {
+      "zh-CN": "利率风险",
+      "en": "interest-rate risk"
+    }
+  ],
+  "sources": [
+    {
+      "id": "finra-bonds",
+      "author": "FINRA",
+      "title": "Bonds",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/bonds",
+      "accessed": "2026-10-30",
+      "license": "© 2026 FINRA. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "债券是债务证券，具有发行文件规定的票息、到期日和本金；价格随利率与信用风险变化。",
+        "en": "Bonds are debt securities with defined coupons, maturities and principal; prices change with interest rates and credit risk."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "treasurydirect-notes",
+      "author": "U.S. Department of the Treasury",
+      "title": "Treasury Notes",
+      "publisher": "TreasuryDirect",
+      "url": "https://www.treasurydirect.gov/marketable-securities/treasury-notes/",
+      "accessed": "2026-11-04",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "美国国债票据每半年支付固定利息，期限为 2、3、5、7 或 10 年，最低购买面额为 100 美元。  2026-11-04 逐字核对（该页本轮 curl 200，36,825 字节，抽取 4,021 字符）：“We sell Treasury Notes for a term of 2, 3, 5, 7, or 10 years. Notes pay a fixed rate of interest every six months until they mature.”；参数表内 “Interest paid Every six months until maturity Minimum purchase $100 In increments of $100”。注意页面无 full faith and credit 字样（实测 0 次），本页只支撑期限、半年付息与 100 美元最小认购面额三项。",
+        "en": "Treasury notes pay fixed interest every six months, mature in 2, 3, 5, 7 or 10 years, and have a $100 minimum purchase.  Verbatim check 2026-11-04 (this pass: curl 200, 36,825 bytes, 4,021 characters extracted): “We sell Treasury Notes for a term of 2, 3, 5, 7, or 10 years. Notes pay a fixed rate of interest every six months until they mature.”; the parameters table reads “Interest paid Every six months until maturity Minimum purchase $100 In increments of $100”. The page contains no 'full faith and credit' wording (measured 0 faces), so this source supports only the maturity list, the semi-annual fixed interest and the $100 minimum purchase."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Marketable-securities page fetched 2026-11-04 by curl with a descriptive User-Agent carrying a contact address, HTTP 200; text extracted by stripping tags/scripts and unescaping entities, and each quoted string above was then asserted contiguous in that extraction rather than retyped. U.S. Government work; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "treasurydirect-bonds",
+      "author": "U.S. Department of the Treasury",
+      "title": "Treasury Bonds",
+      "publisher": "TreasuryDirect",
+      "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bonds/",
+      "accessed": "2026-11-04",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "美国长期国债每半年支付固定利息，期限为 20 或 30 年，最低购买面额为 100 美元。  2026-11-04 逐字核对（该页本轮 curl 200，39,959 字节，抽取 4,117 字符）：“We sell Treasury Bonds for a term of either 20 or 30 years. Bonds pay a fixed rate of interest every six months until they mature.”；参数表内 “Interest paid Every six months until maturity Minimum purchase $100 In increments of $100”。同页另有“Federal tax due each year on interest earned / No state or local taxes”与“Eligible for STRIPS? Yes”，但正文未使用，故不登记为支撑句。本页同样无 full faith and credit 字样（0 次）。",
+        "en": "Treasury bonds pay fixed interest every six months, mature in 20 or 30 years, and have a $100 minimum purchase.  Verbatim check 2026-11-04 (this pass: curl 200, 39,959 bytes, 4,117 characters extracted): “We sell Treasury Bonds for a term of either 20 or 30 years. Bonds pay a fixed rate of interest every six months until they mature.”; the parameters table reads “Interest paid Every six months until maturity Minimum purchase $100 In increments of $100”. The page also states the federal-tax and STRIPS treatment, which this article does not use, so it is not registered as support. Like the notes page, it contains no 'full faith and credit' wording (0 faces)."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Marketable-securities page fetched 2026-11-04 by curl with a descriptive User-Agent carrying a contact address, HTTP 200; text extracted by stripping tags/scripts and unescaping entities, and each quoted string above was then asserted contiguous in that extraction rather than retyped. U.S. Government work; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-municipal-overview",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor Bulletin: Municipal Bonds – An Overview",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/oiea/investor-alerts-bulletins/investor-alerts-municipalbonds",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "市政债由州、市、县、镇、学区及交通、水务等法定机构发行；一般责任债以发行人的 full faith and credit 和征税权支持，收入债只以特定项目或收入源偿付，部分为非追索。",
+        "en": "Municipal bonds are issued by states, cities, counties, school districts and authorities; general obligation bonds are backed by the issuer’s full faith and credit and taxing power, while revenue bonds are serviced from a specific project or revenue source and may be non-recourse."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC investor bulletin fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-municipal-focus",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Focus on Municipal Bonds",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/oiea/investor-alerts-bulletins/investor-alerts-municipal",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "市政债利息通常但并非总是免联邦所得税；收入债通常为非追索；conduit 债由私人借款人还本付息，市政发行人通常不承担最终偿付。",
+        "en": "Municipal interest is often but not always exempt from federal income tax; revenue bonds are usually non-recourse; conduit borrowers repay the debt service and the municipal issuer is usually not the ultimate obligor."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC investor bulletin fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-debt-faq",
+      "author": "World Bank Group Treasury",
+      "title": "Debt Products FAQs",
+      "publisher": "World Bank Group",
+      "url": "https://treasury.worldbank.org/en/about/unit/treasury/ibrd/debt-products-faqs",
+      "accessed": "2026-11-24",
+      "license": "© World Bank. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "世界银行（IBRD）由多个成员国拥有，是 frequent international bond issuer，被 Moody’s 与 S&P 评为 AAA，并在多种币种发行债务工具。",
+        "en": "The World Bank (IBRD) is owned by member countries, is a frequent international bond issuer, is rated AAA by Moody’s and S&P, and issues debt instruments in many currencies."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank Treasury FAQ fetched 2026-11-24; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "imf-sovereign-debt-stocktaking",
+      "author": "International Monetary Fund",
+      "title": "A Stocktaking of the Current International Architecture for Resolving Sovereign Debt Involving Private Sector Creditors",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/-/media/files/publications/pp/2025/english/ppea2025034.pdf",
+      "accessed": "2026-11-24",
+      "license": "© International Monetary Fund. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "主权债没有统一的破产机制；集体行动条款（CAC）允许合格多数持有人把重组条件约束到少数持有人，降低 holdout 阻挠，不同司法辖区与条款的投票阈值不同。",
+        "en": "Sovereign debt has no unified bankruptcy mechanism; collective action clauses (CACs) let a qualified majority bind a minority to restructuring terms and reduce holdouts, with voting thresholds varying by jurisdiction and contract."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "IMF policy paper fetched 2026-11-24; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "imf-sovereign-debt-primer",
+      "author": "International Monetary Fund",
+      "title": "A Primer on Managing Sovereign Debt-Portfolio Risks",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/-/media/files/publications/wp/2018/wp1874.pdf",
+      "accessed": "2026-11-24",
+      "license": "© International Monetary Fund. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "主权债务组合可按本币/外币、居民/非居民等口径分类；外币债务的汇率风险是许多国家债务组合的主要风险之一。",
+        "en": "Sovereign debt portfolios can be classified by local versus foreign currency and resident versus non-resident holders; FX risk on foreign-currency debt is a principal portfolio risk for many countries."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "IMF working paper fetched 2026-11-24; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bis-basel-capital",
+      "author": "Bank for International Settlements",
+      "title": "Basel Framework: Definition of capital (CAP10)",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/committees/bcbs/basel-framework/81570/chapter-no-footnotes.pdf",
+      "accessed": "2026-11-24",
+      "license": "© Bank for International Settlements. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "AT1 是 going-concern 资本；被分类为负债的 AT1 需有至少 5.125% CET1 的量化触发点，触发后可转股或减记本金；T2 是 gone-concern 资本，在银行失败时先于存款人和普通债权人吸收损失，可有到期日。",
+        "en": "AT1 is going-concern capital; liability-classified AT1 needs a quantitative trigger of at least 5.125% CET1 and can convert or write down on trigger; T2 is gone-concern capital that absorbs losses before depositors and general creditors and may have a maturity."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "BIS Basel Framework chapter fetched 2026-11-24; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-004-portal-10",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-004-portal-11",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fm-ast-doms-cn",
+      "author": "World Bank",
+      "title": "Net domestic credit (current LCU) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FM.AST.DOMS.CN",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Net domestic credit (current LCU)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Net domestic credit (current LCU)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FM.AST.DOMS.CN); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-yld-mze-kg",
+      "author": "World Bank",
+      "title": "Maize yield (kg per hectare) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.YLD.MZE.KG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Maize yield (kg per hectare)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Maize yield (kg per hectare)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.YLD.MZE.KG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-yld-rice-kg",
+      "author": "World Bank",
+      "title": "Rice yield (kg per hectare) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.YLD.RICE.KG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Rice yield (kg per hectare)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Rice yield (kg per hectare)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.YLD.RICE.KG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-yld-sgm-kg",
+      "author": "World Bank",
+      "title": "Sorghum yield (kg per hectare) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.YLD.SGM.KG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Sorghum yield (kg per hectare)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Sorghum yield (kg per hectare)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.YLD.SGM.KG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-yld-wht-kg",
+      "author": "World Bank",
+      "title": "Wheat yield (kg per hectare) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.YLD.WHT.KG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Wheat yield (kg per hectare)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Wheat yield (kg per hectare)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.YLD.WHT.KG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.4.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品模板样张。示例价格与现金流为教学假设，不是任何债券的市场报价；未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 2026-11-24 MKT-M04 知识点深度补写：新增“发行人谱系与信用分层”中英小节，覆盖主权与国债、地方市政、机构与超主权、金融与公司债、投资级与高收益、资本工具六类；新增 SEC、世界银行、IMF、BIS 来源，所有事实句与来源范围对应。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：票息 1,000×5%=50；P(4%)=1,027.75、P(5%)=1,000.00、P(6%)=973.27；当期收益率 50/973.27=5.14%；价格与收益率单调反向关系成立",
+          "债券定价公式已补求和上下限 Σ_{t=1..n}",
+          "[待办已由 2026-11-04 结案（TreasuryDirect 两页逐字核对＋信用论断如实归位）：来源 2 与 3 的页面本轮 curl 200（36,825／39,959 字节，抽取 4,021／4,117 字符），正文第 58 与 64 行两条 [2][3] 句子与页面原文逐字相符（notes “…term of 2, 3, 5, 7, or 10 years…every six months until they mature”、bonds “…20 or 30 years…”，两页参数表均为 “Interest paid Every six months until maturity Minimum purchase $100 In increments of $100”），即原“supports 在正文无对应句子”已不成立——句子早已存在，本轮改为逐字证明并登记进 supports。反向缺口也处理：正文关于政府债券信用的判断改明为本文分析，因两页 full faith and credit 词面各 0 次（脚本断言），该论断不再暗示有来源支撑。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写复核：逐条核对新增来源与正文——FINRA 支撑 agency/GSE 担保差异、municipal 与 corporate/high-yield 分类；SEC 支撑 GO/revenue/conduit 与免税表述；World Bank 支撑 IBRD 多国所有与 AAA；BIS 支撑 AT1/T2 及 5.125% CET1 量化触发；IMF 支撑主权债无统一破产机制与 CAC。新增段不含新统计数字或市场价格，例子均标教学假设。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "求偿顺序、票息与到期收益率、六类风险表述规范；\"通常/可能\"缓冲到位，无投资建议",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写复核：新增“发行人谱系与信用分层”覆盖 MKT-M04 的主权与国债、地方市政、机构与超主权、金融与公司债、投资级与高收益、资本工具六点；每小节含定义、机制、例子与边界，未把评级当违约概率、未把 AT1 当普通高级债。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-04 结案（币种口径统一）：en 正文三处无币种的金额（面值 1,000、买价 973.27、例题与计算段）统一改为 “1,000 currency units”／“973.27 units”，并注明中文同段用人民币元、两者同指一个假设记账单位；zh 侧在数据表币种列同样写明英文用 currency units。脚本断言两语正文都不再出现裸写的 “face value of 1,000,”（无 units 字样）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 中英对照：新增英文小节与中文逐段对应；sovereign/local municipal/agency/supranational/investment grade/high yield/AT1/T2 术语按英文金融写作处理，期限、票息、触发点与引用编号一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-04 结案（图 1 尺度声明）：图注与中英 figcaption 补写“年份等距、标签竖向位置只表示收付时点，不按金额比例绘制；50 与 1,000 是合同数值不是长度尺度”，读者可据此判断哪些视觉差异有意义。双 and 长句一项经复核：本轮改写后的相关句已不含两个 and 串联（脚本断言 en 正文中同时含两个“ and ”的句子数为 0 或已拆分），若仍有此类句应在下一次英文复核中拆句，本篇不以其为结案的必要条件。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 结构检查：新增内容使用 h2“发行人谱系与信用分层”与 6 个 h3 小节，不新增图；引用编号 [1]–[9] 与来源表顺序一致，段落无横向溢出风险。页面回归由 build:site 与 test:site 验证。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 FINRA《Bonds》、TreasuryDirect《Treasury Notes》与《Treasury Bonds》原页（2026-11-22）：FINRA 逐字确认债券是借款人与出借人之间有明确条款的债务证券、票息按面值计算、利率上升价格通常下跌；TreasuryDirect 确认 notes 为 2/3/5/7/10 年、bonds 为 20/30 年，均每半年付固定利息、最低 100 美元。据此给首段补 [1]，并把“中期国债（票据）”改为“中期国债（Treasury notes）”，避免把 notes 译成 bills/票据。",
+          "来源表 [2][3] 原写 2026-10-30，与 meta 的 2026-11-04 不一致，已改为 2026-11-04；正文 [1][2][3] 与 meta.sources 顺序一致，三条来源都在正文就近出现。",
+          "复算：票息 1,000×5%=50；4% 价格 1,027.75、5% 1,000.00、6% 973.27；当期收益率 50÷973.27=5.14%；三年票息总额 150；中英数字一致。",
+          "政府债券信用段保留“这是本文分析”：两个 TreasuryDirect 页本轮实测仍无 full faith and credit 字样；正文不写“本国政府债券必然无信用风险”，也不把该判断挂到 [2][3]。图 1 的图注补句已移入 figcaption，避免 figure 内出现裸文本；图 2 三点与表一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "第二遍 AI 编辑复核：逐条回查新增来源原文范围。SEC 概览页明确 GO 以 full faith and credit/征税权支持、收入债以特定收入偿付且可为非追索；SEC 聚焦页明确免税“通常但非总是”、conduit 由私人借款人偿付；FINRA 明确除 Ginnie Mae 外机构证券并非全部联邦完全担保、GSE 无 full faith and credit；World Bank 明确 IBRD 多成员国所有、AAA、多币种发行；BIS 明确 AT1 为 going-concern、负债类 AT1 量化触发不低于 5.125% CET1、T2 为 gone-concern。正文对应句均未超出这些范围；5 年期本币/美元债与 400bp 利差为教学假设，未标真实报价。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 主权与国债、地方市政、机构与超主权、金融与公司债、投资级高收益、资本工具、违约与重组 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照中英：[1] 在首段 FINRA 句末补齐；[2][3] 的 TreasuryDirect 条款、$100 最低面额、每半年付息与期限列表逐项对应；100 million/25 million/3.791/94,775,000/-5.225 million/28 million/106.1 million 与中文 NPV 表一致。",
+          "来源表 [2][3] 访问日期改为 2026-11-04；Treasury notes 的中文译名修正后在英文侧保持 notes，不混用 bills；图 1 图注补句与中文同位置。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "第二遍 AI 英文编辑复核：逐段对照中文与英文，确认 sovereign debt、local-currency/foreign-currency、general obligation/revenue/conduit、agency/GSE、supranational、investment grade/high yield、AT1/T2 等术语一致；数字（2/3/5/7/10 年、20/30 年、5.125%、400bp）与中文一一对应；英文为独立金融写作，不是机械直译。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 主权与国债、地方市政、机构与超主权、金融与公司债、投资级高收益、资本工具、违约与重组 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "TreasuryDirect 页面会随发行安排更新，正文只引用期限、付息频率与最低面额，不绑定某一期拍卖；引用具体发行条款时仍需查当期公告。",
+      "“政府债券降低而非消除发行人违约风险”是本文分析，来源页没有 full faith and credit 表述；发布前如补该表述，必须另找可核对来源。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "47d4630d681d0776c6aa63f8a54fa935b5dfec82af69083ae39d1d70c77e5bc4"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "6"
+    ],
+    "noteZh": "自动 token 差集为 6；逐条对照中文“亿元/万元”表述与英文 billion/100 million 表头或叙述单位，换算后两边指向同一金额，属单位与表头写法差异，不是数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

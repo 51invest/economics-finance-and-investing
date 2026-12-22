@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-ECO-027-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/BalticServers_data_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:BalticServers data center.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "BalticServers.com",
+  "credit": "Self-photographed",
+  "dateCreated": "2013-03-17",
+  "description": "Server room of BalticServers",
+  "licenseName": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 3.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 3.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "eb9b6b373586a6bd7bba26867215a82143529a8125922a28fcda0f90b166d4a9"
+}

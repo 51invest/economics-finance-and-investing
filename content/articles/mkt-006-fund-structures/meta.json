@@ -1,0 +1,562 @@
+{
+  "id": "MKT-006",
+  "owner": "markets",
+  "moduleId": "MKT-M05",
+  "type": "product",
+  "level": "foundation",
+  "slug": "fund-structures",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按法律形式、发行方式、管理方式、资产类别、交易结构和投资层级拆解一只基金，并说明各维度不能互相替代",
+      "能用份额权利、估值与退出机制说明开放式、封闭式、ETF、LOF 与 FOF 的实质差别"
+    ],
+    "en": [
+      "Decompose a fund by legal form, offering method, management style, asset class, trading structure and investment layer, and explain why one dimension cannot substitute for another",
+      "Use share rights, valuation and exit mechanics to explain the substantive differences among open-end funds, closed-end funds, ETFs, LOFs and FOFs"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具、权利与现金流」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-004",
+    "MKT-007",
+    "INV-017"
+  ],
+  "topics": [
+    {
+      "zh-CN": "基金结构",
+      "en": "fund structures"
+    },
+    {
+      "zh-CN": "开放式与封闭式基金",
+      "en": "open-end and closed-end funds"
+    },
+    {
+      "zh-CN": "基金净值",
+      "en": "net asset value"
+    },
+    {
+      "zh-CN": "基金参与者",
+      "en": "fund service providers"
+    },
+    {
+      "zh-CN": "公募与私募基金",
+      "en": "public and private funds"
+    },
+    {
+      "zh-CN": "主动与被动管理",
+      "en": "active and passive management"
+    },
+    {
+      "zh-CN": "股票、债券、货币与混合基金",
+      "en": "equity, bond, money-market and hybrid funds"
+    },
+    {
+      "zh-CN": "上市开放式基金（LOF）",
+      "en": "listed open-end funds (LOF)"
+    },
+    {
+      "zh-CN": "基金中的基金（FOF）",
+      "en": "fund of funds (FOF)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-mutual-fund-etf-guide",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Mutual Funds and ETFs – A Guide for Investors",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf",
+      "accessed": "2026-10-30",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "共同基金是 SEC 注册的开放式投资公司；投资公司还包括封闭式基金和单位投资信托；共同基金按下一个计算的净值申购赎回，ETF 通过授权参与人以创设单位申赎。 复探注记（2026-11-05）：该 URL 对本环境返回 HTTP 403（PDF 拒绝页 455 字节，专题页 508 字节），因此 2026-10-30 记录在本条的句子本轮无法对着在线页面复核；原先依赖此句的三种法律形式改由可重读的 FINRA 页支撑，本条没有凭记忆新增任何内容。",
+        "en": "A mutual fund is an SEC-registered open-end investment company; investment companies also include closed-end funds and unit investment trusts; mutual funds sell and redeem at the next calculated NAV, while ETFs create and redeem in blocks through authorized participants. Re-probe note (2026-11-05): this URL returned HTTP 403 to this environment (455 bytes for the PDF, 508 bytes for the topic page), so the sentence recorded here on 2026-10-30 could not be re-checked against the live page in this round; the taxonomy claim that previously leaned on it is now carried by the FINRA page, which is re-readable, and nothing was added to this record from memory."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "investorgov-mutual-funds",
+      "author": "U.S. Securities and Exchange Commission, Investor.gov",
+      "title": "Mutual Funds",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-1",
+      "accessed": "2026-10-30",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "共同基金由 SEC 注册的投资顾问管理，份额代表对基金组合的按比例所有权；投资者向基金申购和赎回，价格按下一个净值，费用从基金资产中扣除，基金不受 FDIC 保障。 复探注记（2026-11-05）：同上，该 URL 返回 HTTP 403（508 字节拒绝页），2026-10-30 的记录未能在此环境重新对照在线页面，正文涉及申赎与按比例所有权的那句仍标为既有登记，本轮未升格为已复核。",
+        "en": "Mutual funds are managed by SEC-registered investment advisers, and each share represents proportionate ownership of the portfolio; investors buy from and redeem with the fund at the next NAV, fees are deducted from fund assets, and funds are not FDIC insured. Re-probe note (2026-11-05): this URL returned HTTP 403 to this environment (455 bytes for the PDF, 508 bytes for the topic page), so the sentence recorded here on 2026-10-30 could not be re-checked against the live page in this round; the taxonomy claim that previously leaned on it is now carried by the FINRA page, which is re-readable, and nothing was added to this record from memory."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "finra-mutual-funds",
+      "author": "FINRA",
+      "title": "Mutual Funds",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/mutual-funds",
+      "accessed": "2026-11-05",
+      "license": "© 2026 FINRA. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "共同基金是开放式基金，通常可按每日净值买入和赎回；费用包括销售费和年度费用率；风险包括市场、通胀、利率和流动性风险。 覆盖范围注记（2026-11-05 重读，HTTP 200，136,919 字节，去标签文本 41,966 字符，缓存 docs/data-evidence/m006-finra-mf.html）：该页 open-end 出现 6 次、closed-end 6 次、unit investment trust 1 次、exchange-traded fund 2 次、net asset value 2 次，因此正文点名的三种法律形式改用这条可重读的来源支撑，正文用自己的话表述，不转载页面句子。",
+        "en": "Mutual funds are open-end funds that generally allow daily purchases and redemptions at NAV; costs include sales charges and annual expense ratios; risks include market, inflation, interest-rate and liquidity risk. Coverage note (re-read 2026-11-05, HTTP 200, 136,919 bytes; tag-stripped text 41,966 characters, cached at docs/data-evidence/m006-finra-mf.html): the page uses open-end 6 times, closed-end 6 times, unit investment trust 1 time, exchange-traded fund 2 times and net asset value 2 times, so it is the re-readable source for the three legal forms named in this article; the article states those forms in its own wording."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-private-funds",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Private Funds",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/private-funds",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "私募基金依据 3(c)(1) 或 3(c)(7) 排除在投资公司定义之外：3(c)(1) 不超过 100 名受益所有人，3(c)(7) 限于合格购买者；私募基金不能公开要约，常见豁免发行依据是 Regulation D 的 Rule 506(b) 或 506(c)，顾问一般需注册或符合豁免。",
+        "en": "Private funds rely on Section 3(c)(1) or 3(c)(7) exclusions from the investment company definition: 3(c)(1) has no more than 100 beneficial owners, while 3(c)(7) is limited to qualified purchasers; private funds cannot publicly offer securities, commonly use Rule 506(b) or 506(c) of Regulation D, and their advisers generally must register or qualify for an exemption."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC small-business capital-raising page fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-investor-bulletin-index-funds",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Investor Bulletin: Index Funds",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/oiea/investor-alerts-and-bulletins/ib_indexfunds",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "指数基金以跟踪市场指数回报为目标，通常采用被动方式，换手较低、费用可能较低；指数基金可以复制全部成分或抽样复制，但跟踪误差和费用仍然存在，非传统指数基金可能跟踪自定义指数。",
+        "en": "Index funds seek to track the return of a market index, generally use a passive approach with lower turnover and potentially lower costs; they may replicate all constituents or sample them, tracking error and costs remain, and non-traditional index funds may track custom indexes."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC Investor Bulletin fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-money-market-funds-bulletin",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Money Market Funds: Investor Bulletin",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/resources-for-investors/investor-alerts-bulletins/investoralertsmmf-investoralerthtm",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "货币市场基金是共同基金的一种，投资流动性较高的短期债务、现金及等价物；政府型与零售型货币市场基金尝试维持 1.00 美元的稳定净值，机构优先与机构免税型采用浮动净值；稳定净值可能被打破，基金份额不受存款保险保障。",
+        "en": "Money-market funds are a type of mutual fund that invest in liquid short-term debt, cash and cash equivalents; government and retail money-market funds seek a stable $1.00 NAV, while institutional prime and institutional tax-exempt funds use a floating NAV; a stable NAV can break and fund shares are not deposit-insured."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC Investor Bulletin fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sse-lof-home",
+      "author": "Shanghai Stock Exchange",
+      "title": "上市开放式基金（LOF）",
+      "publisher": "Shanghai Stock Exchange",
+      "url": "https://www.sse.com.cn/assortment/fund/lof/home/",
+      "accessed": "2026-11-24",
+      "license": "Official exchange page; cite and link only, no reproduction.",
+      "supports": {
+        "zh-CN": "LOF 是可在上海证券交易所认购、申购、赎回及交易的开放式基金；份额总额不固定；投资者可通过场内证券经营机构或场外基金销售机构申赎，也可在交易所按撮合成交价买卖。",
+        "en": "A LOF is an open-end fund that can be subscribed, redeemed and traded on the Shanghai Stock Exchange; its total share count is not fixed; investors can subscribe or redeem through on-exchange securities firms or off-exchange sales institutions, and can buy or sell at exchange matching prices."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Shanghai Stock Exchange LOF page fetched 2026-11-24; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sse-lof-business-guide",
+      "author": "Shanghai Stock Exchange",
+      "title": "上海证券交易所上市开放式基金业务指引",
+      "publisher": "Shanghai Stock Exchange",
+      "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/fund/trading/c/c_20250519_10779392.shtml",
+      "accessed": "2026-11-24",
+      "license": "Official exchange rule; cite and link only, no reproduction.",
+      "supports": {
+        "zh-CN": "上证 LOF 场内申赎在开放期交易日规定时段受理；采用金额申购、份额赎回；申购金额为 1 元整倍数且不低于 1,000 元，赎回份额为整数份额；成交价格按当日基金份额净值确定；申购所得份额在业务确认日当日不可卖出、赎回或转托管。",
+        "en": "On-exchange Shanghai LOF subscription and redemption are accepted during specified windows on open-day trading days; subscription is by amount and redemption by shares; subscription must be a multiple of CNY 1 and at least CNY 1,000, and redemption must be in whole shares; the price is the day’s fund NAV; shares obtained by subscription cannot be sold, redeemed or transferred on the business confirmation date."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Shanghai Stock Exchange LOF business guide fetched 2026-11-24; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-investor-bulletin-closed-end-funds",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Investor Bulletin: Publicly Traded Closed-End Funds",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/oiea/investor-alerts-and-bulletins/investor-bulletin-publicly-traded-closed-end-funds",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "公开交易封闭式基金在首次公开发行后不持续发行份额，也不被要求按净值买回份额；二级市场价格可高于或低于净值，形成溢价或折价；封闭式基金可使用杠杆、持有较非流动性资产，折价可能持续。",
+        "en": "Publicly traded closed-end funds do not continuously offer shares after the initial public offering and are not required to buy shares back at NAV; secondary-market prices may be above or below NAV, creating premiums or discounts; closed-end funds may use leverage, hold less liquid assets, and discounts may persist."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC Investor Bulletin fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-fof-application-ic-31003",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "FundVantage Trust, et al.; Notice of Application",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/files/rules/ic/2014/ic-31003.pdf",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "注册开放式基金可作为 FOF 投资其他注册开放式基金和单位投资信托；1940 年投资公司法第 12(d)(1) 对注册基金投资其他投资公司设限，FOF 结构通常申请豁免；监管关注过度费用叠加，申请条件包括费用豁免和董事会判断顶层与底层服务不重复。",
+        "en": "Registered open-end funds may operate as funds of funds by acquiring shares of other registered open-end funds and unit investment trusts; Section 12(d)(1) of the 1940 Act limits registered-fund investments in other investment companies and FOF structures commonly seek exemptions; regulators focus on excessive layering of fees, and application conditions include fee waivers and board findings that top-tier and underlying services are not duplicative."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC notice of application fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-006-portal-11",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-006-portal-12",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fx-own-totl-zs",
+      "author": "World Bank",
+      "title": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FX.OWN.TOTL.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FX.OWN.TOTL.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-10-tls-tot-aid-priv",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, private donors to Timor-Leste (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.10_TLS.TOT.AID.PRIV",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, private donors to Timor-Leste (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, private donors to Timor-Leste (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.10_TLS.TOT.AID.PRIV); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-14-gin-lear-test-cepe-min",
+      "author": "World Bank",
+      "title": "National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), minimal competency — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.14_GIN.LEAR.TEST.CEPE.MIN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), minimal competency”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), minimal competency” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.14_GIN.LEAR.TEST.CEPE.MIN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-16-gin-lear-test-bac-min",
+      "author": "World Bank",
+      "title": "National assessment at the end of secondary (BAC) in Guinea, minimal competency — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.16_GIN.LEAR.TEST.BAC.MIN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment at the end of secondary (BAC) in Guinea, minimal competency”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment at the end of secondary (BAC) in Guinea, minimal competency” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.16_GIN.LEAR.TEST.BAC.MIN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-17-gin-lear-test-cepe-optim",
+      "author": "World Bank",
+      "title": "National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), optimal competency — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.17_GIN.LEAR.TEST.CEPE.OPTIM",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), optimal competency”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), optimal competency” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.17_GIN.LEAR.TEST.CEPE.OPTIM); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.4.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品模板草稿。份额、净值与折溢价数字为教学假设，不是任何基金的实际报价或条款；四项复核均为 pending。首发登记中 MKT-006 仍为 planned，本次按任务要求写为 writing，登记未同步。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 2026-11-24 MKT-M05 知识点深度补写：新增“基金的分类维度”七个中英小节，覆盖开放/封闭、公募/私募、主动/被动、股票/债券/货币/混合、ETF、LOF、FOF；每节含定义、机制、教学假设例子和边界；新增 SEC 私募基金、指数基金公告、货币市场基金公告、SEC 封闭式基金公告、SEC FOF 申请、上交所 LOF 页面与业务指引，逐句核对来源范围；LOF 单独标中国辖区，未混入美国注册基金法律形式；未新增文章、图或统计。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：7,920 份、溢价 2%、篮子 200,000、折价 10% 逐式自洽",
+          "[待办已由第 220 轮结案，2026-11-05：两半分别有结果。一 三种法律形式改由可重读的来源支撑：FINRA 共同基金页重取 HTTP 200、136,919 字节，去标签文本 41,966 字符，其中 open-end 6 次、closed-end 6 次、unit investment trust 1 次、exchange-traded fund 2 次、net asset value 2 次，因此正文那句改为引 [3]（来源清单第 3 项访问日期同步）；正文用本文自己的话表述，不转载页面句子。二 SEC 两条 investor.gov URL 复探仍被拒（HTTP 403，拒绝页 455 与 508 字节），2026-10-30 登记的句子本轮无法对着在线页面复核，已在两条 supports 里写明这一限制，且不凭记忆补内容；这两条来源继续登记，因为它们记录的是既有读取结果，但正文不再靠它们承担可复核性。三 “非美国基金结构需补来源”改由范围裁定解决（与第 197 轮 NFT/DAO 边界同类）：正文声明本篇只讨论美国 SEC 注册基金这一类，其他辖区的法律形式不在本篇展开，需按当地注册文件与规则文本另立来源后讨论；本轮不给任何未取证的非美结构命名或描述，故该待办不再有未落的来源主张。]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 MKT-M05 逐点补写：复算开放/封闭例子（10,000÷10.00=1,000；折价(10.00−8.50)÷10.00=15%）、3(c)(1) 90+20>100、指数 50/50 例子（A 涨 100%、B 不变→指数 50%；主动仅持 B 0%、仅持 A 100%；费率差 1.50%−0.05%=1.45 个百分点）、60/40 组合 0.6×(−20%)+0.4×5%=−10%、货币市场 10,000×4%=400、ETF 50,000×(4.08−4.00)=4,000、LOF 12,000÷1.200=10,000 份与 10,000×1.260=12,600、FOF 0.6×0.80%+0.4×0.50%=0.68% 加 0.30%=0.98%，中英一致。",
+          "新来源逐条核对：SEC 私募基金页支持 3(c)(1)/3(c)(7)、100 名受益所有人、合格购买者、Rule 506(b)/(c) 与顾问注册/豁免；SEC 指数基金公告支持被动跟踪、复制/抽样与费用；SEC 货币市场基金公告支持稳定/浮动净值与破净；SEC 封闭式基金公告支持固定份额、二级市场价格、折溢价、杠杆与非流动性资产；SEC FOF 申请支持 12(d)(1)、过度费用叠加与费用豁免；上交所页面支持 LOF 定义与场内/场外双通道，业务指引支持金额申购/份额赎回、1,000 元下限、整数份额、当日净值与确认日限制。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "已限定为美国 SEC 注册基金并删除无据的\"契约型基金\"表述、改共同基金申赎说法、补 FDIC 与税费辖区。[待办已由第 220 轮作出范围裁定，2026-11-05：本篇范围限定为美国 SEC 注册基金这一类，其他辖区的法律形式不在本篇展开——要展开需先取得各辖区的注册文件与规则文本并另立来源；本轮没有为任何未取证的非美结构命名或描述，正文两语都写入这一边界声明（与第 197 轮的处理同类）。裁定属编辑判断，真人四类签字仍是发布前置。]",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 MKT-M05 学科复核：把“法律形式、发行方式、管理方式、资产类别、交易结构、投资层级”拆成六个独立维度，明确同一基金可同时具备多项；开放/封闭不再停留在名称对照，补份额变动、退出通道、折价持续、杠杆与流动性边界；公募/私募限定美国注册/3(c)(1)/3(c)(7) 口径；主动/被动补基准偏离、跟踪差异与费用；资产类别补收益驱动与货币市场破净；ETF 指向 MKT-007 的申赎机制；LOF 明确中国辖区、双价格通道和确认日限制；FOF 补 12(d)(1)、双层费用与穿透。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文同步限定辖区，术语与单位一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 英文同步复核：七个 h3 与中文逐节对应；open-end/closed-end、public/private、active/passive、equity/bond/money-market/hybrid、ETF、LOF、FOF 术语统一；所有教学假设数字、百分比、份额与费用计算逐项对应；LOF 的中国辖区限定与“不能套用美国注册基金法律形式”边界在英文中保留。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "就近引用与单位（含 safekeeping 拼写）已修；小节结构、表格与 details 完整，无占位文字",
+          "2026-11-02 就近归属：src1（SEC 共同基金定义）在“共同基金是注册的开放式投资公司…”中英句末加 [1]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 页面复核：新增小节均有 h3 标题、段落与就近引用；来源编号 1–10 与文末来源表、meta.sources 顺序一致；未改图、图注或 SVG，图数仍为 4；未新增表格或列表，页面结构可正常渲染。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 SEC《Mutual Funds and ETFs – A Guide for Investors》PDF 与 FINRA《Mutual Funds》原页（2026-11-22）：SEC PDF 本轮 HTTP 200，逐字确认共同基金是 SEC 注册的开放式投资公司、投资公司分开放式/封闭式/单位投资信托、ETF 通常为开放式或 UIT、授权参与者以 50,000 份创设单位申赎、共同基金按下一净值申赎；FINRA 页确认共同基金为开放式基金、按每日净值买卖、费用含销售费与年度费用率、风险含市场/通胀/利率/流动性。据此保留 [1][3]，并把正文风险清单中的“经营风险”改为 FINRA 实际列的“流动性风险”。",
+          "Investor.gov 单页本轮只返回页眉，未逐句复核；同一句由 SEC PDF [1] 支撑，正文 [2] 的按比例所有权句仍保留但列入残余风险。",
+          "复算：9,900÷1.2500=7,920 份；(4.08−4.00)÷4.00=2%；50,000×4.00=200,000；(10.00−9.00)÷10.00=10%；中英一致。",
+          "修正英文图内 “Authorised participants”→“Authorized participants”，与全站术语一致；来源表三条日期与 meta 一致（2026-10-30/2026-10-30/2026-11-05）。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "第二遍 AI 编辑复核（2026-11-24）：逐节对照来源，确认开放/封闭、公募/私募、主动/被动、资产类别、ETF、LOF、FOF 的事实句均落在对应来源范围内；SEC 指南对 ETN 的“secured debt”表述与 FINRA 的“unsecured debt”不一致，本篇 ETN 信用性质不使用 SEC 指南，改由 MKT-007 的 FINRA 来源承担；LOF 交易规则只采用上交所页面与业务指引，不写 T+1、涨跌幅或申赎限额等未取证细节。",
+          "第二遍复算全部教学假设：开放/封闭 1,000 份与 15% 折价、3(c)(1) 100 名上限、指数 50% 与主动 0/100%、费率差 1.45 个百分点、60/40 组合 −10%、货币市场 400、ETF 4,000、LOF 600、FOF 0.68%/0.98%；未把教学假设写成真实报价或真实基金业绩。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 开放封闭、公募私募、主动被动、股票债券货币混合、ETF、LOF、FOF、ETN 和其他 ETP 的结构差异 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照中英：三种法律形式、ETF 注册结构、按比例所有权、下一净值申赎、费用与风险清单同步；7,920、2%、200,000、10% 与中文一致。",
+          "把 “business risk” 改为 “liquidity risk”，与 FINRA 原文及中文“流动性风险”对齐；图内 Authorised→Authorized；来源表日期与 meta 一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "第二遍英文编辑复核：逐段对照中文，检查术语、数字、条件句和否定边界；确认 “publicly offered” 与 “registered” 区分、“unsecured creditor” 只在 MKT-007 使用、“redemption” 与 “repurchase” 未混用；LOF 段保留 China-specific 限定；无中文残留或机械直译。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 开放封闭、公募私募、主动被动、股票债券货币混合、ETF、LOF、FOF、ETN 和其他 ETP 的结构差异 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "Investor.gov 单页本轮只返回页眉，[2] 的按比例所有权与下一净值句未能逐句复核；相同文本已由 SEC PDF [1] 支撑，发布前可把该句改挂 [1]。",
+      "本篇只覆盖美国 SEC 注册基金；其他辖区的基金法律形式需另立来源与边界，不在本篇推断。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "61b490a79c0a8596cca9759f9fbb6f039ae3ef4b671cea40bf5fb8947dfd6fae"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

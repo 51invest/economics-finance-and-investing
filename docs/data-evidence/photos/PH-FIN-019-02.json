@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-FIN-019-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Lionel_Barber.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Lionel_Barber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Lionel Barber.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Financial Times",
+  "credit": "Cropped from Lionel Barber speech",
+  "dateCreated": "2013-06-20 18:44",
+  "description": "Financial Times editor Lionel Barber making a speech at the paper's 125th anniversary party in London.",
+  "licenseName": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 2.0\"; UsageTerms = \"Creative Commons Attribution 2.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "48991e4e80c0a21a77c0b954ec907ca9fc0589bd785ae53e342c9a9c20f54353"
+}

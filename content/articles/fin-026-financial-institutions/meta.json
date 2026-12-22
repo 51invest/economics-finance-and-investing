@@ -1,0 +1,548 @@
+{
+  "id": "FIN-026",
+  "owner": "finance",
+  "moduleId": "FIN-M06",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "financial-institutions",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按资产负债表与收入来源区分银行、券商、资管、保险和清算机构，而不是只按名称分类",
+      "能说明影子银行为什么能在监管边界外承担期限转换与杠杆功能，并指出两类相关风险"
+    ],
+    "en": [
+      "Classify banks, broker-dealers, asset managers, insurers and clearing houses by balance sheet and revenue source rather than name",
+      "Explain how shadow banking performs maturity transformation and leverage outside the regulatory perimeter, naming two related risks"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-003"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-003",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「银行资产负债表、准备金」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-004",
+    "FIN-005",
+    "FIN-007"
+  ],
+  "topics": [
+    {
+      "zh-CN": "银行",
+      "en": "banks"
+    },
+    {
+      "zh-CN": "证券公司",
+      "en": "securities firms"
+    },
+    {
+      "zh-CN": "资产管理",
+      "en": "asset management"
+    },
+    {
+      "zh-CN": "清算机构",
+      "en": "clearing houses"
+    },
+    {
+      "zh-CN": "影子银行",
+      "en": "shadow banking"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ecb-what-is-money",
+      "author": "European Central Bank",
+      "title": "What is money?",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/explainers/tell-me-more/html/what_is_money.en.html",
+      "accessed": "2026-10-30",
+      "license": "ECB statistics terms; attribution required",
+      "supports": {
+        "zh-CN": "现代货币包括央行货币与商业银行货币；商业银行通过扩张资产负债表、发放贷款创造存款货币，借款偿还时这部分货币消失；货币具有交换媒介、计价单位和价值贮藏三项职能。",
+        "en": "Modern money includes central-bank money and commercial-bank money; commercial banks create deposit money by expanding their balance sheets when they lend, and that money disappears as loans are repaid; money serves as a medium of exchange, unit of account and store of value."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 curl 取回整页核对（200）。欧洲央行网站文本可引用不转载，reuse 保持 cite-only。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fed-h8-bank-assets-liabilities",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Assets and Liabilities of Commercial Banks in the United States (H.8)",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/releases/h8/current/default.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "美联储 H.8 按银行信贷、证券、贷款与租赁、现金资产、存款和借款等类别报告商业银行的资产与负债。",
+        "en": "The Federal Reserve's H.8 release reports commercial bank assets and liabilities by categories such as bank credit, securities, loans and leases, cash assets, deposits and borrowings."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "美联储",
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-business-financial-institutions",
+      "author": "Lawrence J. Gitman; Carl McDaniel; Amit Shah; Monique Reece; Linda K. B. Pankratz",
+      "title": "Introduction to Business, 15.3 U.S. Financial Institutions",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introduction-business/pages/15-3-u-s-financial-institutions",
+      "accessed": "2026-11-21",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "金融机构分为存款机构（商业银行、储蓄机构、信用合作社）与非存款机构（保险公司、养老基金、经纪公司、金融公司）；它们作为中介把储蓄者的资金投向贷款等资产；保险公司收取保费并投资于股票、债券、房地产与贷款。",
+        "en": "Financial institutions are divided into depository institutions (commercial banks, thrifts, credit unions) and nondepository institutions (insurance companies, pension funds, brokerage firms, finance companies); they intermediate savers’ funds into loans and other assets; insurers collect premiums and invest in stocks, bonds, real estate and loans."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax 金融机构"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-investment-advisers-fiduciary",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investment advisers",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/investment-advisers",
+      "accessed": "2026-11-21",
+      "license": "U.S. federal government work; linked summary only",
+      "supports": {
+        "zh-CN": "投资顾问对客户负有受托义务，须以客户最佳利益行事，承担忠诚与审慎义务；应避免或充分披露可能影响建议独立性的利益冲突；不得为自身或他人利益使用客户资产。",
+        "en": "An investment adviser is a fiduciary with a fundamental obligation to act in clients’ best interests, owing duties of loyalty and care; it must avoid or fully disclose conflicts that could affect the independence of advice and may not use client assets for its own or another’s benefit."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "SEC 投资顾问受托义务"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bis-cpmi-pfmi-overview",
+      "author": "Committee on Payments and Market Infrastructures; International Organization of Securities Commissions",
+      "title": "Principles for Financial Market Infrastructures",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/committees/cpmi/pfmi/overview",
+      "accessed": "2026-11-21",
+      "license": "© BIS; linked summary only",
+      "supports": {
+        "zh-CN": "中央对手方应通过基于风险、定期审查的保证金制度覆盖对所有产品的信用敞口；初始保证金应覆盖参与者在违约后平仓间隔内的潜在未来敞口，并至少达到单尾 99% 置信水平；还应每日盯市并收取变动保证金。",
+        "en": "A CCP should cover its credit exposures through a risk-based, regularly reviewed margin system; initial margin should cover potential future exposure over the close-out interval at a single-tailed confidence level of at least 99 percent; positions should be marked to market and variation margin collected at least daily."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "CPMI-IOSCO PFMI"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fsb-shadow-banking-2015",
+      "author": "Financial Stability Board",
+      "title": "Transforming Shadow Banking into Resilient Market-based Finance",
+      "publisher": "Financial Stability Board",
+      "url": "https://www.financialstabilityboard.org/2015/11/fsb-publishes-reports-on-transforming-shadow-banking-into-resilient-market-based-finance/",
+      "accessed": "2026-11-21",
+      "license": "© Financial Stability Board; linked summary only",
+      "supports": {
+        "zh-CN": "影子银行可概括为“完全或部分发生在常规银行体系之外的信用中介”；这类中介若以短期融资支持长期信贷并加杠杆，可能产生类银行风险；风险可在实体层面，也可在交易链中分段累积并反馈到银行体系。",
+        "en": "Shadow banking can broadly be described as credit intermediation involving entities and activities fully or partially outside the regular banking system; when such intermediation uses short-term funding for longer-term credit and leverage, it can create bank-like risks, at entity level or through chains of transactions that feed back into the banking system."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "FSB 影子银行"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-026-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-026-portal-8",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fx-own-totl-40-zs",
+      "author": "World Bank",
+      "title": "Account ownership at a financial institution or with a mobile-money-service provider, poorest 40% (% of population ages 15+) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FX.OWN.TOTL.40.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Account ownership at a financial institution or with a mobile-money-service provider, poorest 40% (% of population ages 15+)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Account ownership at a financial institution or with a mobile-money-service provider, poorest 40% (% of population ages 15+)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FX.OWN.TOTL.40.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-frm-engm-zs",
+      "author": "World Bank",
+      "title": "Firms adopting energy management measures to reduce emissions (% of firms) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.FRM.ENGM.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Firms adopting energy management measures to reduce emissions (% of firms)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Firms adopting energy management measures to reduce emissions (% of firms)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.FRM.ENGM.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-elc-outg-zs",
+      "author": "World Bank",
+      "title": "Firms experiencing electrical outages (% of firms) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.ELC.OUTG.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Firms experiencing electrical outages (% of firms)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Firms experiencing electrical outages (% of firms)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.ELC.OUTG.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-frm-cmpu-zs",
+      "author": "World Bank",
+      "title": "Firms competing against unregistered firms (% of firms) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.FRM.CMPU.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Firms competing against unregistered firms (% of firms)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Firms competing against unregistered firms (% of firms)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.FRM.CMPU.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-frm-co2-zs",
+      "author": "World Bank",
+      "title": "Firms monitoring own CO2 emissions (% of firms) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.FRM.CO2.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Firms monitoring own CO2 emissions (% of firms)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Firms monitoring own CO2 emissions (% of firms)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.FRM.CO2.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "fin-026-bank-branches-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator FB.CBK.BRCH.P5: Commercial bank branches (per 100,000 adults)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FB.CBK.BRCH.P5",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国实体网点密度的差异；网点数量只反映一种渠道，数字支付与代理网点可以部分替代它，不能单独代表金融服务可得性。",
+        "en": "Used to show differences in physical branch density; branches capture only one channel, mobile payments and agents can substitute for them, and the count alone does not represent financial access."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator FB.CBK.BRCH.P5, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "fin-026-atm-density-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator FB.ATM.TOTL.P5: Automated teller machines (ATMs) (per 100,000 adults)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FB.ATM.TOTL.P5",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国现金自助渠道的普及程度；ATM 数量反映物理基础设施，移动支付可以替代它，因此不等于整体支付便利性。",
+        "en": "Used to show the spread of cash self-service channels; ATM counts reflect physical infrastructure that mobile payments can substitute for and do not equal overall payment convenience."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator FB.ATM.TOTL.P5, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 重做事实复核：原两条来源只覆盖货币与商业银行资产负债表，已补 OpenStax《Introduction to Business, 15.3 U.S. Financial Institutions》、SEC《Information for Newly-Registered Investment Advisers》、CPMI-IOSCO《Principles for Financial Market Infrastructures》与 FSB 影子银行报告。",
+          "逐节核对：存款机构/非存款机构分类与保险、养老金、经纪公司、金融公司的中介功能见 OpenStax 15.3；资产管理的受托、忠诚、审慎与利益冲突责任见 SEC 投资顾问指引；CCP 保证金应覆盖违约后平仓间隔潜在敞口并定期审查见 PFMI；影子银行为常规银行体系之外的信用中介、可产生类银行风险见 FSB。",
+          "“证券机构”“银行”与教学表格中的资产负债结构为定义或本文假设，未新增统计数字；来源编号、正文引用与 meta.sources 一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（FB.CBK.BRCH.P5，2012—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（FB.ATM.TOTL.P5，2006—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 英文全文通读并修改：定义补“depository and nondepository groups”；资产管理补“duties of loyalty, care, suitability and conflict-of-interest management”；CCP 补“margin should cover potential exposure over the close-out interval and be stress-tested regularly”；影子银行补 [6]。",
+          "核对术语：depository/nondepository institution、fiduciary duty、central counterparty、default waterfall、shadow banking 与中文一致；来源编号 3–6 与新增来源对齐。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (FB.CBK.BRCH.P5, 2012–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (FB.ATM.TOTL.P5, 2006–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（FB.CBK.BRCH.P5，2012—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（FB.ATM.TOTL.P5，2006—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "金融站基础覆盖导论。2026-11-21 AI 机器事实与英文复核通过，补 OpenStax 金融机构、SEC 受托义务、CPMI-IOSCO PFMI 与 FSB 影子银行来源；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "美联储 H.8 本轮重取：周报列示商业银行资产与负债类别，包括贷款、证券、存款与借款等；正文用 H.8 支持“看资产负债表分类”，有据。",
+          "OpenStax 15.3 本轮重取：金融机构分为存款机构与非存款机构；银行接受存款并发放贷款，保险与养老金属于非存款机构；金融中介把储蓄导向投资。正文定义与保险/养老金段有据。",
+          "ECB “What is money?” 本轮重取：银行贷款创造存款、偿还时存款消失。该引用已从“存款/非存款机构分类”移到银行段，避免把货币创造页误挂到分类定义。",
+          "SEC 投顾页本轮重取：投资顾问承担受托责任，须忠诚、审慎，披露利益冲突，不得挪用客户资产。正文资管段的受托责任句与 [4] 一致。",
+          "CPMI-IOSCO PFMI 页本轮重取：中央对手方以保证金、违约基金与多边净额管理交易对手风险；初始保证金应覆盖违约后平仓间隔的潜在敞口，并按 99% 单尾压力测试；每日盯市。FSB 页本轮重取：影子银行是常规银行体系外的信用中介，依赖短期融资支持长期信贷与杠杆，带来类银行风险。正文清算与影子银行段有据。",
+          "示例复算：银行 A 资产 90 贷款 + 10 准备金 = 100，负债 100 存款；资管 B 自有现金 5、客户资产 200，客户资产不在 B 的自有资产负债表内。练习 2 存款 120、贷款 90、准备金 30，资产与负债均为 120；短期资产占比上升，期限错配下降但收益与资本回报也下降。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 银行、证券机构、资管、保险、养老金、交易与清算机构、影子银行 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (FB.CBK.BRCH.P5, 2012–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (FB.ATM.TOTL.P5, 2006–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照 depository/nondepository institutions、asset management、fiduciary duty、central counterparty、initial margin、shadow banking；数字与中文一致，[1]–[6] 同序。",
+          "英文把 ECB 货币创造引用放在银行段，把分类定义留给 H.8 与 OpenStax 15.3；概念图中心改为 Financial / Institutions 两行，消除 Financial I / nstitutions 断词；无新增中日韩字符。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 银行、证券机构、资管、保险、养老金、交易与清算机构、影子银行 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (FB.CBK.BRCH.P5, 2012–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (FB.ATM.TOTL.P5, 2006–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (FB.CBK.BRCH.P5, 2012–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (FB.ATM.TOTL.P5, 2006–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "机构分类依法律实体、牌照与功能而异；同一集团可能同时经营多类业务，本文不构成法律或监管分类意见。",
+      "CCP 的保证金模型、违约瀑布与压力测试假设依产品、辖区和市场结构而异；保证金不足或顺周期追加可能放大压力。",
+      "影子银行边界随监管变化；本文只给功能定义，不判断任何具体业务合法或非法。",
+      "资管客户资产是否在表内、受托责任的具体标准依产品与辖区而异；示例为教学简化。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "3916cab28f3fb8baf8c1225c4d138a72b49b60192d876f6286dc94276f7842f1"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

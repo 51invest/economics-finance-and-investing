@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-012-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Bell_Island_iron_ore_mine.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bell_Island_iron_ore_mine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Bell Island iron ore mine.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "The Tedster",
+  "credit": "https://www.flickr.com/photos/tjerrettenns/9243888464/",
+  "dateCreated": "2013-06-17 14:42:30",
+  "description": "Vein of waste rock that ran through the Iron ore deposit on Bell Island.",
+  "licenseName": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 2.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 2.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "f4cd6d2b7638faf8372cb9a2e74b54d9a40653291385da2f9a5fbaac98b8ce99"
+}

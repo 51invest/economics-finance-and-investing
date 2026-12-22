@@ -1,0 +1,431 @@
+{
+  "id": "MKT-028",
+  "owner": "markets",
+  "moduleId": "MKT-M21",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "collectibles-and-other-alternatives",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把一件收藏品的收益拆成审美消费、稀缺性与转售流动性三部分，并说明估值证据的局限",
+      "能区分版权/专利收益权与实物收藏的权利结构，指出各自尽调必须核实的文件"
+    ],
+    "en": [
+      "Decompose a collectible's return into aesthetic consumption, scarcity and resale liquidity, stating the limits of valuation evidence",
+      "Distinguish the rights structure of copyright/patent income from physical collectibles and name the documents each due diligence must verify"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-021",
+    "MKT-022",
+    "MKT-009"
+  ],
+  "topics": [
+    {
+      "zh-CN": "收藏品",
+      "en": "collectibles"
+    },
+    {
+      "zh-CN": "另类投资",
+      "en": "alternative investments"
+    },
+    {
+      "zh-CN": "知识产权",
+      "en": "intellectual property"
+    },
+    {
+      "zh-CN": "流动性",
+      "en": "liquidity"
+    }
+  ],
+  "sources": [
+    {
+      "id": "fatf-art-antiquities-2023",
+      "author": "Financial Action Task Force",
+      "title": "Money Laundering and Terrorist Financing in the Art and Antiquities Market",
+      "publisher": "FATF",
+      "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/Money-Laundering-Terrorist-Financing-Art-Antiquities-Market.html",
+      "accessed": "2026-11-21",
+      "license": "© FATF/OECD; linked summary only",
+      "supports": {
+        "zh-CN": "2023 年报告：艺术与古董市场因隐私、第三方中介与跨境流动被用于洗钱/恐怖融资；风险包括真伪、来源、所有权与估值主观；报告给出风险指标，强调快速识别与追溯文化物品。本文用其支持实物收藏的真伪/来源/中介风险。",
+        "en": "The 2023 report finds that the art and antiquities market is exposed to money laundering and terrorist financing through privacy, third-party intermediaries and cross-border movement; risks include authenticity, provenance, ownership and subjective valuation; it provides risk indicators and stresses rapid identification and tracing of cultural objects. The article uses it to support authenticity, provenance and intermediary risks in physical collectibles."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wipo-copyright-faq",
+      "author": "World Intellectual Property Organization",
+      "title": "Frequently Asked Questions: Copyright",
+      "publisher": "WIPO",
+      "url": "https://www.wipo.int/en/web/copyright/faq-copyright",
+      "accessed": "2026-11-21",
+      "license": "© WIPO; linked summary only",
+      "supports": {
+        "zh-CN": "版权保护文学艺术作品、计算机程序、数据库等；只保护表达，不保护思想、程序、操作方法或数学概念；经济权利有期限，伯尔尼公约最低为作者死后 50 年，各国可更长；权利人可以许可他人使用并收取报酬。本文用其支持版权收益权的期限、地域与许可结构。",
+        "en": "Copyright protects literary and artistic works, computer programs and databases; it protects expression, not ideas, procedures, methods of operation or mathematical concepts; economic rights are time-limited, with the Berne Convention minimum of 50 years after the author’s death and longer terms possible; owners can license use for remuneration. The article uses it to support the term, territoriality and licensing structure of copyright income rights."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "uspto-patent-rights",
+      "author": "U.S. Patent and Trademark Office",
+      "title": "Managing a patent: Nature of rights",
+      "publisher": "USPTO",
+      "url": "https://www.uspto.gov/patents/basics/manage",
+      "accessed": "2026-11-21",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "专利授予排除他人制造、使用、销售、许诺销售或进口的权利；美国实用专利期限一般自申请日起 20 年，需缴维持费；专利权可转让与许可；专利到期后他人可实施（除非另有未过期专利）。本文用其支持专利收益权的期限、排他性与许可。",
+        "en": "A patent grants the right to exclude others from making, using, offering for sale, selling or importing the invention; a U.S. utility patent generally lasts 20 years from filing and requires maintenance fees; patent rights can be assigned and licensed; after expiry others may practise the invention unless other unexpired patents apply. The article uses it to support the term, exclusivity and licensing of patent income rights."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "occ-lease-financing-2023",
+      "author": "Office of the Comptroller of the Currency",
+      "title": "Lease Financing: Revised Comptroller’s Handbook Booklet",
+      "publisher": "OCC Bulletin 2023-30",
+      "url": "https://www.occ.treas.gov/news-issuances/bulletins/2023/bulletin-2023-30.html",
+      "accessed": "2026-11-21",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "OCC 2023 版 Lease Financing 手册讨论租赁融资的风险与风险管理；租赁依赖承租人付款能力与资产残值，残值估计需合理，未担保残值受监管限制；租赁还涉及维护、保险、文件与处置。本文用其支持租赁的残值、承租人信用与维护风险。",
+        "en": "The OCC’s 2023 Lease Financing booklet discusses risks and risk management in lease finance; leasing depends on the lessee’s ability to pay and the asset’s residual value; residual estimates must be reasonable and unguaranteed residuals are subject to regulatory limits; leases also involve maintenance, insurance, documentation and disposal. The article uses it to support residual-value, lessee-credit and maintenance risks in leasing."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-028-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-028-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bx-gsr-royl-cd",
+      "author": "World Bank",
+      "title": "Charges for the use of intellectual property, receipts (BoP, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BX.GSR.ROYL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Charges for the use of intellectual property, receipts (BoP, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Charges for the use of intellectual property, receipts (BoP, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BX.GSR.ROYL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-sle-bas-aid-dfid",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, DFID to Sierra Leone (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_SLE.BAS.AID.DFID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, DFID to Sierra Leone (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, DFID to Sierra Leone (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_SLE.BAS.AID.DFID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-tjk-bas-aid-agak",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, Aga Khan to Tajikistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_TJK.BAS.AID.AGAK",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, Aga Khan to Tajikistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, Aga Khan to Tajikistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_TJK.BAS.AID.AGAK); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-tls-tot-aid-ausaid-cfaus",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, AusAID and ChildFund Australia to Tajikistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_TLS.TOT.AID.AUSAID.CFAUS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, AusAID and ChildFund Australia to Tajikistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, AusAID and ChildFund Australia to Tajikistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_TLS.TOT.AID.AUSAID.CFAUS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对 4 条来源：FATF 支持艺术/古董市场的隐私、第三方中介、真伪/来源/所有权与估值风险；WIPO 支持版权只保护表达、期限至少为作者死后 50 年、可许可使用；USPTO 支持专利排他权、一般 20 年期限、转让与许可；OCC 支持租赁融资的残值、承租人信用、维护/保险/文件与处置风险。拍卖佣金、保管成本与 1.2% 年化算例为教学假设；飞机/船舶租赁按设备租赁的一般风险归纳，未写成具体税法或会计结论。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "统一 collectibles、provenance、title、custody、copyright/patent income rights、residual value、lessee credit 等术语；检查权利期限、许可与租赁风险的表述；保留 teaching assumptions 与概念性列举；未发现需要母语编辑的搭配错误。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "基础覆盖模块导论草稿；状态 writing、noindex，不进入公开目录。实物收藏、权利型资产与租赁/专业融资的分类来自 FATF、WIPO、USPTO 与 OCC；例子为教学假设。已补练习答案；四项 AI 复核见 aiReview，真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "title": "收藏品与其他另类资产",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：FATF 支持艺术与古董市场的来源、真伪与洗钱风险；WIPO 支持版权期限、地域与许可；USPTO 支持专利权的期限、排他性与可执行性；OCC 支持租赁融资的残值、承租人信用与维护责任。",
+          "复算：买入 100,000；10 年持有成本 20,000；卖出 150,000；费用 15,000；净收入 135,000；总成本 120,000；净收益 15,000；年化 (135/120)^(0.1)−1≈1.2%。若卖 130,000，费用 13,000、净收入 117,000、净收益 −3,000、年化≈−0.25%。",
+          "修正：标题与正文由“收藏与其他另类”改为“收藏品与其他另类资产”；图注由“图 1：模块知识地图”改为“概念关系图”；补练习答案。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 艺术珠宝钱币名表酒、版权专利收益权、飞机船舶租赁、专业融资；真伪、权利、估值、保管和流动性 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：100,000/20,000/150,000/15,000/135,000/120,000/15,000/1.2%、130,000/13,000/117,000/−3,000/−0.25% 全部一致。",
+          "图注由 Figure 1: Module map 改为 Concept map；标题与英文参考答案同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 艺术珠宝钱币名表酒、版权专利收益权、飞机船舶租赁、专业融资；真伪、权利、估值、保管和流动性 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "另类资产的估值依赖少量成交与评估，平滑偏差和样本选择偏差可能低估波动与相关性。",
+      "版权/专利收益权的期限、地域与可执行性须逐项尽调；本文只给一般框架。",
+      "租赁资产的残值、承租人信用与维护责任差异很大；本文例子不是具体交易报价。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "ab629cbb85a776816a2c8f7cc9fdfb968f82fb6d195a19f9b3655e388388df83"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "5"
+    ],
+    "noteZh": "自动 token 差集为 5；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

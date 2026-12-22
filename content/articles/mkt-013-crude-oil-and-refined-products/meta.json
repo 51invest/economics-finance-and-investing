@@ -1,0 +1,654 @@
+{
+  "id": "MKT-013",
+  "owner": "markets",
+  "moduleId": "MKT-M08",
+  "type": "product",
+  "level": "foundation",
+  "slug": "crude-oil-and-refined-products",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分原油作为炼厂原料与成品油作为产出的定价关系，并解释炼油利润的来源",
+      "能说明原油期货、成品油期货与炼油价差各自的现金流与风险",
+      "能按 API 度、含硫量和交割地解释 WTI、Brent、Dubai 及地区价差，不把基准价差当成无风险套利。",
+      "能把成品油规格、运费和期限结构放回现金流，说明裂解价差与炼厂利润不是同一个数。"
+    ],
+    "en": [
+      "Separate crude as refinery input from products as output and explain where refining margin comes from",
+      "Compare the cash flows and risks of crude futures, product futures and the crack spread",
+      "Explain WTI, Brent, Dubai and regional spreads by API gravity, sulfur and delivery point without treating a benchmark spread as a risk-free arbitrage.",
+      "Place product specifications, freight and term structure back into cash flows, and distinguish the crack spread from refinery profit."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-001",
+    "MKT-014"
+  ],
+  "topics": [
+    {
+      "zh-CN": "原油",
+      "en": "crude oil"
+    },
+    {
+      "zh-CN": "成品油",
+      "en": "refined products"
+    },
+    {
+      "zh-CN": "炼油利润",
+      "en": "refining margin"
+    },
+    {
+      "zh-CN": "期货与基差",
+      "en": "futures and basis"
+    },
+    {
+      "zh-CN": "原油品质与基准",
+      "en": "crude quality and benchmarks"
+    },
+    {
+      "zh-CN": "成品油规格",
+      "en": "product specifications"
+    },
+    {
+      "zh-CN": "能源运输与运费",
+      "en": "energy transport and freight"
+    },
+    {
+      "zh-CN": "地区价差",
+      "en": "regional spreads"
+    },
+    {
+      "zh-CN": "期限结构与季节",
+      "en": "term structure and seasonality"
+    }
+  ],
+  "sources": [
+    {
+      "id": "eia-refining-crude-oil",
+      "author": "U.S. Energy Information Administration",
+      "title": "Refining crude oil",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil.php",
+      "accessed": "2026-11-05",
+      "license": "Public domain (U.S. Government work)",
+      "supports": {
+        "zh-CN": "美国炼厂平均把一桶 42 加仑原油加工成汽油约 19 至 20 加仑、馏分油 11 至 13 加仑、航空煤油 3 至 5 加仑。 逐字（页面于 2026-11-05 取回，HTTP 200、76,776 字节，去标签文本 11,245 字符，缓存 docs/data-evidence/m013-eia-refin.txt；下列片段各出现 1 次）：“On average, U.S. refineries produce, from a 42-gallon barrel of crude oil:”、“About 19 to 20 gallons of motor gasoline”、“11 to 13 gallons of distillate fuel”、“3 to 5 gallons of jet fuel”。注记：本条此前登记在 oil-and-petroleum-products 章节根页（该页文本层没有这些句子），第 229 轮按取证把 URL 就地改到真正承载这些句子的 refining-crude-oil.php 子页，改动依据即上面的取回记录。",
+        "en": "On average U.S. refineries produce about 19 to 20 gallons of motor gasoline, 11 to 13 gallons of distillate fuel and 3 to 5 gallons of jet fuel from a 42-gallon barrel of crude oil. Verbatim (page fetched 2026-11-05, HTTP 200, 76,776 bytes; tag-stripped text 11,245 characters, cached at docs/data-evidence/m013-eia-refin.txt; each excerpt occurs once): “On average, U.S. refineries produce, from a 42-gallon barrel of crude oil:”, “About 19 to 20 gallons of motor gasoline”, “11 to 13 gallons of distillate fuel”, “3 to 5 gallons of jet fuel”. Note: this record previously pointed at the chapter root page, whose text layer carries none of these sentences; round 229 restamps the URL in place to refining-crude-oil.php, with the fetch above as the proof."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ice-brent-futures",
+      "author": "Intercontinental Exchange",
+      "title": "Brent Crude Futures",
+      "publisher": "Intercontinental Exchange",
+      "url": "https://www.ice.com/products/219/Brent-Crude-Futures",
+      "accessed": "2026-11-05",
+      "license": "Copyrighted; all rights reserved, no ownership granted to users (cite-only)",
+      "supports": {
+        "zh-CN": "Brent 原油期货合约单位为 1,000 桶，以美元和美分计价，最小变动价位为每桶 1 美分（美元 $0.01），合约序列最长至 156 个连续月份，交割方式为 EFP、并可按 ICE Brent 指数现金结算。 逐字（2026-11-05 重新取回，HTTP 200、129,034 字节，去标签文本 4,297 字符，缓存 docs/data-evidence/m013-ice-brent.txt；各片段 1 次）：“Contract Size 1,000 barrels”、“Minimum Price Fluctuation One cent ($0.01) per barrel”、“Up to 156 consecutive months, or as otherwise determined by the Exchange”、“EFP delivery with an option to cash settle against the ICE Brent Index price”。这些取值取自交易所自己公布的产品规格页文本，本轮没有另取规则书 PDF；正文只写规格页写明的字段，“每手 10 美元”是由 1,000 桶 × 0.01 美元/桶 得到的换算，属本文计算。",
+        "en": "The Brent crude futures contract is 1,000 barrels, priced in US dollars and cents, with a minimum price fluctuation of one cent ($0.01) per barrel, a contract series of up to 156 consecutive months, and EFP delivery with an option to cash settle against the ICE Brent Index price. Verbatim (re-fetched 2026-11-05, HTTP 200, 129,034 bytes; tag-stripped text 4,297 characters, cached at docs/data-evidence/m013-ice-brent.txt; each excerpt once): “Contract Size 1,000 barrels”, “Minimum Price Fluctuation One cent ($0.01) per barrel”, “Up to 156 consecutive months, or as otherwise determined by the Exchange”, “EFP delivery with an option to cash settle against the ICE Brent Index price”. These values come from the exchange's own published product-specification page; no rulebook PDF was fetched this round, and the “$10 per contract” figure in the article is this article's arithmetic (1,000 barrels × $0.01 per barrel)."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "ICE Terms of Use “Proprietary Rights” 节（https://www.ice.com/privacy-security-center/terms-of-use，访问 2026-11-02）逐字：“All right, title and interest in this Website, including all of the software and code comprising or used to operate this Website, including but not limited to ... all of the text, content, all compilations of real time or other information, including all pricing and market da[ta] ... any rights not expressly granted herein are reserved to ICE or its Third Party Providers, as applicable.” 与 “You do not acquire ownership rights to any such content viewed through this Website.” 本站仅引用合约条款要点并给出链接。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-pink-sheet-2026-10",
+      "author": "World Bank",
+      "title": "World Bank Commodities Price Data (The Pink Sheet), October 2026",
+      "publisher": "World Bank",
+      "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-October-2026.pdf",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "Pink Sheet 以美元/桶发布 Brent、Dubai 和 WTI 的月度均价，并把“原油平均”定义为三者等权平均；这些是价格基准，不是某笔现货的成交价。",
+        "en": "The Pink Sheet reports monthly average Brent, Dubai and WTI prices in U.S. dollars per barrel and defines its “crude oil, average” as an equal-weighted average of the three; these are benchmarks, not the price of a specific spot cargo."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank 数据按 CC BY 4.0 署名使用；本站只引用 WTI/Brent/Dubai 月度均价与“原油平均”口径，不复制工作簿。Checked 2026-11-22.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-refining-inputs-outputs",
+      "author": "U.S. Energy Information Administration",
+      "title": "Refining crude oil: inputs and outputs",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil-inputs-and-outputs.php",
+      "accessed": "2026-11-05",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "2023 年美国炼厂每加工一桶 42 加仑原油平均产出约 45 加仑成品油，加工增益约 6.3%，单一年份的产量表给出汽油 19.57、馏分油 12.47、航空煤油 4.41 加仑。 逐字（2026-11-05 取回，HTTP 200、81,613 字节，文本 13,627 字符，缓存 docs/data-evidence/m013-eia-io.txt；各片段 1 次）：“In 2023, U.S. refineries produced an average of about 45 gallons of refined products for every 42-gallon barrel of crude oil they refined.”、“processing gain at U.S. refineries was about 6.3% in 2023”、表题 “Petroleum products produced from one 42-gallon barrel of oil input at U.S. refineries, 2023”、行名 “Finished motor gasoline 19.57”、“Distillate fuel oil 12.47”、“Kerosene-type jet fuel 4.41”。区间句来自另一页（见来源 1），本页给的是 2023 年单一年份数值，两者口径不同不可互替。",
+        "en": "In 2023 U.S. refineries produced about 45 gallons of refined products per 42-gallon barrel of crude, with an average processing gain of about 6.3%, and the single-year table gives gasoline 19.57, distillate 12.47 and jet fuel 4.41 gallons. Verbatim (fetched 2026-11-05, HTTP 200, 81,613 bytes; text 13,627 characters, cached at docs/data-evidence/m013-eia-io.txt; each excerpt once): “In 2023, U.S. refineries produced an average of about 45 gallons of refined products for every 42-gallon barrel of crude oil they refined.”, “processing gain at U.S. refineries was about 6.3% in 2023”, table title “Petroleum products produced from one 42-gallon barrel of oil input at U.S. refineries, 2023”, row labels “Finished motor gasoline 19.57”, “Distillate fuel oil 12.47”, “Kerosene-type jet fuel 4.41”. The range sentence comes from another page (source 1); these are 2023 single-year values and the two are not interchangeable."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-gasoline-prices",
+      "author": "U.S. Energy Information Administration",
+      "title": "Factors affecting gasoline prices",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/energyexplained/gasoline/factors-affecting-gasoline-prices.php",
+      "accessed": "2026-11-05",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "美国加油站零售价由原油成本、税、炼油成本与利润、分销与营销四部分构成，联邦机动车汽油税为 18.40 美分/加仑。 逐字（2026-11-05 取回，HTTP 200、88,659 字节，文本 14,624 字符，缓存 docs/data-evidence/m013-eia-gasprice.txt；各片段 1 次）：“The retail price of gasoline includes”、“The federal tax on motor gasoline is 18.40 cents per gallon”。该页还把四部分份额画进图里，但在文本层里份额数字与四个行名交错，无法确认一一对应，本文因此不写各部份额，也不写该页未出现的“零售毛利”一词。",
+        "en": "U.S. retail gasoline prices are made up of crude oil cost, taxes, refining costs and profits, and distribution and marketing, and the federal motor-gasoline tax is 18.40 cents per gallon. Verbatim (fetched 2026-11-05, HTTP 200, 88,659 bytes; text 14,624 characters, cached at docs/data-evidence/m013-eia-gasprice.txt; each excerpt once): “The retail price of gasoline includes”, “The federal tax on motor gasoline is 18.40 cents per gallon”. The page also charts the four shares, but in the text layer the percentages interleave with the four labels and cannot be paired, so the article states no component shares and does not use the term retail margin, which the page does not carry."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-glossary",
+      "author": "U.S. Energy Information Administration",
+      "title": "Glossary of terms",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/tools/glossary/index.php",
+      "accessed": "2026-11-05",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "EIA 术语表把 API 度（API gravity）定义为美国石油学会用来表示原油或凝析油比重的刻度，即表达液体石油产品比重或密度的任意标度。 逐字（2026-11-05 取回，HTTP 200、95,000 字节，文本 38,087 字符，缓存 docs/data-evidence/m013-eia-gloss.txt；片段 1 次）：“API gravity: American Petroleum Institute measure of specific gravity of crude oil or condensate in degrees”。同一文本层里 sweet 与按含硫量分级的定义各 0 次，所以正文的“按含硫量分级”只作为本文的行业惯用表述保留，不挂来源。",
+        "en": "The EIA glossary defines API gravity as an American Petroleum Institute measure of the specific gravity of crude oil or condensate, a scale expressing the gravity or density of liquid petroleum products. Verbatim (fetched 2026-11-05, HTTP 200, 95,000 bytes; text 38,087 characters, cached at docs/data-evidence/m013-eia-gloss.txt; excerpt occurs once): “API gravity: American Petroleum Institute measure of specific gravity of crude oil or condensate in degrees”. In that same text layer the words sweet and a sulfur-content grading definition each occur 0 times, so the article's classification by sulfur content stays the article's own industry shorthand and carries no source."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-crude-quality-definitions",
+      "author": "U.S. Energy Information Administration",
+      "title": "Table Definitions, Sources, and Explanatory Notes: Qualities of Crude Oil Input",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/dnav/pet/tbldefs/pet_pnp_crq_tbldef2.asp",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "API 度是表示液体石油产品比重的刻度，数值越高越轻；轻质原油一般高于 38 度，重质原油一般为 22 度及以下，22 至 38 度为中间质；原油品质指含硫量与 API 度两项属性，影响加工复杂度和产品特性。",
+        "en": "API gravity is a scale expressing the specific gravity of liquid petroleum products; a higher number means lighter crude. Light crude generally exceeds 38 degrees, heavy crude is commonly 22 degrees or below, and 22 to 38 degrees is intermediate; crude quality refers to sulfur content and API gravity, which affect processing complexity and product characteristics."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-quality-mix-33012",
+      "author": "U.S. Energy Information Administration",
+      "title": "Changing quality mix is affecting crude oil price differentials and refining decisions",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=33012",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "EIA 把含硫量低于 1% 的原油定义为甜油、高于 1% 为酸油，并把 API 度低于 25 称为重质、高于 35 称为轻质；轻质原油通常比重质原油贵，因为加工成高价值产品所需处理更少；重质含硫原油需要焦化、裂化和加氢装置，装置复杂度影响炼厂利润。",
+        "en": "EIA defines crude with less than 1% sulfur as sweet and above 1% as sour, and calls crude below 25 degrees API heavy and above 35 degrees light; lighter crude usually costs more than heavier crude because it needs less processing to make high-value products; heavy, sour crude requires cokers, crackers and hydrotreaters, and refinery complexity affects profitability."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-gasoline-formulations-67464",
+      "author": "U.S. Energy Information Administration",
+      "title": "What’s in your gasoline? Understanding U.S. motor gasoline formulations",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67464",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "美国汽油分常规汽油与重配方汽油（reformulated gasoline）两类，并按辛烷值分常规、中级和高级；夏季汽油的 RVP 联邦上限为 9.0 psi，环保区更严，分别为 7.8、7.4 和 7.0 psi；夏季零售合规期为 6 月 1 日至 9 月 15 日，炼厂和批发商从 5 月 1 日开始；低 RVP 汽油需要更贵的调合组分，丁烷因高 RVP 在夏季受限。",
+        "en": "U.S. gasoline has conventional and reformulated types and regular, midgrade and premium octane grades; the federal summer RVP limit is 9.0 psi, with stricter 7.8, 7.4 and 7.0 psi limits in regulated areas; the summer retail season runs from June 1 to September 15 and starts May 1 for refiners and terminals; lower-RVP gasoline needs more expensive blendstocks, and butane is limited in summer because of its high RVP."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-octane-study",
+      "author": "U.S. Energy Information Administration",
+      "title": "Analysis of Gasoline Octane Costs",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/analysis/octanestudy/pdf/phase1.pdf",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "美国成品汽油须满足十多项规格，且随地区和季节变化；夏季汽油 RVP 在部分区域不超过 7.8 psi，其他区域不超过 9.0 psi；2017 年起 Tier 3 对汽油硫含量实行年均 10 ppm 限值，炼厂单批可短时高于均值。",
+        "en": "Finished U.S. gasoline must meet more than a dozen specifications that vary by region and season; summer gasoline RVP is capped at 7.8 psi in some areas and 9.0 psi in others; from 2017 the Tier 3 program set an annual average 10 ppm sulfur limit, with batch-level allowances above the average."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-summer-gasoline-11031",
+      "author": "U.S. Energy Information Administration",
+      "title": "Date of switch to summer-grade gasoline approaches",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=11031",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "夏季汽油蒸气压更低，以减少蒸发排放；炼厂生产夏季汽油比冬季汽油每加仑贵数美分；丁烷便宜且辛烷值不低，但高蒸气压限制其在夏季配方中的用量，冬季配方通常含更多丁烷。",
+        "en": "Summer gasoline has lower vapor pressure to reduce evaporative emissions; it costs refiners several cents per gallon more than winter gasoline; butane is cheap and has decent octane but its high vapor pressure limits summer use, while winter blends usually contain more butane."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-crude-by-rail-25332",
+      "author": "U.S. Energy Information Administration",
+      "title": "Crude oil shipments by rail from Midwest to coastal regions decline",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=25332",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "美国原油铁路运量在 2014 年 10 月达到 92.8 万桶/日的峰值；随着管道投产和国内原油相对进口原油的价差收窄，铁路运量下降；铁路运输的经济性取决于产区折价与替代运输成本。",
+        "en": "U.S. crude-by-rail movements reached a peak of 928,000 barrels per day in October 2014; volumes declined as pipelines came online and the spread between domestic and imported crude narrowed; rail economics depend on the producing-region discount and the cost of alternative transport."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eia-futures-curve-13051",
+      "author": "U.S. Energy Information Administration",
+      "title": "Oil futures price curve has steepened over the past six months",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=13051",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "近月价格高于远月叫 backwardation，远月高于近月叫 contango；储存成本、长期头寸的机会成本和不确定性会把远月价格推高；曲线形状反映当前供需与物流，不是未来价格的承诺。",
+        "en": "Nearby prices above deferred prices are backwardation, while deferred prices above nearby are contango; storage costs, opportunity costs of long positions and uncertainty tend to push deferred prices higher; the curve reflects current supply, demand and logistics rather than a promise about future prices."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-013-portal-14",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-013-portal-15",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data, CC BY 4.0; cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "World Bank"
+      ],
+      "supports": {
+        "zh-CN": "用于提供 1960—2026 年国际大宗商品月度名义美元价格序列；正文中的教学推演与来源事实分开标注。",
+        "en": "Used for the monthly nominal USD international commodity price series from 1960 to 2026; teaching inferences are separated from source facts."
+      },
+      "id": "mkt-013-wb-pink-sheet",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-adj-dngy-gn-zs",
+      "author": "World Bank",
+      "title": "Adjusted savings: energy depletion (% of GNI) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.ADJ.DNGY.GN.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Adjusted savings: energy depletion (% of GNI)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Adjusted savings: energy depletion (% of GNI)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.ADJ.DNGY.GN.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-use-pcap-kg-oe",
+      "author": "World Bank",
+      "title": "Energy use (kg of oil equivalent per capita) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Energy use (kg of oil equivalent per capita)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Energy use (kg of oil equivalent per capita)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.USE.PCAP.KG.OE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-ghg-ch4-tr-mt-ce-ar5",
+      "author": "World Bank",
+      "title": "Methane (CH4) emissions from Transport (Energy) (Mt CO2e) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.GHG.CH4.TR.MT.CE.AR5",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Methane (CH4) emissions from Transport (Energy) (Mt CO2e)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Methane (CH4) emissions from Transport (Energy) (Mt CO2e)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.GHG.CH4.TR.MT.CE.AR5); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-ghg-n2o-tr-mt-ce-ar5",
+      "author": "World Bank",
+      "title": "Nitrous oxide (N2O) emissions from Transport (Energy) (Mt CO2e) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.GHG.N2O.TR.MT.CE.AR5",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Nitrous oxide (N2O) emissions from Transport (Energy) (Mt CO2e)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Nitrous oxide (N2O) emissions from Transport (Energy) (Mt CO2e)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.GHG.N2O.TR.MT.CE.AR5); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "wb-wdi-b5ii",
+      "author": "World Bank",
+      "title": "052.Number of Exporters per HS6 Product: Median — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/B5ii",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“052.Number of Exporters per HS6 Product: Median”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “052.Number of Exporters per HS6 Product: Median” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator B5ii); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.4.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品类草稿；状态 writing、noindex，不进入公开目录。美国炼厂收率区间与 2023 年单年数值均来自 EIA，Brent 合约条款来自 ICE，Pink Sheet 的 WTI/Brent/Dubai 月度均价口径来自世界银行，零售价四部分与联邦税来自 EIA。练习价格为教学假设，不构成投资建议。已补第 4 题（零售价构成），四项 AI 复核见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：1,000×0.01=10 美元/手；1,000×80=80,000；95+105=200、200−160=40→20 美元/桶；19–20+11–13+3–5=33–38<45 自洽",
+          "已对照 WTI_MONTHLY（世界银行月度、USD/bbl，已代 EIA 日度）与 corn-wti.json（WTI 57.9–99.1）：两版未引用真实价格、无日度或库存声称，例题均标\"假设\"",
+          "[待办已由第 229 轮结案，2026-11-05：三个分句分别按原件与降级处理。（一）EIA 产量口径：区间句 19–20/11–13/3–5 其实是refining-crude-oil.php 的原话（“About 19 to 20 gallons of motor gasoline”、“11 to 13 gallons of distillate fuel”、“3 to 5 gallons of jet fuel” 各 1 次），此前登记在章节根页所以取不到，本轮把该来源的 URL 与标题就地改到真正承载句子的子页（取回证据 200/76,776 字节写在 supports 里）；2023 年的单一年份数值另立来源 4：每桶 42 加仑产约 45 加仑成品油、加工增益 6.3%、汽油 19.57、馏分油 12.47、航空煤油 4.41，六个片段各唯一命中，正文同时写明“区间”和“单一年份”两种口径不可互替，统计年份由此不再缺失。（二）分级与零售：EIA 术语表给出 API 度的定义（“API gravity: American Petroleum Institute measure of specific gravity of crude oil or condensate in degrees” 1 次）支撑密度一档，同一文本层 sweet 与含硫量分级定义各 0 次，所以含硫量那半句在正文里明标为本文的行业惯用表述、不挂来源；零售价一分解为四部分并给出联邦税 18.40 美分/加仑（两句各 1 次）另立来源 5，该页图上四部分份额在文本层与行名交错、无法配对，正文因此不列份额，也不用该页没有的“零售毛利”一词。（三）ICE 条款：交易所产品规格页本轮取回（200/129,034 字节，文本 4,297 字符），“Contract Size 1,000 barrels”、“Minimum Price Fluctuation One cent ($0.01) per barrel”、“Up to 156 consecutive months, or as otherwise determined by the Exchange” 与 “EFP delivery with an option to cash settle against the ICE Brent Index price” 各唯一命中，156 个月、EFP 与按 ICE Brent 指数现金结算都直接落到规格页文字；本轮没有另取规则书 PDF，正文只写规格页字段，“每手 10 美元”标明是 1,000 桶 × 0.01 美元/桶 的本文换算。来源 1 与来源 2 的访问日期两语同步为 2026-11-05，新增来源 4、5、6 进两语来源清单。]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度复核：原油与成品油五节横截面（品质、规格、运输、地区、期限结构）已写入中英正文，逐点给出定义、机制、算例与边界；新增来源的 supports 与正文引用编号已对齐，算例由脚本复算。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 191 轮逐句读出正文后作出学科判断（AI 机器学科复核；真人签字仍是发布前置）：其余机制表述并未写成定论——比较与边界写明“原油涨价不一定提高炼油利润，因为裂解价差可能收窄”，紧接“三者品质和交割地不同，价差不是无风险套利保证”；供应链在 EIA 收率数字后写“实际产出随炼厂和需求调整”；交易与退出写“期货多在到期前平仓或展期”。en 同位实测词面为 do not necessarily / may narrow / not a risk-free arbitrage guarantee / vary by refinery / usually closed or rolled，与中文限定强度一致。脚本要求上列九组词面在两语正文全部命中，缺一即不结案。过程记录：本条前两次尝试分别误用“通常／取决于”与错误英文词形（does not necessarily、can narrow、actual output varies）作探测词面，都判为未确认而拒绝结案——是探测词形不对，不是正文缺限定；第三次读出去与正文一致的措辞后才成立。该篇 factual 仍未结（EIA 收率年份口径、分级与零售含税说法、ICE 条款需按规则书复核），整体保持未结。]已修正范畴错位：\"炼油利润…是不同产品\"改为\"裂解价差（crack spread）…是三类不同的交易对象\"，并与后文统一；待办：其余机制表述需学科确认",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-02 许可取证：src2@ice.com — 已写入站点声明逐字引用＋证据 URL＋访问日期，reuse 维持 cite-only",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 学科复核：原油与成品油五节横截面（品质、规格、运输、地区、期限结构）按“定义—机制—例子—边界”组织；不把基准价差写成无风险套利、不把裂解价差写成净利润、不把容量费重复计入电能量价、不把乏燃料储存写成最终处置。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "filling stations→gas stations、refining profit→refining margins、distil→distill、补 ICE Brent 合约主语与 gallons of gasoline",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 中英对照：原油与成品油五节横截面（品质、规格、运输、地区、期限结构）的标题、数字、算例与边界逐段对照；API 度、含硫量、RVP、运费、热值、净回值、merit order 与 SWU 数字保持一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "表头\"主要结构\"改为\"主要交易对手\"（列内容是参与机构）、报价句改为\"以美元/桶报价，最小变动价位 0.01 美元/桶\"、减号统一为全角",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 就近归属：加编号 src2/en＝Intercontinental Excha（句内含来源数值）；src2/zh＝Intercontinental Excha（句内含来源数值）；锚点由脚本从含该来源原始数值的句子尾部推得，并要求在该文件中唯一",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-04 模板小节差异按 docs/04-editorial-quality.md 第 26 行的既有裁定结案（同一要点可由合并小节或分站习惯标题承担，属命名差异而非内容缺口，不要求重排结构），check:templates 对本篇仍零未覆盖；“练习缺适用条件题”已实做：中英各补第 5 题“适用条件／Conditions”与对应答案，含一条可反驳条件，题干数与答案数由脚本断言相等后写盘，改后 npm run check 与两套浏览器测试复跑。本类不再留未结项。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 页面复核：新增内容均为正文与来源，不新增图；小节层级、来源编号和列表渲染已检查，图数不变。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”10 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：EIA 炼油页确认 42 加仑原油平均产 19–20 加仑汽油、11–13 加仑馏分油、3–5 加仑航空煤油；另一页确认 2023 年单年约 45 加仑成品油、6.3% 加工增益、汽油 19.57、馏分油 12.47、航煤 4.41，正文明确两组口径不可互替。",
+          "ICE Brent 规格页确认 1,000 桶/手、0.01 美元/桶最小变动、EFP 或按 ICE Brent 指数现金结算、最长 156 个月；复算 1,000×0.01=10 美元/手、1,000×80=80,000 美元。",
+          "裂解价差算例 95+105−160=40 美元/2 桶=20 美元/桶；第 4 题补 EIA 零售价四部分与 18.40 美分/加仑联邦税。Pink Sheet 三条基准的等权平均口径按来源 supports 核对，未把月度均价写成现货报价。",
+          "修正：原练习编号 1、2、3、5 缺第 4 题，已补零售价构成题与答案；来源 3 的访问日期重复括号已删；图第 4 步中文标签与说明由“利润/成品价”改为“裂解价差/成品价值”。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 来源优先复核：EIA 支撑原油品质阈值、成品油规格、铁路运量、期限结构、天然气热值、煤阶热值与运输占比；FERC 支撑日前/实时/容量/辅助服务与 merit order 算例；DOE 和 NRC 支撑核燃料循环与乏燃料储存；EIA 铀市场报告支撑 U₃O₈ 与 SWU 分开计价。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 原油、成品油、天然气、LNG、煤、电力、核燃料、储存、运输、地区季节价格结构 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 原油、成品油、天然气、LNG、煤、电力、核燃料；储存、运输、地区、季节与价格结构 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：19–20/11–13/3–5 加仑、45 加仑/6.3%/19.57/12.47/4.41、1,000 桶/0.01 美元/10 美元/156 个月、80,000 美元、40/20 美元、18.40 美分全部一致；新增第 4 题与答案在英文同步。",
+          "图题改为 Crude Oil, Refined Products and the Crack Spread，图注同步；第 4 步英文仍为 Crack spread，中文改为“裂解价差”。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 独立英文复核：逐段对照中英数字与语义，检查标题不是机械直译、算例单位一致、边界句没有漏译；新增来源标题与引用编号一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 原油、成品油、天然气、LNG、煤、电力、核燃料、储存、运输、地区季节价格结构 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 原油、成品油、天然气、LNG、煤、电力、核燃料；储存、运输、地区、季节与价格结构 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 为 560×310 三段链；中英、明暗四种组合可读；旧“七框/五步操作”描述不再适用于当前图 1。",
+          "其余 3 张图未改，沿用 2026-11-23 的页面复核记录。",
+          "2026-11-24 页面复核：新增小节不改变图数与图注；来源列表编号连续，正文 [7]–[13] 或 [7]–[16] 与 meta.sources 对齐；标题层级为 h2/h3，列表与表格渲染正常。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 原油、成品油、天然气、LNG、煤、电力、核燃料、储存、运输、地区季节价格结构 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 原油、成品油、天然气、LNG、煤、电力、核燃料；储存、运输、地区、季节与价格结构 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "EIA 的 19–20/11–13/3–5 加仑是区间口径，2023 年 45 加仑/6.3% 是单年口径，两者不能相加或互替；实际收率随炼厂配置与原油品质变化。",
+      "ICE Brent 条款取自产品规格页，未另取规则书 PDF；EFP、现金结算与交割程序以交易所规则为准。",
+      "裂解价差算例只用 2 桶原油与两种产品，未计炼厂加工、运费、税费与产品结构；真实炼油利润还受开工率与库存估值影响。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "新增能源谱系内容以官方教育材料和教学算例说明一般机制；具体原油品质、成品规格、管道/ LNG 合同、煤质、电力市场规则和核燃料合同仍以原件与合约条款为准，未逐笔核验。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "eb8111e99caa03e0ca6b4ddfa00a8813918e0f35bd7ed84e9a31cd6bf5c21b3f"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

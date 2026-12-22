@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-11-04",
+  "seriesId": "US_UNEMPLOYMENT_INFLATION",
+  "titleZh": "美国失业率与通胀",
+  "titleEn": "U.S. unemployment and inflation",
+  "sources": [
+    {
+      "name": "Federal Reserve Bank of St. Louis (FRED)",
+      "dataset": "FRED series UNRATE, retrieved from the CSV endpoint",
+      "seriesKey": "UNRATE",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+      "legalPage": "https://fred.stlouisfed.org/legal",
+      "definition": "The unemployment rate represents the number of unemployed as a percentage of the labor force.",
+      "license": "FRED legal page, verbatim: \"These series may be under copyright or in the public domain and may be used without permission, provided you do not engage in any prohibited use.\" and \"When using, please cite the data source and acknowledge that you obtained the data from FRED\".",
+      "attribution": "Board of Governors of the US Federal Reserve System (source), FRED (publisher)."
+    },
+    {
+      "name": "Bank for International Settlements",
+      "dataset": "Consumer prices statistics (long series), monthly annual rate of change",
+      "seriesKey": "WS_LONG_CPI M.US.771",
+      "url": "https://stats.bis.org/api/v1/data/WS_LONG_CPI/M.US+JP+CN+GB.628+771?startPeriod=2015-01&format=csv",
+      "definition": "Year-on-year change of the BIS-compiled U.S. consumer price index (2010 = 100), in percent. Months the flow could not compute carry OBS_STATUS M or another non-actual status and are skipped.",
+      "license": "BIS statistics terms of permitted use; the BIS must be cited as the source. Source: Bank for International Settlements.",
+      "attribution": "Bank for International Settlements (BIS statistics)."
+    }
+  ],
+  "definition": "两条月度序列按月份取共同样本：美国失业率（占劳动力百分比，季调，经 FRED 取得，原始编制方为美国劳工统计局）与 BIS 汇编的美国 CPI 年度同比百分数。任一序列缺值的月份整月剔除且不插值，剔除的月份记在 quality.missingMonths。",
+  "units": {
+    "US_UNEMPLOYMENT": "percent, seasonally adjusted",
+    "US_CPI": "percent, year on year"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "The FRED series page states the units as \"Units: Percent , Seasonally Adjusted Frequency: Monthly\", so the published seasonally adjusted monthly rate is used as is; BIS reports the CPI annual rate as published, not seasonally adjusted.",
+  "derived": {
+    "US_UNEMPLOYMENT": "Source monthly observation, no interpolation.",
+    "US_CPI": "Source monthly observation with OBS_STATUS A, no interpolation."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2026-09"
+  },
+  "retrievedAt": "2026-11-05",
+  "softwareVersion": "scripts/build-unemployment-inflation-snapshot.py",
+  "license": {
+    "name": "FRED legal terms (citation requested) + BIS statistics terms of permitted use",
+    "attribution": "FRED (Federal Reserve Bank of St. Louis) for UNRATE; Bank for International Settlements for the CPI series.",
+    "note": "Both publishers request attribution. Neither grant implied endorsement. This record is not a legal opinion."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/fred/unrate.csv",
+      "bytes": 14211,
+      "sha256": "621ff6fadf50910cb7a21ee20ba610c247cb043b29b4e05c4c1a72fadca2a06c"
+    },
+    {
+      "file": "data/raw/bis/long-cpi.csv",
+      "bytes": 43892,
+      "sha256": "9b53172f49bd0547ba5cd487d9064e624dba46731be6e1854d0c7f4fd0f9ec80"
+    }
+  ],
+  "quality": {
+    "observations": 32,
+    "missingValues": 0,
+    "missingMonths": [
+      "2025-10"
+    ],
+    "minDate": "2024-01",
+    "maxDate": "2026-09",
+    "bisSkipped": [
+      "2025-10 (OBS_STATUS M)"
+    ],
+    "ranges": {
+      "US_UNEMPLOYMENT": [
+        3.7,
+        4.5
+      ],
+      "US_CPI": [
+        2.311289,
+        4.248674
+      ]
+    }
+  },
+  "observations": [
+    {
+      "month": "2024-01",
+      "US_UNEMPLOYMENT": 3.7,
+      "US_CPI": 3.0909
+    },
+    {
+      "month": "2024-02",
+      "US_UNEMPLOYMENT": 3.9,
+      "US_CPI": 3.1532
+    },
+    {
+      "month": "2024-03",
+      "US_UNEMPLOYMENT": 3.9,
+      "US_CPI": 3.4774
+    },
+    {
+      "month": "2024-04",
+      "US_UNEMPLOYMENT": 3.9,
+      "US_CPI": 3.3574
+    },
+    {
+      "month": "2024-05",
+      "US_UNEMPLOYMENT": 3.9,
+      "US_CPI": 3.269
+    },
+    {
+      "month": "2024-06",
+      "US_UNEMPLOYMENT": 4.1,
+      "US_CPI": 2.9714
+    },
+    {
+      "month": "2024-07",
+      "US_UNEMPLOYMENT": 4.2,
+      "US_CPI": 2.8948
+    },
+    {
+      "month": "2024-08",
+      "US_UNEMPLOYMENT": 4.2,
+      "US_CPI": 2.5307
+    },
+    {
+      "month": "2024-09",
+      "US_UNEMPLOYMENT": 4.1,
+      "US_CPI": 2.4406
+    },
+    {
+      "month": "2024-10",
+      "US_UNEMPLOYMENT": 4.1,
+      "US_CPI": 2.5979
+    },
+    {
+      "month": "2024-11",
+      "US_UNEMPLOYMENT": 4.2,
+      "US_CPI": 2.7494
+    },
+    {
+      "month": "2024-12",
+      "US_UNEMPLOYMENT": 4.1,
+      "US_CPI": 2.8881
+    },
+    {
+      "month": "2025-01",
+      "US_UNEMPLOYMENT": 4.0,
+      "US_CPI": 3.0005
+    },
+    {
+      "month": "2025-02",
+      "US_UNEMPLOYMENT": 4.2,
+      "US_CPI": 2.8215
+    },
+    {
+      "month": "2025-03",
+      "US_UNEMPLOYMENT": 4.2,
+      "US_CPI": 2.3907
+    },
+    {
+      "month": "2025-04",
+      "US_UNEMPLOYMENT": 4.2,
+      "US_CPI": 2.3113
+    },
+    {
+      "month": "2025-05",
+      "US_UNEMPLOYMENT": 4.3,
+      "US_CPI": 2.3549
+    },
+    {
+      "month": "2025-06",
+      "US_UNEMPLOYMENT": 4.1,
+      "US_CPI": 2.6692
+    },
+    {
+      "month": "2025-07",
+      "US_UNEMPLOYMENT": 4.3,
+      "US_CPI": 2.7049
+    },
+    {
+      "month": "2025-08",
+      "US_UNEMPLOYMENT": 4.3,
+      "US_CPI": 2.9162
+    },
+    {
+      "month": "2025-09",
+      "US_UNEMPLOYMENT": 4.4,
+      "US_CPI": 3.0127
+    },
+    {
+      "month": "2025-11",
+      "US_UNEMPLOYMENT": 4.5,
+      "US_CPI": 2.7351
+    },
+    {
+      "month": "2025-12",
+      "US_UNEMPLOYMENT": 4.4,
+      "US_CPI": 2.6771
+    },
+    {
+      "month": "2026-01",
+      "US_UNEMPLOYMENT": 4.3,
+      "US_CPI": 2.3864
+    },
+    {
+      "month": "2026-02",
+      "US_UNEMPLOYMENT": 4.4,
+      "US_CPI": 2.4141
+    },
+    {
+      "month": "2026-03",
+      "US_UNEMPLOYMENT": 4.3,
+      "US_CPI": 3.2564
+    },
+    {
+      "month": "2026-04",
+      "US_UNEMPLOYMENT": 4.3,
+      "US_CPI": 3.8108
+    },
+    {
+      "month": "2026-05",
+      "US_UNEMPLOYMENT": 4.3,
+      "US_CPI": 4.2487
+    },
+    {
+      "month": "2026-06",
+      "US_UNEMPLOYMENT": 4.2,
+      "US_CPI": 3.5314
+    },
+    {
+      "month": "2026-07",
+      "US_UNEMPLOYMENT": 4.1,
+      "US_CPI": 3.3648
+    },
+    {
+      "month": "2026-08",
+      "US_UNEMPLOYMENT": 4.1,
+      "US_CPI": 3.3965
+    },
+    {
+      "month": "2026-09",
+      "US_UNEMPLOYMENT": 4.2,
+      "US_CPI": 3.7377
+    }
+  ]
+}

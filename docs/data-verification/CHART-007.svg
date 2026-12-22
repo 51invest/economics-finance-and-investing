@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690" role="img" aria-labelledby="chart007-title chart007-desc">
+  <title id="chart007-title">汇率与美欧利率差 / EUR/USD and the U.S.–euro-area rate differential</title>
+  <desc id="chart007-desc">Two panels from 2024-01 to 2026-09: monthly average EUR/USD in U.S. dollars per euro and the difference between the monthly average effective federal funds rate and the month-end ECB deposit facility rate, in percentage points.</desc>
+  <rect width="1000" height="690" fill="#ffffff" />
+  <text x="84" y="32" fill="#172a31" font-size="22" font-weight="700">汇率与美欧利率差</text>
+  <text x="84" y="54" fill="#61737c" font-size="13">EUR/USD and the EFFR − ECB deposit rate differential · 2024-01 to 2026-09</text>
+  <text x="84" y="88" fill="#b42335" font-size="13" font-weight="650">EUR/USD, USD per EUR</text>
+  <text x="84" y="400" fill="#077769" font-size="13" font-weight="650">EFFR − ECB deposit facility rate, percentage points</text>
+  <line x1="84" y1="326" x2="958" y2="326" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="330" text-anchor="end" fill="#61737c" font-size="12">1.00</text>
+<line x1="84" y1="289.66666666666663" x2="958" y2="289.66666666666663" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="293.66666666666663" text-anchor="end" fill="#61737c" font-size="12">1.05</text>
+<line x1="84" y1="253.33333333333326" x2="958" y2="253.33333333333326" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="257.33333333333326" text-anchor="end" fill="#61737c" font-size="12">1.10</text>
+<line x1="84" y1="217.00000000000009" x2="958" y2="217.00000000000009" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="221.00000000000009" text-anchor="end" fill="#61737c" font-size="12">1.15</text>
+<line x1="84" y1="180.6666666666667" x2="958" y2="180.6666666666667" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="184.6666666666667" text-anchor="end" fill="#61737c" font-size="12">1.20</text>
+<line x1="84" y1="144.33333333333334" x2="958" y2="144.33333333333334" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="148.33333333333334" text-anchor="end" fill="#61737c" font-size="12">1.25</text>
+<line x1="84" y1="108" x2="958" y2="108" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="112" text-anchor="end" fill="#61737c" font-size="12">1.30</text>
+  <line x1="84" y1="638" x2="958" y2="638" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="642" text-anchor="end" fill="#61737c" font-size="12">1.00</text>
+<line x1="84" y1="601.6666666666666" x2="958" y2="601.6666666666666" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="605.6666666666666" text-anchor="end" fill="#61737c" font-size="12">1.25</text>
+<line x1="84" y1="565.3333333333334" x2="958" y2="565.3333333333334" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="569.3333333333334" text-anchor="end" fill="#61737c" font-size="12">1.50</text>
+<line x1="84" y1="529" x2="958" y2="529" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="533" text-anchor="end" fill="#61737c" font-size="12">1.75</text>
+<line x1="84" y1="492.6666666666667" x2="958" y2="492.6666666666667" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="496.6666666666667" text-anchor="end" fill="#61737c" font-size="12">2.00</text>
+<line x1="84" y1="456.3333333333333" x2="958" y2="456.3333333333333" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="460.3333333333333" text-anchor="end" fill="#61737c" font-size="12">2.25</text>
+<line x1="84" y1="420" x2="958" y2="420" stroke="#e7edef" stroke-dasharray="3 4" /><text x="72" y="424" text-anchor="end" fill="#61737c" font-size="12">2.50</text>
+  <line x1="84" y1="108" x2="84" y2="326" stroke="#e7edef" stroke-dasharray="3 4" /><line x1="84" y1="420" x2="84" y2="638" stroke="#e7edef" stroke-dasharray="3 4" /><text x="84" y="670" text-anchor="middle" fill="#61737c" font-size="12">2024-01</text>
+<line x1="247.875" y1="108" x2="247.875" y2="326" stroke="#e7edef" stroke-dasharray="3 4" /><line x1="247.875" y1="420" x2="247.875" y2="638" stroke="#e7edef" stroke-dasharray="3 4" /><text x="247.875" y="670" text-anchor="middle" fill="#61737c" font-size="12">2024-07</text>
+<line x1="411.75" y1="108" x2="411.75" y2="326" stroke="#e7edef" stroke-dasharray="3 4" /><line x1="411.75" y1="420" x2="411.75" y2="638" stroke="#e7edef" stroke-dasharray="3 4" /><text x="411.75" y="670" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
+<line x1="575.625" y1="108" x2="575.625" y2="326" stroke="#e7edef" stroke-dasharray="3 4" /><line x1="575.625" y1="420" x2="575.625" y2="638" stroke="#e7edef" stroke-dasharray="3 4" /><text x="575.625" y="670" text-anchor="middle" fill="#61737c" font-size="12">2025-07</text>
+<line x1="739.5" y1="108" x2="739.5" y2="326" stroke="#e7edef" stroke-dasharray="3 4" /><line x1="739.5" y1="420" x2="739.5" y2="638" stroke="#e7edef" stroke-dasharray="3 4" /><text x="739.5" y="670" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
+<line x1="903.375" y1="108" x2="903.375" y2="326" stroke="#e7edef" stroke-dasharray="3 4" /><line x1="903.375" y1="420" x2="903.375" y2="638" stroke="#e7edef" stroke-dasharray="3 4" /><text x="903.375" y="670" text-anchor="middle" fill="#61737c" font-size="12">2026-07</text>
+<line x1="958" y1="108" x2="958" y2="326" stroke="#e7edef" stroke-dasharray="3 4" /><line x1="958" y1="420" x2="958" y2="638" stroke="#e7edef" stroke-dasharray="3 4" /><text x="958" y="670" text-anchor="middle" fill="#61737c" font-size="12">2026-09</text>
+  <line x1="84" y1="326" x2="958" y2="326" stroke="#53676e" />
+  <line x1="84" y1="638" x2="958" y2="638" stroke="#53676e" />
+  <line x1="84" y1="108" x2="84" y2="326" stroke="#53676e" />
+  <line x1="84" y1="420" x2="84" y2="638" stroke="#53676e" />
+  <path d="M84.00,260.24 L111.31,268.23 L138.63,262.63 L165.94,273.10 L193.25,266.99 L220.56,270.85 L247.88,264.67 L275.19,252.46 L302.50,245.63 L329.81,260.31 L357.13,280.22 L384.44,291.19 L411.75,300.28 L439.06,295.99 L466.38,267.36 L493.69,237.78 L521.00,233.13 L548.31,215.84 L575.63,204.14 L602.94,207.48 L630.25,200.14 L657.56,207.55 L684.88,212.64 L712.19,201.81 L739.50,199.71 L766.81,193.46 L794.13,212.79 L821.44,202.03 L848.75,204.43 L876.06,215.69 L903.38,223.03 L930.69,210.24 L958.00,216.06" fill="none" stroke="#b42335" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M84.00,593.04 L111.31,593.04 L138.63,593.04 L165.94,593.04 L193.25,593.04 L220.56,558.98 L247.88,558.98 L275.19,558.98 L302.50,552.16 L329.81,558.98 L357.13,584.07 L384.44,571.95 L411.75,593.04 L439.06,558.98 L466.38,524.91 L493.69,490.85 L521.00,490.85 L548.31,456.79 L575.63,456.79 L602.94,456.79 L630.25,470.93 L657.56,490.54 L684.88,518.55 L712.19,538.41 L739.50,550.80 L766.81,550.80 L794.13,550.80 L821.44,550.80 L848.75,552.44 L876.06,586.88 L903.38,586.46 L930.69,586.23 L958.00,604.07" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="84" y="688" fill="#61737c" font-size="10">Sources: European Central Bank (EUR/USD reference rate, deposit facility rate); Federal Reserve Bank of New York (EFFR). Attribution required. EFFR is a market rate and DFR is a policy rate; the difference is not an arbitrage spread. Internal preview; research review pending.</text>
+</svg>

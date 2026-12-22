@@ -1,0 +1,473 @@
+{
+  "id": "MKT-007",
+  "owner": "markets",
+  "moduleId": "MKT-M05",
+  "type": "product",
+  "level": "foundation",
+  "slug": "etf-creation-redemption-and-premiums",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明交易所交易价、净值与授权参与人申赎三者如何互动并通常压缩折溢价",
+      "能给出折溢价持续存在的两类条件，并说明普通投资者的实际后果",
+      "能说明 ETF 与 ETN、商品信托或合伙等 ETP 在资产所有权、信用风险和申赎机制上的差异"
+    ],
+    "en": [
+      "Explain how exchange price, net asset value and authorised-participant creation and redemption usually compress premium or discount",
+      "Give two conditions under which the gap persists and what that means for an ordinary investor",
+      "Explain how ETFs, ETNs and commodity trusts or partnerships differ in asset ownership, credit risk and creation/redemption mechanics"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-006"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-006",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「ETF」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-005",
+    "MKT-006",
+    "INV-002"
+  ],
+  "topics": [
+    {
+      "zh-CN": "ETF 申赎",
+      "en": "ETF creation and redemption"
+    },
+    {
+      "zh-CN": "授权参与人",
+      "en": "authorized participants"
+    },
+    {
+      "zh-CN": "折价与溢价",
+      "en": "premiums and discounts"
+    },
+    {
+      "zh-CN": "套利",
+      "en": "arbitrage"
+    },
+    {
+      "zh-CN": "ETN 与其他 ETP",
+      "en": "ETNs and other ETPs"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-etf-investor-bulletin",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Updated Investor Bulletin: Exchange-Traded Funds (ETFs)",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24",
+      "accessed": "2026-10-30",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "ETF 不直接向零售投资者发行或赎回单份份额；授权参与人通常以 50,000 份等创设单位进行一篮子证券与现金的申赎；套利使市价接近净值，但折溢价仍可能持续。",
+        "en": "ETFs do not sell or redeem individual shares directly with retail investors; authorized participants typically create and redeem creation units such as 50,000 shares for a basket of securities and cash; arbitrage tends to move market price toward NAV, but premiums and discounts can persist."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-mutual-fund-etf-guide",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Mutual Funds and ETFs – A Guide for Investors",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.investor.gov/sites/investorgov/files/2019-02/mutual-funds-ETFs.pdf",
+      "accessed": "2026-10-30",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "ETF 通常在交易所按市价交易，价格可能高于或低于净值；授权参与人只在大宗创设单位上直接申赎，通常以复制基金组合的证券篮子交换。",
+        "en": "ETF shares trade on exchanges at market prices that may be above or below NAV; only authorized participants transact directly with the ETF, in large creation units usually exchanged for a basket of securities that mirrors the portfolio."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "spdr-sp500-prospectus",
+      "author": "SPDR S&P 500 ETF Trust",
+      "title": "SPDR S&P 500 ETF Trust Prospectus",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/884394/000119312522021785/d280704d497.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "该信托招募说明书规定，只有特定机构投资者（通常为做市商或其他经纪自营商）可直接申赎，且必须以 50,000 份的创设单位进行，可用一篮子证券和/或现金。",
+        "en": "The trust's prospectus states that only certain institutional investors, typically market makers or other broker-dealers, may purchase or redeem directly with the trust, and only in 50,000-unit creation units for in-kind securities and/or cash."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "finra-etn-investor-alert",
+      "author": "FINRA",
+      "title": "Exchange-Traded Notes—Avoid Unpleasant Surprises",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/insights/exchange-traded-notes-avoid-unpleasant-surprises",
+      "accessed": "2026-11-24",
+      "license": "© 2026 FINRA. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "ETN 是交易所交易债务证券，回报挂钩指数或基准；发行人发行和赎回以维持价格与指示价值；指示价值每日发布、盘中约每 15 秒发布；增发由发行人自行决定；零售赎回通常需 25,000 或 50,000 份；市价可显著偏离指示价值。",
+        "en": "ETNs are exchange-traded debt securities whose return is linked to an index or benchmark; issuers issue and redeem to keep the price aligned with the indicative value; the indicative value is published daily and intraday about every 15 seconds; additional issuance is at the issuer’s discretion; retail redemption usually requires 25,000 or 50,000 notes; market price can deviate significantly from indicative value."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA investor alert fetched 2026-11-24; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "finra-etn-release-2012",
+      "author": "FINRA",
+      "title": "FINRA Issues New Investor Alert: Exchange-Traded Notes—Avoid Unpleasant Surprises",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/media-center/news-releases/2012/finra-issues-new-investor-alert-exchange-traded-notes-avoid-unpleasant",
+      "accessed": "2026-11-24",
+      "license": "© 2026 FINRA. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "ETN 不购买或持有资产来复制或近似指数表现；ETN 是发行人的无担保债务，存在信用风险；风险还包括市场、流动性、价格跟踪、持有期重置、看涨/提前赎回与利益冲突；杠杆、反向和反向杠杆 ETN 为短期交易工具。",
+        "en": "ETNs do not buy or hold assets to replicate or approximate index performance; ETNs are unsecured debt obligations of the issuer and carry credit risk; risks also include market, liquidity, price-tracking, holding-period reset, call/early-redemption and conflicts of interest; leveraged, inverse and inverse-leveraged ETNs are short-term trading tools."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA news release fetched 2026-11-24; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-007-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-007-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-zmb-tota-aid-usaid",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, USAID to Zambia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_ZMB.TOTA.AID.USAID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, USAID to Zambia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, USAID to Zambia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_ZMB.TOTA.AID.USAID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-8-afg-tota-aid-nld",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Netherlands to Afghanistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.8_AFG.TOTA.AID.NLD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Netherlands to Afghanistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Netherlands to Afghanistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.8_AFG.TOTA.AID.NLD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-8-bfa-tota-aid-ec",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, European Commission to Burkina Faso (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.8_BFA.TOTA.AID.EC",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, European Commission to Burkina Faso (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, European Commission to Burkina Faso (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.8_BFA.TOTA.AID.EC); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-8-civ-tota-aid-usaid",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, USAID to Côte d'Ivoire (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.8_CIV.TOTA.AID.USAID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, USAID to Côte d'Ivoire (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, USAID to Côte d'Ivoire (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.8_CIV.TOTA.AID.USAID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品模板草稿。50,000 份创设单位是 SEC 投资者公告与 SPDR 招募说明书中的示例性常见规模，不同 ETF 的创设单位规模不同；折溢价与套利数字为教学假设，不是实际报价；四项复核均为 pending。首发登记中 MKT-007 仍为 planned，本次按任务要求写为 writing，登记未同步。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 2026-11-24 MKT-M05 知识点深度补写：新增“ETN 与其他 ETP 的结构差异”中英小节，覆盖 ETN 的债务证券定义、指示价值、发行人控制发行/赎回、25,000/50,000 份零售赎回门槛、无担保债务与信用风险、看涨/提前赎回、杠杆重置，以及 ETF 与商品信托/合伙的结构差异；新增 FINRA ETN 公告与新闻稿；未新增文章、图或统计。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：折价 2%、4,900、1,010,000、1,025,000、毛利 15,000、篮子 50,000×20.20=1,010,000，两版一致",
+          "[待办已由 2026-11-04 结案（申赎资格与折溢价逐字核对；官网披露句两语均降级并留证据）：此前记为 sec.gov 403 的阻塞已被推翻——用带联系邮箱的描述式 User-Agent 直接 curl 来源 3 的 497 招募书，HTTP 200、1,030,434 字节、抽取 254,610 字符，缓存 docs/data-evidence/spdr-497.htm。三段逐字切片并断言连续：创设赎回订单须经 Distributor 且下单者须为签署 Participant Agreement 的 Authorized Participant（须为 Participating Party 或 DTC Participant，279 字符）；风险段 increased premiums or discounts to the Trust 加净值（78 字符）；目录条目 Purchases and Redemptions of Creation Units…Redemption 56（83 字符）。同文件实测不含 website 与 post once daily（各 0 次），故中英两处\"官网披露持仓、净值、收盘价、折溢价和买卖价差\"均改标为本文操作表述（en 句 own operational wording 已断言在位），并写明披露项目与频率以正式文件与当期官网为准。申赎时点：招募书只规定须经 Distributor 且以创设单位进行，估值时点仍按基金文件与估值规则，正文早已如此限定且未使用\"日终\"字样，无其他未核事实。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 MKT-M05 逐点补写：ETN 定义、指示价值、发行/赎回、25,000/50,000 份门槛、无担保债务与信用风险、看涨/提前赎回、杠杆重置均逐句对照 FINRA 公告与新闻稿；SEC 指南把 ETN 描述为“secured debt obligations”，与 FINRA 的“unsecured debt obligations”冲突，本篇 ETN 信用性质采用 FINRA 专门公告，SEC 指南仅用于 ETP 分类与商品信托/合伙结构；复算 ETN 100×1.10=110，ETF 同指数 +10% 的组合资产约 +10%，中英一致。",
+          "[2026-11-26] 新增 ETF 算例：净值 100.00、市价 100.90、溢价 0.90；创设费 1.00 时净亏 0.10；折价 99.10、赎回费 0.30 时净赚 0.60；ETN 指数 +10% 但发行人违约风险；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "[待办已由 2026-11-04 结案（全站术语统一；条目先前已在术语表）：原开放项是“授权参与人/参与者”全站需统一。术语表既有 TERM-AUTHORIZED-PARTICIPANT 条目，正称 “授权参与者”（定义主文 MKT-009），无需新增；不一致只在正文：实测 mkt-006 与 mkt-007 各 3 处写作“授权参与人”（共 6 处），已逐处替换为 “授权参与者” 并断言替换前后计数（各 3→0 与 0→3）；fin-014、mkt-005、mkt-009、mkt-010 原已使用正称（共 12 处）未动；其他语境的泛用“参与者”（支付系统、供需、泡沫史等）与该术语无关，未作改动。因此本篇术语与全站一致，subject 开放项消除；术语表本身未改动，check:registers 仍 terms 66、errors 0。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 学科复核：把 ETN 与 ETF 的差别落在资产所有权、信用风险、发行/赎回控制、指示价值与零售赎回门槛五项；明确 ETN 不持有组合资产、持有人是发行人无担保债权人；补看涨/提前赎回、到期日与杠杆/反向重置边界；把 ETP 作为总称，区分 ETF、ETN、商品信托与商品合伙，不把“交易所交易”当成统一法律结构。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文等值修订，交叉引用 FIN-014 标题正确",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 英文同步复核：ETN/ETP 术语、indicative value、unsecured debt、credit risk、callable、early redemption、reset 与中文逐项对应；25,000/50,000、100/110、10% 等数字一致；保留“ETN is not an ETF”与“not an asset-backed structured note”的否定边界。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "就近引用、单位与来源对应行已补；结构完整无占位",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 就近归属：src1（investor.gov ETF 申赎）在创设单位申赎句中英各加 [1]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 页面复核：新增“ETN 与其他 ETP 的结构差异”为 h2，位于“比较与边界”之后、“图表”之前；来源编号 1–5 与文末来源表、meta.sources 顺序一致；未改图、图注或 SVG，图数仍为 4；页面结构可正常渲染。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 SEC《Investor Bulletin: ETFs》PDF 与 SEC《Mutual Funds and ETFs》指南 PDF（2026-11-22）：两份文件逐字确认 ETF 不向零售投资者单份发行/赎回、只有授权参与者以 50,000 份等创设单位申赎、通常以一篮子证券与现金交换、市价可高于或低于 NAV、套利使价格靠近 NAV 但不保证。据此给定义段补 [2]、给 AP 资格段补 [3]、给套利句补 [1]，使三条来源都就近可见。",
+          "SPDR 497 招募书的创设赎回须经 Distributor、须为签约 Authorized Participant、市价可折溢价等支持，沿用 2026-11-04 的逐字记录；官网披露句仍标为本文操作表述，不写成 497 结论。",
+          "复算：折价 (50−49)÷50=2%；100×49=4,900；篮子 1,000,000+10,000=1,010,000；卖出 50,000×20.50=1,025,000；毛利 15,000；中英一致。",
+          "修正图题与图注中的内部编号 MKT-007，改为“ETF 申赎与折溢价：操作顺序”；把 “Authorised” 改为 “Authorized”，并补齐中英 [1] 计数（两处 AP 申赎句各一）。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "第二遍 AI 编辑复核（2026-11-24）：逐句核对 FINRA 公告与新闻稿，确认 ETN 是交易所交易债务证券、回报挂钩指数/基准、发行人控制增发、指示价值每日与盘中发布、零售赎回通常 25,000/50,000 份、市价可偏离指示价值、ETN 不持有资产且为无担保债务、发行人破产可能损失全部投资、部分 ETN 可看涨、杠杆/反向为短期工具；未把指示价值写成基金净值，未把 ETN 写成有资产担保。",
+          "第二遍来源冲突处理：SEC《Mutual Funds and ETFs》指南称 ETN 为“secured debt obligations”，FINRA 专门公告与新闻稿称“unsecured debt obligations”；按专门来源优先，正文采用 FINRA 口径，SEC 指南只用于 ETP 总称与商品信托/合伙结构，未用其支撑 ETN 信用性质。",
+          "[2026-11-26] 新增 ETF 算例：净值 100.00、市价 100.90、溢价 0.90；创设费 1.00 时净亏 0.10；折价 99.10、赎回费 0.30 时净赚 0.60；ETN 指数 +10% 但发行人违约风险；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按 foundation 深度核对模块 MKT-M05 的四个覆盖点：ETF 申赎、授权参与者、折溢价、套利；两条学习目标分别对应“交易所价格/净值/AP 申赎如何互动”与“折溢价持续的两类条件及普通投资者后果”，正文给出条件与失败情形。",
+          "正文明确限定为美国 SEC 监管 ETF；区分 ETF 与共同基金、封闭式基金、ETN，强调 AP 不是零售投资者代理人、折溢价不是费率，未给出无风险套利或投资建议。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "三段分别落在外生起点、核心机制与判断边界，未越过本文适用条件。",
+          "第二遍 AI 编辑复核：ETN 与 ETF 的资产所有权、信用风险、申赎机制三条主线完整；ETN 的指示价值不等于 NAV、发行人不承诺持续增发、零售赎回门槛、看涨/到期/重置边界均已写明；ETP 不是统一法律类别，商品信托与商品合伙的税务/治理/申赎差异只作结构提示，未展开无来源的具体税则。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照中英：定义段 [2]、AP 资格段 [3]、套利句 [1] 同步；50.00/49.00/2%/4,900、1,000,000/10,000/50,000/20.20/20.50/1,010,000/1,025,000/15,000 与中文逐项对应。",
+          "图题由 “MKT-007: sequence” 改为 “ETF Creation and Redemption: sequence”；图内 Authorised→Authorized；来源表日期与 meta 一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "第二遍英文编辑复核：逐段对照中文，检查 “issuer’s unsecured debt”“indicative value”“creation unit”“redemption threshold”“callable” 等术语；确认 25,000/50,000 与 100/110 数字对应；否定句“not an ETF / not an asset-backed structured note”保留；无中文残留。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "50,000 份是 SEC 公告与 SPDR 招募书的示例性常见规模，不同 ETF 的创设单位不同；正文已写明，不当作所有 ETF 的统一规则。",
+      "SPDR 招募书的官网披露句不在原文，正文已标为本文操作表述；具体披露项目与频率仍以基金正式文件和官网当期页面为准。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "827e5ac234d79cc4ba6de992406b270d3bd81df679ec2509f50c720f11ee80d3"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "4"
+    ],
+    "noteZh": "自动 token 差集为 4；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

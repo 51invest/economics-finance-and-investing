@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-ECO-056-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Middelgrunden_wind_farm_2009-07-01_edit_filtered.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Middelgrunden_wind_farm_2009-07-01_edit_filtered.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Middelgrunden wind farm 2009-07-01 edit filtered.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Photo by Kim Hansen . Postprocessing (crop, rotation, color adjustment, dust spot removal and noise reduction) by Richard Bartz and Kim Hansen .",
+  "credit": "Own work",
+  "dateCreated": "2009-07-01",
+  "description": "Middelgrunden offshore wind farm (40 MW) observed in Øresund",
+  "licenseName": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 3.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 3.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "aee274a1c52e0281189a53e0ffbfcf0372f1967b91b3fc66eafcdd11bb78e0e4"
+}

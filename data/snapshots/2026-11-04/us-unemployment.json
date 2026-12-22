@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-11-04",
+  "seriesId": "US_UNEMPLOYMENT",
+  "titleZh": "美国失业率",
+  "titleEn": "Unemployment rate (BLS via FRED)",
+  "sources": [
+    {
+      "name": "Federal Reserve Bank of St. Louis (FRED)",
+      "dataset": "FRED series UNRATE, retrieved from the CSV endpoint",
+      "seriesKey": "UNRATE",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+      "definition": "The unemployment rate represents the number of unemployed as a percentage of the labor force.",
+      "license": "Public domain with citation requested (see the legal page quotation)"
+    }
+  ],
+  "definition": "Monthly U.S. unemployment rate, percent of the labor force, seasonally adjusted, exactly as published: The unemployment rate represents the number of unemployed as a percentage of the labor force.",
+  "units": {
+    "US_UNEMPLOYMENT": "percent, seasonally adjusted"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "The FRED series page states the units as \"Units: Percent , Seasonally Adjusted Frequency: Monthly\", so the published seasonally adjusted monthly rate is used as is.",
+  "derived": {
+    "US_UNEMPLOYMENT": "Source monthly observation; no interpolation or averaging."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2026-09"
+  },
+  "retrievedAt": "2026-11-04",
+  "license": {
+    "name": "FRED legal terms for the UNRATE series (BLS, Employment Situation)",
+    "attribution": "Source: BLS via FRED",
+    "note": "These series may be under copyright or in the public domain and may be used without permission, provided you do not engage in any prohibited use. When using, please cite the data source and acknowledge that you obtained the data from FRED (example, “ Source: BLS via FRED ”) when displaying or publishing (verbatim from https://fred.stlouisfed.org/legal, read 2026-11-04). The clause prohibiting redistribution without written permission is limited to third-party proprietary content used for commercial purposes; this site is a non-commercial free publication (user decision 2026-11-01), so display and download are recorded as cleared and commercial redistribution is out of scope. Series page: https://fred.stlouisfed.org/series/UNRATE (Source: U.S. Bureau of Labor Statistics; Release: Employment Situation). Attribution used here: \"Source: BLS via FRED\"; accessed 2026-11-04."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/fred/unrate.csv",
+      "bytes": 14211,
+      "sha256": "621ff6fadf50910cb7a21ee20ba610c247cb043b29b4e05c4c1a72fadca2a06c"
+    }
+  ],
+  "quality": {
+    "observations": 32,
+    "missingValues": 1,
+    "missingMonths": [
+      "2025-10"
+    ],
+    "minDate": "2024-01",
+    "maxDate": "2026-09",
+    "unemploymentMinimum": 3.7,
+    "unemploymentMaximum": 4.5
+  },
+  "observations": [
+    {
+      "month": "2024-01",
+      "US_UNEMPLOYMENT": 3.7
+    },
+    {
+      "month": "2024-02",
+      "US_UNEMPLOYMENT": 3.9
+    },
+    {
+      "month": "2024-03",
+      "US_UNEMPLOYMENT": 3.9
+    },
+    {
+      "month": "2024-04",
+      "US_UNEMPLOYMENT": 3.9
+    },
+    {
+      "month": "2024-05",
+      "US_UNEMPLOYMENT": 3.9
+    },
+    {
+      "month": "2024-06",
+      "US_UNEMPLOYMENT": 4.1
+    },
+    {
+      "month": "2024-07",
+      "US_UNEMPLOYMENT": 4.2
+    },
+    {
+      "month": "2024-08",
+      "US_UNEMPLOYMENT": 4.2
+    },
+    {
+      "month": "2024-09",
+      "US_UNEMPLOYMENT": 4.1
+    },
+    {
+      "month": "2024-10",
+      "US_UNEMPLOYMENT": 4.1
+    },
+    {
+      "month": "2024-11",
+      "US_UNEMPLOYMENT": 4.2
+    },
+    {
+      "month": "2024-12",
+      "US_UNEMPLOYMENT": 4.1
+    },
+    {
+      "month": "2025-01",
+      "US_UNEMPLOYMENT": 4.0
+    },
+    {
+      "month": "2025-02",
+      "US_UNEMPLOYMENT": 4.2
+    },
+    {
+      "month": "2025-03",
+      "US_UNEMPLOYMENT": 4.2
+    },
+    {
+      "month": "2025-04",
+      "US_UNEMPLOYMENT": 4.2
+    },
+    {
+      "month": "2025-05",
+      "US_UNEMPLOYMENT": 4.3
+    },
+    {
+      "month": "2025-06",
+      "US_UNEMPLOYMENT": 4.1
+    },
+    {
+      "month": "2025-07",
+      "US_UNEMPLOYMENT": 4.3
+    },
+    {
+      "month": "2025-08",
+      "US_UNEMPLOYMENT": 4.3
+    },
+    {
+      "month": "2025-09",
+      "US_UNEMPLOYMENT": 4.4
+    },
+    {
+      "month": "2025-11",
+      "US_UNEMPLOYMENT": 4.5
+    },
+    {
+      "month": "2025-12",
+      "US_UNEMPLOYMENT": 4.4
+    },
+    {
+      "month": "2026-01",
+      "US_UNEMPLOYMENT": 4.3
+    },
+    {
+      "month": "2026-02",
+      "US_UNEMPLOYMENT": 4.4
+    },
+    {
+      "month": "2026-03",
+      "US_UNEMPLOYMENT": 4.3
+    },
+    {
+      "month": "2026-04",
+      "US_UNEMPLOYMENT": 4.3
+    },
+    {
+      "month": "2026-05",
+      "US_UNEMPLOYMENT": 4.3
+    },
+    {
+      "month": "2026-06",
+      "US_UNEMPLOYMENT": 4.2
+    },
+    {
+      "month": "2026-07",
+      "US_UNEMPLOYMENT": 4.1
+    },
+    {
+      "month": "2026-08",
+      "US_UNEMPLOYMENT": 4.1
+    },
+    {
+      "month": "2026-09",
+      "US_UNEMPLOYMENT": 4.2
+    }
+  ]
+}

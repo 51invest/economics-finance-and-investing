@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-RES-013-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Employment_Rate_vs._ECI_v1.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Employment_Rate_vs._ECI_v1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Employment Rate vs. ECI v1.png",
+  "institution": "Wikimedia Commons",
+  "author": "Farcaster",
+  "credit": "Own work",
+  "dateCreated": "2018-06-18",
+  "description": "Relationship between Employment Rate for Age 25-54 workers (a measure of unemployment or labor market slack) and Employment Cost Index (a measure of inflation). The high R-squared indicates a strong correlation between a tighter labor market and higher employment costs.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "0284fe032c28b223f74e4303665e05db01c1730e7e7cf9a5d25514c206cb3952"
+}

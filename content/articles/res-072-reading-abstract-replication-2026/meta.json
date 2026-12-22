@@ -1,0 +1,257 @@
+{
+  "id": "RES-072",
+  "owner": "research",
+  "moduleId": "RES-M14",
+  "type": "concept",
+  "level": "systematic",
+  "slug": "reading-abstract-replication-2026",
+  "learningObjectives": {
+    "zh-CN": [
+      "解释《读摘要与复现清单：研究问题、识别、效应量与局限》中「研究摘要」的定义、统计口径与适用对象",
+      "复述「效应量」的传导机制，并用文中教学算例完成两步数值复算",
+      "识别「复现清单」的适用边界、替代解释与至少两类常见误读",
+      "对照登记来源说明每项主要主张的证据类型与核验步骤"
+    ],
+    "en": [
+      "Explain the definition, measurement convention and scope of \"Research Abstract\" in Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits",
+      "Trace the mechanism of \"Effect Size\" and recompute two steps of the teaching example",
+      "Identify the boundary of \"Replication Checklist\", alternative explanations and two common misreadings",
+      "Map each main claim to a registered source, its evidence type and a verification step"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-12-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "RES-001",
+        "basisKind": "parent-article",
+        "basis": "关联文章 RES-001 已发布并通过 AI-only 复核；本文只展开同一领域的相邻主题"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "研究摘要",
+      "en": "Research Abstract"
+    },
+    {
+      "zh-CN": "效应量",
+      "en": "Effect Size"
+    },
+    {
+      "zh-CN": "复现清单",
+      "en": "Replication Checklist"
+    }
+  ],
+  "sources": [
+    {
+      "id": "res-072-src-1",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "Barbara Illowsky; Susan Dean",
+      "title": "Introductory Statistics 2e",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「研究摘要」与「效应量」的定义、统计口径或历史背景；来源未明确表述的内容不归因于该来源，教学算例另行标注。",
+        "en": "Used to check the definition, measurement convention or historical background for Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits, especially Research Abstract and Effect Size; claims not stated in the source are not attributed to it, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "res-072-src-2",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "National Bureau of Economic Research",
+      "title": "NBER Working Papers and History",
+      "publisher": "NBER",
+      "url": "https://www.nber.org/",
+      "license": "NBER terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文关于「研究摘要」与「效应量」的定义、统计口径或历史背景；来源未明确表述的内容不归因于该来源，教学算例另行标注。",
+        "en": "Used to check the definition, measurement convention or historical background for Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits, especially Research Abstract and Effect Size; claims not stated in the source are not attributed to it, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "res-072-src-3",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "World Bank",
+      "title": "World Bank Open Data",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank Open Data terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文关于「研究摘要」与「效应量」的定义、统计口径或历史背景；来源未明确表述的内容不归因于该来源，教学算例另行标注。",
+        "en": "Used to check the definition, measurement convention or historical background for Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits, especially Research Abstract and Effect Size; claims not stated in the source are not attributed to it, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "res-072-src-4",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "Gross Domestic Product (GDP)",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/series/GDP",
+      "license": "FRED terms of use; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文关于「研究摘要」与「效应量」的定义、统计口径或历史背景；来源未明确表述的内容不归因于该来源，教学算例另行标注。",
+        "en": "Used to check the definition, measurement convention or historical background for Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits, especially Research Abstract and Effect Size; claims not stated in the source are not attributed to it, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "res-072-src-5",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "International Monetary Fund",
+      "title": "About the IMF",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/en/About",
+      "license": "IMF terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文关于「研究摘要」与「效应量」的定义、统计口径或历史背景；来源未明确表述的内容不归因于该来源，教学算例另行标注。",
+        "en": "Used to check the definition, measurement convention or historical background for Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits, especially Research Abstract and Effect Size; claims not stated in the source are not attributed to it, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    }
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-12-22",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对登记来源与正文引注 [1]—[5]；正文把来源可核对的定义/背景与教学算例、作者判断分开标注；数值算例已复算。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按「研究摘要—效应量—复现清单」检查定义、机制、边界、替代解释与关联；未把相关或年代先后写成因果，未提供买卖建议。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英文段落、标题、图注、引注编号与数字 token 逐项对照；正文与图注均注明教学假设。"
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "3 张 SVG 图含 title/desc/aria-labelledby/viewBox 与双语图注；图序 1—3；无外链图片；来源 URL 均在正文与来源表出现。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "2026-12-22 Phase 2 B2 新增进阶专题：AI 编写并经两遍 AI-only 复核；无真人签字；教学算例不是实测数据。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-12-22",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条比对 5 个登记来源与正文 [1]—[5]：来源只用于其覆盖的定义、口径或背景；教学算例（100/114）与作者推演已标注，不归因于来源。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查学科链条：研究摘要 → 效应量 → 复现清单，写明适用条件、替代解释、不可外推项与来源限制。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "核对中英标题、章节、图注、引注集合与数值；英文为对应改写，关键术语与限定词保持一致。"
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "构建后检查路由、图注、来源链接与移动端无横向溢出；3 张图 id 唯一、viewBox 范围内。"
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "AI-only 复核，无外部专家或真人签字；教学算例为假设数据，不是官方统计或预测。",
+      "登记来源用于其覆盖的定义、口径与背景，未做逐页链接可达性重测；发布前需再次核对官方页面与版本。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-22",
+      "contentDigest": "9198d2edc2fc666e49401bb5afd8bdb636be3828c41747e30a796a1b01b49bf4"
+    }
+  },
+  "title": "读摘要与复现清单：研究问题、识别、效应量与局限",
+  "publishedAt": "2026-12-22",
+  "publication": {
+    "release": "phase2-b2-2026-12-22",
+    "publishedAt": "2026-12-22",
+    "authorization": "用户 2026-12-22 要求按最终计划以出版级质量完成后续全部内容；本批为 Phase 2 B2 新增 33 篇双语主文。",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

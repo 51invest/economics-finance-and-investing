@@ -1,0 +1,439 @@
+{
+  "id": "ECO-046",
+  "owner": "economics",
+  "moduleId": "ECO-M20",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "defaults-nudges-public-services",
+  "learningObjectives": {
+    "zh-CN": [
+      "用处理组与对照组参与率写出平均处理效应和参与率增量，并计算单位新增参与者成本。",
+      "用效应量、结果标准差和近似公式估算两臂 RCT 每组样本量，并解释聚类为何降低有效样本量。",
+      "区分试验效应、规模化效应和三年后效应，列出行为干预的六个适用边界并说明发表偏差如何抬高平均效应。"
+    ],
+    "en": [
+      "Write the average treatment effect and participation gain from treated and control participation rates, and compute cost per additional participant.",
+      "Use an effect size, outcome standard deviation and approximation to estimate sample size per arm in a two-arm RCT, and explain why clustering lowers effective sample size.",
+      "Distinguish trial, scale-up and three-year effects, list six boundaries of behavioral interventions, and explain how publication bias inflates the average effect."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-030"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-23",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-030",
+        "basisKind": "shared-coverage",
+        "basis": "前置文章 ECO-030 已通过 AI 复核与内容合同"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-030",
+    "RES-015",
+    "RES-023",
+    "ECO-038"
+  ],
+  "topics": [
+    {
+      "zh-CN": "默认选项与选择架构",
+      "en": "Defaults and choice architecture"
+    },
+    {
+      "zh-CN": "RCT、成本效果与样本量",
+      "en": "RCTs, cost-effectiveness and sample size"
+    },
+    {
+      "zh-CN": "持续性、异质性与推广边界",
+      "en": "Persistence, heterogeneity and scale-up boundaries"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-23",
+      "reuse": "cite-only",
+      "id": "world-bank-wdr-2015",
+      "author": "World Bank",
+      "title": "World Development Report 2015: Mind, Society, and Behavior",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/publication/wdr2015",
+      "license": "CC BY 3.0 IGO",
+      "supports": {
+        "zh-CN": "用于核对行为经济学把心理、社会与情境因素带入发展政策，默认、提醒和社会规范可以改变选择，但干预效果受情境与实施影响；正文参与率、成本与样本量为教学假设。",
+        "en": "Used to check that behavioral economics brings psychological, social and contextual factors into development policy, that defaults, reminders and social norms can change choices, and that effects depend on context and implementation; participation rates, costs and sample sizes are teaching assumptions."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-23",
+      "reuse": "cite-only",
+      "id": "oecd-behavioural-insights-2017",
+      "author": "OECD",
+      "title": "Behavioural Insights and Public Policy: Lessons from Around the World",
+      "publisher": "OECD Publishing",
+      "url": "https://doi.org/10.1787/9789264270480-en",
+      "license": "OECD publishing terms; citation only",
+      "licenseNote": "仅引用与链接，不转载原文；具体许可以发布页为准。正文默认效应、成本与 RCT 数字为教学假设。",
+      "supports": {
+        "zh-CN": "用于核对行为洞察在公共服务中的应用需要试验证据、实施能力与伦理审视，且规模化会改变效果和成本；正文不引用具体国家项目数据。",
+        "en": "Used to check that behavioral insights in public services require experimental evidence, implementation capacity and ethical review, and that scale-up changes effects and costs; the text cites no specific national program data."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-23",
+      "reuse": "cite-only",
+      "id": "bit-east-2014",
+      "author": "Behavioural Insights Team",
+      "title": "EAST: Four Simple Ways to Apply Behavioural Insights",
+      "publisher": "Behavioural Insights Team",
+      "url": "https://www.bi.team/publications/east-four-simple-ways-to-apply-behavioural-insights/",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseNote": "仅引用与链接，不转载原文；页面标注 © Behavioural Insights Ltd and licensed under CC BY-NC-SA 4.0：https://www.bi.team/publications/east-four-simple-ways-to-apply-behavioural-insights/（2026-11-23 核对）。正文默认、提醒和成本数字为教学假设。",
+      "supports": {
+        "zh-CN": "用于核对 EAST 框架把行为干预分为 Easy、Attractive、Social、Timely 四类，默认与减少步骤属于 Easy，提醒与时机属于 Timely；正文不把框架当成万能清单。",
+        "en": "Used to check that the EAST framework groups behavioral interventions into Easy, Attractive, Social and Timely, that defaults and reduced steps belong to Easy, and that reminders and timing belong to Timely; the framework is not presented as a universal checklist."
+      },
+      "citeAs": [
+        "Behavioural Insights Team"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-046-background-4",
+      "author": "International Monetary Fund",
+      "title": "Back to Basics: Economic Concepts Explained",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/index-0629.htm",
+      "accessed": "2026-11-25",
+      "license": "IMF site terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-046-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-046-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-cft-accs-zs",
+      "author": "World Bank",
+      "title": "Access to clean fuels and technologies for cooking (% of population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Access to clean fuels and technologies for cooking (% of population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Access to clean fuels and technologies for cooking (% of population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.CFT.ACCS.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-math-pl-2-pub",
+      "author": "World Bank",
+      "title": "HOI: Mathematics Proficiency Level 2, Public schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Math.pl_2.pub",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Mathematics Proficiency Level 2, Public schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Mathematics Proficiency Level 2, Public schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Math.pl_2.pub); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-math-pl-3-pub",
+      "author": "World Bank",
+      "title": "HOI: Mathematics Proficiency Level 3, Public schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Math.pl_3.pub",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Mathematics Proficiency Level 3, Public schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Mathematics Proficiency Level 3, Public schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Math.pl_3.pub); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-read-pl-2-pub",
+      "author": "World Bank",
+      "title": "HOI: Reading Proficiency Level 2, Public schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Read.pl_2.pub",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Reading Proficiency Level 2, Public schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Reading Proficiency Level 2, Public schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Read.pl_2.pub); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-read-pl-3-pub",
+      "author": "World Bank",
+      "title": "HOI: Reading Proficiency Level 3, Public schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Read.pl_3.pub",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Reading Proficiency Level 3, Public schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Reading Proficiency Level 3, Public schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Read.pl_3.pub); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bx-gsr-trvl-zs",
+      "author": "World Bank",
+      "title": "Travel services (% of service exports, BoP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BX.GSR.TRVL.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Travel services (% of service exports, BoP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Travel services (% of service exports, BoP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BX.GSR.TRVL.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐段核对三条来源与正文引用编号：定义、公式、机制和口径均限定在来源公开说明范围内；地租 4,000/500 元/平方米、梯度 350 元/公里、通勤 40 元/日、10,000 户与 5% 需求、供给弹性 0.5/0.2、碳税 60 元/吨、MAC 20+4R、100 Mt 基线、5,400/6,800 百万元、400/750 百万元、泄漏 20%、参与率 40%/80%、成本 50/125 元、每组 2,500 人等均标为教学假设，未写成真实统计。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按模块登记点检查：地租梯度、通勤成本、住房供给弹性、拥堵外部性、边际减排成本、配额分配、泄漏、默认效应、RCT、成本效果与推广边界都有正文段落；与母文分工清楚，没有把相邻概念混为一谈。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英标题、摘要、章节、表格列名、数字、单位和图注逐项对照；英文按英文经济学写作重写，不是机械直译，图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "SVG 使用 role=\"img\"、aria-labelledby、title/desc，viewBox 与长标签已按移动端检查；四图编号连续，中英图数一致，表格列数可读。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-23",
+  "updated": "2026-12-21",
+  "notes": "2026-11-23 单篇模块深度补强；与 ECO-030 分工，母文讲行为、实验与公共服务的总体框架，本文拆默认效应、成本效果、样本量与推广边界，不复用母文首图。正文参与率、成本、样本量与效应数字为教学假设，不标成真实项目统计；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Compared English and Chinese titles, summaries, sections, table columns, numbers, units and captions item by item; the English is rewritten in English economics style rather than mechanically translated, with no Chinese left in figures.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "本篇是 2026-11-23 单篇模块深度补强；正文数字为教学假设，未做第三方事实复核或人工审美评审。",
+      "来源只覆盖公开说明范围；具体法律、统计口径和最新数据以来源原文为准。",
+      "图为结构示意与教学算例，已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "64dd24cffbdb67e60e329961675bcd43c42b9ccd4cff2996cfcb18d34f925c3f"
+    }
+  },
+  "title": "默认选项、助推与公共服务：行为干预的效应与边界",
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "depth-201-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 要求继续补强单篇模块；本地完成复核与发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

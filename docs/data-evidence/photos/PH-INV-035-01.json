@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-INV-035-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Hanson_House_Hyrum_Utah.jpeg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hanson_House_Hyrum_Utah.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Hanson House Hyrum Utah.jpeg",
+  "institution": "Wikimedia Commons",
+  "author": "Ntsimp",
+  "credit": "Own work",
+  "dateCreated": "Taken on 22 August 2009",
+  "description": "The Soren Hanson House, a historic home in Hyrum , Utah , United States .",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "576a7fadc785f9bde9578c057c77ef3aa7b8843e7a43a8b5981c9c2e9006e10d"
+}

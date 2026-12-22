@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-MKT-064-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Liebieghaus_Depot.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Liebieghaus_Depot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Liebieghaus Depot.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "User:FA2010",
+  "credit": "Own work",
+  "dateCreated": "2011-04",
+  "description": "Liebieghaus, Frankfurt am Main; Blick vom Schaudepot in das nicht öffentliche Depot",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "1494c122b2f0fa0d695fe77e59819206eb16a7c2641c22da36b55c268906184b",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "1494c122b2f0fa0d695fe77e59819206eb16a7c2641c22da36b55c268906184b",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

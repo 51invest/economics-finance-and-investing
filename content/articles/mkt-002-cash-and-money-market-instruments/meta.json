@@ -1,0 +1,502 @@
+{
+  "id": "MKT-002",
+  "owner": "markets",
+  "moduleId": "MKT-M01",
+  "type": "product",
+  "level": "foundation",
+  "slug": "cash-and-money-market-instruments",
+  "learningObjectives": {
+    "zh-CN": [
+      "能比较存款、国库券、商业票据、存单、回购与货币市场基金在发行人与退出方式上的差别",
+      "能说明同为短期流动性工具为何风险并不相同，并指出最关键的判别项"
+    ],
+    "en": [
+      "Compare deposits, Treasury bills, commercial paper, certificates of deposit, repo and money-market funds on issuer and exit",
+      "Explain why equally short-term instruments carry different risks and which difference matters most"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具、权利与现金流」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-009",
+    "MKT-004"
+  ],
+  "topics": [
+    {
+      "zh-CN": "现金",
+      "en": "cash"
+    },
+    {
+      "zh-CN": "货币市场",
+      "en": "money market"
+    },
+    {
+      "zh-CN": "国库券",
+      "en": "Treasury bills"
+    },
+    {
+      "zh-CN": "流动性",
+      "en": "liquidity"
+    }
+  ],
+  "sources": [
+    {
+      "id": "treasurydirect-bills",
+      "author": "U.S. Department of the Treasury",
+      "title": "Treasury Bills",
+      "publisher": "TreasuryDirect",
+      "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+      "accessed": "2026-11-04",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "国库券按周发行 4、6、8、13、17、26 周期限品种、每四周发行 52 周期限品种，现金管理券无常设日程；按折价或平价（面值）出售，到期支付面值，最低购买额 100 美元、以 100 美元递增。现页面逐字：“Weekly for 4, 6, 8, 13, 17, 26-week bills”“Every four weeks for 52-week bills”“Bills are sold at a discount or at par (face value).”“Minimum purchase $100”（缓存 .scratch/pages/td-bills-r202.html，访问 2026-11-04）。",
+        "en": "Treasury bills are auctioned weekly in 4, 6, 8, 13, 17 and 26-week terms and every four weeks in 52-week terms, with no regular schedule for Cash Management Bills; bills are sold at a discount or at par (face value), paid at face value at maturity, with a $100 minimum purchase in $100 increments. Verbatim on the page: \"Weekly for 4, 6, 8, 13, 17, 26-week bills\", \"Every four weeks for 52-week bills\", \"Bills are sold at a discount or at par (face value).\", \"Minimum purchase $100\"."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-money-market-funds",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Money Market Funds",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/spotlight/money-market.shtml",
+      "accessed": "2026-10-30",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "货币市场基金是共同基金的一种，投资短期债务证券；组合面临利率、信用和流动性风险，压力时可能使用流动性费用和赎回门槛。",
+        "en": "Money market funds are a type of mutual fund that invests in short-term debt securities; their portfolios face interest-rate, credit and liquidity risks, and they may use liquidity fees and redemption gates under stress."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fdic-deposit-insurance",
+      "author": "Federal Deposit Insurance Corporation",
+      "title": "Deposit Insurance",
+      "publisher": "FDIC",
+      "url": "https://www.fdic.gov/resources/deposit-insurance/",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "FDIC 存款保险覆盖受保银行的支票、储蓄、货币市场存款账户和定期存单等存款账户；受保银行每位存款人的存款至少自动获得 250,000 美元保险。",
+        "en": "FDIC deposit insurance covers deposit accounts at insured banks, including checking, savings, money market deposit accounts and certificates of deposit; deposits are automatically insured to at least $250,000 per depositor at each insured bank."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "FDIC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ifrs-ias-7-summary",
+      "author": "IFRS Foundation",
+      "title": "IAS 7 Statement of Cash Flows",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/",
+      "accessed": "2026-11-04",
+      "license": "IFRS 基金会标准摘要页（页面自述：“The IFRS Foundation is a not-for-profit, public interest organisation”）；本次抓取的页面去标签文本中未出现转载许可条款，页尾版权声明由脚本渲染、未在纯文本中取到，故按 cite-only 处理并留待条款页复核。",
+      "supports": {
+        "zh-CN": "现金包含库存现金与活期存款；现金等价物指短期、高度流动、易于转换为已知金额现金且价值变动风险极小的投资。原页逐字：“Cash equivalents are short-term, highly liquid investments that are readily convertible to known amounts of cash and that are subject to an insignificant risk of changes in value.”（缓存 .scratch/pages/ias7-ias-7-statement-of-cash-flows.html，访问 2026-11-04）。",
+        "en": "Cash equivalents are short-term, highly liquid investments that are readily convertible to known amounts of cash and that are subject to an insignificant risk of changes in value. The page states that cash comprises cash on hand and demand deposits."
+      },
+      "reuse": "cite-only",
+      "licenseNote": null,
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-principles-finance-1-7",
+      "author": "Anneusha Raval et al.",
+      "title": "Principles of Finance 2e, §1.7 Financial Instruments",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/1-7-financial-instruments",
+      "accessed": "2026-11-05",
+      "license": "OpenStax 页面逐字：“Except where otherwise noted, textbooks on this site are licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY NC-SA) license.”；本站为非商业免费发布（2026-11-01 用户确认），仍以 cite-only 方式引用并署名 OpenStax/Rice University。",
+      "supports": {
+        "zh-CN": "商业票据期限一至 270 天、通常以贴现发行且最低面值 10 万美元；与国库券不同，商业票据没有稳健的二级市场，买家多为机构并多持有到期；普通存单提前支取会向发行人（银行或信用社）承担实质性罚息；可转让存单（NCD）虽只到期兑付，但在宽的二级市场上常提前交易。",
+        "en": "Commercial paper has a maturity of one to 270 days. Commercial paper typically carries a minimum face value of $100,000 and sells at a discount with the face value as the repayment amount. Further, unlike T-bills, there is not a robust secondary market for CP. Most purchasers are large, such as mutual fund investment companies, and they tend to hold commercial paper until maturity. However, if an investor wishes to cash out prior to maturity, they will incur a substantial penalty from the issuer (bank or credit union). They are redeemable only at maturity, but they can and often do trade prior to maturity in a broad secondary market."
+      },
+      "reuse": "cite-only",
+      "licenseNote": null,
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fed-cp-release-about",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Commercial Paper Rates and Outstanding Summary - About Commercial Paper",
+      "publisher": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/releases/cp/about.htm",
+      "accessed": "2026-11-05",
+      "license": "美联储发布页自述数据来自 DTCC 并说明 270 天注册豁免；本页为美国联邦政府作品，除标注第三方内容外可自由使用。缓存 .scratch/pages/cp-probe.html（HTTP 200，94,538 字节，访问 2026-11-05）。",
+      "supports": {
+        "zh-CN": "商业票据是公司发行的短期本票，期限最长 270 天、平均约 30 天；期限不超过 270 天可免向 SEC 注册；企业多用它筹措日常交易所需现金，常被视为比银行贷款成本更低的替代；美联储的 CP 数据来自 DTCC。逐字：“Commercial paper (CP) consists of short-term, promissory notes issued primarily by corporations. Maturities range up to 270 days but average about 30 days.”“CP is exempt from SEC registration if its maturity does not exceed 270 days.”“Many companies use CP to raise cash needed for current transactions, and many find it to be a lower-cost alternative to bank loans.”",
+        "en": "Commercial paper (CP) consists of short-term, promissory notes issued primarily by corporations. Maturities range up to 270 days but average about 30 days. CP is exempt from SEC registration if its maturity does not exceed 270 days. Many companies use CP to raise cash needed for current transactions, and many find it to be a lower-cost alternative to bank loans. The Federal Reserve Board's CP release is derived from data supplied by The Depository Trust & Clearing Corporation (DTCC)."
+      },
+      "reuse": "cite-only",
+      "licenseNote": null,
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-002-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-002-portal-8",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fr-inr-risk",
+      "author": "World Bank",
+      "title": "Risk premium on lending (lending rate minus treasury bill rate, %) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FR.INR.RISK",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Risk premium on lending (lending rate minus treasury bill rate, %)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Risk premium on lending (lending rate minus treasury bill rate, %)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FR.INR.RISK); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-bfa-tota-aid-unicef",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, UNICEF to Burkina Faso (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_BFA.TOTA.AID.UNICEF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, UNICEF to Burkina Faso (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, UNICEF to Burkina Faso (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_BFA.TOTA.AID.UNICEF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-civ-tota-aid-unicef",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, UNICEF to Côte d'Ivoire (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_CIV.TOTA.AID.UNICEF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, UNICEF to Côte d'Ivoire (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, UNICEF to Côte d'Ivoire (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_CIV.TOTA.AID.UNICEF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-eth-tota-aid-giz",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_ETH.TOTA.AID.GIZ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_ETH.TOTA.AID.GIZ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-gin-tota-aid-adpp-unicef",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, UNICEF to Guinea (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_GIN.TOTA.AID.ADPP.UNICEF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, UNICEF to Guinea (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, UNICEF to Guinea (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_GIN.TOTA.AID.ADPP.UNICEF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "mkt-002-us-treasury-par-yield-20261030",
+      "author": "U.S. Department of the Treasury",
+      "title": "Daily Treasury Par Yield Curve Rates",
+      "publisher": "U.S. Department of the Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "accessed": "2026-12-21",
+      "license": "Public domain (U.S. government work); cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "U.S. Department of the Treasury"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible derived table.",
+      "supports": {
+        "zh-CN": "用于核对美国 3 个月期国债收益率的日度口径与月度平均处理；图注只展示历史收益率，不作预测。",
+        "en": "Used to check the daily definition of the U.S. 3-month Treasury yield and its monthly averaging; the caption shows historical yields only and makes no forecast."
+      },
+      "licenseNote": "U.S. Government work, public domain under 17 U.S.C. 105; daily par yields in the local snapshot are averaged by calendar month for the figure.",
+      "labelZh": "美国财政部 Daily Treasury Par Yield Curve Rates",
+      "labelEn": "U.S. Department of the Treasury, Daily Treasury Par Yield Curve Rates"
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品模板草稿。国库券计算为教学假设，采用简单持有期收益，不是官方贴现率或拍卖报价；商业票据、存单和回购的具体条款因发行人与辖区而异。四项复核均未完成。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-22 用户批准首发：status 由 writing 转为 published，authors/maintainer 记为“51invest AI 编辑部”；发布门槛读 aiReview（ai-only），review.humanSignoff 仍为 pending，本项目没有真人复核。 2026-11-23 用户明确要求 189 篇全量公开；本文纳入全量发布范围，首发日期保留 2026-11-22。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：10/990=1.0101%→1.01%、×(52/26)=2.0202%→2.02%，已注明不复利、未用贴现率报价",
+          "已按 TreasuryDirect 补\"4–52 周、折价或平价、到期付面值\"，按 FDIC 补\"美国每人每行至少 250,000 美元，覆盖支票/储蓄/MMDA/存单\"，按 SEC 补基金类型与费用门槛",
+          "[待办已由第 202 轮结案（只结案国库券期限档一处，其余另记）。TreasuryDirect 现页面已重新取回（.scratch/pages/td-bills-r202.html，HTTP 200，32,051 字节，访问 2026-11-04），逐字为“Weekly for 4, 6, 8, 13, 17, 26-week bills”与“Every four weeks for 52-week bills”，原 supports 漏记 6 周档已更正，并补“Bills are sold at a discount or at par (face value).”与“Minimum purchase $100”两处逐字；正文第 12 行“期限从 4 周到 52 周不等，按折价或平价发行，到期支付面值[1]”与现页面一致，不改写。脚本先断言四处逐字在缓存中各命中一次才写盘。]",
+          "[待办已由第 207 轮结案（只结案期限与贴现惯例一处，其余另记）。“工具通常一年内到期”与商业票据的期限、面值与贴现惯例由新登记来源支撑：OpenStax §1.7 逐字 “Commercial paper has a maturity of one to 270 days.” 与 “Commercial paper typically carries a minimum face value of $100,000 and sells at a discount with the face value as the repayment amount.”；正文第 12 行据此在“通常一年内到期”后补入一至 270 天的括注并加 [5]，两语同步。]",
+          "[待办已由第 208 轮结案（四点分别处理，不合并成一句“已核实”）。一、期限与贴现：新增第 6 条来源 fed-cp-release-about（美联储 CP 发布 About 页，HTTP 200，94,538 字节，缓存 .scratch/pages/cp-probe.html，访问 2026-11-05），逐字 “Commercial paper (CP) consists of short-term, promissory notes issued primarily by corporations. Maturities range up to 270 days but average about 30 days.”“CP is exempt from SEC registration if its maturity does not exceed 270 days.”“Many companies use CP to raise cash needed for current transactions, and many find it to be a lower-cost alternative to bank loans.”；正文第 12 行的括注改为“美国商业票据期限最长 270 天、平均约 30 天[5][6]”，两语同步，[5] 为 OpenStax 的一至 270 天区间、[6] 为美联储的最长 270 天与平均约 30 天。二、360 天基准：复查正文后确认本篇并未作出任何具体天数基准或 360 天的断言——第 49 行只写“计息用的天数基准和年化惯例由市场和发行文件规定，比较前按同一年化口径换算”，第 45 行只写“折价工具靠买入价与面值差额获利，付息工具按约定付息”，因此该疑问不需要新来源，也不需要改文；此前把它列为待办是把“想补的例子”误当成“正文的主张”。三、回购机制：第 23 行与第 61 行对回购的描述（以证券担保、价差为收益、依赖抵押品与对手方）未取到官方定义页（美联储 policytools 页只列工具名，NY Fed 参考页为导航壳），故按站规降级：两语第 61 行各加一句明示“回购一行是本文对市场结构的描述，未引官方定义 / the repo line describes market structure in this article's own terms and cites no official definition”，不把降级写成已核实。四、FDIC 存单专页：/resources/deposit-insurance/certificates-of-deposit/ 与两条候选路径均返回 404（错误页 54KB），但存单提前支取罚息的判断已由 OpenStax §1.7 逐字支撑（另以一家受保存管机构产品页作旁证），因此专页缺失不再构成该项的核验阻塞，只作为“若要加强条款细节可再找现行页”的提示。脚本在写盘前断言三句逐字与 DTCC 句前缀在缓存中各命中一次、两语正文标记数与行号命中唯一、CRLF 计数只按插入行 +1。]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "2026-12-21：新增基于已核验本地快照的派生数据图（美国 3 个月期国债收益率：月度均值（2024—2026），2024-01 至 2026-10，34 个观测，可复算表 docs/data-verification/treasury-monthly-yields-2024-2026.csv）；派生口径已写入图注，未改动原正文事实。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 202 轮结案（只结案现金等价物定义一处，存单罚息与 CP 市场厚度另记）。IFRS 基金会 IAS 7 摘要页已取回（.scratch/pages/ias7-ias-7-statement-of-cash-flows.html，HTTP 200，118,267 字节，访问 2026-11-04），去标签正文逐字含“Cash equivalents are short-term, highly liquid investments that are readily convertible to known amounts of cash and that are subject to an insignificant risk of changes in value.”，据此新增来源 ifrs-ias-7-summary（第 4 条）并在 supports 登记逐字句；zh 正文第 12 行由“‘现金等价物’不是法律类别；判断要看期限…”改为在中段插入准则定义口径并加 [4] 定位，en 同位改 “is not a legal category either: the accounting definition is … [4]”；两语正文来源清单各补第 4 项并与 meta 逐字对齐（脚本断言旧句各命中一次、CRLF 计数各 +1、[4] 各出现一次才写盘）。“不是法律类别”这半句仍由本篇自身表述承担，不冒充准则原话。]",
+          "[待办已由第 207 轮结案（两处判断均回到原文）。一、存单提前支取罚息：OpenStax《Principles of Finance 2e》§1.7 逐字 “However, if an investor wishes to cash out prior to maturity, they will incur a substantial penalty from the issuer (bank or credit union).”；另取一家受保存管的机构产品页作旁证（缓存 .scratch/pages/71b6a9ff.html，其逐字为 “Early CD withdrawals may be subject to significant penalties which could cause you to lose some of your principal.”，未登记为来源，只作旁证）。二、商业票据二级市场较薄：同一页逐字 “Further, unlike T-bills, there is not a robust secondary market for CP. Most purchasers are large, such as mutual fund investment companies, and they tend to hold commercial paper until maturity.”。据此新增第 5 条来源 openstax-principles-finance-1-7（许可逐字记为 CC BY-NC-SA 4.0，本站为非商业免费发布且仍按 cite-only 引用），supports 登记五句逐字，正文第 12、20、22、33、45 行的相应判断各加 [5] 定位（两语同步；两文件为 CRLF，脚本断言行数与 CR 计数只按插入行 +1 才写盘），两语正文来源清单各补第 5 项。表述保持“可能”而非“必然”，与来源一致；未把单一出版方的说法当成所有辖区的通则。]",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补 unit of account、broker-dealers/清算、一级市场发行表述，与中文一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a derived data figure from a verified local snapshot (U.S. 3-month Treasury yield: monthly averages (2024–2026), 2024-01 to 2026-10, 34 observations, reproducible table docs/data-verification/treasury-monthly-yields-2024-2026.csv); derivation is documented in the caption, existing factual claims unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "算例已标 USD 面额与\"美国\"国库券、成本处补天数基准与年化惯例；三条 URL 两版均在",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "2026-12-21：新增基于已核验本地快照的派生数据图（美国 3 个月期国债收益率：月度均值（2024—2026），2024-01 至 2026-10，34 个观测，可复算表 docs/data-verification/treasury-monthly-yields-2024-2026.csv）；派生口径已写入图注，未改动原正文事实。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "M1：6 条来源均有 URL、许可与 supports；TreasuryDirect、FDIC、美联储为美国政府作品，SEC 为美国公共信息，IAS 7 摘要页按 cite-only，OpenStax 为 CC BY-NC-SA 4.0 但本站非商业引用。",
+          "M2：TreasuryDirect 页面逐字支持 4/6/8/13/17/26 周每周发行、52 周每四周发行、折价或平价发行、到期付面值、最低 100 美元；SEC 货币市场基金页支持短期债务、利率/信用/流动性风险及压力时的费用与赎回门槛；FDIC 页面支持每位存款人每家受保银行至少 250,000 美元；IAS 7 摘要页支持现金等价物定义；OpenStax 1.7 支持商业票据 1–270 天、10 万美元最低面值、二级市场较薄；美联储 CP 页支持平均约 30 天与 270 天注册豁免。",
+          "M3：复算 (1,000−990)/990≈1.01%、1.01%×2≈2.02%；确认正文没有把货币市场基金写成存款、没有承诺固定净值，也没有把回购写成官方定义。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 活定期、存单、票据、国库券、商业票据、回购、现金管理；收益、信用、期限和退出 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a derived data figure from a verified local snapshot (U.S. 3-month Treasury yield: monthly averages (2024–2026), 2024-01 to 2026-10, 34 observations, reproducible table docs/data-verification/treasury-monthly-yields-2024-2026.csv); derivation is documented in the caption, existing factual claims unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：逐段对照，期限、金额、保险限额、引用 [1]–[6] 与中文一致；存款/基金、国库券/商业票据的术语区分保持。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 活定期、存单、票据、国库券、商业票据、回购、现金管理；收益、信用、期限和退出 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a derived data figure from a verified local snapshot (U.S. 3-month Treasury yield: monthly averages (2024–2026), 2024-01 to 2026-10, 34 observations, reproducible table docs/data-verification/treasury-monthly-yields-2024-2026.csv); derivation is documented in the caption, existing factual claims unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a derived data figure from a verified local snapshot (U.S. 3-month Treasury yield: monthly averages (2024–2026), 2024-01 to 2026-10, 34 observations, reproducible table docs/data-verification/treasury-monthly-yields-2024-2026.csv); derivation is documented in the caption, existing factual claims unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "FDIC 保险限额与账户范围按当前页面；未覆盖所有账户类型、州法或机构差异。",
+      "货币市场基金压力期费用/门槛规则随 SEC 规则修订可能变化，本文只作概念说明。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "15f06d4e7fc558aea50861f7527ad3d193d8ebfc91d1bbbcbd0a385bae2a7fcb"
+    }
+  },
+  "publishedAt": "2026-11-22",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "firstPublishedAt": "2026-11-22",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

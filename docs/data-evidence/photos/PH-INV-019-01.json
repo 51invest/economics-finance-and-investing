@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-INV-019-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Canada_Facade.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Bank_of_Canada_Facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Bank of Canada Facade.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "方畢可",
+  "credit": "Own work",
+  "dateCreated": "2022-04-12 14:38:28",
+  "description": "Bank of Canada Facade from Wellington Street",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "5868d105e653a9c61dbc68ebe4e9dafa67046b5a45a2dad9c8f6016b2066a723"
+}

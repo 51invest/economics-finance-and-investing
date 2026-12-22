@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-MKT-008-04",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Australasia,_Unknown_branch_QUT-6763.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bank_of_Australasia%2C_Unknown_branch_QUT-6763.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Bank of Australasia, Unknown branch QUT-6763.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Jack Bain",
+  "credit": "https://digitalcollections.qut.edu.au/6763/",
+  "dateCreated": "1935 date QS:P571,+1935-00-00T00:00:00Z/9",
+  "description": "Jack Bain worked for the Bank of Australasia and ANZ Bank from 1951. He worked in many branches over his career from the 1920s to his retirement in 1966.",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "a6a0f57ad7e80c8cb83ce6d7e79e168f6bb168ec1c15d5ce7e48913c1ec7d04b",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "a6a0f57ad7e80c8cb83ce6d7e79e168f6bb168ec1c15d5ce7e48913c1ec7d04b",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

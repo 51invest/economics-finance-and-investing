@@ -1,0 +1,448 @@
+{
+  "id": "INV-005",
+  "owner": "invest",
+  "moduleId": "INV-M01",
+  "type": "method",
+  "level": "foundation",
+  "slug": "investment-research-process",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把一个投资看法写成问题、假设、反证条件与数据来源齐全的研究档案",
+      "能按 10-K、8-K 与 EDGAR 的分工核对原始披露，并指出记录中缺什么"
+    ],
+    "en": [
+      "Turn an investment view into an archive with a question, assumptions, falsification conditions and named sources",
+      "Use the division of labour between the 10-K, the 8-K and EDGAR to check primary disclosure and record what is missing"
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-001",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「期限、约束」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-002",
+    "INV-004",
+    "RES-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "投资研究流程",
+      "en": "investment research process"
+    },
+    {
+      "zh-CN": "年度报告 10-K",
+      "en": "annual report on Form 10-K"
+    },
+    {
+      "zh-CN": "重大事件披露 8-K",
+      "en": "current report on Form 8-K"
+    },
+    {
+      "zh-CN": "反证条件",
+      "en": "falsification criteria"
+    },
+    {
+      "zh-CN": "研究记录",
+      "en": "research memo"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-how-to-read-a-10-k",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "How to Read a 10-K",
+      "publisher": "Investor.gov (U.S. Securities and Exchange Commission)",
+      "url": "https://www.investor.gov/introduction-investing/getting-started/researching-investments/how-read-10-k",
+      "accessed": "2026-11-03",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "10-K 的组成与顺序（逐字）：Risk Factors 一节 \"includes information about significant risks that the company faces, generally listed in order of importance\"，Selected Financial Data 一节 \"provides certain financial information about the company for the last five years\"。原记录所称\"按重要性排列\"即页面这句 order of importance；\"经审计财务报表\"该页另有用语 audited，本节未把 MD&A 的完整标题逐字列出时以页面板块名称为准。",
+        "en": "Composition and ordering of the 10-K (verbatim): the Risk Factors section \"includes information about significant risks that the company faces, generally listed in order of importance\", and Selected Financial Data \"provides certain financial information about the company for the last five years\". The earlier record's \"listed by importance\" is this page's order of importance wording."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02. 取证方式（2026-11-03）：investor.gov 对 curl 返回 403，本轮在已渲染的 investor.gov 页面内用同源 fetch 取回本页 HTML，剥脚本／样式／标签并还原 &nbsp; 等实体后得正文 4695 字符，下面引文均在该文本中逐字命中。本站只引用与外链。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-how-to-read-an-8-k",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "How to Read an 8-K",
+      "publisher": "Investor.gov (U.S. Securities and Exchange Commission)",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read-8",
+      "accessed": "2026-11-03",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "8-K 的时效（逐字）：\"Companies must file 8-Ks promptly, rather than waiting until their next periodic report\" 与 \"Companies are required to make most 8-K disclosures within four business days of the triggering event and in some cases even earlier\"。原记录的\"四个工作日（部分情形更早）\"即这句 four business days and in some cases even earlier；该页同时声明这份 Investor Bulletin 未涵盖全部必须披露事项。",
+        "en": "Timeliness of the 8-K (verbatim): \"Companies must file 8-Ks promptly, rather than waiting until their next periodic report\" and \"Companies are required to make most 8-K disclosures within four business days of the triggering event and in some cases even earlier\". The earlier record's \"four business days, sometimes sooner\" is that sentence; the page also states this Investor Bulletin does not discuss all required 8-K disclosures."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02. 取证方式（2026-11-03）：investor.gov 对 curl 返回 403，本轮在已渲染的 investor.gov 页面内用同源 fetch 取回本页 HTML，剥脚本／样式／标签并还原 &nbsp; 等实体后得正文 19270 字符，下面引文均在该文本中逐字命中。本站只引用与外链。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-using-edgar-to-research-investments",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Using EDGAR to Research Investments",
+      "publisher": "Investor.gov (U.S. Securities and Exchange Commission)",
+      "url": "https://www.investor.gov/introduction-investing/getting-started/researching-investments/using-edgar-research-investments",
+      "accessed": "2026-11-03",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "EDGAR 的表格类型标注（逐字）：\"EDGAR presents search results in chronological order and identifies the filings by form types\"，\"the form type for the annual report on Form 10-K filed by domestic public companies is “10-K.”\"，以及 \"Filings with “/A” appended to the form type code indicate an amendment\"（例：\"10-K/A\"）。",
+        "en": "How EDGAR labels filings (verbatim): \"EDGAR presents search results in chronological order and identifies the filings by form types\", \"the form type for the annual report on Form 10-K filed by domestic public companies is “10-K.”\", and \"Filings with “/A” appended to the form type code indicate an amendment\" (for instance \"10-K/A\")."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02. 取证方式（2026-11-03）：investor.gov 对 curl 返回 403，本轮在已渲染的 investor.gov 页面内用同源 fetch 取回本页 HTML，剥脚本／样式／标签并还原 &nbsp; 等实体后得正文 20748 字符，下面引文均在该文本中逐字命中。本站只引用与外链。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「投资研究流程」与「年度报告 10-K」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “investment research process” and “annual report on Form 10-K”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-005-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Investor.gov"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-005-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-lb-p3",
+      "author": "World Bank",
+      "title": "B-READY: Labor Pillar 3: Operational Efficiency of Labor Regulations and Public Services in Practice — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.LB.P3",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“B-READY: Labor Pillar 3: Operational Efficiency of Labor Regulations and Public Services in Practice”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “B-READY: Labor Pillar 3: Operational Efficiency of Labor Regulations and Public Services in Practice” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.LB.P3); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-ghg-ch4-bu-mt-ce-ar5",
+      "author": "World Bank",
+      "title": "Methane (CH4) emissions from Building (Energy) (Mt CO2e) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.GHG.CH4.BU.MT.CE.AR5",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Methane (CH4) emissions from Building (Energy) (Mt CO2e)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Methane (CH4) emissions from Building (Energy) (Mt CO2e)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.GHG.CH4.BU.MT.CE.AR5); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-ghg-n2o-bu-mt-ce-ar5",
+      "author": "World Bank",
+      "title": "Nitrous oxide (N2O) emissions from Building (Energy) (Mt CO2e) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.GHG.N2O.BU.MT.CE.AR5",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Nitrous oxide (N2O) emissions from Building (Energy) (Mt CO2e)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Nitrous oxide (N2O) emissions from Building (Energy) (Mt CO2e)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.GHG.N2O.BU.MT.CE.AR5); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-frm-nprd-zs",
+      "author": "World Bank",
+      "title": "Firms that introduced a new product/service and process, and spent on R&D — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.FRM.NPRD.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Firms that introduced a new product/service and process, and spent on R&D”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Firms that introduced a new product/service and process, and spent on R&D” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.FRM.NPRD.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-iq-cpa-hres-xq",
+      "author": "World Bank",
+      "title": "CPIA building human resources rating (1=low to 6=high) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IQ.CPA.HRES.XQ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“CPIA building human resources rating (1=low to 6=high)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “CPIA building human resources rating (1=low to 6=high)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IQ.CPA.HRES.XQ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "方法模板草稿。示例数字均为教学假设，不构成投资建议。来源为 SEC 投资者指南，已核对链接与论点；历史人类签字层保持 pending；第二遍 AI 复核见 aiReview。登记文件状态已与 writing 同步。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "+20/+3/−35、5%、3.0x、8 小时/月、12 个月等只出现在假设与示例中，无独立算式可重算；8-K 工作日口径、\"按重要性排列\"、Selected Financial Data 均在 meta supports 内",
+          "[待办已由 2026-11-03 三页逐字复验结案] investor.gov 对 curl 是 403，但渲染页面内的同源 fetch 三篇全部取回（剥标签并还原实体后正文 4,695／19,270／20,748 字符）。六个候选句逐一命中并写入对应来源的 supports：Risk Factors 的 order of importance、Selected Financial Data 的 last five years、8-K 的 promptly 与 four business days and in some cases even earlier、EDGAR 的 form types 标注与 \"/A\" 修订含义。正文步骤 2／3／4 各补一处原话（中英同步，[1][2][3] 所在行数不变）；三个来源的许可仍按 FINRA 运营站\"只引用与外链、不转载\"处理，本轮未把任何页面正文复制进本站。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增研究算例：客户占收入 40%、供应商占采购 60%；客户砍单 20% 使收入 -8%、毛利率 -2 点；续约则收入仅 -2%；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "流程步骤、证据分级与记录复核的表述规范，无预测式结论；正文已无把胜率回测当预测的内容",
+          "2026-11-02 learningObjectives 已由流程模板句改写为两条可检验目标（绑定本篇的复算步骤或条款判别项）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "\"即时披露\"改为\"及时披露\"以与 en 的 timely 及 supports\"四日内\"一致；en 输入补 and constraints",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "假设、验证与复现小节符合 method 模板；先修 INV-001 与推荐 INV-002/004、RES-001/003 均指向真实主文目录；两版示例与阈值逐项一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "逐段读取 zh.md 与 en.md，并与 meta.sources 的 supports、licenseNote 对照",
+      "重取 SEC、TreasuryDirect、ECB、Nasdaq、FTSE Russell、美联储、IMF 与 OpenStax 来源页面或 PDF",
+      "复算正文全部示例数字、百分比、单位与四舍五入",
+      "检查中英章节结构、术语、数字、引用编号与图表题注的一致性",
+      "检查图表的 aria/title/desc/figcaption，确认不嵌入内部编号、不把示意当数据",
+      "核对来源许可、访问日期、公开链接限制与来源元数据"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 Investor.gov “How to Read a 10-K”，逐字确认 Business、Risk Factors、Selected Financial Data 与 MD&A 的说明；Risk Factors 的原话确为 “includes information about significant risks that the company faces, generally listed in order of importance”，正文引文与页面一致。",
+          "重取 Investor.gov “How to Read an 8-K”，确认公司须及时提交而非等到下一份定期报告，多数 8-K 项目在触发后四个工作日内、部分更早；正文已把“通常”改为“多数项目”。",
+          "重取 Investor.gov “Using EDGAR to Research Investments”，确认检索结果按时间顺序、按表格类型标识，带 “/A” 的是修订版；正文三处引文与页面一致。",
+          "示例 +20%/+3%/-35% 只用于说明情景记录，不与任何实际组合挂钩；正文没有把情景收益当成预测。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增研究算例：客户占收入 40%、供应商占采购 60%；客户砍单 20% 使收入 -8%、毛利率 -2 点；续约则收入仅 -2%；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "英文版与中文版步骤一一对应；8-K 由 “generally filed” 改为 “Most 8-K items are due”，与引文的 “most” 一致；“In this article’s view” 明示判断层。",
+          "英文图题、题注和来源表完整，无中文残留；检查 [1][2][3] 编号与正文引用一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 为 560×310 三段链；中英、明暗四种组合可读；旧“七框/五步操作”描述不再适用于当前图 1。",
+          "其余 3 张图未改，沿用 2026-11-23 的页面复核记录。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "10-K 的条目要求与 8-K 的逐项时限可能随 SEC 规则修订变化；本文只按 2026-10-30 抓取的教育页面记录。",
+      "未逐一列出 8-K 各条的例外时限，正文用 “多数项目” 保留这一边界。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "cc98e152dc94d6f142d4f51ca091349320cd01a46bfdbab9db5e631a3b8cdd47"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

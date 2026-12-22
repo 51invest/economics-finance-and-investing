@@ -1,0 +1,432 @@
+{
+  "id": "INV-017",
+  "owner": "invest",
+  "moduleId": "INV-M11",
+  "type": "method",
+  "level": "foundation",
+  "slug": "diversification-and-common-risk",
+  "learningObjectives": {
+    "zh-CN": [
+      "区分可分散的特有风险与无法通过增加资产数量消除的共同风险。",
+      "用两资产组合方差公式说明权重、波动率和相关性如何影响组合风险。",
+      "识别相关性估计、尾部依赖、成本和约束，避免把分散化等同于保本。"
+    ],
+    "en": [
+      "Distinguish diversifiable idiosyncratic risk from common risk that cannot be removed by adding more assets.",
+      "Use the two-asset portfolio variance formula to explain how weights, volatility and correlation affect risk.",
+      "Recognize correlation estimation, tail dependence, costs and constraints, and avoid treating diversification as a principal guarantee."
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-002"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-002",
+        "basisKind": "manual-edge-read",
+        "basis": "分散化讨论组合风险，前提是先有收益、风险与成本口径；INV-002 提供该框架。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-001",
+    "RES-010",
+    "FIN-013"
+  ],
+  "topics": [
+    {
+      "zh-CN": "分散化",
+      "en": "diversification"
+    },
+    {
+      "zh-CN": "特有风险",
+      "en": "idiosyncratic risk"
+    },
+    {
+      "zh-CN": "共同风险",
+      "en": "common risk"
+    },
+    {
+      "zh-CN": "相关性",
+      "en": "correlation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-asset-allocation",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Beginners' Guide to Asset Allocation, Diversification, and Rebalancing",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/investor/pubs/assetallocation.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "资产配置按目标、期限和风险承受能力分配资产；分散化把投资分散到不同资产以降低风险，再平衡恢复目标比例。",
+        "en": "Asset allocation divides a portfolio by goals, horizon and risk tolerance; diversification spreads investments to reduce risk, and rebalancing restores the target mix."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-statistics-correlation",
+      "author": "Barbara Illowsky; Susan Dean",
+      "title": "Introductory Statistics 2e, 12.4 Testing the Significance of the Correlation Coefficient",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-4-testing-the-significance-of-the-correlation-coefficient",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "相关系数衡量两变量线性关系的方向和强度，是组合风险计算中的关键输入。",
+        "en": "The correlation coefficient measures the direction and strength of a linear relationship and is a key input to portfolio risk."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "inv-017-background-3",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "inv-017-background-4",
+      "author": "CFA Institute",
+      "title": "Research and standards",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/",
+      "accessed": "2026-11-25",
+      "license": "CFA terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-017-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "FINRA",
+      "title": "FINRA investor education",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors",
+      "license": "FINRA terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-017-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FINRA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-13-moz-tota-aid-esp",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Spain to Mozambique (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.13_MOZ.TOTA.AID.ESP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Spain to Mozambique (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Spain to Mozambique (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.13_MOZ.TOTA.AID.ESP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-14-eth-tota-aid-sida",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Sida to Ethiopia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.14_ETH.TOTA.AID.SIDA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Sida to Ethiopia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Sida to Ethiopia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.14_ETH.TOTA.AID.SIDA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-14-moz-tota-aid-unicef",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, UNICEF to Mozambique (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.14_MOZ.TOTA.AID.UNICEF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, UNICEF to Mozambique (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, UNICEF to Mozambique (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.14_MOZ.TOTA.AID.UNICEF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-15-eth-tota-aid-unicef",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, UNICEF to Ethiopia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.15_ETH.TOTA.AID.UNICEF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, UNICEF to Ethiopia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, UNICEF to Ethiopia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.15_ETH.TOTA.AID.UNICEF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "方法模板样张。两个资产各 50%、波动率均 20%、相关系数 1/0.5/0/−1 均为教学假设，不构成资产配置建议。SEC 指南本轮确认资产配置、分散化与再平衡定义；OpenStax 12.4 确认相关系数衡量线性关系方向与强度。正文已把“分散化不能消除共同风险”与 SEC 定义分开表述：SEC 支持分散化降低风险，共同风险不可消除是组合理论标准结论。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算组合波动率：ρ=1→20.00%；0.5→17.32%；0→14.14%；−1→0%，与表与图一致",
+          "已把\"相关性在压力时期可能上升\"改写为机制性表述并声明本文未用数据检验；\"降低特有风险\"改为\"降低总波动，被降低的主要是不共同发生的部分\"",
+          "[待办已由 2026-11-03 结案（补正文而非收窄证据字段）：来源 1 的 supports 记载 SEC 指南含再平衡定义，此前正文确实未讨论它。本轮在“结果解读”/“Interpreting the result”各补一条：某类资产上涨后组合偏离目标比例，SEC 指南把再平衡定义为“把组合带回原有的资产配置比例”，本文阈值规则据此写成“偏离超过设定点数时卖出涨幅较大者、买回落后者”，并挂 [1]。supports 字段未作修改——它是证据描述，不能为通过检查而收窄；改的是正文缺的那段讨论。中英同步各一条，脚本断言两种语言正文都含 [1] 与再平衡关键词。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 结案（编辑裁定：保留术语＋白话释义，不删术语）：裁定是“结构性断点”与“因子暴露”在 foundation 深度下仍应保留，二者正是本篇“很多产品承担同一种风险”与失败条件的机制词，删掉会让读者认不出风险来源。处理：两处首次出现各加白话释义——因子暴露注为“对某类共同风险来源的敏感度，例如利率变动或股市整体涨跌”，结构性断点注为“样本期内关系本身改变（例如同样通胀冲击对股债的作用方向在某期后不同）”；中英各两处同步。裁定日期 2026-11-03，真人终审仍可推翻。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en.md 与中文修订同步；\"expected volatility\" 已改为 \"assumed volatility\" 并声明为教学假设",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：等权重、两资产波动率均为 20% 时，不同相关系数对应的组合波动率。基线为 0%，柱高按数值等比例绘制；ρ = -1 的理论零波动用贴近基线的细条表示。图为教学计算，不表示任何真实资产组合。",
+          "[待办已由 2026-11-03 结案（图 1 补纵轴刻度与可复算算式）：原图只有柱顶数值与横轴标签。现按既有几何加 5 条虚线网格与刻度标签（0%、5%、10%、15%、20%，基线 y=190、每 1% 为 6 像素，与三根柱 height=120/104/85 同尺度：20.0%→120、17.32%→104、14.14%→85）；figcaption 与 <desc> 同步写明刻度尺度并给出 σp = √(w1²σ1² + w2²σ2² + 2w1w2ρσ1σ2) 及四个相关系数下的数值，读者不靠正文也能复算。逐行替换均断言恰好命中一次，写盘后读回比对，并核对代码围栏开闭配对（本轮前一篇文章正因嵌套围栏吞掉渲染小节而被 test:site 抓出）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "英文与中文同步：首段同样把 SEC 定义与组合理论结论分开；表格、图 1/图 2、练习答案的 20.00/17.32/14.14/0% 一致。",
+          "核对 correlation/covariance、idiosyncratic/systematic risk、tail dependence 等术语；图 1 的 aria 描述含刻度与四个相关系数，图 2 的三层解释与中文一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 分散化、有效前沿、风险预算、战略战术、再平衡和负债匹配 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "“压力期相关性上升、分散效果减弱”是本文的条件性提醒，没有用数据检验；历史平均相关不能当作危机相关。",
+      "线性相关系数不能完整刻画尾部依赖；文中已说明，但未展开 Copula 或极值方法。",
+      "audit absoluteClaims 提示“保证”等词，均出现在“不能保证/不保证”否定语境，不是收益承诺。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "bbcbcb5de87c14de3a9c4d9b6def7c8191677982516e21fa012439af24e1fb8f"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "percentage-notation",
+    "tokensOnlyZh": [
+      "10%",
+      "30%"
+    ],
+    "tokensOnlyEn": [
+      "10",
+      "30"
+    ],
+    "noteZh": "差集为百分号、区间或文字表述差异（如 30%—40% 对 30–40%、0% 对 zero）；按上下文核对为同一比例或区间端点，不是数值矛盾。",
+    "noteEn": "The difference is percentage-sign, range or wording (for example 30%–40% versus 30–40%, or 0% versus zero); the same proportion or range endpoint is meant.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

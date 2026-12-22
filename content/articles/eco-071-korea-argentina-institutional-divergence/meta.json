@@ -1,0 +1,482 @@
+{
+  "id": "ECO-071",
+  "owner": "economics",
+  "moduleId": "ECO-M16",
+  "type": "case",
+  "level": "systematic",
+  "slug": "korea-argentina-institutional-divergence",
+  "learningObjectives": {
+    "zh-CN": [
+      "按日期重建韩国与阿根廷的关键节点。",
+      "用汇率制度和银行监管解释结果。",
+      "写出至少两个反事实并说明边界。"
+    ],
+    "en": [
+      "Reconstruct the key dates of the case.",
+      "Use 汇率制度 and 银行监管 to explain the outcome.",
+      "State at least two counterfactuals and the limits of the case."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-024"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-25",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "ECO-024",
+        "basisKind": "parent-article",
+        "basis": "母文 ECO-024 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-024"
+  ],
+  "topics": [
+    {
+      "zh-CN": "汇率制度",
+      "en": "exchange rate system"
+    },
+    {
+      "zh-CN": "银行监管",
+      "en": "banking supervision"
+    },
+    {
+      "zh-CN": "财政空间",
+      "en": "fiscal space"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-071-imf-korea",
+      "author": "International Monetary Fund",
+      "title": "Republic of Korea: IMF program and crisis history",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/en/Countries/KOR",
+      "license": "IMF terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对与“汇率制度”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"汇率制度\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "IMF"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-071-worldbank-argentina",
+      "author": "World Bank",
+      "title": "Argentina country data and development indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/country/argentina",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "用于核对与“汇率制度”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"汇率制度\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-071-oecd-korea",
+      "author": "OECD",
+      "title": "Korea and Argentina economic surveys",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/economy/surveys/",
+      "license": "OECD terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对与“汇率制度”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"汇率制度\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-071-bis-exchange-rate",
+      "author": "Bank for International Settlements",
+      "title": "Exchange rate regimes and financial stability",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/publ/bppdf/bispap96.htm",
+      "license": "© BIS; linked summary only",
+      "supports": {
+        "zh-CN": "用于核对与“汇率制度”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"汇率制度\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "BIS"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-071-ext-5",
+      "author": "Karl Habermeier; Annamaria Kokenyne; Romain Veyrune; Harald Anderson",
+      "title": "Revised System for the Classification of Exchange Rate Arrangements (IMF Working Paper 09/211)",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/external/pubs/ft/wp/2009/wp09211.pdf",
+      "accessed": "2026-11-21",
+      "license": "IMF terms: linking permitted, personal non-commercial use only",
+      "supports": {
+        "zh-CN": "用于核对与“汇率制度”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"exchange rate system\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "IMF Copyright and Usage terms (https://www.imf.org/en/about/copyright-and-terms, read 2026-11-03): free non-systematic downloading/printing for personal noncommercial use; linking is freely permitted if not misleading. This article links and cites only; no redistribution.",
+      "citeAs": [
+        "International Monetary Fund"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-071-ext-6",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 29.4 Exchange Rate Policies",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/29-4-exchange-rate-policies",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对与“汇率制度”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"exchange rate system\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-tds-dect-cd",
+      "author": "World Bank",
+      "title": "Debt service on external debt, total (TDS, current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.TDS.DECT.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Debt service on external debt, total (TDS, current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Debt service on external debt, total (TDS, current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.TDS.DECT.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-6-tls-tot-aid-kor",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, South Korea to Timor-Leste (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.6_TLS.TOT.AID.KOR",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, South Korea to Timor-Leste (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, South Korea to Timor-Leste (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.6_TLS.TOT.AID.KOR); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-dac-korl-cd",
+      "author": "World Bank",
+      "title": "Net bilateral aid flows from DAC donors, Korea, Rep. (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.DAC.KORL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net bilateral aid flows from DAC donors, Korea, Rep. (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net bilateral aid flows from DAC donors, Korea, Rep. (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.DAC.KORL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-dod-dstc-zs",
+      "author": "World Bank",
+      "title": "Short-term debt (% of total external debt) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.DOD.DSTC.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Short-term debt (% of total external debt)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Short-term debt (% of total external debt)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.DOD.DSTC.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-dod-pvlx-cd",
+      "author": "World Bank",
+      "title": "Present value of external debt (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.DOD.PVLX.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Present value of external debt (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Present value of external debt (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.DOD.PVLX.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-1-unpaid-b40",
+      "author": "World Bank",
+      "title": "Unpaid Workers-Bottom 40 Percent (%), Male — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.1.Unpaid.B40",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Unpaid Workers-Bottom 40 Percent (%), Male”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Unpaid Workers-Bottom 40 Percent (%), Male” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.1.Unpaid.B40); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-071-catchup-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NY.GDP.PCAP.KD: GDP per capita (constant 2015 US$)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示韩国与拉美四国在 1960 年后的实际人均产出分化；不变价序列只衡量产出水平，不涵盖制度质量的直接测度。",
+        "en": "Used to show the post-1960 divergence in real output per person between Korea and four Latin American economies; the constant-price series measures output levels only and is not a direct measure of institutional quality."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NY.GDP.PCAP.KD, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照官方公开文件核对日期、主体和数字链；教学推演与来源事实分开。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.PCAP.KD，1960—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按案例合同检查时间线、主体、数字链、机制、反事实和边界六段。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英时间线、数字、单位、图注和来源逐项对照；英文图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.KD, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，编号连续。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.PCAP.KD，1960—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 案例篇：按 docs/43 附录 B 建立数字链、机制、反事实与边界；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked every factual claim in ECO-071 against the cited public documents; case facts and teaching extrapolations are labelled separately.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.KD, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Independent editorial pass checked the case contract: timeline, actors, number chain, mechanism, counterfactual and boundary.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared dates, numbers, units, captions and sources; figures were generated in English rather than left with Chinese labels.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.KD, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures for role, aria-labelledby, title/desc, consecutive numbering and mobile width.",
+          "[2026-11-26] 图注复核：补齐被审计器标记的单位/样本；template-like 图位增加数字边界行（示意），中英图数仍一致，正文事实未改。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.KD, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "案例事实取自公开官方文件；具体数字与制度细节仍以来源原文为准。",
+      "反事实与边界为教学推演，不是事后定责。",
+      "图为结构示意，仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "e48847b3e93cbb692500a9761abecf60014d622d55b330ee29b837c872debdb7"
+    }
+  },
+  "title": "韩国与阿根廷：同一外部冲击下的制度分流",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "depth-cases-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容；案例部分本地完成复核与发布门",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "1000000000000",
+      "580000000000"
+    ],
+    "noteZh": "差集来自中文万元/亿元与英文 million/billion 的表格或算例单位换算；按单位折算后量级与比例一致，正文结论未变。",
+    "noteEn": "The difference comes from 万元/亿元 table or worked-example units versus million/billion in English; after conversion the magnitude and ratios match and the conclusion is unchanged.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

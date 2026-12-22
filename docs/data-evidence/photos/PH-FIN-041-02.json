@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-FIN-041-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Brunei_Darussalam_Central_Bank_building.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Brunei_Darussalam_Central_Bank_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Brunei Darussalam Central Bank building.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Pangalau",
+  "credit": "Own work",
+  "dateCreated": "2024-08-14 08:35:07",
+  "description": "Brunei Darussalam Central Bank building on 14 August 2024.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "56ebe602465e6f38114111d907546df3e5f0076a84e9b9413c0e754a6a27700c",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "56ebe602465e6f38114111d907546df3e5f0076a84e9b9413c0e754a6a27700c",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

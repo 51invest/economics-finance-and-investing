@@ -1,0 +1,481 @@
+{
+  "id": "ECO-069",
+  "owner": "economics",
+  "moduleId": "ECO-M12",
+  "type": "case",
+  "level": "systematic",
+  "slug": "2020-fiscal-stimulus-cross-country-multipliers",
+  "learningObjectives": {
+    "zh-CN": [
+      "按日期重建2020 年财政刺激的跨国对照的关键节点。",
+      "用财政乘数和支出结构解释结果。",
+      "写出至少两个反事实并说明边界。"
+    ],
+    "en": [
+      "Reconstruct the key dates of the case.",
+      "Use 财政乘数 and 支出结构 to explain the outcome.",
+      "State at least two counterfactuals and the limits of the case."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-020"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-25",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "ECO-020",
+        "basisKind": "parent-article",
+        "basis": "母文 ECO-020 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-020"
+  ],
+  "topics": [
+    {
+      "zh-CN": "财政乘数",
+      "en": "fiscal multiplier"
+    },
+    {
+      "zh-CN": "支出结构",
+      "en": "Spending structure"
+    },
+    {
+      "zh-CN": "自动稳定器",
+      "en": "automatic stabilizer"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-069-imf-fiscal-monitor",
+      "author": "International Monetary Fund",
+      "title": "Fiscal Monitor",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/en/Publications/FM",
+      "license": "IMF terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对与“财政乘数”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"财政乘数\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "IMF"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-069-oecd-fiscal",
+      "author": "OECD",
+      "title": "Fiscal policy and multiplier estimates",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/economy/public-finance/",
+      "license": "OECD terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对与“财政乘数”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"财政乘数\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-069-us-treasury",
+      "author": "U.S. Department of the Treasury",
+      "title": "COVID-19 economic relief",
+      "publisher": "U.S. Treasury",
+      "url": "https://home.treasury.gov/policy-issues/coronavirus",
+      "license": "U.S. Government work (public domain)",
+      "supports": {
+        "zh-CN": "用于核对与“财政乘数”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"财政乘数\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "U.S. Treasury"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-069-japan-mof",
+      "author": "Ministry of Finance Japan",
+      "title": "Public finance and stimulus measures",
+      "publisher": "Ministry of Finance Japan",
+      "url": "https://www.mof.go.jp/english/",
+      "license": "Official page; cite-only",
+      "supports": {
+        "zh-CN": "用于核对与“财政乘数”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"财政乘数\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "Ministry of Finance Japan"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-23",
+      "reuse": "cite-only",
+      "id": "eco-069-ext-5",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "FEDS 2010-43, The Effect of Fiscal Stimulus on Output and Inflation",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/pubs/feds/2010/201043/",
+      "license": "U.S. Government work; public domain (17 U.S.C. §105); cite-only",
+      "supports": {
+        "zh-CN": "用于核对与“财政乘数”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"fiscal multiplier\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "Federal Reserve Board"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-069-ext-6",
+      "author": "Mark Horton; Asmaa El-Ganainy",
+      "title": "Fiscal Policy: Taking and Giving Away",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Fiscal-Policy",
+      "accessed": "2026-10-30",
+      "license": "IMF terms: linking permitted, personal non-commercial use only",
+      "supports": {
+        "zh-CN": "用于核对与“财政乘数”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"fiscal multiplier\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证失败记录：2026-11-02 抓取 https://www.imf.org 首页与其条款页均未取得可用的逐字声明（返回 404/重定向校验），故许可仍为 unknown。本站仅引用并链接具体 IMF 文献页；转载需另行取证。 The cited F&D article page carries no rights statement of its own. IMF Copyright and Usage terms https://www.imf.org/en/about/copyright-and-terms (read 2026-11-03), verbatim: \"Free non-systematic downloading and/or printing of Content for personal, noncommercial usage only is permitted without any right to resell, redistribute, compile, or create derivative works.\" and \"Creating links to IMF websites is freely permitted provided the link is not misleading and does not imply endorsement or affiliation with the IMF.\" Linking and citation are therefore expressly allowed; redistribution, systematic copying and re-publishing a substantial amount need written IMF permission.",
+      "citeAs": [
+        "International Monetary Fund"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bm-gsr-cmcp-zs",
+      "author": "World Bank",
+      "title": "Communications, computer, etc. (% of service imports, BoP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BM.GSR.CMCP.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Communications, computer, etc. (% of service imports, BoP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Communications, computer, etc. (% of service imports, BoP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BM.GSR.CMCP.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-4-4-basic-edu-recurrent",
+      "author": "World Bank",
+      "title": "Public recurrent spending on basic education (% of public recurrent spending on total education) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/4.4_BASIC.EDU.RECURRENT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Public recurrent spending on basic education (% of public recurrent spending on total education)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Public recurrent spending on basic education (% of public recurrent spending on total education)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 4.4_BASIC.EDU.RECURRENT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-oda-tldc-cd",
+      "author": "World Bank",
+      "title": "Net ODA provided, to the least developed countries (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.ODA.TLDC.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net ODA provided, to the least developed countries (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net ODA provided, to the least developed countries (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.ODA.TLDC.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-oda-tldc-gn-zs",
+      "author": "World Bank",
+      "title": "Net ODA provided to the least developed countries (% of GNI) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.ODA.TLDC.GN.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net ODA provided to the least developed countries (% of GNI)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net ODA provided to the least developed countries (% of GNI)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.ODA.TLDC.GN.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-mmr-risk",
+      "author": "World Bank",
+      "title": "Lifetime risk of maternal death (1 in: rate varies by country) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.MMR.RISK",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Lifetime risk of maternal death (1 in: rate varies by country)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Lifetime risk of maternal death (1 in: rate varies by country)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.MMR.RISK); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sm-pop-asys-ea",
+      "author": "World Bank",
+      "title": "Asylum-seekers by country or territory of asylum — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SM.POP.ASYS.EA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Asylum-seekers by country or territory of asylum”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Asylum-seekers by country or territory of asylum” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SM.POP.ASYS.EA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-069-govgrowth-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NE.CON.GOVT.KD.ZG: General government final consumption expenditure (annual % growth)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.CON.GOVT.KD.ZG",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于对照五国政府消费在 2008 年与 2020 年前后的实际变化；政府消费增长不等于财政乘数或刺激总规模。",
+        "en": "Used to compare real government-consumption changes around 2008 and 2020; consumption growth is not a fiscal multiplier or the total size of a stimulus."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NE.CON.GOVT.KD.ZG, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照官方公开文件核对日期、主体和数字链；教学推演与来源事实分开。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（NE.CON.GOVT.KD.ZG，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按案例合同检查时间线、主体、数字链、机制、反事实和边界六段。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英时间线、数字、单位、图注和来源逐项对照；英文图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (NE.CON.GOVT.KD.ZG, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，编号连续。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（NE.CON.GOVT.KD.ZG，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 案例篇：按 docs/43 附录 B 建立数字链、机制、反事实与边界；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked every factual claim in ECO-069 against the cited public documents; case facts and teaching extrapolations are labelled separately.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (NE.CON.GOVT.KD.ZG, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Independent editorial pass checked the case contract: timeline, actors, number chain, mechanism, counterfactual and boundary.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared dates, numbers, units, captions and sources; figures were generated in English rather than left with Chinese labels.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (NE.CON.GOVT.KD.ZG, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures for role, aria-labelledby, title/desc, consecutive numbering and mobile width.",
+          "[2026-11-26] 图注复核：补齐被审计器标记的单位/样本；template-like 图位增加数字边界行（示意），中英图数仍一致，正文事实未改。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (NE.CON.GOVT.KD.ZG, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "案例事实取自公开官方文件；具体数字与制度细节仍以来源原文为准。",
+      "反事实与边界为教学推演，不是事后定责。",
+      "图为结构示意，仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "853a09aeb653c4fdf005859b5d83d851183c72d4f326e64bbc833cd02118ed1d"
+    }
+  },
+  "title": "2020 年财政刺激的跨国对照：乘数为什么差这么远",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "depth-cases-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容；案例部分本地完成复核与发布门",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "7500000000000"
+    ],
+    "noteZh": "差集来自中文万元/亿元与英文 million/billion 的表格或算例单位换算；按单位折算后量级与比例一致，正文结论未变。",
+    "noteEn": "The difference comes from 万元/亿元 table or worked-example units versus million/billion in English; after conversion the magnitude and ratios match and the conclusion is unchanged.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

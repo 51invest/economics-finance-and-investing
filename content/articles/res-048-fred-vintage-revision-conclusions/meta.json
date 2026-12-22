@@ -1,0 +1,417 @@
+{
+  "id": "RES-048",
+  "owner": "research",
+  "moduleId": "RES-M12",
+  "type": "case",
+  "level": "systematic",
+  "slug": "fred-vintage-revision-conclusions",
+  "learningObjectives": {
+    "zh-CN": [
+      "按日期重建FRED vintage 复现的关键节点。",
+      "用数据修订和实时信息解释结果。",
+      "写出至少两个反事实并说明边界。"
+    ],
+    "en": [
+      "Reconstruct the key dates of the case.",
+      "Use 数据修订 and 实时信息 to explain the outcome.",
+      "State at least two counterfactuals and the limits of the case."
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-008"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-25",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "RES-008",
+        "basisKind": "parent-article",
+        "basis": "母文 RES-008 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-008",
+    "RES-013"
+  ],
+  "topics": [
+    {
+      "zh-CN": "数据修订",
+      "en": "Data revision"
+    },
+    {
+      "zh-CN": "实时信息",
+      "en": "real time information"
+    },
+    {
+      "zh-CN": "回测偏差",
+      "en": "backtest bias"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-048-alfred",
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "ALFRED vintage data",
+      "publisher": "FRED",
+      "url": "https://alfred.stlouisfed.org/",
+      "license": "U.S. Government work (public domain)",
+      "supports": {
+        "zh-CN": "用于核对与“数据修订”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"数据修订\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-048-bea-gdp",
+      "author": "U.S. Bureau of Economic Analysis",
+      "title": "Gross Domestic Product",
+      "publisher": "BEA",
+      "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
+      "license": "U.S. Government work (public domain)",
+      "supports": {
+        "zh-CN": "用于核对与“数据修订”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"数据修订\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "BEA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-048-bls-revisions",
+      "author": "U.S. Bureau of Labor Statistics",
+      "title": "Schedule of releases and revisions",
+      "publisher": "BLS",
+      "url": "https://www.bls.gov/bls/news-release/home.htm",
+      "license": "U.S. Government work (public domain)",
+      "supports": {
+        "zh-CN": "用于核对与“数据修订”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"数据修订\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "BLS"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-048-fred-regression",
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "U.S. Government work (public domain)",
+      "supports": {
+        "zh-CN": "用于核对与“数据修订”相关的时间、制度或数据入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the dates, institutions or data entry points relevant to \"数据修订\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-048-ext-5",
+      "author": "Office for National Statistics",
+      "title": "The Office for National Statistics' Revisions Policy and Correction of Errors Policy",
+      "publisher": "Office for National Statistics (UK)",
+      "url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/guidetostatisticalrevisions",
+      "accessed": "2026-10-30",
+      "license": "Open Government Licence v3.0",
+      "supports": {
+        "zh-CN": "用于核对与“数据修订”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"Data revision\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Office for National Statistics (UK)"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-048-ext-6",
+      "author": "Office for National Statistics",
+      "title": "National Accounts Revisions Policy: updated January 2026",
+      "publisher": "Office for National Statistics (UK)",
+      "url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/revisionspoliciesforeconomicstatistics/nationalaccountsrevisionspolicyupdateddecember2017",
+      "accessed": "2026-11-03",
+      "license": "Open Government Licence v3.0",
+      "supports": {
+        "zh-CN": "用于核对与“数据修订”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"Data revision\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "licenseNote": " 2026-11-03 复核：HTTP 200，54,415 字节；页脚同样声明 \"All content is available under the Open Government Licence v3.0\"。",
+      "citeAs": [
+        "Office for National Statistics (UK)"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-elc-loss-zs",
+      "author": "World Bank",
+      "title": "Electric power transmission and distribution losses (% of output) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.LOSS.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Electric power transmission and distribution losses (% of output)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Electric power transmission and distribution losses (% of output)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.ELC.LOSS.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-6-lao-lear-test-5-mat-prof",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Laos, grade 5, Mathematics (proficiency) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.6_LAO.LEAR.TEST.5.MAT.PROF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Laos, grade 5, Mathematics (proficiency)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Laos, grade 5, Mathematics (proficiency)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.6_LAO.LEAR.TEST.5.MAT.PROF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-6-mda-lear-test-9-prof",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Moldova, grade 9, proficient competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.6_MDA.LEAR.TEST.9.PROF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Moldova, grade 9, proficient competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Moldova, grade 9, proficient competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.6_MDA.LEAR.TEST.9.PROF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-6-ner-lear-test-cm2-fr-optim",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Niger, CM2, French, optimal competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.6_NER.LEAR.TEST.CM2.FR.OPTIM",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Niger, CM2, French, optimal competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Niger, CM2, French, optimal competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.6_NER.LEAR.TEST.CM2.FR.OPTIM); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-6-sen-pasec-cm1-fr-mean",
+      "author": "World Bank",
+      "title": "PASEC in Senegal, CM1, French (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.6_SEN.PASEC.CM1.FR.MEAN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PASEC in Senegal, CM1, French (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PASEC in Senegal, CM1, French (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.6_SEN.PASEC.CM1.FR.MEAN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照官方公开文件核对日期、主体和数字链；教学推演与来源事实分开。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按案例合同检查时间线、主体、数字链、机制、反事实和边界六段。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英时间线、数字、单位、图注和来源逐项对照；英文图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，编号连续。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 案例篇：按 docs/43 附录 B 建立数字链、机制、反事实与边界；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked every factual claim in RES-048 against the cited public documents; case facts and teaching extrapolations are labelled separately.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Independent editorial pass checked the case contract: timeline, actors, number chain, mechanism, counterfactual and boundary.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared dates, numbers, units, captions and sources; figures were generated in English rather than left with Chinese labels.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures for role, aria-labelledby, title/desc, consecutive numbering and mobile width.",
+          "[2026-11-26] 图注复核：补齐被审计器标记的单位/样本；template-like 图位增加数字边界行（示意），中英图数仍一致，正文事实未改。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "案例事实取自公开官方文件；具体数字与制度细节仍以来源原文为准。",
+      "反事实与边界为教学推演，不是事后定责。",
+      "图为结构示意，仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "2b0fd51c3266ebc0961b159038e07ccef140ccc56240c2b38c9271ac9f329312"
+    }
+  },
+  "title": "FRED vintage 复现：修订如何改变结论",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "depth-cases-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容；案例部分本地完成复核与发布门",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

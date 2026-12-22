@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-INV-016-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Computer_monitor_screen_image_simulated.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Computer_monitor_screen_image_simulated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Computer monitor screen image simulated.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Wikimedia Commons contributor",
+  "credit": "",
+  "dateCreated": "",
+  "description": "",
+  "licenseName": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 3.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 3.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "f503456f8d18fd9b5e0dde5c98cd0b38ec637ea473d63b1f3ada47f84d901044"
+}

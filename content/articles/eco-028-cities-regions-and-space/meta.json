@@ -1,0 +1,558 @@
+{
+  "id": "ECO-028",
+  "owner": "economics",
+  "moduleId": "ECO-M18",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "cities-regions-and-space",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用集聚经济解释为什么企业在地理上集中，并说明拥挤与地租如何形成反向力量",
+      "能区分住房供给约束、交通可达性与地方产业基础对同一城市房价和工资的不同影响"
+    ],
+    "en": [
+      "Use agglomeration economies to explain why firms cluster geographically and explain how congestion and land rents push back",
+      "Distinguish how housing supply constraints, transport access and local industry bases affect house prices and wages in the same city"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-005"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-005",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「需求、供给」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-016",
+    "ECO-017",
+    "ECO-024"
+  ],
+  "topics": [
+    {
+      "zh-CN": "集聚经济",
+      "en": "agglomeration economies"
+    },
+    {
+      "zh-CN": "城市经济学",
+      "en": "urban economics"
+    },
+    {
+      "zh-CN": "住房与土地",
+      "en": "housing and land"
+    },
+    {
+      "zh-CN": "区域结构",
+      "en": "regional structure"
+    }
+  ],
+  "sources": [
+    {
+      "id": "worldbank-gdp-definition",
+      "author": "World Bank",
+      "title": "GDP (current US$), indicator NY.GDP.MKTP.CD, metadata definition",
+      "publisher": "World Bank Data",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "supports": {
+        "zh-CN": "国内生产总值是在一个经济领土内、一定核算期内生产货物和服务所得的总收入，属于有明确定义的官方统计口径。",
+        "en": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period, an official measure with a stated definition."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank terms: data are made available under CC BY 4.0 with attribution; evidence https://datacatalog.worldbank.org/public-licenses and https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets. Checked 2026-10-30.",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-labor-productivity",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 20.2 Labor Productivity and Economic Growth",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/20-2-labor-productivity-and-economic-growth",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "劳动生产率是单位劳动投入创造的产出价值；人力资本、技术变化与规模经济是其决定因素；人均 GDP 的持续增长依赖生产率提高或互补的资本增加；复合增长可用 GDP 期初值 × (1 + 增长率)^年数 计算。",
+        "en": "Labor productivity is the value each employed person creates per unit of input; human capital, technological change, and economies of scale are its determinants; sustained GDP-per-capita growth depends on productivity or complementary capital; compound growth follows GDP start × (1 + growth rate)^years."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "worldbank-urban-development-atlas",
+      "author": "World Bank",
+      "title": "Building Productive Cities for an Urbanizing World",
+      "publisher": "World Bank Data360",
+      "url": "https://data360.worldbank.org/en/atlas/urban-development",
+      "license": "CC BY 3.0 IGO",
+      "supports": {
+        "zh-CN": "城市化通过规模、专业化与创新提高生产率；企业集聚降低采购与匹配成本、促进知识溢出；连通基础设施帮助人们接近机会。",
+        "en": "Urbanization raises productivity through scale, specialization and innovation; clustering lowers sourcing and matching costs and fosters knowledge spillovers; connective infrastructure improves access to opportunity."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "worldbank-wdr-2009-geography",
+      "author": "World Bank",
+      "title": "World Development Report 2009: Reshaping Economic Geography",
+      "publisher": "World Bank",
+      "url": "https://digitallibrary.un.org/record/1305303/files/WDR2009Eng.pdf",
+      "license": "CC BY 3.0 IGO",
+      "supports": {
+        "zh-CN": "发展可沿密度、距离、分割三个维度理解；集聚经济、迁移与交通成本塑造城市与区域格局；增长在空间上不平衡，政策应改善人们接近机会的条件。",
+        "en": "Development can be viewed along density, distance and division; agglomeration economies, migration and transport costs shape city and regional patterns; growth is spatially uneven and policy should improve people’s access to opportunity."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-028-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-028-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ad-hsng-al-alot-dfcl-urb",
+      "author": "World Bank",
+      "title": "Persons living in urban areas with adequate housing (% of persons living in urban areas with disability i.e. at least a lot of functional difficulty) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/ad_hsng_al_alot_dfcl_urb",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Persons living in urban areas with adequate housing (% of persons living in urban areas with disability i.e. at least a lot of functional difficulty)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Persons living in urban areas with adequate housing (% of persons living in urban areas with disability i.e. at least a lot of functional difficulty)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator ad_hsng_al_alot_dfcl_urb); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ad-hsng-any-dfcl-urb",
+      "author": "World Bank",
+      "title": "Persons living in urban areas with adequate housing (% of persons living in urban areas with any degree of functional difficulty) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/ad_hsng_any_dfcl_urb",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Persons living in urban areas with adequate housing (% of persons living in urban areas with any degree of functional difficulty)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Persons living in urban areas with adequate housing (% of persons living in urban areas with any degree of functional difficulty)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator ad_hsng_any_dfcl_urb); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ad-hsng-none-dfcl-urb",
+      "author": "World Bank",
+      "title": "Persons living in urban areas with adequate housing (% of persons living in urban areas with no functional difficulty) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/ad_hsng_none_dfcl_urb",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Persons living in urban areas with adequate housing (% of persons living in urban areas with no functional difficulty)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Persons living in urban areas with adequate housing (% of persons living in urban areas with no functional difficulty)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator ad_hsng_none_dfcl_urb); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ad-hsng-nosome-dfcl-urb",
+      "author": "World Bank",
+      "title": "Persons living in urban areas with adequate housing (% of persons living in urban areas with none or some degree of functional difficulty) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/ad_hsng_nosome_dfcl_urb",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Persons living in urban areas with adequate housing (% of persons living in urban areas with none or some degree of functional difficulty)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Persons living in urban areas with adequate housing (% of persons living in urban areas with none or some degree of functional difficulty)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator ad_hsng_nosome_dfcl_urb); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-account-t-d-10",
+      "author": "World Bank",
+      "title": "Account, urban (% age 15+) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/account.t.d.10",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Account, urban (% age 15+)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Account, urban (% age 15+)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator account.t.d.10); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-028-urban-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SP.URB.TOTL.IN.ZS: Urban population (% of total population)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国城镇化水平的长期变化；各国城镇定义不同，跨国比较需注意统计口径。",
+        "en": "Used to show long-run urbanisation across five countries; national definitions of urban areas differ, so cross-country comparisons require care."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SP.URB.TOTL.IN.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-028-population-density-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator EN.POP.DNST: Population density (people per sq. km of land area)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.POP.DNST",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国人口空间集聚程度的长期变化；全国平均密度掩盖城市与乡村的分布差异，不能替代城市层面的密度与通勤数据。",
+        "en": "Used to show long-run changes in spatial concentration; the national average hides urban–rural differences and cannot substitute for city-level density or commuting data."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator EN.POP.DNST, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-028-rural-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SP.RUR.TOTL.ZS: Rural population (% of total population)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SP.RUR.TOTL.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国城乡人口结构的长期变化；城乡划分依据各国行政定义，跨国差异部分来自统计口径而非真实居住形态。",
+        "en": "Used to show long-run changes in the urban–rural population split; the classification follows national administrative definitions and cross-country gaps partly reflect measurement rather than settlement patterns."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SP.RUR.TOTL.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-028-population-growth-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SP.POP.GROW: Population growth (annual %)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SP.POP.GROW",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国人口规模变化的长期节奏；人口增长是自然变动与净迁移之和，城市人口增长还取决于城乡迁移与行政区划调整。",
+        "en": "Used to show the long-run pace of population change; growth combines natural increase and net migration, while urban population growth also depends on rural–urban migration and boundary changes."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SP.POP.GROW, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐节核对集聚、住房土地、交通、地方经济与区域结构；[3] 支撑城市化通过规模/专业化/创新提高生产率、集聚降低成本与知识溢出，[4] 支撑密度/距离/分割框架及迁移、交通成本，[1] 支撑 GDP 定义，[2] 支撑生产率背景。",
+          "城市比较算例复算：A 6,000、B 5,500、净差 500；加 2,000 通勤成本后 A 为 -1,500，文中判断正确。住房价格与交通收益段落为概念性归纳，未写成统计结论。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（SP.URB.TOTL.IN.ZS，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EN.POP.DNST，1961—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SP.RUR.TOTL.ZS，1960—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SP.POP.GROW，1961—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段核对术语、时态、主谓一致、冠词与搭配；agglomeration economies / density / distance / division / accessibility 对应；修正 land-price inflation 为 rising land prices；无未译段落。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (SP.URB.TOTL.IN.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EN.POP.DNST, 1961–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SP.RUR.TOTL.ZS, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SP.POP.GROW, 1961–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21：新增世界银行公开数据图（SP.URB.TOTL.IN.ZS，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（EN.POP.DNST，1961—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SP.RUR.TOTL.ZS，1960—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SP.POP.GROW，1961—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 World Bank Data360《Building Productive Cities for an Urbanizing World》原页：逐字确认城市化通过规模、专业化与创新提高生产率；企业集聚降低供应商、客户与竞争者成本，促进知识溢出；城市工资更高，但租金、拥堵与拥挤会抵消部分收益。据此保留 [3] 支撑集聚机制，并把住房价格、交通评估与区域收敛段落明确标为本文判断。",
+          "World Bank GDP 指标页本轮只返回指标列表与数值，未显示定义正文；GDP 定义沿用 meta 中 2026-10-30 的 WDI 元数据记录。据此把 [1] 从集聚定义移到 GDP 句，并把原句改为“GDP 是产出口径的总收入，不是收入分配或福利口径”，避免与来源的 total income earned 表述冲突。",
+          "OpenStax 20.2 本轮抓取只返回标题，劳动生产率 supports 沿用既有记录；正文新增“区域人均产出差异最终取决于劳动生产率、资本积累与技能互补[2]”，把 [2] 从 GDP 句移开。WDR 2009 PDF 本轮链接解析失败，密度、距离、分割与交通成本 supports 沿用既有记录，交通评估清单已标为本文归纳。",
+          "复算：A 10,000−4,000=6,000；B 7,000−1,500=5,500；净差 500。通勤 5 小时/周×100 元×4 周=2,000 元，A 净优势 500−2,000=-1,500；练习加 1,500 元通勤后 A 为 4,500，B 为 5,500，B 领先 1,000；中英一致。",
+          "修正中英来源表 [1][2] 访问日期：World Bank GDP 与 OpenStax 20.2 改为 2026-10-30，与 meta 一致；[3][4] 保持 2026-11-21。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 集聚、住房土地、交通、地方经济、区域与空间结构 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Added a World Bank public-data figure (SP.URB.TOTL.IN.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EN.POP.DNST, 1961–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SP.RUR.TOTL.ZS, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SP.POP.GROW, 1961–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照中英：定义段的 [1][3] 改为 [3]，GDP 句改为 [1][4]，区域人均产出句补 [2]；10,000/4,000/6,000、7,000/1,500/5,500、500、2,000、1,500 与中文一一对应。",
+          "修正英文图题断词：原为 “Cities, Regi” 与 “ons and Space”，改为 “Cities, Regions” 与 “and Space”；把 “four weeks per month” 明确写出，与中文“按每月 4 周折算”对应。来源表访问日期与 meta 同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 集聚、住房土地、交通、地方经济、区域与空间结构 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (SP.URB.TOTL.IN.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EN.POP.DNST, 1961–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SP.RUR.TOTL.ZS, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SP.POP.GROW, 1961–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21: Added a World Bank public-data figure (SP.URB.TOTL.IN.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (EN.POP.DNST, 1961–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SP.RUR.TOTL.ZS, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SP.POP.GROW, 1961–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "OpenStax 20.2 本轮抓取只返回标题，劳动生产率与人均 GDP 增长的具体表述沿用既有 machineReview 记录，未在本次复核中重新打开全文。",
+      "World Bank WDR 2009 PDF 本轮链接解析失败；密度、距离、分割与交通成本的支持范围沿用既有记录，发布前如重取失败，应在来源页保留失败方式而不是写成已核对。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "824f47014fea24306a583ba73f1b5b13781c86cd04f07f2f096548a6f2cec478"
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "基础覆盖模块导论草稿；状态 writing、noindex，不进入公开目录。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

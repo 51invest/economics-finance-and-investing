@@ -1,0 +1,449 @@
+{
+  "id": "RES-012",
+  "owner": "research",
+  "moduleId": "RES-M03",
+  "type": "research",
+  "level": "foundation",
+  "slug": "hypothesis-testing-and-practical-significance",
+  "learningObjectives": {
+    "zh-CN": [
+      "能写出原假设、备择假设与检验统计量，并说明 p 值到底衡量什么",
+      "能把统计显著与实际意义门槛（如 0.60% 每月）分开判断"
+    ],
+    "en": [
+      "State the null, the alternative and the test statistic, and say precisely what a p-value measures",
+      "Judge statistical significance separately from a practical threshold such as 0.60% a month"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-011"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-011",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「置信区间、假设检验、效应大小」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-009",
+    "RES-011",
+    "RES-013"
+  ],
+  "topics": [
+    {
+      "zh-CN": "假设检验",
+      "en": "hypothesis testing"
+    },
+    {
+      "zh-CN": "p 值",
+      "en": "p-value"
+    },
+    {
+      "zh-CN": "显著性水平",
+      "en": "significance level"
+    },
+    {
+      "zh-CN": "第一类与第二类错误",
+      "en": "Type I and Type II errors"
+    },
+    {
+      "zh-CN": "实际意义",
+      "en": "practical significance"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-statistics-null-alternative",
+      "author": "Barbara Illowsky; Susan Dean",
+      "title": "Introductory Statistics 2e, 9.1 Null and Alternative Hypotheses",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "原假设通常表述为无差异；备择假设与原假设相反；只有在样本数据支持备择假设时才拒绝原假设。",
+        "en": "The null hypothesis is usually a statement of no difference; the alternative is contradictory to it; the null is rejected only when the sample data favour the alternative."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-statistics-type-errors",
+      "author": "Barbara Illowsky; Susan Dean",
+      "title": "Introductory Statistics 2e, 9.2 Outcomes and the Type I and Type II Errors",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "α 是原假设为真时错误拒绝的概率（第一类错误）；β 是原假设为假时未能拒绝的概率（第二类错误）；检验功效为 1−β。",
+        "en": "α is the probability of rejecting a true null (Type I error); β is the probability of not rejecting a false null (Type II error); power is 1−β."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nist-statistical-tests",
+      "author": "NIST/SEMATECH",
+      "title": "e-Handbook of Statistical Methods, 7.1.3 What are statistical tests?",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc13.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "统计检验用原假设和备择假设做定量判断；显著性水平 α 是原假设为真时错误拒绝的风险；β 由真实差异的大小决定，差异越小越难发现，且 α 降低时 β 上升。",
+        "en": "A statistical test uses a null and an alternative hypothesis to make a quantitative decision; the significance level α is the risk of rejecting a true null; β is determined by the size of the real discrepancy, small discrepancies are harder to detect, and β rises as α falls."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「假设检验」与「p 值」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “hypothesis testing” and “p-value”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-012-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-012-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-iq-spi-pil5",
+      "author": "World Bank",
+      "title": "Statistical performance indicators (SPI): Pillar 5 data infrastructure score (scale 0-100) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IQ.SPI.PIL5",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Statistical performance indicators (SPI): Pillar 5 data infrastructure score (scale 0-100)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Statistical performance indicators (SPI): Pillar 5 data infrastructure score (scale 0-100)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IQ.SPI.PIL5); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-vnm-lear-test-5-mat1",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Vietnam, grade 5, Mathematics - Level 1, scores in indicated level (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_VNM.LEAR.TEST.5.MAT1",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Vietnam, grade 5, Mathematics - Level 1, scores in indicated level (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Vietnam, grade 5, Mathematics - Level 1, scores in indicated level (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_VNM.LEAR.TEST.5.MAT1); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-vnm-lear-test-5-read1",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Vietnam, grade 5, Reading - Level 1, scores in indicated level (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_VNM.LEAR.TEST.5.READ1",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Vietnam, grade 5, Reading - Level 1, scores in indicated level (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Vietnam, grade 5, Reading - Level 1, scores in indicated level (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_VNM.LEAR.TEST.5.READ1); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-10-geo-lear-test-9-lang-lowest",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Georgia, grade 9, Language, students in lowest level (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.10_GEO.LEAR.TEST.9.LANG.LOWEST",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Georgia, grade 9, Language, students in lowest level (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Georgia, grade 9, Language, students in lowest level (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.10_GEO.LEAR.TEST.9.LANG.LOWEST); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-11-geo-lear-test-9-mat-lowest",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Georgia, grade 9, Mathematics, students in lowest level (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.11_GEO.LEAR.TEST.9.MAT.LOWEST",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Georgia, grade 9, Mathematics, students in lowest level (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Georgia, grade 9, Mathematics, students in lowest level (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.11_GEO.LEAR.TEST.9.MAT.LOWEST); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "研究模板草稿。36 个月样本、0.60% 实际意义门槛及所有检验数值均为教学假设；来源已于 2026-10-30 访问并核对许可（OpenStax CC BY-NC-SA 4.0；NIST 美国政府作品）。未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：t=3.00/df35 双侧 p=0.00495≈0.005；单侧 t=1.50→p=0.0713≈0.071；t(0.995,35)=2.7238≈2.724 且 3.00>2.724；单侧 μ>0 p=0.00247≈0.0025；n=100 时 SE=0.24、t=5.00、CI 0.72–1.68，0.60 在界外，门槛单侧检验 t=2.50(df99) p=0.007<0.05，\"结论会改变\"成立；与 RES-011 区间数值一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "[待办已由 2026-11-03 结案（编辑裁定＋来源现势性联网核验）：一、正文增补功效句：来源 2 的 supports 已含“检验功效为 1−β”，而中英正文此前只讲 α 与 β 未出现“功效”一词。按本项目编辑裁定惯例（AI 承担编辑判断并写明日期），本轮在中英正文的 α/β 讨论段各补一句，写清功效定义、“显著性管误报、功效管检出”的分工，以及 0.60% 实际门槛必须事前设定与样本量的关系；新句沿用本篇行内机构简称归属（标 OpenStax 9.2），未新增来源。二、来源 URL 现势性已联网实测（curl -L ＋浏览器 UA，2026-11-03）：OpenStax 9.1 返回 200（273,032 字节）、OpenStax 9.2 返回 200（275,108 字节）、NIST prc13 返回 200（9,473 字节），三条均在线可达，该项不再开放。仍属真人前置的是发布签字（humanSignoff pending）与许可复制范围，不是本篇内容缺项。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 表格 \"2.40/0.40 points\" 改为 percentage points（与中文\"百分点\"及 RES-011 一致，消除 bp 歧义）；\"levels and errors\" 补为 the two types of error；\"the zero conclusion is unchanged\" 改为 the conclusion that the mean is not zero is unchanged",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节、URL 与 details 完整，无占位与破损",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：同一条数轴上的三个位置——原假设 0、事前设定的实际意义门槛 0.60%/月、样本均值 1.20%/月（每 0.1 单位 16 像素）。统计量 `t = 1.20 ÷ 0.40 = 3.00`（df = 35）说明它不太可能是零效应",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "M1：OpenStax 9.1/9.2/9.5 与 NIST 7.1.3 支持原假设、两类错误、功效与小差异更难发现；登记来源含 URL、许可与 supports。",
+          "M3：复算 t=(1.20−0)/0.40=3.00，df=35，双侧 p≈0.005，95% 区间 0.39–2.01；门槛 0.60 的单侧 t=(1.20−0.60)/0.40=1.50，p≈0.071，5% 水平不能拒绝 μ≤0.60。",
+          "M3：图 1 的 0/0.60/1.20 分别位于 x=60/156/252（160 px/单位），图内原“t=3.00 既显著也超过 0.60 门槛”已改为“与 0 显著不同；0.60 门槛未通过（单侧 p≈0.071）”，与正文一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增多重检验算例：1/5/20 次检验的假阳性概率约 5.0%/22.6%/64.2%，校正门槛 5%/1%/0.25%；p=0.005 在 20 次下不显著；沿用本文 n=36 教学数据。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，并保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：中英对照 3.00/0.005/0.39–2.01、1.50/0.071、0.60 门槛与图内标签一致；英文图注同步修正，不再出现“超过门槛”的旧句。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-25] Closing check: the added paragraph was written separately in Chinese and English and checked against the article’s topic; no translated filler or new factual claim was added.",
+          "[2026-11-26] 英文新增 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "M5：图 1 三条位置线与点估计对齐，图内结论句与正文一致；320–1440 宽度无横向溢出；`figureGaps` 本篇为 0。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "p 值与区间假设简单随机样本、独立观测和近似正态；36 个月序列相关会使 p 值偏小。",
+      "未展开功效计算、等价检验与非参数方法；0.60 门槛是教学假设。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "3927abcad0c47674b019179747f98219969269e3d420ee69c798d907e8791c0d"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

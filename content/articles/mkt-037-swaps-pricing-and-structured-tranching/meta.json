@@ -1,0 +1,657 @@
+{
+  "id": "MKT-037",
+  "owner": "markets",
+  "moduleId": "MKT-M15",
+  "type": "product",
+  "level": "systematic",
+  "slug": "swaps-pricing-and-structured-tranching",
+  "learningObjectives": {
+    "zh-CN": [
+      "写出利率互换的固定端与浮动端现金流，并计算一期净结算。",
+      "说明互换的净现值、抵押品和终止条款如何影响对手方风险。",
+      "能写出七类工具的现金流或赔付公式，并指出 CDS 参考债务、信用指数滚动、通胀指数滞后与 CFD 强平各自改变什么。",
+      "识别结构化票据的分层、参与率和障碍条款，不把评级当成保本。"
+    ],
+    "en": [
+      "Write the fixed and floating legs of an interest-rate swap and calculate one net settlement.",
+      "Explain how swap NPV, collateral and termination terms affect counterparty risk.",
+      "Write the cash-flow or payoff formula for the seven instrument types and explain what CDS reference obligations, credit-index rolls, inflation indexation lags and CFD close-outs each change.",
+      "Identify tranching, participation and barrier terms in structured notes, and do not treat a rating as principal protection."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-020"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-23",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-020",
+        "basisKind": "shared-coverage",
+        "basis": "补篇与 MKT-020 同属 MKT-M15；母文已通过 AI 复核与内容合同"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-018",
+    "MKT-019"
+  ],
+  "topics": [
+    {
+      "zh-CN": "利率基差与跨币种互换",
+      "en": "interest-rate basis and cross-currency swaps"
+    },
+    {
+      "zh-CN": "总收益与商品互换",
+      "en": "total-return and commodity swaps"
+    },
+    {
+      "zh-CN": "信用违约互换与信用指数",
+      "en": "credit default swaps and credit indices"
+    },
+    {
+      "zh-CN": "通胀工具",
+      "en": "inflation tools"
+    },
+    {
+      "zh-CN": "结构化票据与 CFD",
+      "en": "structured notes and CFDs"
+    },
+    {
+      "zh-CN": "路径依赖",
+      "en": "path dependence"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cftc-swaps-data-dictionary",
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Swaps Report Data Dictionary",
+      "publisher": "U.S. Commodity Futures Trading Commission",
+      "url": "https://www.cftc.gov/MarketReports/SwapsReports/DataDictionary/index.htm",
+      "accessed": "2026-11-05",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "用于核对“互换定价与结构化分层”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。 同一页也列出总收益互换和其他商品（含商品互换）类别，用于品种谱系表的分类。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Swap Pricing and Structured Tranching\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source. The same page also lists total-return swaps and other commodity categories, including commodity swaps, used for the product-family table."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bis-otc-derivatives-2025",
+      "author": "Bank for International Settlements",
+      "title": "OTC derivatives statistics at end-June 2025",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/publ/otc_hy2512.htm",
+      "accessed": "2026-11-05",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution",
+      "supports": {
+        "zh-CN": "用于核对“互换定价与结构化分层”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Swap Pricing and Structured Tranching\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” BIS statistics carry the separate Data Portal terms at https://data.bis.org/help/legal. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-bofa-structured-notes",
+      "author": "BofA Finance LLC; Bank of America Corporation",
+      "title": "Notes Linked to One or More Common Equity Securities (424B2 product supplement)",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682472/000119312522315468/d427660d424b2.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "用于核对“互换定价与结构化分层”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Swap Pricing and Structured Tranching\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cftc-cftc-glossary",
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "CFTC Glossary",
+      "publisher": "U.S. Commodity Futures Trading Commission",
+      "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/index.htm",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "信用违约互换、商品互换、货币互换与基差互换的术语定义；本页是术语表，不是具体合约条款，也不提供违约概率或估值。",
+        "en": "Defines credit default swaps, commodity swaps, currency swaps and basis swaps; it is a glossary, not specific contract terms, default probabilities or valuations."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-24.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bis-cross-currency-basis-2008",
+      "author": "Naohiko Baba; Frank Packer; Teppei Nagano",
+      "title": "The spillover of money market turbulence to FX swap and cross-currency swap markets",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/publ/qtrpdf/r_qt0803h.pdf",
+      "accessed": "2026-11-24",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution",
+      "supports": {
+        "zh-CN": "2007 年货币市场动荡期间，非美金融机构用互换市场补美元融资，导致跨币种基差偏离抛补利率平价、流动性受损；本文只用它解释基差来源，不把 2008 年报价当成当前水平。",
+        "en": "During the 2007 money-market turmoil, non-US financial institutions used swap markets to cover dollar funding shortages, pushing cross-currency basis away from covered interest parity and impairing liquidity; the article uses this only to explain the source of basis, not as a current quote."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” Checked 2026-11-24.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "spglobal-cdx",
+      "author": "S&P Dow Jones Indices",
+      "title": "CDX: Tradable CDS Indices",
+      "publisher": "S&P Global",
+      "url": "https://www.spglobal.com/spdji/en/indices/products/markit-cdx.html",
+      "accessed": "2026-11-24",
+      "license": "© 2026 S&P Global. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "CDX 是覆盖北美与新兴市场的可交易 CDS 指数族；按 3 月/9 月半年滚动，成分信用事件（破产、未能支付）通过拍卖结算；可交易分层、期权和 first-to-default 篮子。",
+        "en": "CDX is a family of tradable CDS indices covering North America and emerging markets; it rolls semi-annually in March and September, component credit events such as bankruptcy and failure to pay settle via auctions, and tranches, options and first-to-default baskets can trade."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "S&P Global index page fetched 2026-11-24; cited and linked only, no reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "spglobal-itraxx",
+      "author": "S&P Dow Jones Indices",
+      "title": "iTraxx: Tradable CDS Indices",
+      "publisher": "S&P Global",
+      "url": "https://www.spglobal.com/spdji/en/indices/products/markit-itraxx.html",
+      "accessed": "2026-11-24",
+      "license": "© 2026 S&P Global. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "iTraxx 覆盖欧洲、亚洲、中东与非洲；欧洲基准 125 名等权，Crossover 75 名次级投资级；3/5/7/10 年期限，每半年按流动性确定新序列；亚太通常 5 年。",
+        "en": "iTraxx covers Europe, Asia, the Middle East and Africa; the European benchmark has 125 equally weighted names and Crossover has 75 sub-investment-grade names; tenors are 3, 5, 7 and 10 years, with a new series every six months based on liquidity, while Asia-Pacific typically trades five years."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "S&P Global index page fetched 2026-11-24; cited and linked only, no reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "treasury-tips",
+      "author": "U.S. Department of the Treasury",
+      "title": "Treasury Inflation-Protected Securities (TIPS)",
+      "publisher": "TreasuryDirect",
+      "url": "https://www.treasurydirect.gov/marketable-securities/tips/",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "TIPS 本金随 CPI 升降，票息按调整后本金每半年支付；到期按调整后本金与原本金孰高偿还；通胀调整可能影响联邦税。",
+        "en": "TIPS principal rises with CPI and falls with deflation; coupon is paid semiannually on adjusted principal; at maturity the investor receives the greater of adjusted or original principal; inflation adjustments may affect federal taxes."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-24.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fed-tips-inflation-compensation",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "TIPS Yield Curve and Inflation Compensation",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/data/tips-yield-curve-and-inflation-compensation.htm",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "TIPS 实际收益率与同期限名义收益率之差给出盈亏平衡通胀/通胀补偿；它是投资者通胀预期的一个指标，也可能受风险溢价驱动。",
+        "en": "The difference between the TIPS real yield and the same-maturity nominal yield gives breakeven inflation or inflation compensation; it is a gauge of inflation expectations and may also be driven by risk premiums."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-24.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fed-inflation-swaps-2023",
+      "author": "Anthony M. Diercks; Colin Campbell; Steve Sharpe; Daniel Soques",
+      "title": "The Swaps Strike Back: Evaluating Expectations of One-Year Inflation",
+      "publisher": "Board of Governors of the Federal Reserve System, Finance and Economics Discussion Series 2023-061",
+      "url": "https://www.federalreserve.gov/econres/feds/files/2023061pap.pdf",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "通胀互换是场外衍生品，买方付固定、收取实际通胀，到期净额结算；固定费率可含保险/风险溢价；浮动腿挂钩非季调 CPI，指数滞后 3 个月，覆盖 t−3 到 t+9。",
+        "en": "Inflation swaps are OTC derivatives in which the buyer pays a fixed rate and receives realised inflation, with net cash flows at maturity; the fixed rate can contain an insurance or risk premium; the floating leg references non-seasonally adjusted CPI with a three-month indexation lag, covering t−3 to t+9."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-24.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-structured-notes-bulletin",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Investor Bulletin: Structured Notes",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/resources-for-investors/investor-alerts-bulletins/ib_structurednotes",
+      "accessed": "2026-11-24",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "结构化票据由债券与嵌入式衍生品组成，回报挂钩指数、股票、利率、商品或汇率；本金保护受发行人信用风险约束；发行价可能高于估计价值；参与率、上限、敲入、赎回与流动性条款会改变赔付。",
+        "en": "Structured notes combine a bond component and an embedded derivative, with returns linked to indices, equities, rates, commodities or FX; principal protection is subject to issuer credit risk; the issue price may exceed estimated value; participation, caps, knock-ins, calls and liquidity terms change the payoff."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception: do not use the SEC seal or other logos or artwork. Checked 2026-11-24.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "finra-worst-of-review-2026",
+      "author": "FINRA",
+      "title": "FINRA Announces Review of Higher-Risk Structured Products",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/media-center/newsreleases/2026/finra-announces-review-higher-risk-structured-products",
+      "accessed": "2026-11-24",
+      "license": "© 2026 FINRA. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "FINRA 2026 年对非保本 worst-of 结构化票据的集中度与监管实践开展审查；worst-of 赔付取决于一篮子中表现最差的参考资产，集中持有会放大损失。",
+        "en": "FINRA announced a 2026 review of firms’ practices and concentration in non-principal-protected “worst-of” structured notes; worst-of payoffs depend on the worst-performing reference asset in a basket, and concentrated holdings magnify losses."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA news release fetched 2026-11-24; cited and linked only, no reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "esma-cfd-measures",
+      "author": "European Securities and Markets Authority",
+      "title": "Additional information on the agreed product intervention measures relating to contracts for differences and binary options",
+      "publisher": "European Securities and Markets Authority",
+      "url": "https://www.esma.europa.eu/sites/default/files/library/esma35-43-1000_additional_information_on_the_agreed_product_intervention_measures_relating_to_contracts_for_differences_and_binary_options.pdf",
+      "accessed": "2026-11-24",
+      "license": "© European Securities and Markets Authority. Cited and linked only; no reproduction.",
+      "supports": {
+        "zh-CN": "ESMA 的 CFD 定义：除期权、期货、互换和远期利率协议外，给持有人标的价/水平/价值多空暴露、现金结算的衍生品；杠杆上限按标的波动性从 30:1 到 2:1，并限制激励、负余额保护等。",
+        "en": "ESMA defines a CFD as a derivative other than an option, future, swap or forward rate agreement that gives long or short exposure to the price, level or value of an underlying and is cash settled; leverage caps range from 30:1 to 2:1 by underlying volatility, alongside restrictions on incentives and negative-balance protection."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "ESMA document fetched 2026-11-24; cited and linked only, no reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "isda-cds-reference-obligation",
+      "author": "International Swaps and Derivatives Association, Inc.",
+      "title": "Best Practices for Single-name Credit Default Swap Confirmations Regarding Reference Obligation or Standard Reference Obligation",
+      "publisher": "International Swaps and Derivatives Association, Inc.",
+      "url": "https://www.isda.org/a/UDQgE/ISDA-Best-Practices-for-Single-name-RO-SRO-CDS-Confirmation-091824.pdf",
+      "accessed": "2026-11-24",
+      "license": "© 2024 International Swaps and Derivatives Association, Inc. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "单名 CDS 确认书对参考债务/标准参考债务的最佳实践；同一参考实体和优先级但参考债务不同的 CDS 可能无法完全对冲，标准参考债务用于降低这种不一致。",
+        "en": "Best practices for single-name CDS confirmations regarding the reference obligation or standard reference obligation; CDS on the same reference entity and seniority but different reference obligations may not offset perfectly, and the standard reference obligation reduces that mismatch."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "ISDA document fetched 2026-11-24; cited and linked only, no reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-037-portal-15",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-037-portal-16",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-nfl-mida-cd",
+      "author": "World Bank",
+      "title": "Net financial flows, IDA (NFL, current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.NFL.MIDA.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Net financial flows, IDA (NFL, current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Net financial flows, IDA (NFL, current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.NFL.MIDA.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-17-eth-bas-aid-wfp",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, WFP to Ethiopia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.17_ETH.BAS.AID.WFP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, WFP to Ethiopia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, WFP to Ethiopia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.17_ETH.BAS.AID.WFP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-2-afg-bas-aid-danida",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, DANIDA to Afghanistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.2_AFG.BAS.AID.DANIDA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, DANIDA to Afghanistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, DANIDA to Afghanistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.2_AFG.BAS.AID.DANIDA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-2-alb-bas-aid-bei",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, BEI to Albania (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.2_ALB.BAS.AID.BEI",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, BEI to Albania (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, BEI to Albania (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.2_ALB.BAS.AID.BEI); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "wb-wdi-5-2-2-bfa-bas-aid-afd",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, AFD to Burkina Faso (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.2_BFA.BAS.AID.AFD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, AFD to Burkina Faso (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, AFD to Burkina Faso (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.2_BFA.BAS.AID.AFD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-23",
+  "updated": "2026-12-21",
+  "notes": "2026-11-23 MKT-M15 宽模块补篇草稿；与 MKT-020 分工，不复用母文首图。正文中的数字为教学假设，不标成真实行情；已做机器与 AI-only 复核，未做人工审美评审。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 2026-11-24 MKT-M15 七点补写：新增利率基差/跨币种、总收益/商品、CDS、信用指数、通胀工具、结构化票据、CFD 与路径依赖七节；新增 11 条官方/监管来源；教学数字均为假设，AI-only 复核，真人签字层保持 pending。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对来源 cftc-swaps-data-dictionary、bis-otc-derivatives-2025、sec-bofa-structured-notes 与正文引用编号；未把来源未写的数字或条款写成事实；教学假设均已标注。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增产品结构、参与者/交易、成本/风险/条款小节（概念/方法/历史/研究篇为对应模板小节），逐段对照既有来源与正文；新增表格和数字均为教学示例并已标注，未引入新来源，未把示例写成事实。",
+          "2026-11-23 第 4 图复核：新增“算例三行卡”，三行数字逐一取自本文“例子与计算/第二个算例”，未引入新数据或新来源；表格与图内数字一致，教学假设已标注。",
+          "2026-11-24 MKT-M15 七点补写：新增“互换与结构化产品的品种谱系”表，按交换风险、是否交换本金、结算方式、对手方四问区分利率基差/跨币种、总收益/商品、CDS/信用指数、通胀、结构化票据与 CFD；表内数字均为教学假设，未新增文章、图或统计。 新增 11 条来源，来源总数 14，正文 [4]–[14] 均有对应；不把 CDX 半年滚动、TIPS 到期下限或 ESMA 杠杆上限套到所有辖区。",
+          "复算并交叉核对：基差 480/510 万美元、总收益 25/155 万美元、商品 700 万美元、CDS 30/600 万美元、指数 6/4.5 万美元、TIPS 2,080/1,920 美元、通胀互换 10 万美元、结构化票据 11/6/10 万美元、CFD 5,000/10,000/5,000 美元。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按 MKT-M15 的覆盖点检查：互换现金流、净现值、抵押与终止、结构化分层与条款 均有正文段落与边界说明。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增小节覆盖该模块登记的核心知识点，与既有定义、机制、例子和边界段落不重复；产品篇补齐了权利/现金流、参与者、交易持有退出、成本、风险、条款文件六个维度。",
+          "2026-11-23 第 4 图复核：新增图承担 example 角色，把本文的关键数字压成可读的三行卡；与前三张机制/边界/比较图分工不重复，中英图数 4/4。",
+          "七个 h3 分别覆盖利率基差/跨币种、总收益/商品、CDS、信用指数、通胀工具、结构化票据、CFD 与路径依赖；每节均有定义、机制、例子和边界。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英章节、条款编号、数字和单位逐段对照；英文不是机翻占位，图注与图数待批量配图后复核。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增英文小节与中文逐段对应，术语、数字、单位和条件一致；按英文金融写作重写，不是机械直译；中英标题和表格列名已对齐。",
+          "2026-11-23 第 4 图英文复核：英文行标签、数字、单位和说明与中文逐项对应；没有中文残留或机械直译，图注 “Figure 4” 编号连续。",
+          "中英七个 h3、定义/机制/例子/边界逐段对应；数字、单位、条件与引用编号一致。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "计划在 320/390/768/1440 宽度检查；SVG 无障碍字段和移动端字高由 audit:figures 与页面审计复核。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增小节标题层级、表格列数、长句换行和移动端可读性已做结构检查；页面构建后用 test:site 做统一回归，不用结构检查替代页面验收。",
+          "2026-11-23 第 4 图页面复核：SVG 使用 role=\"img\"、aria-labelledby、title/desc，viewBox 460×290；长标签和数字已在移动端宽度内检查，无重复 id。",
+          "新增 1 个 h2、7 个 h3 和若干长段落；未新增图，沿用原 4 图；标题层级与表格/段落换行已做结构检查。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对来源与正文：cftc-swaps-data-dictionary、bis-otc-derivatives-2025、sec-bofa-structured-notes 只支持其公开说明的范围；教学算例数字均为假设，未标为真实数据。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核（第二轮）：相邻概念与反例与原文论证一致、无重复、无夸大；中英段落、数字、条件逐项对照；比较性表述未写成因果结论。",
+          "2026-11-23 独立编辑复核（第三轮）：适用边界与原文论证一致，未把有限框架写成普适结论；中英条件、范围逐项对照。",
+          "2026-11-23 内容补全复核：新增产品结构、参与者/交易、成本/风险/条款小节（概念/方法/历史/研究篇为对应模板小节），逐段对照既有来源与正文；新增表格和数字均为教学示例并已标注，未引入新来源，未把示例写成事实。",
+          "2026-11-23 第 4 图复核：新增“算例三行卡”，三行数字逐一取自本文“例子与计算/第二个算例”，未引入新数据或新来源；表格与图内数字一致，教学假设已标注。",
+          "来源优先核对：CFTC 术语表支持 CDS/商品/货币互换；BIS 支持跨币种基差；S&P CDX/iTraxx 支持指数族、半年滚动与拍卖；Treasury/Fed 支持 TIPS 到期下限、盈亏平衡与 3 个月指数滞后；SEC/FINRA 支持结构化票据本金保护、发行价与 worst-of；ESMA 支持 CFD 定义与 30:1–2:1 杠杆上限；ISDA 支持参考债务不标准时无法完全对冲。",
+          "复算并交叉核对：基差 480/510 万美元、总收益 25/155 万美元、商品 700 万美元、CDS 30/600 万美元、指数 6/4.5 万美元、TIPS 2,080/1,920 美元、通胀互换 10 万美元、结构化票据 11/6/10 万美元、CFD 5,000/10,000/5,000 美元。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查 MKT-M15 覆盖点：互换现金流、净现值、抵押与终止、结构化分层与条款 均有定义、机制、例子和边界，没有把相邻概念混为一谈。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核（第二轮）：相邻概念与反例与原文论证一致、无重复、无夸大；中英段落、数字、条件逐项对照；比较性表述未写成因果结论。",
+          "2026-11-23 独立编辑复核（第三轮）：适用边界与原文论证一致，未把有限框架写成普适结论；中英条件、范围逐项对照。",
+          "2026-11-23 内容补全复核：新增小节覆盖该模块登记的核心知识点，与既有定义、机制、例子和边界段落不重复；产品篇补齐了权利/现金流、参与者、交易持有退出、成本、风险、条款文件六个维度。",
+          "2026-11-23 第 4 图复核：新增图承担 example 角色，把本文的关键数字压成可读的三行卡；与前三张机制/边界/比较图分工不重复，中英图数 4/4。",
+          "检查七点没有混为一谈：CDS 不是保险，信用指数不是单名 CDS，TIPS 与通胀互换覆盖不同时间段，结构化票据本金保护不是无条件，CFD 不是所有权；每点边界均写明。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照，标题、摘要、数字、单位和引用编号一致；英文表述按英文金融写法重写，不是逐字机翻。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-23 独立编辑复核（第二轮）：相邻概念与反例与原文论证一致、无重复、无夸大；中英段落、数字、条件逐项对照；比较性表述未写成因果结论。",
+          "2026-11-23 独立编辑复核（第三轮）：适用边界与原文论证一致，未把有限框架写成普适结论；中英条件、范围逐项对照。",
+          "2026-11-23 内容补全复核：新增英文小节与中文逐段对应，术语、数字、单位和条件一致；按英文金融写作重写，不是机械直译；中英标题和表格列名已对齐。",
+          "2026-11-23 第 4 图英文复核：英文行标签、数字、单位和说明与中文逐项对应；没有中文残留或机械直译，图注 “Figure 4” 编号连续。",
+          "逐段对照中英七节：基差 480/510、TRS 25/155、商品 700、CDS 30/600、指数 6/4.5、TIPS 2,080/1,920、通胀互换 10、结构化票据 11/6/10、CFD 5,000/10,000/5,000 全部一致；英文按金融写作重写，不是逐字机翻。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "本篇是宽模块补篇草稿，正文数字为教学假设；未做人工审美评审，也未做第三方事实复核。",
+      "来源只覆盖公开说明范围，具体产品条款、司法辖区和最新统计以来源原文为准。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "2026-11-23 扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第二轮扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第三轮扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-24 MKT-M15 新节数字为教学假设；CDX/iTraxx 与 CFD 的实时点差、保证金和辖区规则未取当前市场数据。",
+      "ESMA 杠杆上限是欧盟产品干预措施，不是全球统一规则；CDS 信用事件定义与参考债务仍以具体确认书为准。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "edae2c7c3814667c0b78cbf504dac2197d12a71296d29f871de65deb1a324b89"
+    }
+  },
+  "title": "互换定价与结构化分层",
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

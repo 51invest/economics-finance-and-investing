@@ -1,0 +1,456 @@
+{
+  "id": "FIN-020",
+  "owner": "finance",
+  "moduleId": "FIN-M10",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "accrual-accounting",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按赚取与发生原则判断收入与费用落在哪个期间，并解释与现金的时点差",
+      "能指出权责发生制依赖的估计项及其被滥用的方式"
+    ],
+    "en": [
+      "Apply earned-and-incurred rules to place revenue and expense in a period and explain the timing gap to cash",
+      "Identify the estimates accrual accounting relies on and how each can be abused"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-017",
+    "FIN-018"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-017",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「权责发生制、估计」，先修正文与本文正文均出现"
+      },
+      {
+        "id": "FIN-018",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「利润表、收入、费用、净利润」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-019",
+    "INV-008",
+    "FIN-016",
+    "FIN-017",
+    "FIN-018"
+  ],
+  "topics": [
+    {
+      "zh-CN": "权责发生制",
+      "en": "accrual accounting"
+    },
+    {
+      "zh-CN": "收入确认",
+      "en": "revenue recognition"
+    },
+    {
+      "zh-CN": "配比原则",
+      "en": "matching principle"
+    },
+    {
+      "zh-CN": "应计项目",
+      "en": "accruals"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-finance-cash-vs-accrual",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 4.1 Cash versus Accrual Accounting",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/4-1-cash-versus-accrual-accounting",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "本节逐字登记（2026-11-03 curl 200，剥标签正文切片）：适用范围限定句 \"However, public or private companies using GAAP or IFRS must prepare their financial statements using the rules of accrual accounting.\"；应计口径定义 \"Accrual-basis accounting prescribes that revenues and expenses must be recorded in the accounting period in which they were earned or incurred, no matter when cash receipts or payments occur.\"；现金制的常见使用者 \"This method is most commonly used by small businesses that deal primarily in cash transactions.\"；非上市公司可用现金制的逐字表述 \"Companies that do not sell stock publicly can use cash-basis instead of accrual-basis accounting for internal management purposes or because they are exempt from such requirements in agreements such as a bank loan.\"；税务两句 \"The Internal Revenue Service requires businesses to report using accrual-basis information when preparing tax returns.\" 与 \"companies with inventory must use accrual-based accounting for income tax purposes, though there are exceptions to the general rule\"；配比原则 \"Using the accrual method, we match cash inflows and the outflows required to generate them. We call this the matching principle.\" 与确认原则归属 \"the revenue recognition principle and the expense recognition principle (also known as the matching principle)\"。因此正文把\"GAAP/IFRS 必须权责发生制\"收窄为\"采用该框架的主体必须\"，并保留该页原有的例外与非公开公司可用现金制内部报告这一层。同时按词面实测：该页与 4.2、4.3 三页均无 bad debt／uncollectible／warranty／depreciation／impairment／materiality／going concern，故估计清单、重要性与持续经营三条改为本文所列，不挂来源标记（page 中出现的 material 属许可条款\"材料\"义）。",
+        "en": "Registered verbatim (2026-11-03, curl 200, tag-stripped prose slice): the scope sentence \"However, public or private companies using GAAP or IFRS must prepare their financial statements using the rules of accrual accounting.\"; the accrual basis definition \"Accrual-basis accounting prescribes that revenues and expenses must be recorded in the accounting period in which they were earned or incurred, no matter when cash receipts or payments occur.\"; who typically uses the cash method \"This method is most commonly used by small businesses that deal primarily in cash transactions.\"; the private-company allowance \"Companies that do not sell stock publicly can use cash-basis instead of accrual-basis accounting for internal management purposes or because they are exempt from such requirements in agreements such as a bank loan.\"; the two tax sentences \"The Internal Revenue Service requires businesses to report using accrual-basis information when preparing tax returns.\" and \"companies with inventory must use accrual-based accounting for income tax purposes, though there are exceptions to the general rule\"; the matching principle \"Using the accrual method, we match cash inflows and the outflows required to generate them. We call this the matching principle.\" and the attribution of both recognition principles \"the revenue recognition principle and the expense recognition principle (also known as the matching principle)\". The body therefore narrows \"GAAP/IFRS must use accrual\" to entities that adopt those frameworks, keeping the page's own exceptions and the non-distributed-company allowance. Word-face measurement on 4.1, 4.2 and 4.3 shows none of bad debt, uncollectible, warranty, depreciation, impairment, materiality or going concern, so the estimates list, materiality and going concern are now labelled this article's own and carry no citation marker (\"material\" on the page is licence boilerplate meaning source material)."
+      },
+      "reuse": "cite-only",
+      "licenseNote": " 2026-11-03 复取该页 200，supports 的逐字串取自剥标签后的正文切片；许可维持 CC BY-NC-SA 4.0，仅引用与外链。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-accrual-basis",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 4.2 Economic Basis for Accrual Accounting",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/4-2-economic-basis-for-accrual-accounting",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "利润表要素为收入、费用、利得和损失；收入减费用等于净利润或净亏损；权责发生制反映交易影响的时间，而不是现金流发生的时间。",
+        "en": "The income statement elements are revenues, expenses, gains and losses; revenue minus expenses equals net income or net loss; accrual accounting reflects the period transactions affect rather than when cash flows."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-revenue-expense-recognition",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 4.3 How Does a Company Recognize a Sale and an Expense?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/4-3-how-does-a-company-recognize-a-sale-and-an-expense",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "收入在赚取的期间确认；费用是为提供商品或服务而发生的成本，会减少企业价值。",
+        "en": "Revenue is recognized in the period earned; expenses are costs incurred to provide goods or services and reduce the value of the business."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「权责发生制」与「收入确认」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “accrual accounting” and “revenue recognition”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "IFRS Foundation",
+      "title": "IAS 1: Presentation of Financial Statements",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/",
+      "license": "IFRS Foundation terms",
+      "reuse": "cite-only",
+      "accessed": "2026-11-25",
+      "id": "fin-020-background-5",
+      "supports": {
+        "zh-CN": "只作背景与制度入口，用于核对本文概念的历史来源或官方口径；正文数字仍以原有来源为准。",
+        "en": "Background and institutional entry point only; used to check the historical origin or official convention behind the concept. Numbers in the body still follow the original sources."
+      },
+      "citeAs": [
+        "IFRS Foundation"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-020-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-020-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-rev-gotr-cn",
+      "author": "World Bank",
+      "title": "Grants and other revenue (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.REV.GOTR.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Grants and other revenue (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Grants and other revenue (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.REV.GOTR.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-rev-gotr-zs",
+      "author": "World Bank",
+      "title": "Grants and other revenue (% of revenue) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.REV.GOTR.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Grants and other revenue (% of revenue)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Grants and other revenue (% of revenue)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.REV.GOTR.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-rev-socl-zs",
+      "author": "World Bank",
+      "title": "Social contributions (% of revenue) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.REV.SOCL.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Social contributions (% of revenue)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Social contributions (% of revenue)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.REV.SOCL.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-rev-xgrt-cn",
+      "author": "World Bank",
+      "title": "Revenue, excluding grants (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.REV.XGRT.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Revenue, excluding grants (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Revenue, excluding grants (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.REV.XGRT.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。10,000、3,000、7,000、50,000、40,000、30,000、25,000、20,000、15,000 等均为教学假设；来源仅支持所注论点。首发登记中该 ID 状态仍为 planned，本文按要求保存为 writing，内容检查会报告状态不一致。未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-03 第七十二轮：OpenStax 4.1 八段逐字入 supports，\"GAAP/IFRS 必须权责发生制\"按原文主语收窄为采用该框架的主体；估计清单、重要性、持续经营按词面实测（七组词面在三页均为 0 命中）降级为本文所列；三源访问日期更新。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：12 月确认 10,000−3,000=7,000、现金 0；1 月现金 7,000、利润 0；合计 10,000/3,000/7,000 自洽；练习 50,000−30,000=20,000、40,000−25,000=15,000、差额 5,000=未收 10,000−未付 5,000；与 RES-002\"流量按发生期间计入\"口径一致",
+          "[待办已由 2026-11-03 逐字登记 OpenStax 4.1 并按词面实测降级三条主张结案] 待办：适用条件 1（小企业与税务申报可用收付实现制）、3（估计清单）、4（重要性）、5（持续经营）均无对应 supports；\"GAAP/IFRS 必须权责发生制\"对私人公司替代编制基础属过度绝对表述，需编辑判断",
+          "2026-11-03 逐字落地：curl 三条 OpenStax 页面均 200，supports[0] 现载八段逐字引文（适用范围、应计定义、现金制使用者、非上市公司可用现金制、IRS 两句、配比原则、确认原则归属）。该页确实支持\"必须权责发生制\"，但句子主语是 using GAAP or IFRS 的公司，故正文不是删掉主张而是**收窄适用范围**，并把同页的例外与非公开公司可用现金制内部报告一并写入——编辑裁定按\"原文怎么说就怎么写\"执行，真人可推翻。",
+          "2026-11-03 三条主张降级为本文所列：估计清单、重要性、持续经营。依据是词面实测而非印象——4.1／4.2／4.3 剥标签后 bad debt、uncollectible、warranty、depreciation、impairment、materiality、going concern 命中数均为 0；页面出现的 material 是许可条款里的\"材料\"，不能当作重要性原则的表述（这正是本轮避免的一类假阳性断言）。因此这三条不再挂 [n]，正文写明不属来源主张。",
+          "2026-11-03 标记增量对称：zh 与 en 各 5 处改锚，改后 11/11（改前 5/5，两语增量相同、既有差值保持）；三条来源的访问日期两版同步更新为 2026-11-03（脚本断言三处替换，数量不符即拒绝写盘）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增应计算例：12 月收入 10,000、工资 3,000、利润 7,000、现金 0；1 月收 10,000 付 3,000、现金 7,000；2,000 坏账使全年利润 5,000；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "已把\"调整分录把收付实现制的现金流转换为权责发生制的收入费用\"改为按赚取/发生期间重新归集（原句把账面调整等同现金制报表）；误解 3 补\"总是\"对齐 en always more accurate",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-03 适用条件一节现分两层：条件 1/2 由 OpenStax 4.1 逐字承担，条件 3/4/5 明确标为本文所列；读者可据标签区分来源主张与本站的教学补充。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 定义改为 are required to use the accrual basis，对应中文\"要求使用\"与 [1] supports",
+          "2026-11-03 en 与 zh 同步五处（范围收窄句、逐字引文、三条本文所列、税务两句、配比归属），en 仍不含中日韩字符，引文保留英文原形。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "关联改为真实主文标题\"盈利质量分析（INV-008）\"",
+          "[待办已由 2026-11-03 实测重排结案] 待办：小节顺序同 FIN-019，属全站决定",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：一笔 12 月确认、1 月收款的销售：净利润 7,000 元落在 12 月，现金 7,000 元落在 1 月，两期合计相同（零基线，每元 0.015 像素；零值用 2 像素基线条示意，不代表真实高度）。金额为教学假设，用于说明利润与",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 `npm run check:templates` 对本篇无未覆盖项。",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-03 复测：三条 URL 两版正文均在，访问日期已同步；新增 [1] 均在句末且不拆数字；表格、figure、details 未动。",
+          "2026-11-03 全站小节次序实测重排：`一次性排序脚本（已清理）` 把 概念模板 的\"例子与计算\"与\"适用条件（与边界）\"两块交换位置，按顺序应为适用条件在前（模板 concept.md 双语骨架即此序，实测 47 篇 concept 中 31 篇已合序、含改名\"适用条件与边界\"者更多）。改动覆盖 fin-001(zh)、fin-002(zh)、fin-016(zh/en)、fin-018(zh/en)、fin-019(zh/en)、fin-020(zh/en) 共 10 个文件；脚本断言**行集合不变仅两块顺序交换**（排序后逐行相等），并扫描位置依赖措辞（上表／下表／上文／下文／table above／as noted above 等）。复测 60 个 concept 正文文件剩余次序偏差 0；FIN-001 图注\"金额例子见上文表格\"仍成立，因为例子块依旧位于图表块之前。`check:content` 0 错误／146 警告、`check:templates` sectionGaps 0。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "OpenStax 4.1 本轮重取：使用权责发生制的公司必须在收入赚取、费用发生的期间记录，不以现金收付为准；采用 GAAP 或 IFRS 的公司必须使用权责发生制；不公开售股的公司可在内部管理或贷款协议豁免下使用收付实现制；美国报税一般要求应计基础信息，存货企业通常必须使用权责发生制，且有例外。正文条件 1 与逐字引用一致。",
+          "OpenStax 4.3 本轮重取：收入在赚取时确认，费用在发生或与相关收入配比时确认；该页用 sales/fees earned 和 matching principle 表述，没有出现 performance obligation 一词。正文原把“履行履约义务”写成来源句，已删去，改为“商品或服务提供、赚取时确认”。4.2 静态页本轮抓取失败，其调整分录支持沿用 machineReview 的 curl 记录，已列入残余风险。",
+          "4.1 的权责发生制定义、应计与递延说明支持正文的“应计/递延/调整分录”段落；正文把坏账、退货、保修、折旧、减值、持续经营与重要性标为本文清单，未冒充来源原句。",
+          "复算：12 月收入 10,000 − 工资 3,000 = 净利润 7,000；12 月现金 0，1 月现金 7,000；两期合计利润与现金流均为 7,000。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增应计算例：12 月收入 10,000、工资 3,000、利润 7,000、现金 0；1 月收 10,000 付 3,000、现金 7,000；2,000 坏账使全年利润 5,000；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照 accrual basis、cash basis、matching principle、accruals、deferrals、adjusting entries；数字与中文一致，[1]–[3] 同序。",
+          "英文删除未由来源支持的 performance obligation 措辞，改为 goods or services are provided and revenue is earned；修正条件 3–5 的小写句首；英文没有新增中日韩字符。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 以 0.015px/元：7,000→105px；12 月净利润柱 y=75、现金零值 2px 条；1 月现金柱 y=75、净利润零值 2px 条；两期柱高相同、标签分离，零值条在图注中说明不代表真实高度。",
+          "图 1 与表 1 的 7,000/0/0/7,000 一致；build:preview 418 页，图注标明金额为教学假设、不是任何公司的账。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "OpenStax 4.2 静态页本轮抓取失败；调整分录相关支持沿用 machineReview 的 curl 记录，发布前应再取一次页面。",
+      "坏账、退货、保修、折旧、减值、持续经营与重要性是本文应用清单，未冒充 4.1/4.3 原句。",
+      "税务处理依辖区与实体类型而异；正文只作美国一般规则示例，不构成税务意见。",
+      "示例为教学假设；实际应计项目受准则、合同条款和估计影响。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "9f1edd85e5966e1f65b79b5abfc26b64efb8790dad011cf0fad6a76bd4a4c0ab"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

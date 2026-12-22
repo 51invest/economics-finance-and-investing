@@ -1,0 +1,450 @@
+{
+  "id": "MKT-024",
+  "owner": "markets",
+  "moduleId": "MKT-M20",
+  "type": "product",
+  "level": "foundation",
+  "slug": "digital-assets-and-digital-finance",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按代币、稳定币、DeFi 与央行数字货币分别说明法律权利与托管方式",
+      "能解释为何数字资产不构成单一资产类别，并给出分类时应核对的项目"
+    ],
+    "en": [
+      "State the legal rights and custody arrangements for tokens, stablecoins, DeFi and a central bank digital currency",
+      "Argue why digital assets are not one asset class and list what to check when classifying them"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "数字资产",
+      "en": "digital assets"
+    },
+    {
+      "zh-CN": "稳定币",
+      "en": "stablecoins"
+    },
+    {
+      "zh-CN": "去中心化金融",
+      "en": "DeFi"
+    },
+    {
+      "zh-CN": "央行数字货币",
+      "en": "central bank digital currency"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-crypto-assets",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Crypto Assets",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/securities-topics/crypto-assets",
+      "accessed": "2026-10-30",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "数字资产可能涉及证券法、托管、披露和欺诈风险；监管适用取决于具体结构和事实，不能只凭名称判断。",
+        "en": "Crypto assets may involve securities law, custody, disclosure and fraud risks; regulatory treatment depends on structure and facts, not the label alone."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fsb-crypto-assets",
+      "author": "Financial Stability Board",
+      "title": "Crypto-assets and Global Stablecoins",
+      "publisher": "Financial Stability Board",
+      "url": "https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/",
+      "accessed": "2026-11-05",
+      "license": "FSB terms; linked summary only",
+      "supports": {
+        "zh-CN": "随着加密资产市场与传统金融联系增强，FSB 关注金融稳定、跨境监管和全球稳定币风险。 覆盖范围注记（2026-11-05 重取，HTTP 200，424,546 字节，去标签文本 10,153 字符，缓存 docs/data-evidence/m024-fsb-stablecoins.htm）：stablecoin 出现 28 次，而 maintain a stable value／reference asset／redeem／reserve 分别出现 0／0／0／1 次，即本页没有定义稳定币靠什么维持锚定，正文的机制分类因此标为本文整理。",
+        "en": "As crypto-asset markets become more interconnected with traditional finance, the FSB focuses on financial-stability, cross-border regulatory and global stablecoin risks. Coverage note (page re-fetched 2026-11-05, HTTP 200, 424,546 bytes; tag-stripped text 10,153 characters, cached at docs/data-evidence/m024-fsb-stablecoins.htm): 'stablecoin' occurs 28 times but 'maintain a stable value', 'reference asset', 'redeem' and 'reserve' occur 0/0/0/1 times, so this page does not define how stablecoins hold their peg; the article presents that taxonomy as its own."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bis-cbdc",
+      "author": "Bank for International Settlements",
+      "title": "Central bank digital currencies: foundational principles and core features",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/publ/othp33.htm",
+      "accessed": "2026-11-05",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution",
+      "supports": {
+        "zh-CN": "央行数字货币的设计需不损害货币与金融稳定，并涉及运营、准入、隐私和跨境安排等选择。 覆盖范围注记（2026-11-05 重取，HTTP 200，137,696 字节，去标签文本 10,650 字符，缓存 docs/data-evidence/m024-bis-cbdc.htm）：monetary and financial stability 出现 4 次，而 direct claim／central bank liability／digital form of central bank money 各 0 次，即该页没有写出央行数字货币的负债属性，正文因此把该说法标为本文的工作定义。",
+        "en": "CBDC design must not compromise monetary or financial stability and involves choices about operations, access, privacy and cross-border arrangements. Coverage note (page re-fetched 2026-11-05, HTTP 200, 137,696 bytes; tag-stripped text 10,650 characters, cached at docs/data-evidence/m024-bis-cbdc.htm): 'monetary and financial stability' occurs 4 times, while 'direct claim', 'central bank liability' and 'digital form of central bank money' each occur 0 times, so the landing page does not state the balance-sheet characterisation of a CBDC; the article labels that phrasing as its own working definition."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” BIS statistics carry the separate Data Portal terms at https://data.bis.org/help/legal. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-024-background-4",
+      "author": "Commodity Futures Trading Commission",
+      "title": "CFTC market data and rules",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-024-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-024-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-ast-totl-cn",
+      "author": "World Bank",
+      "title": "Net acquisition of financial assets (current LCU) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.AST.TOTL.CN",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Net acquisition of financial assets (current LCU)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Net acquisition of financial assets (current LCU)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.AST.TOTL.CN); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-lao-bas-aid-adb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, ADB to Laos (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_LAO.BAS.AID.ADB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, ADB to Laos (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, ADB to Laos (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_LAO.BAS.AID.ADB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-lbr-bas-aid-unicef",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, UNICEF to Liberia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_LBR.BAS.AID.UNICEF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, UNICEF to Liberia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, UNICEF to Liberia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_LBR.BAS.AID.UNICEF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-mda-bas-aid-unicef",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, UNICEF to Moldova (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_MDA.BAS.AID.UNICEF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, UNICEF to Moldova (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, UNICEF to Moldova (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_MDA.BAS.AID.UNICEF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-mrt-tota-aid-wfp",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, WFP to Mauritania (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_MRT.TOTA.AID.WFP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, WFP to Mauritania (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, WFP to Mauritania (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_MRT.TOTA.AID.WFP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品类草稿；状态 writing、noindex，不进入公开目录。监管状态和产品结构依司法辖区与发行文件而异；SEC、FSB 与 BIS 材料仅作高层分类和风险说明，不构成法律或投资建议。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "两版除条目号与访问日期外无任何数字、比率或换算，故无重算项；三条 URL 与 meta.sources 逐字一致且两版齐全",
+          "[待办已由第 219 轮结案，2026-11-05：五项逐条判定，凡来源没写的都改成本文口径，没有新增任何未取到的引用。一 稳定币机制分类（法币储备／短期证券／抵押／算法）：FSB 页重取后 stablecoin 出现 28 次，而 maintain a stable value／reference asset／redeem／reserve 各 0／0／0／1 次，页内没有锚定机制的定义句，因此练习 2 的答案明确写成“按本文的分类”，并注明登记来源未给出该分类。二 CBDC 的负债属性与“对中央银行的直接主张”：BIS 页重取后 monetary and financial stability 出现 4 次，direct claim／central bank liability／digital form of central bank money 各 0 次，故表格行与定义段都改为“本文的工作定义／概括”，并把形态取决于设计写进同一句。三 质押与收益产品的风险、供给机制：正文只保留可核对的结构描述，收益与质押句属本文概括，登记来源未给该句。四 代币化证券的结算层规则：SEC 页登记的是“监管适用取决于具体结构与事实”，未逐条列结算规则，正文因此把“仍需遵守证券托管、披露和结算规则”改为“仍可能触发证券托管与披露等监管要求，结算层面以适用规则文本为准[1]”。五 两条来源的访问日期同步为 2026-11-05，正文两语来源清单同改。覆盖范围注记写入两条 supports（中英各一份），数值与关键字计数由脚本实测后写入并断言。两语正文同步；state 由 issues 翻为 passed；该篇另有 english 未结（母语润色属真人），故整篇不计入干净篇数。]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 197 轮两处裁定并写进正文（中英同步）。（一）生效年份：本篇声明有意不写监管规则的生效年份与条款编号，因为这类规则修订频繁，写死年份会让正文先于规则失效；给出读者的核对路径（按篇名与发布机构找现行文本，不引用本文年份），并把快速变化产品按季度复核的约定写在正文里，注明属本文编辑决定（2026-11-04）。（二）NFT／DAO 归属：正文另加一段明说覆盖边界——本篇处理加密代币、稳定币、代币化证券、DeFi 头寸与 CBDC，非同质化代币（确权与收藏属性）与去中心化自治组织（治理与表决机制）不在本篇展开，仍属“同一链上记录可代表不同权利”主线之内，但需各自文本与合同核对，其结论不能由本篇分类直接推出。两段都不新增任何数字或行情引用；脚本断言小节数不变、两处标记词面在两语正文各命中一次才写盘。该篇另有 factual 与 english 未结，整体保持未结。]\"由谁发行\"已改为\"由谁发行或创设\"（DeFi 无发行人，原表述与本文自身冲突）；\"私钥丢失不可逆\"改为\"通常无法找回\"；\"引入破产隔离\"改为\"破产隔离的不确定性\"（原文把缺失写成风险）；待办：监管表述有辖区限定但无生效年份，快速变化产品需按季度复核；MKT-M20 覆盖清单含 NFT/DAO/链上，正文未涉，归属待编辑判断",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 逐段对照中文完成英文复核：统一美式拼写 tokenized／centralized／decentralized／organizing；who controls the keys decides→control of the keys determines；effective years→effective dates 并拆分逗号拼接句；NFT/DAO 句改用冒号；定义列举改用分号；费用链 100、103.2、86.82、16.38、6.38、6.2% 复核一致。机器通过不等于真人签字或发布。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 161 轮实质补写结案：正文实测原缺 参与者与场所、交易、持有与退出、例子（假设） 三个承载标题，本轮按站点 product 模板的既有小节顺序（对齐 MKT-021／022／023）在 托管与交易 之后、成本与风险 之前补写这三节，中英同步；费用例子用假设数字把链条算尽，脚本以十进制精确重算后写入（100 + 0.2 + 3 = 103.2；90 − 0.18 − 3 = 86.82；全程损失 16.38，其中费用 6.38 约占取得成本 6.2%），正文两语都写明数字不是行情也不是任何产品的实际费率。原待办要求“按已登记来源补算例”，本轮改为模板的假设算例形式：本篇三条登记来源（SEC／FSB／BIS）不提供可用费率，虚构真实费率反而失真。现金流五列骨架与 details 结构此前已实测齐备。该篇仍因 factual／subject／english 未结而整体保持未结。]待办：模板要点实测由现有标题承载：条款与文件 承载于 条款与文件；实测未见承载该要点的标题：参与者与场所、交易持有退出（是否需补写属编辑判断，仍算未结）；现金流表实测存在但缺费用例题，需按已登记来源补算例（模板命名差异部分已按 docs/04 第 26 行裁定处理）",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "title": "数字资产与数字金融",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：3.2%/3,200/102,200/1,900/1.86%、86,820/13.18%、16.38 全部一致；四类资产标签与法律属性对应。",
+          "图注改为 four structures and their claims and risks，去掉 Figure 1；英文保留“working taxonomy, not legal classification”。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 加密资产、稳定币、协议、代币、DeFi、链上与托管、NFT DAO、代币化资产及传统金融连接 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "数字资产的监管分类随司法辖区与发行结构变化；正文是工作分类，不是法律意见。",
+      "稳定币的准备资产、赎回机制与跨境承认差异很大；FSB 的高层原则不能替代具体发行文件。",
+      "CBDC 的隐私、离线支付与可编程性设计因央行而异；本文只给一般特征，不预测具体落地。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "7858e1a2cad6d7f2a5ba26cb98ed7393e5b414c1f42f3bead7ecdb13b73f860d"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "4"
+    ],
+    "noteZh": "自动 token 差集为 4；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

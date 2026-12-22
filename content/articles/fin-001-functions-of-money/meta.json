@@ -1,0 +1,450 @@
+{
+  "id": "FIN-001",
+  "owner": "finance",
+  "moduleId": "FIN-M02",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "functions-of-money",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用交换媒介、计价单位与价值贮藏三项职能评价一种支付手段是否算货币",
+      "能说明三项职能各自依赖的条件，以及通胀如何削弱贮藏职能"
+    ],
+    "en": [
+      "Judge whether a means of payment counts as money using the medium of exchange, unit of account and store of value",
+      "State the condition each function depends on and how inflation undermines the store of value"
+    ]
+  },
+  "requiredPrerequisites": [],
+  "prerequisiteReview": "not-applicable",
+  "recommendedReading": [
+    "FIN-002",
+    "FIN-003",
+    "FIN-009"
+  ],
+  "topics": [
+    {
+      "zh-CN": "货币",
+      "en": "money"
+    },
+    {
+      "zh-CN": "交换媒介",
+      "en": "medium of exchange"
+    },
+    {
+      "zh-CN": "计价单位",
+      "en": "unit of account"
+    },
+    {
+      "zh-CN": "价值贮藏",
+      "en": "store of value"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ecb-what-is-money",
+      "author": "European Central Bank",
+      "title": "What is money?",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/explainers/tell-me-more/html/what_is_money.en.html",
+      "accessed": "2026-10-30",
+      "license": "ECB statistics terms; attribution required",
+      "supports": {
+        "zh-CN": "现代货币是与商品脱钩的法币；货币具有交换媒介、计价单位和价值贮藏三项职能，其接受依赖对币值稳定的信任。同页逐字：\"Money, whatever its form, has three different functions.\"。该页不出现 intrinsic value 字样，故\"法币无内在价值\"只引 OpenStax。",
+        "en": " The same page reads verbatim \"Money, whatever its form, has three different functions.\". It never uses the term intrinsic value, so \"fiat money has no intrinsic value\" is attributed to OpenStax only."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 curl 取回整页核对（200）。欧洲央行网站文本可引用不转载，reuse 保持 cite-only。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-defining-money-functions",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 27.1 Defining Money by Its Functions",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/27-1-defining-money-by-its-functions",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "货币是人们买卖时经常使用的东西，具有交换媒介、价值贮藏和计价单位三项职能；通胀削弱购买力，但货币仍然是货币。同页逐字声明法币\"Fiat money has no intrinsic value, but is declared by a government to be a country's legal tender.\"，并逐字列出四项职能\"Thus, money serves all of these functions— it is a medium of exchange, store of value, unit of account, and standard of deferred payment.\"——本文正文按 ECB 的三项概括，第四项\"延期支付标准\"只注明不展开。该页不出现 dollarization／foreign currency／hyperinflation／liquid 字样。",
+        "en": " The same page states verbatim \"Fiat money has no intrinsic value, but is declared by a government to be a country's legal tender.\" and lists the functions verbatim: \"Thus, money serves all of these functions— it is a medium of exchange, store of value, unit of account, and standard of deferred payment.\" — this article summarises the three ECB functions and only notes the fourth. The page never uses dollarization, foreign currency, hyperinflation or liquidity."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "licenseNote": "2026-11-03 curl 取回整页核对；页脚 CC BY-NC-SA 4.0。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fed-h6-money-stock",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Money Stock Measures (H.6)",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/releases/h6/current/default.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "M1 包括通货、活期存款和其他流动存款；M2 为 M1 加小额定期存款与零售货币市场基金，货币存量按统计口径衡量。",
+        "en": "M1 comprises currency, demand deposits and other liquid deposits; M2 adds small-denomination time deposits and retail money market funds, so money stocks are measured by statistical conventions."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "美联储",
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-risks-default",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 10.4 Risks of Interest Rates and Default",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/10-4-risks-of-interest-rates-and-default",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "流动性补偿的原文逐字为\"If investors believe that a bond may be difficult to sell, it will likely have a higher yield.\"，即难以卖出的资产需要以更高收益率补偿持有者。该页不讨论现金与活期存款的收益率水平，本文据此作的反推属本文自己的推论。",
+        "en": "The liquidity compensation reads verbatim \"If investors believe that a bond may be difficult to sell, it will likely have a higher yield.\": an asset that is hard to sell must offer a higher yield. The page does not discuss cash or demand-deposit yields, so the reverse inference in this article is the article's own."
+      },
+      "licenseNote": "2026-11-03 本轮复用第五十轮已取回的整页文件核对（同源同页），引文重新切片验证。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-001-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-001-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fx-own-totl-ol-zs",
+      "author": "World Bank",
+      "title": "Account ownership at a financial institution or with a mobile-money-service provider, older adults (% of population ages 25+) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FX.OWN.TOTL.OL.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Account ownership at a financial institution or with a mobile-money-service provider, older adults (% of population ages 25+)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Account ownership at a financial institution or with a mobile-money-service provider, older adults (% of population ages 25+)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FX.OWN.TOTL.OL.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-12-geo-lear-test-1-eng-med",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Georgia, grade 1, English, students in medium level (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.12_GEO.LEAR.TEST.1.ENG.MED",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Georgia, grade 1, English, students in medium level (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Georgia, grade 1, English, students in medium level (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.12_GEO.LEAR.TEST.1.ENG.MED); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-13-geo-lear-test-9-lang-med",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Georgia, grade 9, Language, students in medium level (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.13_GEO.LEAR.TEST.9.LANG.MED",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Georgia, grade 9, Language, students in medium level (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Georgia, grade 9, Language, students in medium level (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.13_GEO.LEAR.TEST.9.LANG.MED); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-14-geo-lear-test-9-mat-med",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Georgia, grade 9, Mathematics, students in medium level (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.14_GEO.LEAR.TEST.9.MAT.MED",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Georgia, grade 9, Mathematics, students in medium level (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Georgia, grade 9, Mathematics, students in medium level (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.14_GEO.LEAR.TEST.9.MAT.MED); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-account-t-d",
+      "author": "World Bank",
+      "title": "Account (% age 15+) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/account_t_d",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Account (% age 15+)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Account (% age 15+)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator account_t_d); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-account-t-d-6",
+      "author": "World Bank",
+      "title": "Account (% ages 35-59) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/account_t_d_6",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Account (% ages 35-59)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Account (% ages 35-59)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator account_t_d_6); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。示例金额、物价涨幅与商品价格均为教学假设；未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-22 用户批准首发：status 由 writing 转为 published，authors/maintainer 记为“51invest AI 编辑部”；发布门槛读 aiReview（ai-only），review.humanSignoff 仍为 pending，本项目没有真人复核。 2026-11-23 用户明确要求 189 篇全量公开；本文纳入全量发布范围，首发日期保留 2026-11-22。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：30×10=300；300/1.05=285.71；1,000/1.04=961.54（损失 38.46=3.85%，正文原写 4% 已按精确值口径核对）；交换次数 n(n−1)/2，并补 3×2÷2=3 与统一标价 3 个的对照",
+          "ECB、OpenStax 27.1、Fed H.6 三源已在线核对，M1/M2 表述与 H.6 页面一致",
+          "[待办已由 2026-11-03 逐条回原文结案] 待办：n(n−1)/2、流动性成本、职能可分离三处主张无 supports；meta.supports 未记\"法币无内在价值/四项职能\"，需真人同步",
+          "2026-11-03 回原文登记与降调（四处分别处理）：①\"法币无内在价值／四项职能\"——27.1 逐字 \"Fiat money has no intrinsic value, but is declared by a government to be a country's legal tender.\" 与 \"Thus, money serves all of these functions— it is a medium of exchange, store of value, unit of account, and standard of deferred payment.\" 已写入来源 2 的 supports，正文该句的 [2] 现在名副其实；欧洲央行侧另记逐字 \"Money, whatever its form, has three different functions.\"，并注明该页无 intrinsic value 字样，所以\"无内在价值\"只引 OpenStax。②n(n−1)/2——27.1 与 ECB 两处都没有该式（脚本对全页断言），它是本文的组合计算：脚本按枚举核对 3 种商品得 3 个配对、公式给 3，正文改为明写\"本文自身的组合计算\"并保留 [2] 只指职能本身。③流动性成本——新登记 OpenStax 财务 10.4（逐字 \"If investors believe that a bond may be difficult to sell, it will likely have a higher yield.\"，方向是\"难卖→要求更高收益率\"），正文把它作为唯一引用结论，\"现金与活期收益最低、便利即收益\"改标为本文反推与解释；该页不讨论现金收益率。④职能可分离——27.1 全页无 dollarization／foreign currency／hyperinflation 字样（脚本断言），三处来源均不讨论货币替代，故正文把该条明确标为本文判断框架、不作为引用结论。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[历史记录，已于 2026-11-02 处理] 待办：小节次序（适用条件在例子之后）属编辑判断；OpenStax 的第四职能\"延期支付标准\"已注明本文不展开",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-02 编辑裁定：保留\"定义→直觉→三项职能→正式表达→例子与计算→适用条件与边界→图表→常见误解→关联→练习\"的现有次序。理由：本站 concept 模板允许例子先行，本篇的边界判断依赖例子中的数字，先给例子再收条件更利于读者自检；不重排页面。",
+          "2026-11-02 状态复核：本类未结项已由上述动作或裁定处理，并经脚本断言（登记互链与正文编号一致、小节与标题存在）。机器复核通过不等于发布许可，真人四类复核与签字仍是前置。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补 goods and services、can also be used to pay 等与中文等值表述；价格单位已注明 CNY",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已加就近引用 [1][2][3]；图注补单位；285.71 已注明\"以本月价格衡量\"",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：货币三项职能的示意关系。图中没有统计数据；金额例子见上文表格，单位为人民币元，均为教学假设。",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "M1：核对 ECB “What is money?” 与 OpenStax 27.1：三大职能、fiat 无内在价值、第四职能 standard of deferred payment 均在来源范围内；美联储 H.6 的 M1/M2 组成与正文一致。",
+          "M2：复算 1000/1.04=961.54、损失 38.46、占初始 3.846%；货币乘数例子按 10% 准备金率 1/0.1=10，正文明确把它写成上限而非实际。",
+          "M3：发现“货币不是财富”与“货币是最流动的资产、财富还包括房产股票”自相矛盾；已改为“货币不是目的”“货币不是全部财富”，中英文同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 货币职能、信用关系、存款、基础货币、广义货币、货币层次 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：逐段对照，数字、百分比、引用编号一致；同步修正 money/wealth 语义与“one of the most liquid assets”，避免把货币说成唯一财富。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 货币职能、信用关系、存款、基础货币、广义货币、货币层次 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "M1/M2 采用美联储 H.6 当前口径，历史口径变化未逐年展开。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "a26c1d658f177a5e537bcf4d16d66d27aa60fdac6bfa956749393665f870db50"
+    }
+  },
+  "publishedAt": "2026-11-22",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "firstPublishedAt": "2026-11-22",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

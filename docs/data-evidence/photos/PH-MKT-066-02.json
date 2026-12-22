@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-066-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:NASA_FIRMS_2025-08-14_Volgograd.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/NASA_FIRMS_2025-08-14_Volgograd.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:NASA FIRMS 2025-08-14 Volgograd.png",
+  "institution": "Wikimedia Commons",
+  "author": "Imagery from LANCE FIRMS operated by NASA's Earth Science Data and Information System (ESDIS) with funding provided by NASA Headquarters.",
+  "credit": "https://firms.modaps.eosdis.nasa.gov/map/#d:2025-08-13;l:fires_all,earth;@44.65,48.51,13.67z",
+  "dateCreated": "2025-08-14",
+  "description": "NASA FIRMS imagery showing fires 2025-08-13 21:46:00 (UTC) at Volgograd oil refinery. NB. The imagery includes earlier thermal detections consistent with en:gas flares .",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "796088d8442e7efd8b8f0ba52a958652bb89f21c08c9b3404bd8f0d8ad396ad8"
+}

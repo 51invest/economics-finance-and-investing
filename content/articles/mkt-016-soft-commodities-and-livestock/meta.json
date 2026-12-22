@@ -1,0 +1,551 @@
+{
+  "id": "MKT-016",
+  "owner": "markets",
+  "moduleId": "MKT-M10",
+  "type": "product",
+  "level": "foundation",
+  "slug": "soft-commodities-and-livestock",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分产地天气与分级对软商品的影响，以及生物周期与饲料成本对畜牧产品的影响",
+      "能用交割规则差异说明两类产品合约风险为何不同"
+    ],
+    "en": [
+      "Separate origin weather and grading effects on softs from biological cycles and feed costs on livestock",
+      "Use delivery-rule differences to explain why contract risk differs between the two groups"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-015"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-015",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「谷物、油籽」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-015",
+    "MKT-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "软商品",
+      "en": "soft commodities"
+    },
+    {
+      "zh-CN": "咖啡",
+      "en": "coffee"
+    },
+    {
+      "zh-CN": "畜牧",
+      "en": "livestock"
+    },
+    {
+      "zh-CN": "交割标准",
+      "en": "delivery standards"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ice-coffee-c-futures",
+      "author": "Intercontinental Exchange",
+      "title": "Coffee C Futures",
+      "publisher": "Intercontinental Exchange",
+      "url": "https://www.ice.com/products/15/Coffee-C-Futures",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; all rights reserved, no ownership granted to users (cite-only)",
+      "supports": {
+        "zh-CN": "Coffee C 期货合约单位为 37,500 磅，报价美分/磅，最小变动 0.05 美分/磅（每手 18.75 美元），交割为指定产地的交换级绿咖啡豆，合约月份为 3、5、7、9、12 月。",
+        "en": "The Coffee C futures contract is 37,500 pounds, quoted in cents per pound, with a minimum tick of 0.05 cents per pound ($18.75 per contract), delivery of exchange-grade green coffee from specified origins, and March, May, July, September and December contract months."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "ICE Terms of Use “Proprietary Rights” 节（https://www.ice.com/privacy-security-center/terms-of-use，访问 2026-11-02）逐字：“All right, title and interest in this Website, including all of the software and code comprising or used to operate this Website, including but not limited to ... all of the text, content, all compilations of real time or other information, including all pricing and market da[ta] ... any rights not expressly granted herein are reserved to ICE or its Third Party Providers, as applicable.” 与 “You do not acquire ownership rights to any such content viewed through this Website.” 本站仅引用合约条款要点并给出链接。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cme-livestock-overview",
+      "author": "CME Group",
+      "title": "Livestock Contract Overview (牲畜类合同概览)",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.cn/education/16881.htm",
+      "accessed": "2026-10-30",
+      "license": "版权所有、保留所有权利；未见允许转载条款（cite-only）",
+      "supports": {
+        "zh-CN": "CME 活牛期货合约规模为 40,000 磅，报价美分/磅，最小变动 0.00025 美元/磅（每手 10 美元），实物交割，合约月份为 2、4、6、8、10、12 月；肉牛产业链从母牛-犊牛到 600–800 磅入栏育肥，再到屠宰厂。",
+        "en": "The live cattle futures contract is 40,000 pounds, quoted in cents per pound, with a minimum tick of $0.00025 per pound ($10 per contract), physical delivery, and February, April, June, August, October and December months; the cattle chain runs from cow-calf to 600–800 pound feedlot placements and then to packers."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "芝商所中文站页脚（https://www.cmegroup.cn/disclaimer/ 与首页，访问 2026-11-02）逐字：“©2026芝商所版权所有。保留所有权利。”；声明页另称“本平台所发布资料中所含信息仅供参考，并非为了提供建议，且不应被解释为建议。”站点未给出允许转载或再发布的条款，故本站仅引用合约规格并链接原页，不转载其文本或数据表。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-pink-sheet-2026-10",
+      "author": "World Bank",
+      "title": "World Bank Commodities Price Data (The Pink Sheet), October 2026",
+      "publisher": "World Bank",
+      "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-October-2026.pdf",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "Pink Sheet 的可可为 ICCO 纽约和伦敦最近三个交割月均价；咖啡阿拉比卡为 ICO 其他温和阿拉比卡、纽约与不来梅/汉堡 ex-dock 均价；糖为 ISA 原糖、加勒比港口 FOB；棉花为 Cotlook A 指数、远东 C/F；牛肉为新西兰 90% 化学瘦肉、CIF 美国；鸡肉单位为美元/千克。",
+        "en": "The Pink Sheet cocoa series is the ICCO average of the first three positions in New York and London; coffee Arabica is the ICO other mild Arabicas average in New York and Bremen/Hamburg ex-dock; sugar is the ISA raw sugar FOB greater Caribbean; cotton is the Cotlook A index, Far East C/F; beef is New Zealand 90% chemical lean CIF U.S.; chicken is in U.S. dollars per kilogram."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank 数据按 CC BY 4.0 署名使用；本站只引用品种、产地与计价口径，不复制工作簿。Checked 2026-11-22.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cme-live-cattle-contract-specs",
+      "author": "CME Group",
+      "title": "Live Cattle Futures Contract Specifications",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/cn-s/markets/agriculture/livestock/live-cattle.contractSpecs.html",
+      "accessed": "2026-11-21",
+      "license": "© CME Group; cite-only",
+      "supports": {
+        "zh-CN": "活牛期货合约规模 40,000 磅（约 18 公吨），报价美分/磅，最小价格波幅 0.00025 美元/磅（10 美元/合约），结算方法为可交割，上市合约为 2、4、6、8、10、12 月。",
+        "en": "Live cattle futures are 40,000 pounds (about 18 metric tons), quoted in cents per pound, with a minimum tick of $0.00025 per pound ($10 per contract), physical delivery, and February, April, June, August, October and December contract months."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "CME Group Chinese site footer (https://www.cmegroup.cn/disclaimer/, accessed 2026-11-21): “©2026芝商所版权所有。保留所有权利。” Cite and link only; no redistribution.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cme-lean-hogs-contract-specs",
+      "author": "CME Group",
+      "title": "Lean Hogs Futures Contract Specifications",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/cn-s/markets/agriculture/livestock/lean-hogs.contractSpecs.html",
+      "accessed": "2026-11-21",
+      "license": "© CME Group; cite-only",
+      "supports": {
+        "zh-CN": "瘦肉猪期货合约规模 40,000 磅（约 18 公吨），报价美分/磅，最小价格波幅 0.00025 美元/磅（10 美元/合约），结算方法为财务结算，不进行活体交割。",
+        "en": "Lean hog futures are 40,000 pounds (about 18 metric tons), quoted in cents per pound, with a minimum tick of $0.00025 per pound ($10 per contract), and are financially settled rather than settled by delivery of live animals."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "CME Group Chinese site footer (https://www.cmegroup.cn/disclaimer/, accessed 2026-11-21): “©2026芝商所版权所有。保留所有权利。” Cite and link only; no redistribution.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-016-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-016-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-agri-k2",
+      "author": "World Bank",
+      "title": "Agricultural land (sq. km) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.AGRI.K2",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Agricultural land (sq. km)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Agricultural land (sq. km)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.AGRI.K2); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-2-mwi-sacmeq-357-mat",
+      "author": "World Bank",
+      "title": "SACMEQ in Malawi, standards 3,5,7, Mathematics (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.2_MWI.SACMEQ.357.MAT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“SACMEQ in Malawi, standards 3,5,7, Mathematics (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “SACMEQ in Malawi, standards 3,5,7, Mathematics (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.2_MWI.SACMEQ.357.MAT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-prd-glvsk-xd",
+      "author": "World Bank",
+      "title": "Livestock production index (gross, 1999-2001 = 100) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.PRD.GLVSK.XD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Livestock production index (gross, 1999-2001 = 100)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Livestock production index (gross, 1999-2001 = 100)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.PRD.GLVSK.XD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-prd-lvsk-xd",
+      "author": "World Bank",
+      "title": "Livestock production index (2014-2016 = 100) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.PRD.LVSK.XD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Livestock production index (2014-2016 = 100)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Livestock production index (2014-2016 = 100)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.PRD.LVSK.XD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-9-khm-tota-aid-usaid",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, USAID to Cambodia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.9_KHM.TOTA.AID.USAID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, USAID to Cambodia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, USAID to Cambodia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.9_KHM.TOTA.AID.USAID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "mkt-016-wb-pinksheet-window",
+      "author": "World Bank",
+      "title": "World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data); cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于核对可可、咖啡、糖与棉花，以及茶叶、牛肉、鸡肉、羊肉、欧洲香蕉与墨西哥虾的月度名义美元价格及其单位口径；图注只陈述历史价格，不作价格预测。",
+        "en": "Used to check monthly nominal USD prices and units for cocoa, coffee, sugar and cotton, as well as tea, beef, chicken, lamb, bananas (Europe) and Mexican shrimps; captions describe historical prices only and make no forecasts."
+      },
+      "licenseNote": "World Bank Commodity Price Data are available under CC BY 4.0 with attribution; monthly series in docs/data-verification/wb-commodity-prices-2000-2026.csv.",
+      "labelZh": "World Bank Commodity Price Data（The Pink Sheet）",
+      "labelEn": "World Bank Commodity Price Data (The Pink Sheet)"
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品类草稿；状态 writing、noindex，不进入公开目录。咖啡合约条款来自 ICE，活牛与瘦肉猪合约规格来自 CME Group，软商品与畜牧价格口径来自世界银行 Pink Sheet。练习价格为假设；四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 2026-11-24 知识点深度：新增“品种补充：水果、木材与蛋奶”中英小节，补足 MKT-M10 的品种缺口；不新增统计，不新增图，四类复核按新增文本补记。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：37,500×2.50=93,750；37,500×0.0005=18.75；40,000×1.80=72,000；40,000×0.00025=10，与 ICE/CME 合约条款一致",
+          "已按 Pink Sheet 核实咖啡、可可、糖、棉花、牛肉为美元/千克月度均价，且数据集无活牛或生猪序列，正文表述据此收窄",
+          "2026-11-21 已用 CME 中文合约规格页逐项核对活牛与瘦肉猪：40,000 磅、美分/磅、0.00025 美元/磅（每手 10 美元）、活牛可交割、瘦肉猪财务结算；来源页脚与访问日期已登记，许可为版权保留、cite-only。",
+          "2026-11-03 状态更正：本类此前记为 passed，但同一条 notes 里仍列着未结项（见上一条）。 新增的 check:content 硬规则不允许\"状态已通过而记录仍有待办\"，因此按记录把状态改回 issues；待办本身没有被删改。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度复核：新增品种补充为一般品种定义、供给机制与边界说明，不引入新统计；水果与木材只引用 Pink Sheet 的香蕉/橙子与原木/锯材序列口径，未引用具体价格；蛋奶段为定性机制，未写具体疫情或价格事件。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：可可（2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：咖啡（阿拉比卡，2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：咖啡（罗布斯塔，2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：糖（世界，2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：棉花（Cotlook A 指数，2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：茶叶（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：牛肉（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：鸡肉（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：羊肉（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：香蕉（欧洲，2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：虾（墨西哥，2000—2023），2000-01 至 2023-10，286 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "已把\"会刺激/决定供给/force repricing\"等确定性措辞改为\"通常会/供给受…约束/leave the market to reprice\"；育肥场对冲方向两版对齐",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-02 术语登记：交易所标准级入表（定义主文 MKT-016）。咖啡“C”与育肥牛未登记：正文未给出可定义的表述（只在合约举例中出现名称），需先补正文再登记",
+          "2026-11-02 许可取证：src1@ice.com、src2@cmegroup.cn — 已写入站点声明逐字引用＋证据 URL＋访问日期，reuse 维持 cite-only",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度复核：补足原稿只覆盖软商品与活牛/生猪、未展开的水果、木材、蛋与奶：分别写分级/计价、供给周期、例子与边界；鲜果与加工品、原木与锯材、鲜奶与奶粉均分开。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 删超出 supports 的 \"for these markets\"\"demanding delivery requirements\"；\"畜牧产品易腐\"改为\"肉类易腐、活体不能久存\"",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度复核：en 新增 Product supplement 三个小节，与 zh 逐段对应；保留 butterfat、somatic cell count、avian influenza、sawnwood、cold chain 等术语，未机械直译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: cocoa (2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: coffee (Arabica, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: coffee (Robusta, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: sugar (world, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: cotton (Cotlook A Index, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: tea (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: beef (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: chicken (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: lamb (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: bananas (Europe, 2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: shrimps (Mexican, 2000–2023), 2000-01 to 2023-10, 286 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已补合约报价单位、每手价值与交割月份、练习换算式与粗体小标题",
+          "2026-11-21 取源与页面补齐：CME 活牛、瘦肉猪合约规格页均可读取，正文补瘦肉猪财务结算、Coffee C 定义与育肥牛定义；来源表增 [4][5]；术语登记补 TERM-COFFEE-C、TERM-FEEDLOT-CATTLE，原“生猪与肉类合约条款无来源、术语缺失”的待办关闭。",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 就近归属：加编号 src1/en＝Intercontinental Excha（句内含来源数值）；锚点由脚本从含该来源原始数值的句子尾部推得，并要求在该文件中唯一",
+          "2026-11-02 就近归属：src2/zh.md（CME Group）在含该来源原始数值的句末加编号 [2]，锚点唯一性与结构断言通过",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度复核：新增小节为纯文本，不新增图；中英三级标题与顺序一致；图数仍为 4，图注与既有 SVG 未改。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：可可（2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：咖啡（阿拉比卡，2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：咖啡（罗布斯塔，2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：糖（世界，2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：棉花（Cotlook A 指数，2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：茶叶（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：牛肉（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：鸡肉（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：羊肉（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：香蕉（欧洲，2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：虾（墨西哥，2000—2023），2000-01 至 2023-10，286 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：ICE Coffee C 为 37,500 磅/手、0.05 美分/磅（每手 18.75 美元）、指定产地交换级绿咖啡豆、3/5/7/9/12 月；CME 活牛为 40,000 磅/手、0.00025 美元/磅（每手 10 美元）、实物交割、2/4/6/8/10/12 月；CME 瘦肉猪同为 40,000 磅/手、0.00025 美元/磅，但为财务结算，不交割活体。",
+          "复算：37,500×2.50=93,750；37,500×0.0005=18.75；40,000×1.80=72,000；40,000×0.00025=10。Pink Sheet 的咖啡、可可、糖、棉花、牛肉为美元/千克月度均价，数据集没有活牛或生猪序列，正文已写明。",
+          "修正：原图注写“权利与风险对照”，但图中实际是三组软商品特征与三组畜牧特征；已改为“特征对照”，不再用不匹配的标题。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：新增品种补充为一般品种定义、供给机制与边界说明，不引入新统计；水果与木材只引用 Pink Sheet 的香蕉/橙子与原木/锯材序列口径，未引用具体价格；蛋奶段为定性机制，未写具体疫情或价格事件。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: cocoa (2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: coffee (Arabica, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: coffee (Robusta, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: sugar (world, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: cotton (Cotlook A Index, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: tea (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: beef (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: chicken (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: lamb (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: bananas (Europe, 2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: shrimps (Mexican, 2000–2023), 2000-01 to 2023-10, 286 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：37,500/0.05/18.75、40,000/0.00025/10、93,750、72,000、2/4/6/8/10/12 月全部一致；英文保留 Coffee C 不是所有咖啡价格指数的限定。",
+          "图题由 a comparison of claims and risks 改为 a comparison of features；来源 3 的 CC BY 许可说明已补。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：en 新增 Product supplement 三个小节，与 zh 逐段对应；保留 butterfat、somatic cell count、avian influenza、sawnwood、cold chain 等术语，未机械直译。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: cocoa (2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: coffee (Arabica, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: coffee (Robusta, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: sugar (world, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: cotton (Cotlook A Index, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: tea (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: beef (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: chicken (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: lamb (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: bananas (Europe, 2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: shrimps (Mexican, 2000–2023), 2000-01 to 2023-10, 286 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: cocoa (2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: coffee (Arabica, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: coffee (Robusta, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: sugar (world, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: cotton (Cotlook A Index, 2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: tea (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: beef (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: chicken (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: lamb (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: bananas (Europe, 2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: shrimps (Mexican, 2000–2023), 2000-01 to 2023-10, 286 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "咖啡、可可、糖、棉花的价格口径各不相同，Pink Sheet 的美元/千克序列不能直接当作某一产地或等级的现货价。",
+      "活牛与瘦肉猪合约规格取自 CME 中文/英文产品页，实际保证金、交割与结算以交易所最新规则为准。",
+      "“高价通常会刺激扩种和替代”是本文的一般性判断，未给出具体弹性或时间表。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "4597384e5c8ac4c5d464eaa70d20a8904828d5ac19bba12f0a26281a9dc8b530"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

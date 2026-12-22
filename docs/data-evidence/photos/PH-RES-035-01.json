@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-RES-035-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Iceland_satellite.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Iceland_satellite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Iceland satellite.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Jeff Schmaltz",
+  "credit": "http://veimages.gsfc.nasa.gov/6605/Iceland.A2004028.1355.250m.jpg [ dead link ]",
+  "dateCreated": "29 January 2004",
+  "description": "Iceland , from the NASA Visible Earth image gallery. More info below",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "b7fb9bb947c46f2f7487fe15c971fa6ad86f464135e18a6dd6cd8235a24b6e83"
+}

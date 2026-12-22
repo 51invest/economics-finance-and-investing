@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-INV-048-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Baron_Fig_2017-01-12_(Unsplash).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Baron_Fig_2017-01-12_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Baron Fig 2017-01-12 (Unsplash).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Baron Fig baronfig",
+  "credit": "https://unsplash.com/photos/lWoBRU_OTjI Image at the Wayback Machine Gallery at the Wayback Machine",
+  "dateCreated": "2017-01-12",
+  "description": "Baron Fig 2017-01-12",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "89db4d2df9e4ea6f8910142e85523185dc97d65287d0fa7229c5fce83da17019",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "89db4d2df9e4ea6f8910142e85523185dc97d65287d0fa7229c5fce83da17019",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

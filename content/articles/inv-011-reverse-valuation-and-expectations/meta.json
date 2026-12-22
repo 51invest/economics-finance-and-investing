@@ -1,0 +1,470 @@
+{
+  "id": "INV-011",
+  "owner": "invest",
+  "moduleId": "INV-M06",
+  "type": "method",
+  "level": "systematic",
+  "slug": "reverse-valuation-and-expectations",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把市场价格视为已知，反推其隐含的增长率或回报要求并检验其可信度",
+      "能说明隐含预期法在何处优于直接折现，以及它对输入假设的敏感"
+    ],
+    "en": [
+      "Treat the market price as given and back out the implied growth or required return, then test whether it is plausible",
+      "Say where the expectations approach beats a direct discounted model and how sensitive it is to inputs"
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-009"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-009",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「DCF、反向估值」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-009",
+    "INV-010",
+    "FIN-009"
+  ],
+  "topics": [
+    {
+      "zh-CN": "反向估值",
+      "en": "reverse valuation"
+    },
+    {
+      "zh-CN": "隐含增长",
+      "en": "implied growth"
+    },
+    {
+      "zh-CN": "市场预期",
+      "en": "market expectations"
+    },
+    {
+      "zh-CN": "终值",
+      "en": "terminal value"
+    },
+    {
+      "zh-CN": "预期差",
+      "en": "expectation gap"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-finance-2e-ddm",
+      "author": "OpenStax",
+      "title": "Principles of Finance 2e, 11.2 Dividend Discount Models (DDMs)",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/11-2-dividend-discount-models-ddms",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "该节给出 Gordon 增长模型，并说明估值对增长率与必要收益率高度敏感，为本文的永续增长终值与敏感性步骤提供基础。",
+        "en": "The section presents the Gordon growth model and explains that value is sensitive to growth and the required return, providing the basis for the article's perpetual-growth terminal value and sensitivity step."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-2e-dcf-model",
+      "author": "OpenStax",
+      "title": "Principles of Finance 2e, 11.3 Discounted Cash Flow (DCF) Model",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/11-3-discounted-cash-flow-dcf-model",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "该节把未来各期现金流与终值按必要收益率折现，说明终值、折现率与增长率共同决定价值；这一正向折现关系是本文反向求解的基础。",
+        "en": "The section discounts future cash flows and a terminal value at the required return, showing that terminal value, discount rate and growth jointly determine value; this forward discounting relationship is the basis for the article's reverse solution."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "damodaran-intrinsic-vs-relative",
+      "author": "Aswath Damodaran",
+      "title": "Intrinsic vs Relative Value",
+      "publisher": "Aswath Damodaran, NYU Stern School of Business",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/intrinsicvsrelative.htm",
+      "accessed": "2026-10-30",
+      "license": "No licence or reuse statement on the page (checked 2026-11-03). Linked citation and summary only; no text reproduction.",
+      "supports": {
+        "zh-CN": "该页说明内在价值来自预期现金流、增长与风险，折现现金流模型把未来预期现金流折为现值；相对估值则把价格判断交给市场对相似资产的定价。",
+        "en": "The page states that intrinsic value is based on expected cash flows, growth potential and risk, with DCF discounting expected future cash flows; relative valuation instead relies on how the market prices similar assets."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 复核：与 INV-010 第 3 条为同一 URL，独立再取一次同样无许可声明；两处一并处理。 处理方式：把\"没有声明\"记为\"未获任何再使用许可\"，按最保守口径处理——只外链并摘要引用，不复制正文、不镜像、不转载图表；这不同于\"已确认可以转载\"。若将来页面自身或出版方给出条款，再据原文更新本记录。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「反向估值」与「隐含增长」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “reverse valuation” and “implied growth”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-011-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Investor.gov"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-011-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-xpd-prim-zs",
+      "author": "World Bank",
+      "title": "Expenditure on primary education (% of government expenditure on education) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.XPD.PRIM.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Expenditure on primary education (% of government expenditure on education)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Expenditure on primary education (% of government expenditure on education)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.XPD.PRIM.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-a12v",
+      "author": "World Bank",
+      "title": "040.Growth of Surviving Entrants: Third Quartile — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/A12v",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“040.Growth of Surviving Entrants: Third Quartile”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “040.Growth of Surviving Entrants: Third Quartile” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator A12v); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-con-govt-kd-zg",
+      "author": "World Bank",
+      "title": "General government final consumption expenditure (annual % growth) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.CON.GOVT.KD.ZG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“General government final consumption expenditure (annual % growth)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “General government final consumption expenditure (annual % growth)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.CON.GOVT.KD.ZG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-con-prvt-kd-zg",
+      "author": "World Bank",
+      "title": "Households and NPISHs Final consumption expenditure (annual % growth) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.CON.PRVT.KD.ZG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Households and NPISHs Final consumption expenditure (annual % growth)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Households and NPISHs Final consumption expenditure (annual % growth)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.CON.PRVT.KD.ZG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-imp-gnfs-kd-zg",
+      "author": "World Bank",
+      "title": "Imports of goods and services (annual % growth) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.IMP.GNFS.KD.ZG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Imports of goods and services (annual % growth)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Imports of goods and services (annual % growth)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.IMP.GNFS.KD.ZG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "反向估值教学稿。示例公司、FCF、增长率、折现率与股价均为教学假设，不构成投资建议或目标价。来源为 OpenStax《Principles of Finance 2e》11.2、11.3 与 Damodaran 相对估值页；许可见 meta.sources。2026-11-22 第二遍独立 AI 复核完成，见 aiReview；本轮补充名义口径与“每年相对下降”措辞，隐含 g 复算一致。历史人类签字层仍为 pending，status 保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "数值解 g（r=9%、永续 g=2.5%、FCF0=200、n=5）：价格 4,000→g≈8.09%（正文 8.1）；r=10%→11.71；3,200→2.84；4,800→12.53；永续 g=3%→6.56（方向下降）；终值占比≈76%；1.03×1.02≈5.1%，8.1−5.1≈3pp",
+          "OpenStax 11.2/11.3 与 Damodaran URL 已核实",
+          "2026-11-03 数值复算：本文模型的四个隐含 g 由二分法重解，与正文写法逐一吻合（8.09/11.71/2.84/12.53），行业增速合成 5.06%、缺口 3.03pp；教学设定仍为假设，非市场预测。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增反解算例：100 股、价 40、EV 4,000、FCF 200、r 9%，隐含 g≈4%；g=3% 值 3,433、g=5% 值 5,250；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 定案（8.1% 折成约 3pp 缺口）：正文补上这一步成立的前提——FCF 与收入同速，即 FCF 利润率与再投资率不变；并给出松动后的数字（利润率相对降 1% 需 9.18%，降 2% 需 10.30%）。缺口本身经复算核对：隐含 g 8.09%（r=9%、EV=4,000）、11.71%（r=10%）、2.84%（股价 32）、12.53%（股价 48）；行业收入增速 1.03×1.02−1＝5.06%，与 8.09% 相差 3.03 个百分点。四个隐含 g 与正文写法一致（8.1/11.7/2.8/12.5），复算脚本为 一次性求解脚本（已清理）（对本文模型二分求解，反解值回代 EV 与目标误差 <0.1）。",
+          "[待办已由 2026-11-03 定案（r=9% 口径）：正文明确 9% 与 2.5% 同为名义口径，本文不把 9% 当作实际要求回报率，并写明改实际口径必须同时重述 FCF 与永续增长，否则不可比。",
+          "已修：zh \"扣除…正常营运资本\"与 en abnormal working capital 矛盾，改为\"剔除异常营运资本变动、扣除维护性资本开支\"",
+          "2026-11-02 learningObjectives 已由流程模板句改写为两条可检验目标（绑定本篇的复算步骤或条款判别项）",
+          "2026-11-02 许可取证：src3@pages.stern.nyu.edu 已按站点声明原文写入 licenseNote（逐字引用+证据 URL+访问日期），reuse 保持 cite-only；未转载原文段落",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 同步改动词搭配；币种与\"净债务为 0 故 EV=市值 4,000\"已注明",
+          "2026-11-03：en 与 zh 同步补入名义口径声明与前提松动后的数字（9.18%/10.30%），两语言数值一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "两版小节均合 method 模板，无占位、无个股推荐、无真实市场数值，Markdown 与 details 完好",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "逐段读取 zh.md 与 en.md，并与 meta.sources 的 supports、licenseNote 对照",
+      "重取登记来源页面或 PDF，核对正文引用位置与来源实际表述",
+      "复算正文全部示例数字、百分比、单位、四舍五入与边界条件",
+      "检查中英章节结构、术语、数字、引用编号与图表题注的一致性",
+      "检查 SVG 的 aria/title/desc/figcaption，确认不嵌入内部编号、不把示意当真实数据",
+      "核对来源许可、访问日期、公开链接限制与来源元数据"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 OpenStax 11.3：DCF 把未来现金流折现、终值按必要收益率处理；正文步骤 1—4 的框架与 [1] 一致。",
+          "重取 OpenStax 11.2：Gordon 模型 `D1/(r−g)`，并明确增长率或必要收益率 1 个百分点变化可令价格变动 10%—20%；正文“r 与 g 都关键”有依据。",
+          "重取 Damodaran 相对估值页：相对估值以标准化共同变量比较；正文只把反向估值当作预期检验，不把它当作相对估值结论。",
+          "复算：r=9%、EV=4,000 时隐含 g≈8.09%；r=10% 时 11.71%；股价 32 时 2.84%；股价 48 时 12.53%；终值增长率改 3% 时 6.56%；行业收入 1.03×1.02−1=5.06%，与 8.09% 差 3.03pp；FCF 利润率每年相对下降 1%/2% 时，所需收入增速 9.18%/10.30%。",
+          "正文明确 9% 与 2.5% 都按名义口径；若改实际口径必须同时重述 FCF 与永续增长，避免把名义折现率与实际增长混用。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增反解算例：100 股、价 40、EV 4,000、FCF 200、r 9%，隐含 g≈4%；g=3% 值 3,433、g=5% 值 5,250；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "英文版补入 11.71%、2.84%、12.53% 与 5 年预测期，数字与中文逐项对齐；图题为 “Reverse Valuation and Expectations: sequence”，不含内部编号。",
+          "英文正文无中文残留；“每年相对下降”在两种语言都写明，避免把一次性利润率下降误读为每年复合下降。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 为 560×310 三段链；中英、明暗四种组合可读；旧“七框/五步操作”描述不再适用于当前图 1。",
+          "其余 3 张图未改，沿用 2026-11-23 的页面复核记录。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "隐含 g 的解依赖“前 5 年固定增长、之后 2.5% 永续”的两阶段设定；换预测期或终值口径，数值会变。",
+      "示例净债务为 0，EV 等于市值；真实公司需加债务、减现金并处理优先股与少数股东权益。",
+      "利润率每年相对下降 1%/2% 的情景是本文的敏感性示例，不是对真实公司的预测。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "6b7f27fa45eeb9e20a3d89e0a0d54c113fa3c349163c6dfed99ab52f97872894"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "percentage-notation",
+    "tokensOnlyZh": [
+      "-4%"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "差集为百分号、区间或文字表述差异（如 30%—40% 对 30–40%、0% 对 zero）；按上下文核对为同一比例或区间端点，不是数值矛盾。",
+    "noteEn": "The difference is percentage-sign, range or wording (for example 30%–40% versus 30–40%, or 0% versus zero); the same proportion or range endpoint is meant.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

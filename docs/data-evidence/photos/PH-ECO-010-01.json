@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-ECO-010-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Factory_Chimney_Smoke_(Unsplash).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Factory_Chimney_Smoke_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Factory Chimney Smoke (Unsplash).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "veeterzy veeterzy",
+  "credit": "https://unsplash.com/photos/UwBrS-qRMHo Image at the Wayback Machine Gallery at the Wayback Machine",
+  "dateCreated": "2017-01-07",
+  "description": "veeterzy 2017",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "c72b9949a7a65d16e05324c8aabeb5e7f03a8907eec0c73c3cc39d6639097f35"
+}

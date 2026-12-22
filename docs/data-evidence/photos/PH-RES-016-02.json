@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-RES-016-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Newspapers_being_loaded,_Sydney,_1920.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Newspapers_being_loaded%2C_Sydney%2C_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Newspapers being loaded, Sydney, 1920.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "http://nla.gov.au/nla.obj-163011700/view",
+  "dateCreated": "2019-11-02",
+  "description": "Image from the Fairfax Archive, National Library of Australia",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "original file",
+  "downloadedSha256": "1a625314a0c6fd29944a1f35be1e1f0570620d7d0ea01fdbf018d2f0d7b005b1",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "1a625314a0c6fd29944a1f35be1e1f0570620d7d0ea01fdbf018d2f0d7b005b1",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

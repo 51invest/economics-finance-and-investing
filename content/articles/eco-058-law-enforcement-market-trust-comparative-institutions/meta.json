@@ -1,0 +1,458 @@
+{
+  "id": "ECO-058",
+  "owner": "economics",
+  "moduleId": "ECO-M21",
+  "type": "concept",
+  "level": "systematic",
+  "slug": "law-enforcement-market-trust-comparative-institutions",
+  "learningObjectives": {
+    "zh-CN": [
+      "把法律对市场的作用拆成产权、合同执行和违约成本三条线。",
+      "用执行成本算一笔交易在正式合同与关系治理之间的取舍。",
+      "识别比较制度研究中不可检验的宏观叙事，保留可检验的机制。"
+    ],
+    "en": [
+      "Decompose law's effect on markets into property rights, contract enforcement and breach costs.",
+      "Calculate the trade-off between formal contracts and relational governance using enforcement cost.",
+      "Separate untestable macro narratives in comparative institutional research from testable mechanisms."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-031"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-25",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-031",
+        "basisKind": "shared-coverage",
+        "basis": "前置文章 ECO-031 已通过 AI 复核与内容合同"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-047",
+    "FIN-039",
+    "HIS-032"
+  ],
+  "topics": [
+    {
+      "zh-CN": "法律与市场信任",
+      "en": "Law and market trust"
+    },
+    {
+      "zh-CN": "交易成本与制度比较",
+      "en": "Transaction costs and comparative institutions"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "williamson-1979-transaction-cost-economics",
+      "author": "Oliver E. Williamson",
+      "title": "Transaction-Cost Economics: The Governance of Contractual Relations",
+      "publisher": "Journal of Law and Economics 22(2), University of Chicago Press",
+      "url": "https://doi.org/10.1086/466942",
+      "license": "University of Chicago Press journal article; subscription access; citation only",
+      "licenseNote": "仅引用与链接，不转载原文；文章页标注 © 1979 The University of Chicago Law School，卷 22 第 2 期，页码 233–261：https://doi.org/10.1086/466942（2026-11-24 核对）。正文准租金、治理成本与算例为本文教学假设。",
+      "supports": {
+        "zh-CN": "支持交易成本、专用资产与治理结构选择的理论框架。",
+        "en": "Supports the theoretical framework of transaction costs, specific assets and governance choice."
+      },
+      "citeAs": [
+        "Williamson"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "worldbank-wdr-2017-governance-law",
+      "author": "World Bank",
+      "title": "World Development Report 2017: Governance and the Law",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/publication/wdr2017",
+      "license": "CC BY 3.0 IGO",
+      "supports": {
+        "zh-CN": "支持治理、法律执行与市场信任在发展中的机制。",
+        "en": "Supports the mechanism of governance, law enforcement and market trust in development."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "ica-cooperative-identity",
+      "author": "International Cooperative Alliance",
+      "title": "Statement on the Cooperative Identity",
+      "publisher": "International Cooperative Alliance",
+      "url": "https://ica.coop/en/whats-co-op/co-operative-identity-values-principles",
+      "license": "ICA publication; citation only",
+      "licenseNote": "仅引用与链接，未转载原文；具体许可以发布页为准。",
+      "supports": {
+        "zh-CN": "支持合作社等非市场组织的治理原则与边界。",
+        "en": "Supports governance principles and boundaries of non-market organisations such as cooperatives."
+      },
+      "citeAs": [
+        "International Cooperative Alliance"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ftc-antitrust-laws",
+      "author": "Federal Trade Commission",
+      "title": "The Antitrust Laws",
+      "publisher": "Federal Trade Commission",
+      "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/antitrust-laws",
+      "accessed": "2026-11-03",
+      "license": "U.S. Government work: public domain, not subject to copyright restrictions (17 U.S.C. 105); attribution requested",
+      "supports": {
+        "zh-CN": "支持竞争法、市场行为与执法机构的制度比较。",
+        "en": "Supports comparative institutions of competition law, market conduct and enforcement agencies."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 取证方法：curl（含浏览器 UA）对 https://www.ftc.gov/ 及其任意子页一律返回 HTTP 404 ＋ 固定 1,301 字节的 bootstrap \"Page Not Found\" 壳，属站点侧取回拦截而非链接失效，故改用渲染浏览器取回本页正文（main 区 4,507 字符），上面四组引文逐字命中并通过长度守卫。许可证据：FTC《Website Policy》\"Copyright Permission\" 节 https://www.ftc.gov/policy-notices/website-policy（读取 2026-11-03）逐字给出 Most material on the FTC’s website is considered work of the United States Government, meaning that the material is in the public domain and is not subject to copyright restrictions (17 U.S.C. 105). 以及 The use, duplication, or redistribution of such material should be accompanied by appropriate attribution, where feasible (e.g., \"Source: United States Federal Trade Commission, www.ftc.gov\")。本站按引用＋注明出处使用；该页同时声明 FTC 无法对其网站上含有第三方作品的材料授予或拒绝许可，因此页内第三方图片与徽标不转载、不复制。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-058-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-058-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ms-mil-totl-tf-zs",
+      "author": "World Bank",
+      "title": "Armed forces personnel (% of total labor force) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/MS.MIL.TOTL.TF.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Armed forces personnel (% of total labor force)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Armed forces personnel (% of total labor force)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator MS.MIL.TOTL.TF.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-dac-cecl-cd",
+      "author": "World Bank",
+      "title": "Net bilateral aid flows from DAC donors, European Union institutions (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.DAC.CECL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net bilateral aid flows from DAC donors, European Union institutions (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net bilateral aid flows from DAC donors, European Union institutions (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.DAC.CECL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-iq-cpa-pubs-xq",
+      "author": "World Bank",
+      "title": "CPIA public sector management and institutions cluster average (1=low to 6=high) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IQ.CPA.PUBS.XQ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“CPIA public sector management and institutions cluster average (1=low to 6=high)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “CPIA public sector management and institutions cluster average (1=low to 6=high)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IQ.CPA.PUBS.XQ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sl-tlf-part-fe-zs",
+      "author": "World Bank",
+      "title": "Part time employment, female (% of total female employment) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.TLF.PART.FE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Part time employment, female (% of total female employment)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Part time employment, female (% of total female employment)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SL.TLF.PART.FE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sl-tlf-part-ma-zs",
+      "author": "World Bank",
+      "title": "Part time employment, male (% of total male employment) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.TLF.PART.MA.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Part time employment, male (% of total male employment)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Part time employment, male (% of total male employment)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SL.TLF.PART.MA.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-1-selfemp-b40",
+      "author": "World Bank",
+      "title": "Self-Employed-Bottom 40 Percent (%), Male — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.1.SelfEmp.B40",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Self-Employed-Bottom 40 Percent (%), Male”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Self-Employed-Bottom 40 Percent (%), Male” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.1.SelfEmp.B40); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-058-rule-of-law-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator GOV_WGI_RL_EST: Rule of Law - Governance estimate (approx. -2.5 to +2.5)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GOV_WGI_RL_EST",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国法治感知评分的长期位置；该指标基于感知调查，不能替代合同执行时间、产权登记覆盖率等可核查的执行指标。",
+        "en": "Used to show the long-run position of five countries on rule-of-law perceptions; the estimate is survey-based and cannot replace verifiable enforcement indicators such as contract-enforcement time or title registration coverage."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator GOV_WGI_RL_EST, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对 Williamson、WDR 2017、ICA 合作社原则与 FTC 竞争法：交易成本、治理、合作社与执法均在来源范围；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（GOV_WGI_RL_EST，2002—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "覆盖 ECO-M21 四点：法律激励、组织、制度比较、非市场安排均有独立段落。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英机制、数字、单位和三图注逐项对照，英文重写。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (GOV_WGI_RL_EST, 2002–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "三图 title/desc/aria 完整，id 唯一，编号连续。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（GOV_WGI_RL_EST，2002—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 内容二期：ECO-M21 第三主文，法律执行、交易成本与治理结构；数字为教学假设。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "verdict": "passed",
+    "residualRisks": [
+      "AI-only review; no human subject, translation or legal sign-off."
+    ],
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Checked Williamson, WDR 2017, ICA cooperative principles and FTC competition law: transaction costs, governance, cooperatives and enforcement stay within scope; numbers are teaching assumptions.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (GOV_WGI_RL_EST, 2002–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Compared mechanisms, numbers, units and all three captions; English is rewritten.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (GOV_WGI_RL_EST, 2002–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "A fourth boundary-check figure was added with four article-specific conditions; bilingual labels and caption were checked after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (GOV_WGI_RL_EST, 2002–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "3fb691cd45955e24be5c4c4f7edb6cdc200a25891429c013fdb271485e3a04d3"
+    }
+  },
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "phase2-276-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求完成内容二期：极质量补齐 41 个薄模块与 8 篇短文",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

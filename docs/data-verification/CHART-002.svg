@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="chart002-title chart002-desc">
+  <title id="chart002-title">美国通胀与政策利率 / U.S. inflation and the effective federal funds rate</title>
+  <desc id="chart002-desc">Monthly U.S. consumer price inflation (BIS annual rate of change) and the monthly average effective federal funds rate from 2024-01 to 2026-09, both in percent. CPI ranges from 2.3113 to 4.2487; the rate ranges from 3.6252 to 5.33. 2025-10 has no CPI value in the BIS flow and is excluded from the panel.</desc>
+  <rect width="1000" height="540" fill="#ffffff" />
+  <text x="76" y="32" fill="#172a31" font-size="22" font-weight="700">美国通胀与政策利率</text>
+  <text x="76" y="56" fill="#61737c" font-size="13">U.S. CPI year on year and the effective federal funds rate · 2024-01 to 2026-09</text>
+  <line x1="76" y1="92" x2="104" y2="92" stroke="#b42335" stroke-width="3" /><text x="112" y="97" fill="#172a31" font-size="13">US CPI, year on year (BIS)</text>
+<line x1="76" y1="112" x2="104" y2="112" stroke="#077769" stroke-width="3" stroke-dasharray="6 4" /><text x="112" y="117" fill="#172a31" font-size="13">Effective federal funds rate, monthly average</text>
+  <line x1="76" y1="468" x2="958" y2="468" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="472" text-anchor="end" fill="#61737c" font-size="12">0.0%</text>
+<line x1="76" y1="412.6666666666667" x2="958" y2="412.6666666666667" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="416.6666666666667" text-anchor="end" fill="#61737c" font-size="12">1.0%</text>
+<line x1="76" y1="357.3333333333333" x2="958" y2="357.3333333333333" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="361.3333333333333" text-anchor="end" fill="#61737c" font-size="12">2.0%</text>
+<line x1="76" y1="302" x2="958" y2="302" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="306" text-anchor="end" fill="#61737c" font-size="12">3.0%</text>
+<line x1="76" y1="246.66666666666666" x2="958" y2="246.66666666666666" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="250.66666666666666" text-anchor="end" fill="#61737c" font-size="12">4.0%</text>
+<line x1="76" y1="191.33333333333331" x2="958" y2="191.33333333333331" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="195.33333333333331" text-anchor="end" fill="#61737c" font-size="12">5.0%</text>
+<line x1="76" y1="136" x2="958" y2="136" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="140" text-anchor="end" fill="#61737c" font-size="12">6.0%</text>
+  <line x1="76.00" y1="136" x2="76.00" y2="468" stroke="#e7edef" stroke-dasharray="3 4" /><text x="76.00" y="492" text-anchor="middle" fill="#61737c" font-size="12">2024-01</text>
+<line x1="241.38" y1="136" x2="241.38" y2="468" stroke="#e7edef" stroke-dasharray="3 4" /><text x="241.38" y="492" text-anchor="middle" fill="#61737c" font-size="12">2024-07</text>
+<line x1="406.75" y1="136" x2="406.75" y2="468" stroke="#e7edef" stroke-dasharray="3 4" /><text x="406.75" y="492" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
+<line x1="572.13" y1="136" x2="572.13" y2="468" stroke="#e7edef" stroke-dasharray="3 4" /><text x="572.13" y="492" text-anchor="middle" fill="#61737c" font-size="12">2025-07</text>
+<line x1="737.50" y1="136" x2="737.50" y2="468" stroke="#e7edef" stroke-dasharray="3 4" /><text x="737.50" y="492" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
+<line x1="902.88" y1="136" x2="902.88" y2="468" stroke="#e7edef" stroke-dasharray="3 4" /><text x="902.88" y="492" text-anchor="middle" fill="#61737c" font-size="12">2026-07</text>
+  <line x1="76" y1="468" x2="958" y2="468" stroke="#53676e" />
+  <line x1="76" y1="136" x2="76" y2="468" stroke="#53676e" />
+  <path d="M76.00,296.97 L103.56,293.52 L131.13,275.58 L158.69,282.22 L186.25,287.12 L213.81,303.58 L241.38,307.82 L268.94,327.97 L296.50,332.95 L324.06,324.25 L351.63,315.87 L379.19,308.19 L406.75,301.97 L434.31,311.88 L461.88,335.71 L489.44,340.11 L517.00,337.70 L544.56,320.30 L572.13,318.33 L599.69,306.64 L627.25,301.30" fill="none" stroke="#b42335" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M682.38,316.66 L709.94,319.87 L737.50,335.95 L765.06,334.42 L792.63,287.81 L820.19,257.14 L847.75,232.91 L875.31,272.60 L902.88,281.81 L930.44,280.06 L958.00,261.18" fill="none" stroke="#b42335" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M76.00,173.07 L103.56,173.07 L131.13,173.07 L158.69,173.07 L186.25,173.07 L213.81,173.07 L241.38,173.07 L268.94,173.07 L296.50,184.14 L324.06,200.74 L351.63,210.93 L379.19,219.84 L406.75,228.41 L434.31,228.41 L461.88,228.41 L489.44,228.41 L517.00,228.41 L544.56,228.41 L572.13,228.41 L599.69,228.41 L627.25,234.15" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" />
+<path d="M682.38,253.49 L709.94,261.56 L737.50,266.59 L765.06,266.59 L792.63,266.59 L820.19,266.59 L847.75,267.25 L875.31,267.41 L902.88,267.23 L930.44,267.14 L958.00,260.56" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" />
+  <text x="76" y="520" fill="#61737c" font-size="10">Sources: Bank for International Settlements (BIS statistics), U.S. CPI annual rate; Federal Reserve Bank of New York, EFFR monthly average. Internal preview; research review pending.</text>
+</svg>

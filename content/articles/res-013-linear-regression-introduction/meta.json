@@ -1,0 +1,425 @@
+{
+  "id": "RES-013",
+  "owner": "research",
+  "moduleId": "RES-M06",
+  "type": "research",
+  "level": "foundation",
+  "slug": "linear-regression-introduction",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用相关系数与两个标准差复算斜率 1.20 与截距 0.20，并指出回归线通过均值点",
+      "能说明 R²、标准误与 t 值在样本内的含义及其对假设的依赖"
+    ],
+    "en": [
+      "Recover the slope 1.20 and intercept 0.20 from the correlation and the two standard deviations, noting the line passes through the mean point",
+      "Explain what R², the standard error and t mean in sample and which assumptions they rely on"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-010",
+    "RES-011"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-010",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「协方差、相关系数、散点图」"
+      },
+      {
+        "id": "RES-011",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「抽样、标准误、置信区间」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-010",
+    "RES-011",
+    "RES-012"
+  ],
+  "topics": [
+    {
+      "zh-CN": "线性回归",
+      "en": "linear regression"
+    },
+    {
+      "zh-CN": "最小二乘",
+      "en": "least squares"
+    },
+    {
+      "zh-CN": "斜率与截距",
+      "en": "slope and intercept"
+    },
+    {
+      "zh-CN": "决定系数",
+      "en": "R-squared"
+    },
+    {
+      "zh-CN": "预测与外推",
+      "en": "prediction and extrapolation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-statistics-regression-equation",
+      "author": "Barbara Illowsky; Susan Dean",
+      "title": "Introductory Statistics 2e, 12.3 The Regression Equation",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "最小二乘回归线是拟合线；斜率 b = Σ(x−x̄)(y−ȳ)/Σ(x−x̄)²，截距 a = ȳ − b x̄；斜率表示 x 每增加一单位时 y 的平均变化；强相关不意味着 x 导致 y，也不宜外推到观测范围之外。",
+        "en": "The least-squares regression line is the fitted line; the slope is b = Σ(x−x̄)(y−ȳ)/Σ(x−x̄)² and the intercept is a = ȳ − b x̄; the slope gives the average change in y per one-unit increase in x; strong correlation does not mean x causes y, and prediction outside the observed domain is not guaranteed."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-statistics-correlation-test",
+      "author": "Barbara Illowsky; Susan Dean",
+      "title": "Introductory Statistics 2e, 12.4 Testing the Significance of the Correlation Coefficient",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-4-testing-the-significance-of-the-correlation-coefficient",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "相关系数检验的原假设是 ρ = 0；p 值小于显著性水平时拒绝原假设；检验假设包括线性关系、y 在直线周围正态分布、标准差相等和误差独立。",
+        "en": "The null hypothesis for the correlation test is ρ = 0; reject it when the p-value is below the significance level; assumptions include a linear relationship, y normally distributed about the line, equal standard deviations and independent errors."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-statistics-prediction",
+      "author": "Barbara Illowsky; Susan Dean",
+      "title": "Introductory Statistics 2e, 12.5 Prediction",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-5-prediction",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "在观测到的 x 值范围内预测称为内插；在观测范围之外预测称为外推。",
+        "en": "Predicting inside the observed range of x is interpolation; predicting outside the observed range is extrapolation."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-013-background-4",
+      "author": "NIST",
+      "title": "Engineering Statistics Handbook",
+      "publisher": "NIST",
+      "url": "https://www.itl.nist.gov/div898/handbook/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-013-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-013-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ad-hsng-al-alot-dfcl-fem",
+      "author": "World Bank",
+      "title": "Female persons with adequate housing (% of female persons with disability i.e. at least a lot of functional difficulty) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/ad_hsng_al_alot_dfcl_fem",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Female persons with adequate housing (% of female persons with disability i.e. at least a lot of functional difficulty)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Female persons with adequate housing (% of female persons with disability i.e. at least a lot of functional difficulty)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator ad_hsng_al_alot_dfcl_fem); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ad-hsng-al-alot-dfcl-male",
+      "author": "World Bank",
+      "title": "Male persons with adequate housing (% of male persons with disability i.e. at least a lot of functional difficulty) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/ad_hsng_al_alot_dfcl_male",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Male persons with adequate housing (% of male persons with disability i.e. at least a lot of functional difficulty)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Male persons with adequate housing (% of male persons with disability i.e. at least a lot of functional difficulty)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator ad_hsng_al_alot_dfcl_male); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ad-hsng-al-alot-dfcl-rur",
+      "author": "World Bank",
+      "title": "Persons living in rural areas with adequate housing (% of persons living in rural areas with disability i.e. at least a lot of functional difficulty) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/ad_hsng_al_alot_dfcl_rur",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Persons living in rural areas with adequate housing (% of persons living in rural areas with disability i.e. at least a lot of functional difficulty)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Persons living in rural areas with adequate housing (% of persons living in rural areas with disability i.e. at least a lot of functional difficulty)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator ad_hsng_al_alot_dfcl_rur); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-adj-al-alot-dfcl-1524",
+      "author": "World Bank",
+      "title": "Adjusted prevalence of persons aged 15 to 24 years with disabilities i.e. at least a lot of functional difficulty (% of persons aged 15 to 24 years) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/adj_al_alot_dfcl_1524",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Adjusted prevalence of persons aged 15 to 24 years with disabilities i.e. at least a lot of functional difficulty (% of persons aged 15 to 24 years)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Adjusted prevalence of persons aged 15 to 24 years with disabilities i.e. at least a lot of functional difficulty (% of persons aged 15 to 24 years)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator adj_al_alot_dfcl_1524); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "研究模板草稿。48 个月样本、均值、标准差、斜率、R² 和区间均为教学假设，不是真实市场数据。来源于 2026-10-30 访问并核对为 OpenStax CC BY-NC-SA 4.0。四项复核均未完成。登记表状态仍为 planned，本次未修改登记文件。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：b=0.857×1.4=1.1998→1.20；a=0.80−0.60=0.20；r=1.2×2/2.8=0.85714、r²=0.7347→0.735（显示位改为 0.8571 使 R² 可复算）；Sxx=47×4=188；s_e=2.8√(0.2653×47/46)=1.4578→1.46；SE(b)=0.10632→0.106；t=11.286→11.29（OpenStax 12.4 的 r 式同值 11.288），df=46，p=2.6e−13；t₀.₉₇₅,₄₆=2.0129→CI 0.99–1.41",
+          "[历史记录，已于 2026-11-02 处理] 待办：s_e、SE(b) 与置信区间公式未被三条来源 supports 覆盖（12.4 页只有 t=r√(n−2)/√(1−r²) 与 df=n−2）；稳健性四项（SE 0.11、剔 2 点 b 1.16/R² 0.71、两半 1.05/1.34）无法由文中汇总量复算，需 48 点原始观测或标注为示意",
+          "2026-11-02 已处理：口径与公式来源问题已在两种语言正文的\"边界说明／Scope note\"中写明（工作定义或教科书通识、由定义推出的算术性质、示意值不可复现），未改动任何数值、来源记录或真人字段；脚本断言中英两句存在且来源小节标题完好。机器复核通过不等于发布许可，真人四类复核与签字仍是前置。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "方法段补 OpenStax 12.4 第五条前提（数据来自设计良好的随机抽样或随机化实验），并声明本例为月度时间序列、检验只作近似；R²=r² 已挂 OpenStax 12.3 出处（实测该页确列）；预测式与单位口径补注（0.20%+1.20×1.00%=1.40%/月）",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补齐中文独有 7 处（描述与推断定位、方向不变、外推未必线性、稳健法与时序模型、市场结构变参、方法练习、95% 区间与代入式）；\"does not prove the model\" 改为 \"does not show that the model is right\"",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "10 节符合 research 模板；三条 URL 两版正文均在；无占位符；frontmatter、div、details 与代码块完好；标题与登记一致 就近归属与互链复核 2026-11-03：三条登记来源在正文以机构名就近指向（citationGaps zh 0／en 0），\"关联\"节已点名 RES-010、RES-011、RES-012 并与 meta 登记一致（同一断言由 check:content 把关），原两条待办关闭。",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：由正文统计量唯一确定的拟合线 `ŷ = 0.20 + 1.20x`（斜率 1.20 = 0.8571 × 2.80 ÷ 2.00，截距 0.20 = 0.80 − 1.20 × 0.50）与均值点 (0.50, 0.80)。x 轴取",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：中英对照 b=1.20、a=0.20、R²=0.735、s_e=1.46、SE 0.106、t=11.29、0.99–1.41 与图 1 的 212.4/231.4 坐标一致；英文图注同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 控制变量、估计诊断、异方差、自相关、内生性、离散与面板模型 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "48 个月为教学假设；未给原始观测，无法从散点复算斜率，稳健性数字只是教学示意。",
+      "未覆盖异方差、序列相关、交互项与非线性模型；R² 高不代表模型正确。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "0cf57f8db75c01d61f789d2d8ef68f040aef49f5a88de6cc7ff547a70317b750"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

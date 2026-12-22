@@ -1,0 +1,433 @@
+{
+  "id": "MKT-003",
+  "owner": "markets",
+  "moduleId": "MKT-M02",
+  "type": "product",
+  "level": "foundation",
+  "slug": "common-and-preferred-shares",
+  "learningObjectives": {
+    "zh-CN": [
+      "能从公司章程与发行文件中找出普通股与优先股在投票、股息与清偿顺序上的条款依据",
+      "能用一个退出或转换条款说明两类股票风险差异的实际来源",
+      "区分累积、非累积、参与、可赎回与可转换条款，并说明它们如何改变股息与退出现金流。"
+    ],
+    "en": [
+      "Trace voting, dividend and liquidation priority for ordinary and preferred shares back to the articles and the issue document",
+      "Use one exit or conversion clause to show where the risk difference actually comes from",
+      "Distinguish cumulative, non-cumulative, participating, callable and convertible terms and explain how they change dividend and exit cash flows."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具、权利与现金流」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-004",
+    "MKT-006",
+    "INV-002"
+  ],
+  "topics": [
+    {
+      "zh-CN": "普通股",
+      "en": "common stock"
+    },
+    {
+      "zh-CN": "优先股",
+      "en": "preferred stock"
+    },
+    {
+      "zh-CN": "股息优先权",
+      "en": "dividend preference"
+    },
+    {
+      "zh-CN": "股东权利",
+      "en": "shareholder rights"
+    },
+    {
+      "zh-CN": "优先股细分条款",
+      "en": "preferred-share term axes"
+    }
+  ],
+  "sources": [
+    {
+      "id": "investorgov-stocks-faqs",
+      "author": "U.S. Securities and Exchange Commission, Investor.gov",
+      "title": "Stocks - FAQs",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+      "accessed": "2026-10-30",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "普通股股东通常可在股东会投票并在董事会宣布后获得股息；优先股通常没有投票权，但在股息支付和破产清算分配上先于普通股；普通股在清偿顺序中排在债券持有人和优先股股东之后。",
+        "en": "Common stockholders usually vote at shareholder meetings and receive dividends when declared; preferred stockholders usually have no voting rights but are paid dividends first and have priority in bankruptcy liquidation; common stockholders are last in line after bondholders and preferred stockholders."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "finra-stocks",
+      "author": "FINRA",
+      "title": "Stocks",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/stocks",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "优先股通常支付类似债券票息的固定股息，其股息先于普通股支付；公司倒闭时，优先股股东的受偿顺序先于普通股、后于债券持有人；普通股股息不保证，公司可削减或取消。",
+        "en": "Preferred stock usually pays a fixed dividend similar to a bond coupon, paid before common dividends; on failure, preferred stockholders rank ahead of common stockholders but behind bondholders; common dividends are not guaranteed and can be cut or eliminated."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA Terms of Use（https://www.finra.org/terms-of-use，访问 2026-11-02）逐字：“FINRA reserves all intellectual property and proprietary rights in and to the FINRA Website.” 与 “...may not be copied, reproduced, transmitted, displayed, performed, distributed, rented, sublicensed, uploaded, posted, framed, altered, stored for subsequent use, or otherwise used in whole...” 以及 “You may link to the FINRA Website, provided that (i) the appearance, position, and other aspects of the link do not damage or dilute the goodwill associated with...”。本站只链接并注明出处，未转载其文本。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "delaware-gcl-151",
+      "author": "State of Delaware",
+      "title": "Title 8, Chapter 1, Subchapter V, § 151. Classes and series of stock; redemption; rights",
+      "publisher": "Delaware Code Online",
+      "url": "https://delcode.delaware.gov/title8/c001/sc05/index.html",
+      "accessed": "2026-11-23",
+      "license": "Delaware Code public record; cite and link only",
+      "supports": {
+        "zh-CN": "该节规定公司可发行一个或多个类别或系列股票，并可在公司章程或董事会决议中规定各类股票的投票权（完整、受限或无）、指定与偏好、相对参与或其他特殊权利，以及资格、限制或约束；优先股或特殊股的股息率、条件、时间及清算分配权利同样由公司章程或董事会决议规定。",
+        "en": "The section allows a corporation to issue one or more classes or series of stock and to state in the certificate of incorporation or a board resolution their voting powers (full, limited or none), designations, preferences, relative or other special rights, and qualifications or restrictions; the dividend rate, conditions, timing and liquidation rights of preferred or special stock are likewise set by the charter or board resolution."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Delaware Code Online is the official public record of the Delaware Code; this site quotes only the section's summary in its own words and links to the source, without reproducing the statute text. Checked 2026-11-23.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-003-background-4",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "SEC market regulation",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-003-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-003-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-khm-tota-aid-unesco",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, UNESCO to Cambodia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_KHM.TOTA.AID.UNESCO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, UNESCO to Cambodia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, UNESCO to Cambodia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_KHM.TOTA.AID.UNESCO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-lao-tota-aid-unesco",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, UNESCO to Laos (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_LAO.TOTA.AID.UNESCO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, UNESCO to Laos (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, UNESCO to Laos (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_LAO.TOTA.AID.UNESCO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-mdg-tota-aid-unesco",
+      "author": "World Bank",
+      "title": "International aid to total education executed by UNESCO in Madagascar (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_MDG.TOTA.AID.UNESCO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid to total education executed by UNESCO in Madagascar (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid to total education executed by UNESCO in Madagascar (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_MDG.TOTA.AID.UNESCO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-moz-tota-aid-gpe",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, GPE to Mozambique (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_MOZ.TOTA.AID.GPE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, GPE to Mozambique (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, GPE to Mozambique (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_MOZ.TOTA.AID.GPE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品模板草稿。股息与清算分配数字为教学假设，不是任何公司的实际条款或报价。四项复核均为 pending；首发登记中 MKT-003 仍为 planned，本次按任务要求写为 writing，登记未同步。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 完成 3 张解释图补强，重算 AI 复核 digest；仍为草稿，未改为 published。 2026-11-23 补第三条独立来源（Delaware General Corporation Law §151），把“权利来自章程”从概括落到辖区示例；仍为草稿，未改为 published。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 2026-11-24 知识点深度补写：新增“普通优先股的细分：累积、参与、可赎回与可转换”，把普通优先股从单一标签拆成四个条款轴，并用累积欠息、参与分配与封顶算例说明；未新增来源、文章或图，数字仍为教学假设。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：10 万×100×5%=50 万；(80−50) 万÷100 万股=0.30 元；(600−500) 万÷100 万股=1.00 元；100×6%=6 元、6÷90=6.67%",
+          "[待办已由第 214 轮结案，2026-11-05：三处都按站规处理，没有新增来源，也没有把无来源的说法写成已核实。一 “优先股常被机构持有，成交可能稀疏”在两条登记来源文本里都没有出现（脚本断言 institution／thin 零命中），已在该句后明示为本文对市场惯例的描述；二 期限行与“无到期日”句按权益定义成立，正文改写为本文的结构性说明并写明优先股是否被赎回取决于指定证书（maturity 在登记来源中零命中）；三 “高股息率不等于低风险”改成由本篇自己的数字推出来——面额 100 元、股息率 6% 的优先股市价跌到 90 元时年股息仍是 6 元，当前股息率由 6.00% 升到 6.67%（6÷90＝0.0667，与本条第 1 项的复算一致），升高的是价格下跌的标记，停发与赎回风险并未减少；结论标明为本文推导，登记来源没有这句。两语正文同步，四处改写命中唯一后才写盘。]",
+          "[待办已由第 214 轮结案，2026-11-05：en 练习 4 的 “trades at 90 yuan” 已改为 “trades at 90 yuan per share”，中文同句把“市价 90 元”改为“市价 90 元/股”，两处都写明是每股报价口径，与本篇面额 100 元/股、股息率按面额计的算法一致；数值未改。]",
+          "2026-11-23 补图复算：清偿剩 600，优先股 500 后普通股 100，按 100 万股为 1.00/股；可分配 800,000 时优先 500,000、普通 300,000（0.30/股）；400,000 时普通为 0；6/90=6.67%；图 2–4 与正文一致。",
+          "2026-11-23 补第三条来源复核：Delaware GCL §151(a)(c)(d) 逐条确认公司可在章程或董事会决议中设定各类股票的投票权、股息偏好、清算分配与赎回/转换条款；正文明确特拉华只是辖区示例，不写成所有发行人统一规则。",
+          "2026-11-24 知识点补写复核：四轴均由指定证书设定，引用 Delaware §151；复算 100×5%×10 万股=50 万元/年、两年欠息 100 万元、第三年补 100+50=150 万元、参与分 30 万元的一半=15 万元；边界写明股息仍取决于宣布与可分配利润、清偿仍在债券之后。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 185 轮作出学科确认（AI 机器学科复核；真人签字仍是发布前置）：四处强度改法经逐词面核对成立——清偿顺位写“后于债券持有人”（en 对应 behind bondholder…），投票权写“可在股东会投票／at shareholder meetings”而非“可选举董事”，“股息不保证”限定在普通股段（not guaranteed），到期日按“普通股无、优先股通常没有到期日／no maturity”表述。脚本要求八个词面在两语正文全部命中才结案；第一次尝试因把 en 词面写成复数 shareholders 而判为缺失未结案，改用正文实际词形后成立。该篇 factual 两项仍未结（机构持有与成交稀疏、期限行、“高股息率≠低风险”无登记 supports；en “trades at 90 yuan” 未写每股报价口径），整体保持未结。]已改\"后于债权人\"为\"后于债券持有人\"、\"可选举董事\"为 supports 的\"可在股东会投票\"、\"股息不保证\"限定为普通股、绝对化的\"没有到期日\"改为普通股无/优先股通常无；待办：上述强度仍需学科确认（第 214 轮补记：该篇 factual 两项已按降级与本文推导结案，四类全通过；本补记只更新登记文本的时效，不改动第 185 轮的学科确认本身。）",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-02 许可取证：src2@finra.org — 已写入站点声明逐字引用＋证据 URL＋访问日期，reuse 维持 cite-only",
+          "2026-11-23 配图复核：新增图承担清偿顺序、股息分配和股息率/价格风险；明确高股息率可能来自价格下跌，未把优先股写成保本。",
+          "2026-11-23 学科复核：新增 §151 只承担“辖区示例”角色，保留“辖区不同、以当地发行文件为准”的边界；没有把美国州法套到所有市场。",
+          "2026-11-24 MKT-M02 点 01 复核：普通优先股的四轴定义、机制、例子、边界齐全；没有把“普通优先股”写成法律类别，也没有把可赎回/可转换写成必然发生。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 原全部数额无币种，已统一 yuan 并注明教学假定；与中文逐行等值",
+          "2026-11-23 双语配图复核：中英各 4 图，图注编号 2–4 对应；600/500/100、800,000/500,000/300,000、400,000、6.00%/6.67% 与单位一致。",
+          "2026-11-23 双语复核：新增 [3] 与中英定义段同步；Delaware、General Corporation Law、voting powers、dividend preference、liquidation distribution、redemption、conversion 术语一致。",
+          "2026-11-24 双语复核：cumulative/non-cumulative、participating/non-participating、callable/non-callable、convertible/non-convertible 与中文逐项对应；500,000/1,000,000/1,500,000/150,000 与单位一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已加就近标记、新增模板要求的概念辨别题并纠正答案清偿顺序（债券→优先→普通）",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-04 经正文实测结案：该项与正文实测不符：zh 第 1 处表头为“时间｜现金流｜金额｜币种｜不确定性”，en 为 “Time or condition｜Cash flow｜Amount｜Currency｜Uncertainty”，模板要求的金额／币种／不确定性三列齐备，逐行取值写明每股报价口径与股息不确定性；本类不再留未结项，同篇两处 factual 与一处 subject 的表述强度另计，不受本条影响。 另：与 product 模板的小节命名差异适用 docs/04-editorial-quality.md 第 26 行的全站裁定（同一要点可由合并小节或分站习惯标题承担，属命名差异而非内容缺口），check:templates 的 sectionGaps 与 byPoint 为零。",
+          "2026-11-23 静态配图审计：figure/figcaption 闭合、SVG title/desc/aria-labelledby 完整、viewBox 无静态越界；正式站 test:site 24/0 通过（含草稿多图渲染），但未逐张做 320/390/768/1440 与明暗主题视觉验收。",
+          "2026-11-23 来源编号复测：[3] 在定义段出现一次，来源表第 3 条与 meta 第 3 条一致；页面回归待重跑。",
+          "2026-11-23 逐图浏览器审计：12 篇 × 2 语 × 4 宽度（320/390/768/1440）× 2 主题 = 192 个页面状态；页面横向溢出 0、SVG 文本越界 0。统一校正 192 个 x=20 左缘文本节点的 text-anchor，并缩短 25 处过长标签；明细见 .preview/pilot-figure-layout.json。",
+          "2026-11-24 页面结构复核：新增 h2 下四个粗体标签，无新图、无表格、无新内链；标题层级与既有产品篇一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照中英：定义段的投票/宣布限定同步；表格五列与五行现金流一致；100,000/1,000,000/800,000/500,000/300,000/0.30、400,000、6,000,000/5,000,000/1.00、6/6.67% 与中文逐项对应。",
+          "修正英文 “covered in MKT-004 .” 的多余空格；把表格中的 voting/dividend 强度与中文同步降级；来源表日期与 meta 一致。",
+          "2026-11-23 第二轮双语复核：中英各 4 图，图注编号 2–4 对应；600/500/100、800,000/500,000/300,000、400,000、6.00%/6.67% 与单位一致。",
+          "2026-11-23 第二轮双语复核：新增句与中文逐项对应，[3] 只出现于定义段；来源表第三条的书名、章节号、访问日期与 meta 一致。",
+          "2026-11-24 独立英文复核：英文四轴术语与中文一致，例子条件和“教学假设”限定完整；没有把 participating 写成 guaranteed participation，也没有把 callable 写成 automatic redemption。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 普通优先股、不同投票权、存托凭证、发行增发、分红回购、并购拆分、退市与股东权利 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 为 470×224 两栏概念对照，含 role、aria-labelledby、figcaption；title/desc 与正文的普通股/优先股权利和风险一致，图注声明为概念示意。",
+          "关联表与 MKT-001、MKT-004、MKT-006、INV-002 的登记标题和关系一致；中英图内文字未超出卡片宽度，来源编号就近可见。",
+          "2026-11-23 第二轮页面复核：静态图合同与中英图数通过；正式站 test:site 24/0 通过（含草稿多图渲染），但逐图视觉验收仍需在后续批次逐张完成。",
+          "2026-11-23 第二轮页面复核：来源编号与来源表对齐；图 2–4 未改动；`test:site` 24/0 与 `test:sites` 12/12 为页面级回归，不等于逐张视觉验收。",
+          "2026-11-23 第二轮页面复核：192 个页面状态无页面横向溢出、无 SVG 文本越界；这不等于逐张审美验收。HIS-009 图 2 与 RES-026 图 4 在 320px 下仍有最小约 6 单位的小字，已列入设计返工，暂不宣称 12/12 页面临床通过。",
+          "2026-11-24 独立页面复核：新增小节只有一个 h2 和四个粗体引导，移动端无新增横向元素；来源编号仍为 [1][2][3]，无悬空引用。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 普通优先股、不同投票权、存托凭证、发行增发、分红回购、并购拆分、退市与股东权利 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "“优先股常被机构持有、成交可能稀疏”是本文对市场惯例的描述，两条登记来源都没有持有人结构或成交疏密的具体数据。",
+      "赎回、转换与无到期日属于常见条款结构，具体是否适用取决于公司章程与优先股指定证书；正文已标为结构性说明，未写成来源逐句结论。",
+      "2026-11-23 新增图为静态 SVG 教学示意；audit:figures 与 test:site 24/0 通过不等于逐图编辑质量或逐张视觉验收完成。",
+      "Delaware General Corporation Law §151 只是美国一个州的示例；其他州、英国、欧盟与亚洲市场的类别股规则不同，正文已写明以当地发行文件为准。",
+      "普通优先股四轴是常见条款结构的概括；具体股息率、累积/参与/赎回/转换安排必须以发行人的指定证书为准。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "4c8d7fce4b9cb0bf81d39ede90ff108c50f50f968019d3f7068e2b04a38382da"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

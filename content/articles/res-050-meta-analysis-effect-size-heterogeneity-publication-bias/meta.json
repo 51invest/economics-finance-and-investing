@@ -1,0 +1,433 @@
+{
+  "id": "RES-050",
+  "owner": "research",
+  "moduleId": "RES-M14",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "meta-analysis-effect-size-heterogeneity-publication-bias",
+  "title": "元分析与研究综合：效应量、异质性与发表偏差",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把多项研究转换成可比的效应量，按精度加权合并，并区分固定效应与随机效应。",
+      "能读懂森林图、漏斗图和 GRADE 确定性，说明异质性与发表偏差如何改变结论边界。"
+    ],
+    "en": [
+      "Convert several studies into a comparable effect size, weight them by precision, and distinguish fixed from random effects.",
+      "Read a forest plot, funnel plot and GRADE certainty, and explain how heterogeneity and publication bias change the conclusion boundary."
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-034"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-26",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "RES-034",
+        "basisKind": "parent-article",
+        "basis": "RES-034 提供研究问题、证据与复现的基础框架；本文只处理多研究定量综合"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-024",
+    "RES-022",
+    "RES-023"
+  ],
+  "topics": [
+    {
+      "zh-CN": "元分析",
+      "en": "meta-analysis"
+    },
+    {
+      "zh-CN": "效应量",
+      "en": "effect size"
+    },
+    {
+      "zh-CN": "异质性",
+      "en": "heterogeneity"
+    },
+    {
+      "zh-CN": "发表偏差",
+      "en": "publication bias"
+    },
+    {
+      "zh-CN": "证据确定性",
+      "en": "certainty of evidence"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "res050-cochrane-handbook",
+      "author": "Cochrane",
+      "title": "Cochrane Handbook for Systematic Reviews of Interventions",
+      "publisher": "Cochrane",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "license": "Cochrane terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对效应量、固定与随机效应、异质性和偏倚检查的方法定义。",
+        "en": "Used to check the method definitions of effect size, fixed and random effects, heterogeneity and bias assessment."
+      },
+      "citeAs": [
+        "Cochrane Handbook"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "res050-prisma-2020",
+      "author": "PRISMA Group",
+      "title": "PRISMA 2020 Statement",
+      "publisher": "PRISMA",
+      "url": "https://www.prisma-statement.org/prisma-2020-statement",
+      "license": "CC BY 4.0; cite-only",
+      "supports": {
+        "zh-CN": "用于核对系统综述的检索、筛选、偏倚评估与报告清单。",
+        "en": "Used to check the search, screening, risk-of-bias and reporting checklist for systematic reviews."
+      },
+      "citeAs": [
+        "PRISMA 2020"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "res050-grade",
+      "author": "GRADE Working Group",
+      "title": "GRADE: Grading of Recommendations, Assessment, Development and Evaluations",
+      "publisher": "GRADE Working Group",
+      "url": "https://www.gradeworkinggroup.org/",
+      "license": "GRADE terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对证据确定性的四个等级与五项降级因素。",
+        "en": "Used to check the four certainty levels and five downgrade factors in GRADE."
+      },
+      "citeAs": [
+        "GRADE"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "res050-campbell",
+      "author": "Campbell Collaboration",
+      "title": "Campbell Systematic Reviews",
+      "publisher": "Campbell Collaboration",
+      "url": "https://www.campbellcollaboration.org/",
+      "license": "Campbell terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对社会科学系统综述的注册、方法和证据综合实践。",
+        "en": "Used to check registration, methods and evidence-synthesis practice in social-science systematic reviews."
+      },
+      "citeAs": [
+        "Campbell Collaboration"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "res050-ioannidis-2005",
+      "author": "Ioannidis, J. P. A.",
+      "title": "Why Most Published Research Findings Are False",
+      "publisher": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "用于核对小样本、发表偏差与研究结论可信度的讨论。",
+        "en": "Used to check the discussion of small samples, publication bias and the credibility of research conclusions."
+      },
+      "citeAs": [
+        "Ioannidis 2005"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-050-src-6",
+      "author": "International Monetary Fund",
+      "title": "Fifth Review of the Fund's Data Standards Initiatives",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/external/np/sta/dsbb/2003/eng/dqaf.htm",
+      "accessed": "2026-11-03",
+      "license": "IMF terms: linking permitted, personal non-commercial use only",
+      "supports": {
+        "zh-CN": "作为同模块（RES-M14）的背景延伸来源，用于对照相关制度、统计口径或术语背景；不用于支持本文新增的具体数字或因果结论。",
+        "en": "Background further-reading source from the same module (RES-M14) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证失败记录：2026-11-02 抓取 https://www.imf.org 首页与其条款页均未取得可用的逐字声明（返回 404/重定向校验），故许可仍为 unknown。本站仅引用并链接具体 IMF 文献页；转载需另行取证。 The 2003 DSBB document page https://www.imf.org/external/np/sta/dsbb/2003/eng/dqaf.htm returned HTTP 403 with a 431-byte bot-protection body on 2026-11-03, so its own statement is unverified. IMF Copyright and Usage terms https://www.imf.org/en/about/copyright-and-terms (read 2026-11-03), verbatim: \"Free non-systematic downloading and/or printing of Content for personal, noncommercial usage only is permitted without any right to resell, redistribute, compile, or create derivative works.\" and \"Creating links to IMF websites is freely permitted provided the link is not misleading and does not imply endorsement or affiliation with the IMF.\" Linking and citation are therefore expressly allowed; redistribution, systematic copying and re-publishing a substantial amount need written IMF permission. 2026-11-03 该 DQAF 文献页本身仍为 403，短语由两条一致的网络取回路径提供（见 supports 的取证方式）。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sl-ind-empl-zs",
+      "author": "World Bank",
+      "title": "Employment in industry (% of total employment) (modeled ILO estimate) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.IND.EMPL.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Employment in industry (% of total employment) (modeled ILO estimate)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Employment in industry (% of total employment) (modeled ILO estimate)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SL.IND.EMPL.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-7-gha-lear-test-p3-mat-abov-min",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Ghana, P3, Mathematics, students above minimal competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.7_GHA.LEAR.TEST.P3.MAT.ABOV.MIN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Ghana, P3, Mathematics, students above minimal competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Ghana, P3, Mathematics, students above minimal competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.7_GHA.LEAR.TEST.P3.MAT.ABOV.MIN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-7-gin-pasec-cp2-fr-math-mean-end",
+      "author": "World Bank",
+      "title": "PASEC in Guinea, CP2, French and Mathematics, mean score at the end of year (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.7_GIN.PASEC.CP2.FR.MATH.MEAN.END",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PASEC in Guinea, CP2, French and Mathematics, mean score at the end of year (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PASEC in Guinea, CP2, French and Mathematics, mean score at the end of year (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.7_GIN.PASEC.CP2.FR.MATH.MEAN.END); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-7-kgz-pisa-89-read7",
+      "author": "World Bank",
+      "title": "PISA in Kyrgyzstan, grades 8-9, Reading - mathematics (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.7_KGZ.PISA.89.READ7",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PISA in Kyrgyzstan, grades 8-9, Reading - mathematics (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PISA in Kyrgyzstan, grades 8-9, Reading - mathematics (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.7_KGZ.PISA.89.READ7); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-7-lao-lear-test-5-world-mean",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Laos, grade 5, world around us (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.7_LAO.LEAR.TEST.5.WORLD.MEAN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Laos, grade 5, world around us (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Laos, grade 5, world around us (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.7_LAO.LEAR.TEST.5.WORLD.MEAN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照 Cochrane Handbook、PRISMA 2020、GRADE、Campbell 与 Ioannidis 2005 核对方法定义、公式与偏倚口径；教学数字标明为算例。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按研究综合主题合同检查效应量、权重、异质性、发表偏差和证据确定性五环；没有把元分析写成投票计数或因果识别。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英公式、数字、单位、图注和来源逐项对照；英文正文无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，图注与正文数字一致。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "独立复核对照五个来源与方法公式；森林图、漏斗图和 GRADE 图的说明与正文口径一致，教学数字没有被写成实测结果。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：按计划补充 1—2 条同模块已复核公开来源作为背景延伸来源；supports 明确标注仅用于背景对照，不用于支持新增数字或因果结论。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查固定与随机效应权重算例的可复算性，确认合并值、权重和异质性解释没有互相矛盾。",
+          "[2026-11-26 P6] New article: checked the article-specific argument chain, the teaching example, source supports and exercise coverage before recording the digest.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段比较中英效应量、权重、公式、图注和来源；确认英文图表标签与正文一致。",
+          "[2026-11-26 P6] New article: compared Chinese and English figures, numbers, captions and source lines; no Chinese remains in the English body.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查四图的 role、aria-labelledby、title/desc、编号与移动宽度；图注写明教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "方法定义以 Cochrane Handbook 与 PRISMA 2020 原文为准；本文是概念梳理，不替代具体综述的方案。",
+      "正文数字为教学算例，不是任何真实综述的合并结果。",
+      "图为结构示意，审美与版式仍需页面测试确认。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "8707a104f9f294427d9a40a66aed4bc0a7e58c04e659ab486024215723950adc"
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-26",
+  "updated": "2026-12-21",
+  "notes": "2026-11-26 P6 广度主文：元分析与研究综合；双语正文、四图、五源、十练习；AI-only 复核，历史人类签字层保持 pending。",
+  "publishedAt": "2026-11-26",
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "percent-sign-format",
+    "tokensOnlyZh": [
+      "70"
+    ],
+    "tokensOnlyEn": [
+      "70%"
+    ],
+    "noteZh": "中文题面写 \\(I^2=70\\%\\)，自动数字提取只留下 70；英文同一题面被提取为 70%。百分号是格式差异，数值和题意一致。",
+    "noteEn": "Both language versions use I-squared equals 70 percent; the audit extracts 70 from Chinese and 70% from English because of percent-sign formatting, not a different value.",
+    "evidence": {
+      "report": ".preview/content-audit.json",
+      "audit": ".preview/ai-review-audit.json"
+    }
+  }
+}

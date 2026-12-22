@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-RES-025-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Rose_Auditorium_Stage_(3954396107).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Rose_Auditorium_Stage_%283954396107%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Rose Auditorium Stage (3954396107).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "JohnRH4",
+  "credit": "Rose Auditorium Stage",
+  "dateCreated": "2009-09-25 14:32",
+  "description": "The stage section of the Rose Auditorium, currently populated with chalkboards (and Calculus). The rear wall of the stage is motorized and electronically controlled, allowing the large projection screen to be revealed when necessary and hidden when obtrusive.",
+  "licenseName": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 2.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 2.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "b41f73cbd41ab8dae6876438739ad321bc57150737c64be195c40ec3bb394f2a"
+}

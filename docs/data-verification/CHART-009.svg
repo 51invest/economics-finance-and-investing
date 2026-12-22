@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="chart009-title chart009-desc">
+  <title id="chart009-title">黄金白银相对变化 / Gold and silver relative change</title>
+  <desc id="chart009-desc">Two stacked panels from 2024-01 to 2026-09. The top panel indexes the monthly World Bank gold and silver prices, in nominal U.S. dollars per troy ounce, to 2024-01 = 100; gold ranges from 2023 to 5020 and silver from 22.7 to 92.1, so the index axis runs from 50 to 450. The bottom panel is the gold price divided by the silver price, in troy ounces of silver per troy ounce of gold, from 51.6069 to 100.8841.</desc>
+  <rect width="1000" height="680" fill="#ffffff" />
+  <text x="82" y="32" fill="#172a31" font-size="22" font-weight="700">黄金白银相对变化</text>
+  <text x="82" y="54" fill="#61737c" font-size="13">Gold and silver relative change · 2024-01 to 2026-09</text>
+  <text x="82" y="82" fill="#b58a3a" font-size="13" font-weight="650">Gold index, 2024-01 = 100</text>
+  <text x="312" y="82" fill="#7f8c93" font-size="13" font-weight="650">Silver index, 2024-01 = 100</text>
+  <text x="82" y="392" fill="#077769" font-size="13" font-weight="650">Gold / silver ratio, troy ounces of silver per troy ounce of gold</text>
+  <line x1="82" y1="322.00" x2="958" y2="322.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="326.00" text-anchor="end" fill="#61737c" font-size="12">50</text>
+<line x1="82" y1="294.75" x2="958" y2="294.75" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="298.75" text-anchor="end" fill="#61737c" font-size="12">100</text>
+<line x1="82" y1="267.50" x2="958" y2="267.50" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="271.50" text-anchor="end" fill="#61737c" font-size="12">150</text>
+<line x1="82" y1="240.25" x2="958" y2="240.25" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="244.25" text-anchor="end" fill="#61737c" font-size="12">200</text>
+<line x1="82" y1="213.00" x2="958" y2="213.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="217.00" text-anchor="end" fill="#61737c" font-size="12">250</text>
+<line x1="82" y1="185.75" x2="958" y2="185.75" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="189.75" text-anchor="end" fill="#61737c" font-size="12">300</text>
+<line x1="82" y1="158.50" x2="958" y2="158.50" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="162.50" text-anchor="end" fill="#61737c" font-size="12">350</text>
+<line x1="82" y1="131.25" x2="958" y2="131.25" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="135.25" text-anchor="end" fill="#61737c" font-size="12">400</text>
+<line x1="82" y1="104.00" x2="958" y2="104.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="108.00" text-anchor="end" fill="#61737c" font-size="12">450</text>
+  <line x1="82" y1="632.00" x2="958" y2="632.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="636.00" text-anchor="end" fill="#61737c" font-size="12">50</text>
+<line x1="82" y1="595.67" x2="958" y2="595.67" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="599.67" text-anchor="end" fill="#61737c" font-size="12">60</text>
+<line x1="82" y1="559.33" x2="958" y2="559.33" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="563.33" text-anchor="end" fill="#61737c" font-size="12">70</text>
+<line x1="82" y1="523.00" x2="958" y2="523.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="527.00" text-anchor="end" fill="#61737c" font-size="12">80</text>
+<line x1="82" y1="486.67" x2="958" y2="486.67" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="490.67" text-anchor="end" fill="#61737c" font-size="12">90</text>
+<line x1="82" y1="450.33" x2="958" y2="450.33" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="454.33" text-anchor="end" fill="#61737c" font-size="12">100</text>
+<line x1="82" y1="414.00" x2="958" y2="414.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="418.00" text-anchor="end" fill="#61737c" font-size="12">110</text>
+  <line x1="82.00" y1="104" x2="82.00" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="82.00" y1="414" x2="82.00" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="82.00" y="658" text-anchor="middle" fill="#61737c" font-size="12">2024-01</text>
+<line x1="246.25" y1="104" x2="246.25" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="246.25" y1="414" x2="246.25" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="246.25" y="658" text-anchor="middle" fill="#61737c" font-size="12">2024-07</text>
+<line x1="410.50" y1="104" x2="410.50" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="410.50" y1="414" x2="410.50" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="410.50" y="658" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
+<line x1="574.75" y1="104" x2="574.75" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="574.75" y1="414" x2="574.75" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="574.75" y="658" text-anchor="middle" fill="#61737c" font-size="12">2025-07</text>
+<line x1="739.00" y1="104" x2="739.00" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="739.00" y1="414" x2="739.00" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="739.00" y="658" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
+<line x1="903.25" y1="104" x2="903.25" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="903.25" y1="414" x2="903.25" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="903.25" y="658" text-anchor="middle" fill="#61737c" font-size="12">2026-07</text>
+<line x1="958.00" y1="104" x2="958.00" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="958.00" y1="414" x2="958.00" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="958.00" y="658" text-anchor="middle" fill="#61737c" font-size="12">2026-09</text>
+  <line x1="82" y1="104" x2="82" y2="322" stroke="#53676e" />
+<line x1="82" y1="322" x2="958" y2="322" stroke="#53676e" />
+  <line x1="82" y1="414" x2="82" y2="632" stroke="#53676e" />
+<line x1="82" y1="632" x2="958" y2="632" stroke="#53676e" />
+  <path d="M82.00,294.75 L109.38,295.04 L136.75,291.43 L164.13,286.79 L191.50,286.26 L218.88,286.93 L246.25,285.00 L273.63,283.07 L301.00,280.36 L328.38,277.17 L355.75,278.22 L383.13,278.30 L410.50,276.64 L437.88,271.68 L465.25,269.32 L492.63,263.03 L520.00,260.59 L547.38,259.41 L574.75,259.76 L602.13,259.01 L629.50,250.97 L656.88,240.52 L684.25,239.74 L711.63,233.79 L739.00,221.90 L766.38,214.74 L793.75,219.14 L821.13,222.75 L848.50,226.34 L875.88,235.96 L903.25,240.12 L930.63,231.06 L958.00,233.52" fill="none" stroke="#b58a3a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82.00,294.75 L109.38,295.23 L136.75,290.94 L164.13,283.80 L191.50,279.28 L218.88,278.80 L246.25,278.33 L273.63,281.42 L301.00,277.61 L328.38,272.14 L355.75,275.23 L383.13,275.95 L410.50,276.90 L437.88,272.62 L465.25,270.24 L492.63,272.62 L520.00,271.19 L547.38,263.57 L574.75,259.53 L602.13,258.34 L629.50,247.39 L656.88,231.68 L684.25,229.30 L711.63,200.98 L739.00,130.06 L766.38,154.34 L793.75,163.85 L821.13,168.61 L848.50,163.62 L875.88,190.51 L903.25,209.31 L930.63,193.60 L958.00,195.51" fill="none" stroke="#7f8c93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82.00,490.95 L109.38,489.87 L136.75,493.64 L164.13,505.69 L191.50,523.12 L218.88,528.16 L246.25,521.29 L273.63,498.78 L301.00,503.32 L328.38,512.01 L355.75,503.96 L383.13,501.29 L410.50,489.77 L437.88,487.01 L465.25,487.21 L492.63,450.56 L520.00,447.12 L547.38,475.26 L574.75,491.77 L602.13,493.32 L629.50,502.29 L656.88,515.20 L684.25,519.03 L711.63,562.37 L739.00,626.16 L766.38,590.96 L793.75,587.18 L821.13,587.67 L848.50,600.00 L875.88,583.36 L903.25,561.99 L930.63,568.61 L958.00,570.75" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="82" y="678" fill="#61737c" font-size="10">Sources: World Bank Commodity Price Data (The Pink Sheet), Monthly Prices, Gold and Silver, CC BY 4.0. Indexes are this site's arithmetic on source monthly observations. Internal preview; research review pending.</text>
+</svg>

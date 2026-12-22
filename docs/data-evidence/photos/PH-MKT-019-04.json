@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-MKT-019-04",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:20120929_Chicago_Board_of_Trade_Building_top.JPG",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/20120929_Chicago_Board_of_Trade_Building_top.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:20120929 Chicago Board of Trade Building top.JPG",
+  "institution": "Wikimedia Commons",
+  "author": "TonyTheTiger",
+  "credit": "Own work",
+  "dateCreated": "2012-09-29 15:04:30",
+  "description": "w:Chicago Board of Trade Building top",
+  "licenseName": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 3.0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "fd1f37adf434e855ca491a1c02a4d4fd588f3f70b82085943ea1653c72d5b071",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 3.0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "fd1f37adf434e855ca491a1c02a4d4fd588f3f70b82085943ea1653c72d5b071",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

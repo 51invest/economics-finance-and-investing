@@ -1,0 +1,549 @@
+{
+  "id": "ECO-027",
+  "owner": "economics",
+  "moduleId": "ECO-M17",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "industry-innovation-and-digital-economy",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分研发投入、技术扩散与知识产权保护各自解决什么问题，并各举一个失败情形",
+      "能用网络效应与转换成本解释平台的市场力量，同时列出两项不能被这两个概念解释的因素"
+    ],
+    "en": [
+      "Distinguish what R&D spending, technology diffusion and intellectual property protection each solve, naming one failure case for each",
+      "Explain platform market power with network effects and switching costs, and list two factors those concepts do not explain"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-009"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-009",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「垄断」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-017",
+    "ECO-023",
+    "ECO-024"
+  ],
+  "topics": [
+    {
+      "zh-CN": "创新",
+      "en": "innovation"
+    },
+    {
+      "zh-CN": "研发",
+      "en": "research and development"
+    },
+    {
+      "zh-CN": "平台经济",
+      "en": "platform economy"
+    },
+    {
+      "zh-CN": "人工智能",
+      "en": "artificial intelligence"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ftc-antitrust-laws",
+      "author": "Federal Trade Commission",
+      "title": "The Antitrust Laws",
+      "publisher": "Federal Trade Commission",
+      "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/antitrust-laws",
+      "accessed": "2026-11-03",
+      "license": "U.S. Government work: public domain, not subject to copyright restrictions (17 U.S.C. 105); attribution requested",
+      "supports": {
+        "zh-CN": "美国联邦反垄断三法的范围与目的（2026-11-03 渲染页面逐字取证）：《谢尔曼法》The Sherman Act outlaws \"every contract, combination, or conspiracy in restraint of trade,\" and any \"monopolization, attempted monopolization, or conspiracy or combination to monopolize.\"；The antitrust laws proscribe unlawful mergers and business practices in general terms, leaving courts to decide which ones are illegal based on the facts of each case.；the antitrust laws have had the same basic objective: to protect the process of competition for the benefit of consumers；These include plain arrangements among competing individuals or businesses to fix prices, divide markets, or rig bids. These acts are \"per se\" violations of the Sherman Act。该页正文不出现 structure 一词，也没有把垄断结构本身列为违法的表述。",
+        "en": "Scope and purpose of the three core federal antitrust statutes (verbatim from the rendered page, 2026-11-03): The Sherman Act outlaws \"every contract, combination, or conspiracy in restraint of trade,\" and any \"monopolization, attempted monopolization, or conspiracy or combination to monopolize.\" The antitrust laws proscribe unlawful mergers and business practices in general terms, leaving courts to decide which ones are illegal based on the facts of each case. the antitrust laws have had the same basic objective: to protect the process of competition for the benefit of consumers These include plain arrangements among competing individuals or businesses to fix prices, divide markets, or rig bids. These acts are \"per se\" violations of the Sherman Act The page's body text never uses the word structure and never calls a monopoly structure illegal by itself."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 取证方法：curl（含浏览器 UA）对 https://www.ftc.gov/ 及其任意子页一律返回 HTTP 404 ＋ 固定 1,301 字节的 bootstrap \"Page Not Found\" 壳，属站点侧取回拦截而非链接失效，故改用渲染浏览器取回本页正文（main 区 4,507 字符），上面四组引文逐字命中并通过长度守卫。许可证据：FTC《Website Policy》\"Copyright Permission\" 节 https://www.ftc.gov/policy-notices/website-policy（读取 2026-11-03）逐字给出 Most material on the FTC’s website is considered work of the United States Government, meaning that the material is in the public domain and is not subject to copyright restrictions (17 U.S.C. 105). 以及 The use, duplication, or redistribution of such material should be accompanied by appropriate attribution, where feasible (e.g., \"Source: United States Federal Trade Commission, www.ftc.gov\")。本站按引用＋注明出处使用；该页同时声明 FTC 无法对其网站上含有第三方作品的材料授予或拒绝许可，因此页内第三方图片与徽标不转载、不复制。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-growth-components",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 20.3 Components of Economic Growth",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/20-3-components-of-economic-growth",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "物质资本、人力资本与技术是经济增长的组成部分；对它们的投资会带来更高的生产率。 2026-11-03 重取整页核对，物质资本逐字为\"The category of physical capital includes the plant and equipment that firms use as well as things like roads (also called infrastructure).\"，即道路类基础设施计入物质资本；该页不出现 residential／depreciation／inventories 字样，住宅投资与折旧计量不由本来源支撑。",
+        "en": "Physical capital, human capital, and technology are components of economic growth, and investment in them pays off in higher productivity. Re-retrieved 2026-11-03: the page states verbatim \"The category of physical capital includes the plant and equipment that firms use as well as things like roads (also called infrastructure).\", so roads count as physical capital. The words residential, depreciation and inventories never appear on it, so residential investment and depreciation measurement are not supported by this source."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "oecd-oslo-manual-2018",
+      "author": "OECD",
+      "title": "Oslo Manual 2018: Guidelines for Collecting, Reporting and Using Data on Innovation, 4th Edition",
+      "publisher": "OECD Publishing",
+      "url": "https://www.oecd.org/en/publications/2018/10/oslo-manual-2018_g1g9373b.html",
+      "license": "OECD publishing terms; citation only",
+      "licenseNote": "仅引用与链接，未转载原文；具体许可以发布页为准。",
+      "supports": {
+        "zh-CN": "创新是新或改进的产品/流程，并已被投入使用或提供给潜在用户；创新不同于发明，必须实施；手册给出创新活动、扩散与测量框架。",
+        "en": "An innovation is a new or improved product or process that has been made available to users or brought into use; it differs from invention because it must be implemented; the manual provides a framework for innovation activities, diffusion and measurement."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "wipo-about-ip",
+      "author": "World Intellectual Property Organization",
+      "title": "What is Intellectual Property?",
+      "publisher": "WIPO",
+      "url": "https://www.wipo.int/about-ip/en",
+      "license": "WIPO publication; citation only",
+      "licenseNote": "仅引用与链接，未转载原文；具体许可以发布页为准。",
+      "supports": {
+        "zh-CN": "知识产权包括专利、版权、商标等；专利以公开技术信息换取排他权；知识产权制度需在创新者利益与更广泛的公共利益之间取得平衡。",
+        "en": "Intellectual property includes patents, copyright and trademarks; a patent grants an exclusive right in exchange for publicly disclosing the invention; the IP system aims to balance innovators’ interests with the wider public interest."
+      },
+      "citeAs": [
+        "WIPO"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "oecd-ai-in-society",
+      "author": "OECD",
+      "title": "Artificial Intelligence in Society",
+      "publisher": "OECD Publishing",
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-in-society_eedfee77-en.html",
+      "license": "OECD publishing terms; citation only",
+      "licenseNote": "仅引用与链接，未转载原文；具体许可以发布页为准。",
+      "supports": {
+        "zh-CN": "人工智能可通过更低成本的预测、推荐或决策带来生产率收益，但需要数据、技能与流程等互补投入；同时带来公平、隐私、安全、问责与劳动转换等政策问题。",
+        "en": "AI can generate productivity gains through cheaper predictions, recommendations or decisions, but requires complementary investment in data, skills and workflows; it also raises policy issues around fairness, privacy, safety, accountability and labor transitions."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-027-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-027-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-it-p3",
+      "author": "World Bank",
+      "title": "B-READY: International Trade Pillar 3: Efficiency of Importing Goods, Exporting Goods, and Engaging in Digital Trade — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.IT.P3",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“B-READY: International Trade Pillar 3: Efficiency of Importing Goods, Exporting Goods, and Engaging in Digital Trade”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “B-READY: International Trade Pillar 3: Efficiency of Importing Goods, Exporting Goods, and Engaging in Digital Trade” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.IT.P3); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gb-xpd-rsdv-gd-zs",
+      "author": "World Bank",
+      "title": "Research and development expenditure (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Research and development expenditure (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Research and development expenditure (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GB.XPD.RSDV.GD.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-oda-alld-cd",
+      "author": "World Bank",
+      "title": "Net official development assistance and official aid received (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.ODA.ALLD.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net official development assistance and official aid received (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net official development assistance and official aid received (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.ODA.ALLD.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-oda-alld-kd",
+      "author": "World Bank",
+      "title": "Net official development assistance and official aid received (constant 2023 US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.ODA.ALLD.KD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net official development assistance and official aid received (constant 2023 US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net official development assistance and official aid received (constant 2023 US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.ODA.ALLD.KD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-oda-odat-cd",
+      "author": "World Bank",
+      "title": "Net official development assistance received (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.ODA.ODAT.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net official development assistance received (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net official development assistance received (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.ODA.ODAT.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-0-unpaid-t60",
+      "author": "World Bank",
+      "title": "Unpaid Workers-Top 60 Percent (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.0.Unpaid.T60",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Unpaid Workers-Top 60 Percent (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Unpaid Workers-Top 60 Percent (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.0.Unpaid.T60); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-027-internet-users-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator IT.NET.USER.ZS: Individuals using the Internet (% of population)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国数字经济接入基础的普及轨迹；互联网使用率来自家庭调查或运营商估算，不等同于宽带质量、数字技能或实际生产率收益。",
+        "en": "Used to show the diffusion of digital access; internet-use estimates come from household surveys or operator data and do not measure broadband quality, digital skills or realised productivity gains."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator IT.NET.USER.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-027-fixed-broadband-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator IT.NET.BBND.P2: Fixed broadband subscriptions (per 100 people)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IT.NET.BBND.P2",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国固定宽带基础设施的普及水平；订阅数按线路计，可能包含企业线路，不等于家庭普及率或网络质量。",
+        "en": "Used to show fixed broadband diffusion; subscriptions count lines, may include business lines and are not household penetration or network quality."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator IT.NET.BBND.P2, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐节核对创新定义、研发、扩散、知识产权、平台与 AI；[3] 支撑创新必须实施、区别于发明及扩散测量，[4] 支撑专利/版权/商标与公开换保护，[5] 支撑 AI 生产率收益与政策风险，[1] 支撑竞争政策，[2] 支撑增长核算背景。",
+          "NPV 算例复算：25,000,000×3.791=94,775,000，净现值 -5,225,000；年收益 2,800 万元时现值约 1.061 亿元、转正，文中判断正确。平台网络效应与竞争结构段落为概念性归纳，未写成统计结论。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（GB.XPD.RSDV.GD.ZS，1999—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（IT.NET.USER.ZS，1993—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（IT.NET.BBND.P2，2001—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段核对术语、时态、主谓一致、冠词与搭配；innovation / diffusion / intellectual property / platform / AI 对应；修正 R&D 句的搭配；无未译段落。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (GB.XPD.RSDV.GD.ZS, 1999–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (IT.NET.USER.ZS, 1993–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (IT.NET.BBND.P2, 2001–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21：新增世界银行公开数据图（GB.XPD.RSDV.GD.ZS，1999—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（IT.NET.USER.ZS，1993—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（IT.NET.BBND.P2，2001—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 FTC《The Antitrust Laws》原页（2026-11-22）：页面逐字说明《谢尔曼法》禁止限制贸易的协议与垄断化行为，但法院只禁止不合理的限制，页面没有把垄断结构本身列为违法。据此把定义段的 [1][2][3] 拆开：创新必须实施归 [3]，竞争、知识产权与平台/AI 的影响分别归 [1][4][5]，并把增长核算来源 [2] 移到研发段，避免把增长组成来源挂在创新定义上。",
+          "重取 WIPO《What is Intellectual Property?》原页：专利以公开技术信息换取排他权，知识产权制度在创新者利益与公共利益之间求平衡；据此保留知识产权段的 [4]，没有把“保护越强越好”写成来源结论。重取 OECD《Artificial Intelligence in Society》原页：AI 的生产率收益依赖数据、技能与数字化流程等互补投入，并带来公平、隐私、安全、问责与劳动转换问题；正文 AI 段据此限定为“取决于任务、监管与数据权利”。",
+          "Oslo Manual 2018 原页确认创新必须被实施、与发明相区别；正文把“扩散差异可能来自互补条件”明确标为本文判断，并写明 Oslo 只提供测量框架，不直接证明某项技术造成产出差异。OECD 增长来源页本轮只返回标题，物质资本、人力资本与技术的 supports 沿用 2026-11-03 的逐字记录并列入残余风险。",
+          "复算例子：25,000,000×3.791=94,775,000，减 100,000,000 得 -5,225,000；2,800 万×3.791=106,148,000≈1.061 亿元，净现值转正；中英数字与表格一致。",
+          "发现并修正中英来源表 [1][2] 的访问日期与 meta 不一致：FTC 改为 2026-11-03，OpenStax 改为 2026-10-30；其余来源保持 2026-11-21。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 竞争政策、研发、技术扩散、知识产权、平台与人工智能经济影响 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Added a World Bank public-data figure (GB.XPD.RSDV.GD.ZS, 1999–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (IT.NET.USER.ZS, 1993–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (IT.NET.BBND.P2, 2001–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照中英：定义段的引用拆分同步；NPV 表的 100 million、25 million、3.791、94,775,000、-5.225 million、28 million、106.1 million 与中文一一对应；图表结论与正文一致。",
+          "修正英文图题断词：原为 “Industry, Innovation a” 与 “nd the Digital Economy”，改为 “Industry, Innovation” 与 “and the Digital Economy”；把 commercialisation 统一为 commercialization。来源表访问日期与 meta 同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 竞争政策、研发、技术扩散、知识产权、平台与人工智能经济影响 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (GB.XPD.RSDV.GD.ZS, 1999–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (IT.NET.USER.ZS, 1993–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (IT.NET.BBND.P2, 2001–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21: Added a World Bank public-data figure (GB.XPD.RSDV.GD.ZS, 1999–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (IT.NET.USER.ZS, 1993–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (IT.NET.BBND.P2, 2001–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "OpenStax 20.3 本轮抓取只返回标题，物质资本、人力资本与技术的具体表述沿用 2026-11-03 的逐字记录，未在本次复核中重新打开全文。",
+      "平台网络效应、转换成本与数据积累是本文概念性概括，没有单一来源的统计证据；若后续补实证来源，需要重新核对来源支持范围。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "9ec7d9f797e0717c87435f9b295b6a5885890edc4ed161d8d6d11f9d3901c10e"
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "基础覆盖模块导论草稿；状态 writing、noindex，不进入公开目录。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

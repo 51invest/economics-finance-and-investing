@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-FIN-063-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Australasia,_Ballina,_New_South_Wales_QUT-6738.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Bank_of_Australasia%2C_Ballina%2C_New_South_Wales_QUT-6738.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Bank of Australasia, Ballina, New South Wales QUT-6738.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Jack Bain",
+  "credit": "https://digitalcollections.qut.edu.au/6738/",
+  "dateCreated": "1931 date QS:P571,+1931-00-00T00:00:00Z/9",
+  "description": "Jack Bain worked for the Bank of Australasia and worked in many branches over his career from the 1920s to his retirement in 1966. Ballina is a town in the Northern Rivers region of New South Wales, Australia, and the seat of the Ballina Shire local government area. The town lies on the Richmond River and serves as a gateway to Byron Bay. (Wikipedia) Ballina is located on the ancestral land of the Bundjalung people, the original inhabitants. Archaeological evidence demonstrates Bundjalung occupation of the region for at least 6000 years. (Wikipedia)",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "12f9b88d5eae161dda6ea83d3f6b901ec1f1c1910d4b5811bd08ed6256d39c74",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "12f9b88d5eae161dda6ea83d3f6b901ec1f1c1910d4b5811bd08ed6256d39c74",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

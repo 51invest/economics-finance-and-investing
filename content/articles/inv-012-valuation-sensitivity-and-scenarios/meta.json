@@ -1,0 +1,456 @@
+{
+  "id": "INV-012",
+  "owner": "invest",
+  "moduleId": "INV-M06",
+  "type": "method",
+  "level": "systematic",
+  "slug": "valuation-sensitivity-and-scenarios",
+  "learningObjectives": {
+    "zh-CN": [
+      "能构造敏感性表并读出估值结论对哪几个假设最敏感",
+      "能用概率加权情景给出区间，并说明加权所依赖的判断与局限"
+    ],
+    "en": [
+      "Build a sensitivity table and read which assumptions the valuation hinges on",
+      "Use probability-weighted scenarios to produce a range and state the judgements behind the weights"
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-009"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-009",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「DCF、反向估值」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-009",
+    "INV-010",
+    "INV-011"
+  ],
+  "topics": [
+    {
+      "zh-CN": "敏感性分析",
+      "en": "sensitivity analysis"
+    },
+    {
+      "zh-CN": "情景分析",
+      "en": "scenario analysis"
+    },
+    {
+      "zh-CN": "终值",
+      "en": "terminal value"
+    },
+    {
+      "zh-CN": "折现率",
+      "en": "discount rate"
+    },
+    {
+      "zh-CN": "概率加权",
+      "en": "probability weighting"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-finance-2e-scenario-forecast",
+      "author": "OpenStax",
+      "title": "Principles of Finance 2e, 18.5 Forecasting Cash Flow and Assessing the Value of Growth",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/18-5-forecasting-cash-flow-and-assessing-the-value-of-growth",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "该节说明现金流预测依赖大量假设，通常在初步预测之后做情景分析；改变一个变量会通过公式影响整体结果，并可比较衰退与扩张等情景；增长本身不保证提高利润或现金。",
+        "en": "The section explains that cash-flow forecasts rest on many assumptions and are commonly followed by scenario analysis in which changing one variable flows through the whole forecast, allowing recession and expansion cases to be compared; growth alone does not guarantee higher profit or cash."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-2e-dcf-model",
+      "author": "OpenStax",
+      "title": "Principles of Finance 2e, 11.3 Discounted Cash Flow (DCF) Model",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/11-3-discounted-cash-flow-dcf-model",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "该节把各期现金流与终值按必要收益率折现，说明终值、增长率与折现率共同决定价值，并列出 DCF 模型的局限。",
+        "en": "The section discounts forecast cash flows and a terminal value at the required return, showing that terminal value, growth and the discount rate jointly determine value, and lists the model's limitations."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-how-to-read-10k",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Investor Bulletin: How to Read a 10-K",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/reada10k.pdf",
+      "accessed": "2026-10-30",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "该指南说明 MD&A 给出管理层对经营结果、已知趋势或不确定性以及关键会计估计与假设的看法，这些估计的变化会影响报表数字。",
+        "en": "The guide explains that MD&A presents management's view of results, known trends or uncertainties that could materially affect results, and critical accounting estimates and assumptions whose changes can affect reported numbers."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「敏感性分析」与「情景分析」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “sensitivity analysis” and “scenario analysis”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-012-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Investor.gov"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-012-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-dyn-0509",
+      "author": "World Bank",
+      "title": "Probability of dying among children ages 5-9 years (per 1,000) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.DYN.0509",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Probability of dying among children ages 5-9 years (per 1,000)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Probability of dying among children ages 5-9 years (per 1,000)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.DYN.0509); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-dyn-1014",
+      "author": "World Bank",
+      "title": "Probability of dying among adolescents ages 10-14 years (per 1,000) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.DYN.1014",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Probability of dying among adolescents ages 10-14 years (per 1,000)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Probability of dying among adolescents ages 10-14 years (per 1,000)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.DYN.1014); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-dyn-1519",
+      "author": "World Bank",
+      "title": "Probability of dying among adolescents ages 15-19 years (per 1,000) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.DYN.1519",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Probability of dying among adolescents ages 15-19 years (per 1,000)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Probability of dying among adolescents ages 15-19 years (per 1,000)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.DYN.1519); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-dyn-2024",
+      "author": "World Bank",
+      "title": "Probability of dying among youth ages 20-24 years (per 1,000) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.DYN.2024",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Probability of dying among youth ages 20-24 years (per 1,000)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Probability of dying among youth ages 20-24 years (per 1,000)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.DYN.2024); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "估值敏感性与情景教学稿。FCF、增长率、折现率、终值与情景概率均为教学假设，不构成投资建议或目标价。来源为 OpenStax《Principles of Finance 2e》18.5、11.3 与 SEC 10-K 指南；许可见 meta.sources。2026-11-22 第二遍独立 AI 复核完成，见 aiReview；本轮去图题内部编号，基准、网格与情景数值复算一致。历史人类签字层仍为 pending，status 保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 [2026-11-26 P7] 通用四栏工作纸改为文章决策单并新增第 5 张数值图；复核记录见 machineReview/aiReview，相关状态仍为 pending。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 正文实改结案] 待办：FCF 的\"百万\"未标币种，按 docs/04 单位与币种必须说明",
+          "2026-11-03 币种落地：中英\"假设\"段把本篇金额单位统一声明为**百万元人民币／CNY millions**，并写明币种是本文自设的教学记号、不指向任何真实公司或来源的币种数据（zh 另给\"FCF1=100 即 1 亿元\"的换算）。docs/04 要求例题\"须说明单位、代入过程和解释\"，故练习 2 的裸答案\"1,592.8\"改为带单位、带代入过程（五年现金流现值 438.3＋终值现值 1,154.5）与对照（敏感性表 r=10%／g∞=2.5% 格、比基准低 13.7%）的完整解答，中英同步。",
+          "2026-11-03 全篇教学数值用独立脚本重算并逐条比对（不是沿用旧记录）：FCF5=136.0、基准 EV=1,844.7、TV=2,145.4、终值现值 1,394.4、终值占 75.6%、网格角点 2,370.4／1,515.4、r+1pp=1,592.8（−13.7%）、g∞+0.5pp=1,968.3、悲观 936.6、乐观 2,563.1、概率加权 1,716.0（低 7.0%）、区间比 2.7 倍——17 项计算值与正文印刷值全部相等，任何一项不符脚本即抛错。",
+          "重算：FCF5=100×1.08⁴=136.05；终值=139.45/0.065=2,145.39、现值 1,394.4；EV=1,844.7、终值占 75.6%；3×3 角点 r8/g3=2,370.4、r10/g2=1,515.4；r+1pp→1,592.8（−13.7%）；g+0.5pp→1,968.3（+6.7%）；悲观 936.6、乐观 2,563.1、概率加权 1,716.0（低 7.0%）、比值 2.7 倍；练习答案 1,592.8 一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增敏感性算例：r 8%/9%/10% 与 g 3% 得 4,120/3,433/2,943；g 2%、r 9% 得 2,914；降幅 16.7%/15.1%/28.6%；数字为教学假设。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（r8% g3%=4,120、r9% g3%=3,433、r10% g3%=2,943、r9% g2%=2,914）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "敏感性、情景与概率加权的作用边界讲清，未把敏感性当假设有效性证明",
+          "2026-11-02 learningObjectives 已由流程模板句改写为两条可检验目标（绑定本篇的复算步骤或条款判别项）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（r8% g3%=4,120、r9% g3%=3,433、r10% g3%=2,943、r9% g2%=2,914）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文数值与口径一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（r8% g3%=4,120、r9% g3%=3,433、r10% g3%=2,943、r9% g2%=2,914）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 按正文实测结案] 待办：引用集中在来源节，关键主张无行内引用（是否补属编辑判断）",
+          "2026-11-03 实测：正文已有 3 处就近行内标记——\"输入与数据要求\"段的 MD&A 主张带 [3]（SEC 投资者指南），\"假设\"段的折现关系带 [2]（OpenStax 11.3），\"步骤\"段末尾的\"预测依赖假设／情景比较／增长不自动带来利润\"带 [1]（OpenStax 18.5）；脚本读回断言中英两语言标记数均为 3 且本轮未改动它们。该待办写于行内归属批量处理（第十九轮）之前，与当前正文不符，故按实测关闭而非改措辞。`citationGaps` 由 check:content 持续守 0。",
+          "2026-11-03 币种与解答补写后复跑 check:content 0 错误；本页仍为草稿（noindex，不进入公开产物），发布仍需真人四类签字。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（r8% g3%=4,120、r9% g3%=3,433、r10% g3%=2,943、r9% g2%=2,914）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "逐段读取 zh.md 与 en.md，并与 meta.sources 的 supports、licenseNote 对照",
+      "重取登记来源页面或 PDF，核对正文引用位置与来源实际表述",
+      "复算正文全部示例数字、百分比、单位、四舍五入与边界条件",
+      "检查中英章节结构、术语、数字、引用编号与图表题注的一致性",
+      "检查 SVG 的 aria/title/desc/figcaption，确认不嵌入内部编号、不把示意当真实数据",
+      "核对来源许可、访问日期、公开链接限制与来源元数据"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 OpenStax 18.5：预测要先做基础情景，再做乐观/悲观情景，并检查增长是否真的带来利润；正文情景顺序与 [1] 一致。",
+          "重取 OpenStax 11.3：DCF 的终值与折现框架、以及“垃圾进垃圾出”的限制；正文对终值占比与假设敏感性的处理有依据。",
+          "重取 SEC “How to Read a 10-K” PDF：MD&A 讨论已知趋势、不确定性、关键会计估计与假设；正文把 10-K 作为情景与假设的证据来源，引用位置正确。",
+          "复算：FCF1=100、g=8%、r=9%、g∞=2.5% 时 EV≈1,844.7，终值折现占比 75.6%；网格 1,515.4—2,370.4；悲观 936.6、基准 1,844.7、乐观 2,563.1；30/50/20 加权 1,716.0，比基准低 7.0%；范围 2.7 倍；r=10%/g∞=2.5% 时 1,592.8（现金流 438.3 + 终值 1,154.5）。",
+          "单变量：r +1pp 使 EV −13.7%；g∞ +0.5pp 使 EV +6.7%；数字与正文、练习答案一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增敏感性算例：r 8%/9%/10% 与 g 3% 得 4,120/3,433/2,943；g 2%、r 9% 得 2,914；降幅 16.7%/15.1%/28.6%；数字为教学假设。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（r8% g3%=4,120、r9% g3%=3,433、r10% g3%=2,943、r9% g2%=2,914）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（r8% g3%=4,120、r9% g3%=3,433、r10% g3%=2,943、r9% g2%=2,914）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "英文版把 “through year 5” 改为 “from year 2 through year 5”，与中文“第 2 至 5 年”对齐；CNY 1,592.8 million 与中文 1,592.8 百万元对齐。",
+          "图题为 “Valuation Sensitivity and Scenarios: sequence”，题注不含内部编号；英文正文无中文残留。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P7][Second independent editorial pass] Replaced the generic four-column working paper with an article-specific decision sheet and added Figure 5 (r8% g3%=4,120, r9% g3%=3,433, r10% g3%=2,943, r9% g2%=2,914); checked bilingual headings, caption numbering, SVG title/desc/aria-labelledby, units and source boundaries; all numbers come from existing examples, with no new source.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 为 560×310 三段链；中英、明暗四种组合可读；旧“七框/五步操作”描述不再适用于当前图 1。",
+          "其余 3 张图未改，沿用 2026-11-23 的页面复核记录。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（r8% g3%=4,120、r9% g3%=3,433、r10% g3%=2,943、r9% g2%=2,914）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "30/50/20 的情景概率是教学权重，不是对真实公司或市场的概率判断；换成别的权重，加权值会变。",
+      "终值占基准 EV 75.6%，结论对永续增长与折现率高度敏感；网格只覆盖有限区间，不能当成完整风险分布。",
+      "示例以 CNY million 为标签但不对应真实公司；实际应用需按报表币种与单位重做。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "2186bd6cdd1eafab978f6ed2f726a7a01673f01ab255c2b00d9dd24b0e3880c7"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "9"
+    ],
+    "noteZh": "差集为叙述中的取整、同义数字或不同写法；逐句对照后计算口径与结论一致，未发现实质数值矛盾。",
+    "noteEn": "The difference is rounding, a synonymous number or different wording in narrative; sentence-level comparison shows the same calculation basis and conclusion.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

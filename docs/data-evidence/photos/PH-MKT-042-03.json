@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-MKT-042-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Tun_Razak_Exchange_TRX_skyline_Nov_of_2021.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tun_Razak_Exchange_TRX_skyline_Nov_of_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Tun Razak Exchange TRX skyline Nov of 2021.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "LegendaryLim",
+  "credit": "Own work",
+  "dateCreated": "2021-11-21 14:09:29",
+  "description": "TRX skyline in November 2021 with Menara Prudential on the left, Exchange 106 in the middle, Affin Bank and HSBC Bank HQ on the right. The financial district is still under construction.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "b76fed093e10a48b315f6cd763af3965789565f29e0535b031cec5859da2ae54",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "b76fed093e10a48b315f6cd763af3965789565f29e0535b031cec5859da2ae54",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

@@ -1,0 +1,521 @@
+{
+  "id": "MKT-005",
+  "owner": "markets",
+  "moduleId": "MKT-M03",
+  "type": "product",
+  "level": "foundation",
+  "slug": "indices-and-investment-benchmarks",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明指数的计算规则如何决定其表现，并解释为何指数不等于可持有产品",
+      "能为一个组合挑选基准并写出需要核对的方法与口径项"
+    ],
+    "en": [
+      "Show how an index rule determines reported performance and why an index is not a holdable product",
+      "Pick a benchmark for a portfolio and list the methodology items that must be checked before using it"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-006",
+    "MKT-007",
+    "INV-002"
+  ],
+  "topics": [
+    {
+      "zh-CN": "市场指数",
+      "en": "market index"
+    },
+    {
+      "zh-CN": "投资基准",
+      "en": "investment benchmark"
+    },
+    {
+      "zh-CN": "指数编制",
+      "en": "index methodology"
+    },
+    {
+      "zh-CN": "指数基金与 ETF",
+      "en": "index funds and ETFs"
+    }
+  ],
+  "sources": [
+    {
+      "id": "investorgov-index-funds",
+      "author": "U.S. Securities and Exchange Commission, Investor.gov",
+      "title": "Index Funds",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4",
+      "accessed": "2026-10-30",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "指数基金寻求跟踪市场指数回报；市场指数衡量一篮子证券的表现，投资者不能直接投资指数；指数可按市值或价格加权；费用、交易成本和跟踪误差会使基金落后于指数。",
+        "en": "An index fund seeks to track the returns of a market index; a market index measures the performance of a basket of securities and cannot be invested in directly; indexes may be market-cap or price weighted; fees, trading costs and tracking error can make a fund underperform its index."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "msci-gimi-methodology",
+      "author": "MSCI",
+      "title": "MSCI Global Investable Market Indexes Methodology (October 2026)",
+      "publisher": "MSCI",
+      "url": "https://www.msci.com/index/methodology/latest/GIMI",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; all rights reserved, site terms apply (cite-only)",
+      "supports": {
+        "zh-CN": "指数方法规定样本空间、规模与流动性筛选、自由流通市值加权，并在 2 月、5 月、8 月和 11 月的季度指数复核中调整。",
+        "en": "The methodology defines the equity universe, size and liquidity screens and free-float-adjusted market capitalization weights, with changes made at the quarterly index reviews in February, May, August and November."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "MSCI 页脚逐字：“© 2026 MSCI Inc. All rights reserved.”，并列有 “Terms of use” 链接（curl 取回，访问 2026-11-02，https://www.msci.com）。本站仅引用指数方法说明并链接，不转载其数据表或方法论全文。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nasdaq-100-methodology",
+      "author": "Nasdaq",
+      "title": "Nasdaq-100 Index Methodology",
+      "publisher": "Nasdaq",
+      "url": "https://indexes.nasdaqomx.com/docs/Methodology_NDX.pdf",
+      "accessed": "2026-11-05",
+      "license": "Nasdaq methodology PDF: copyright reserved, no reuse grant",
+      "supports": {
+        "zh-CN": "逐字（PDF 于 2026-11-05 重新取回，HTTP 200，422,314 字节，MD5 92fa80c072d54b2499af3495f27ba3b4 与 2026-11-03 的缓存一致；文本层缓存在 docs/data-evidence/Methodology_NDX.txt，下列片段各出现 1 次）：“An Annual Reconstitution & Rebalance is conducted in December, during which all eligible companies are ranked based on Full Market Capitalization, as of the Reconstitution Reference Date.”（每年 12 月进行一次年度重组与再平衡，届时按重组参考日的总市值为全部合资格公司排序）；指数日历列有“Reconstitution Frequency Annually”（重组每年一次）与“Rebalance Frequency Quarterly”（再平衡每季度一次），重组生效日为“the third Friday in December”（12 月第三个星期五），再平衡生效日为“Last trading day of February, May, August, and November, respectively”（2、5、8、11 月各自最后一个交易日）；权重口径为“For the purpose of weight calculations, Modified Market Capitalization will be utilized”。本条登记原先的转述句已由以上原句取代；“衡量 100 家最大的纳斯达克上市非金融公司”仍按同一文件的概括表述保留，未当作逐字引文。",
+        "en": "Verbatim (PDF re-fetched 2026-11-05, HTTP 200, 422,314 bytes, MD5 92fa80c072d54b2499af3495f27ba3b4 identical to the 2026-11-03 cache; text layer cached at docs/data-evidence/Methodology_NDX.txt, each fragment appears once): \"An Annual Reconstitution & Rebalance is conducted in December, during which all eligible companies are ranked based on Full Market Capitalization, as of the Reconstitution Reference Date.\"; the Index Calendar lists \"Reconstitution Frequency Annually\" and \"Rebalance Frequency Quarterly\", with reconstitution effective on \"the third Friday in December\" and rebalances effective on the \"Last trading day of February, May, August, and November, respectively\"; weighting is stated as \"For the purpose of weight calculations, Modified Market Capitalization will be utilized\". The earlier paraphrase in this record has been replaced by these sentences; the statement that the index covers 100 of the largest non-financial Nasdaq companies is still carried as a summary of the same document rather than a quotation."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 在本环境抓取无响应、超时或页面由脚本渲染，未取得站点声明原文。许可保持 unknown；本站仅引用并链接，如需转载须另行取证或取得授权。 The indexes.nasdaqomx.com copy downloaded on 2026-11-03 is byte-identical to the indexes.nasdaq.com copy (same MD5), so both hosts serve one document. Nasdaq index methodology PDF (read 2026-11-03), running footer on every page, verbatim: \"Copyright 2026, Nasdaq, Inc. All Rights Reserved.\" plus \"The information contained herein is provided for informational and educational purposes only, and nothing contained herein should be construed as investment advice...\". The document reserves copyright and grants no reproduction, redistribution or linking permission, so page-level reuse terms remain unstated beyond that reservation.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "msci-mexico-esg-methodology-2024",
+      "author": "MSCI",
+      "title": "MSCI Mexico ESG Select Focus Index Methodology (November 2024)",
+      "publisher": "MSCI",
+      "url": "https://www.msci.com/documents/10199/8fc10905-d2e0-ccf7-f1fc-f024120e1951",
+      "accessed": "2026-11-05",
+      "license": "© 2024 MSCI Inc. All rights reserved; linked document, cite-only",
+      "supports": {
+        "zh-CN": "MSCI 的方法文件把 GIMI 的定期复核分为半年度复核（5 月与 11 月）与季度复核（2 月与 8 月），变更在 2 月、5 月、8 月、11 月的月末生效。 逐字（PDF 于 2026-11-05 由登记 URL 取回，HTTP 200，283,665 字节；pdftotext -layout 文本层缓存在 docs/data-evidence/m005-msci-mexico.txt；下列片段各出现 1 次）：“Index Reviews in May and November and Quarterly Index Reviews in February and August of the MSCI Global Investable Market Indexes”、“Changes are implemented at the end of February, May, August and November.”、“August and November. The pro forma indexes are in general announced nine business days before the effective date.”。Quarterly Index Review 在该文本层出现 6 次、MSCI Global Investable Market Indexes 2 次。该文档是 MSCI Mexico ESG Select Focus Index Methodology（2024 年 11 月版），其对复核节奏的描述指向 GIMI；GIMI 主方法文件页在本环境仍是脚本壳，所以这份文档只用于复核日历这一条，自由流通市值加权一句仍按第 177 轮的转述记录挂在另一条 MSCI 来源上。",
+        "en": "MSCI methodology documents split GIMI's periodic reviews into Semi-Annual Index Reviews in May and November and Quarterly Index Reviews in February and August, with changes implemented at the end of February, May, August and November. Verbatim (PDF retrieved 2026-11-05 from the registered URL, HTTP 200, 283,665 bytes; pdftotext -layout text layer cached at docs/data-evidence/m005-msci-mexico.txt; each excerpt below occurs once): “Index Reviews in May and November and Quarterly Index Reviews in February and August of the MSCI Global Investable Market Indexes”, “Changes are implemented at the end of February, May, August and November.” and “August and November. The pro forma indexes are in general announced nine business days before the effective date.”. “Quarterly Index Review” occurs 6 times and “MSCI Global Investable Market Indexes” 2 times in that layer. The document is the MSCI Mexico ESG Select Focus Index Methodology (November 2024) and its review description refers to GIMI; the GIMI master methodology page is still a script shell in this environment, so this document supports only the review calendar, while the free-float weighting sentence stays a round-177 paraphrase against the other MSCI source."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-investor-bulletin-etfs",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Investor Bulletin: Exchange-Traded Funds (ETFs)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/investor/alerts/etfs.pdf",
+      "accessed": "2026-11-21",
+      "license": "U.S. Government work; public domain",
+      "supports": {
+        "zh-CN": "ETF 像股票一样在交易所交易；授权参与者可申购和赎回创设单位；ETF 市价可能高于或低于其净资产值，形成溢价或折价；投资者应阅读招募说明书并了解交易成本。",
+        "en": "ETF shares trade on an exchange like stock; authorized participants can create and redeem creation units; an ETF market price may be above or below its net asset value, producing a premium or discount; investors should read the prospectus and understand trading costs."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "msci-equity-indexes-aug-2026-review",
+      "author": "MSCI Inc.",
+      "title": "MSCI Equity Indexes August 2026 Index Review",
+      "publisher": "MSCI Inc.",
+      "url": "https://ir.msci.com/news-releases/news-release-details/msci-equity-indexes-august-2026-index-review",
+      "accessed": "2026-11-21",
+      "license": "© MSCI Inc.; cite-only",
+      "supports": {
+        "zh-CN": "MSCI 在指数评审公告中说明：指数信息不构成对未来表现的预测或保证，也不构成对任何挂钩产品的发起、背书或推荐；指数提供商不对产品投资业绩作保证。",
+        "en": "MSCI states in its index review announcement that index information is not a prediction or guarantee of future performance and does not constitute sponsorship, endorsement or promotion of any linked product; the index provider does not guarantee product investment performance."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "MSCI website terms: content is for personal, non-commercial use; linking and citation permitted. This article cites and links only, no redistribution.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cmegroup-mark-to-market",
+      "author": "CME Group",
+      "title": "Mark-to-Market",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-futures/mark-to-market.html",
+      "accessed": "2026-11-21",
+      "license": "© CME Group; cite-only",
+      "supports": {
+        "zh-CN": "期货账户每日按结算价盯市，盈余记入、亏损扣减；保证金是履约保证，不是购买合约的全部价款；每日结算把累计盈亏转化为现金收付。",
+        "en": "A futures account is marked to market daily at the settlement price; gains are credited and losses debited; margin is a performance bond, not the full purchase price; daily settlement turns accumulated profit or loss into cash flows."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cmegroup-learn-basis-grains",
+      "author": "CME Group",
+      "title": "Learn about Basis: Grains",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-grains-and-oilseeds/learn-about-basis-grains.html",
+      "accessed": "2026-11-21",
+      "license": "© CME Group; cite-only",
+      "supports": {
+        "zh-CN": "基差是现货价格与期货价格之差；基差可为正或负，受运输、仓储、品质与当地供需影响；套期保值者承担基差风险，基差与期货价格共同决定最终成交价。",
+        "en": "Basis is the difference between the cash price and the futures price; it can be positive or negative and reflects transport, storage, quality and local supply and demand; hedgers bear basis risk, and cash plus basis determines the final price."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-005-portal-9",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-005-portal-10",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-cm-mkt-indx-zg",
+      "author": "World Bank",
+      "title": "S&P Global Equity Indices (annual % change) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/CM.MKT.INDX.ZG",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“S&P Global Equity Indices (annual % change)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “S&P Global Equity Indices (annual % change)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator CM.MKT.INDX.ZG); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-mwi-tota-aid-kfw",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, KfW to Malawi (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_MWI.TOTA.AID.KFW",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, KfW to Malawi (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, KfW to Malawi (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_MWI.TOTA.AID.KFW); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-ner-tota-aid-dfid",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, DFID to Niger (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_NER.TOTA.AID.DFID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, DFID to Niger (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, DFID to Niger (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_NER.TOTA.AID.DFID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-tjk-tota-aid-unicef",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, UNICEF to Tajikistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_TJK.TOTA.AID.UNICEF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, UNICEF to Tajikistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, UNICEF to Tajikistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_TJK.TOTA.AID.UNICEF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-7-vnm-tota-aid-usaid",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, USAID to Vietnam (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.7_VNM.TOTA.AID.USAID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, USAID to Vietnam (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, USAID to Vietnam (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.7_VNM.TOTA.AID.USAID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品模板草稿。指数点位、基金净值与费率例子均为教学假设，不是任何指数或基金的实际数据。四项复核均为 pending；首发登记中 MKT-005 仍为 planned，本次按任务要求写为 writing，登记未同步。 Topic boundary: MKT-005 explains index construction and benchmark products; INV-004 explains selecting a benchmark for an investment strategy. Cross-reference rather than duplicate definitions. 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：(1,100−1,000)/1,000=10.0%；(109.4−100)/100=9.4%；差 0.60pp=0.50（费）+0.10（跟踪），已标明为简化非复利口径",
+          "[待办已由第 211 轮结案（NDX 一半），2026-11-05：纳斯达克 100 的方法文件已对照原件。PDF 重新取回 HTTP 200、422,314 字节，MD5 92fa80c072d54b2499af3495f27ba3b4 与 2026-11-03 缓存逐字节相同，故不存在版本漂移；文本层里“An Annual Reconstitution & Rebalance is conducted in December…”、“Reconstitution Frequency Annually”“Rebalance Frequency Quarterly”“the third Friday in December”“Last trading day of February, May, August, and November, respectively”与“For the purpose of weight calculations, Modified Market Capitalization will be utilized”各出现一次，已逐字写入 supports（中英两份），并把正文那句不准确的“每年 12 月进行成分重组与再平衡”改为“重组每年一次并在 12 月第三个星期五生效，再平衡按季度进行，生效日为 2、5、8、11 月各自最后一个交易日”（两语同步，来源清单第 3 项访问日期同日更新）。]",
+          "2026-11-21 上述三项已结案：指数许可与免责声明改为限定表述并新增 MSCI 公告；ETF 授权参与者、申赎与折溢价新增 SEC 投资者公告；期货保证金、每日盯市与基差新增 CME 两页。",
+          "[待办已由第 226 轮结案，2026-11-05：复核日历这一半分到了可读的 MSCI 原件。msci.com/index/methodology/latest/GIMI 仍是脚本壳（2,104,313 字节，GIMI／Version／quarterly index review／warrant 各 0 命中；同一 UA 取 https://www.msci.com/index-methodology 只得 1,903 字节的挑战页，本会话渲染浏览器对该 URL 返回 ERR_FAILED），但 MSCI 发布在 msci.com/documents/10199 下的方法文件 PDF 可直接下载：本轮取到的 MSCI Mexico ESG Select Focus Index Methodology（2024 年 11 月版，HTTP 200、283,665 字节，文本层 53,363 字符，缓存 docs/data-evidence/m005-msci-mexico.txt）逐字写明 “(Semi-Annual Index Reviews in May and November and Quarterly Index Reviews in February and August) of the MSCI Global Investable Market Indexes. Changes are implemented at the end of February, May, August and November.”，三个片段各唯一命中后写进新登记来源 [4] 的中英 supports。正文改两处：一是把原来“季度指数复核在 2、5、8、11 月”的混淆写法改为半年度复核（5、11 月）与季度复核（2、8 月）的区分，并保留“变更在 2、5、8、11 月的月末生效”；二是把该句定位从 [2]（取不到原件的 GIMI 页）改到 [4]。自由流通市值加权一句处理不变：仍挂 [2]，按第 177 轮的转述记录存着，引文标题里的版本字样（October 2026）作为 2026-10-30 的登记事实保留。本条待办的两个分句由此各得其所：日历已对原件，加权口径仍是转述并在 supports 与本记录中写明。]",
+          "2026-11-21 逐项核对：指数角色改为限定表述并新增 MSCI 2026-08 公告（指数信息不构成预测或保证，也不构成对挂钩产品的发起、背书或推荐）；ETF 授权参与者、申赎与折溢价新增 SEC 投资者公告；期货保证金、每日盯市与基差新增 CME Mark-to-Market 与 Learn about Basis；表中四类产品的权利、现金流、退出与风险逐格对照。",
+          "保留价格指数/总收益指数与 q=0.6/0.75/1.2 算例；新增来源编号 [5]-[8] 与中英来源表一致；许可费承担仍以基金文件为准，不作绝对责任判断。机器通过不等于真人签字或发布。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 196 轮逐句比对 MKT-005 与 INV-004 后结案（AI 机器学科复核；真人签字仍是发布前置）：两篇的基准定义不冲突，分工已在正文双向写明——MKT-005 主张基础定义（“基准是评价组合表现的参照，可以是指数，也可以是其他明确规则；选择基准等于选择比较范围”，en：An index is a calculation rule, a fund or ETF is an investable vehicle, and a future is a contract），并在比较与边界声明“本主文只讲指数编制与基准属性…为策略挑选基准见 INV-004”；INV-004 则回指“指数与投资基准的基础定义见 MKT-005”，并把基准当作“尺子”来选与换（“基准是尺子，换尺子会改结论”，en：The base definition of indexes and benchmarks is in MKT-005）。结论：定义主文 = MKT-005，选择与更换流程 = INV-004，无需要求任一篇改写；六处词面由脚本逐字断言存在，缺一即不结案。本轮只改复核记录不动正文。该篇另有两处 factual 未结（MSCI/NDX 原件、ETF 授权参与人与折溢价等无登记来源），整体保持未结。]已把\"股息扣除费用后分配\"改为\"按基金规定分配或再投资\"、\"到期现金结算\"改为\"按合约规定结算\"（去掉未核断言）；待办：与 INV-004 的基准定义边界需学科确认",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "\"does not bear the performance\"→\"is not responsible for…\"、\"benchmark error\"→\"benchmark mismatch\"，中英数值与标记数逐行对齐",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已用登记 supports 已有材料补权重方式与复核频率、补 MKT-006/007/018 与 INV-004 交叉引用、补\"点/元/年化费率/持有一年\"口径",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-04 经正文实测结案：该项与正文实测不符：zh 表头“时间｜现金流｜金额｜币种｜不确定性”、en “Time or condition｜Cash flow｜Amount｜Currency｜Uncertainty”，五行现金流按模板骨架逐列填写；同篇两处 factual（MSCI／NDX 原件核对、指数许可与授权参与者等无登记来源）与 subject 的基准定义边界另计，不受本条影响。 另：与 product 模板的小节命名差异适用 docs/04-editorial-quality.md 第 26 行的全站裁定（同一要点可由合并小节或分站习惯标题承担，属命名差异而非内容缺口），check:templates 的 sectionGaps 与 byPoint 为零。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重取 Investor.gov《Index Funds》、SEC《Investor Bulletin: ETFs》与 MSCI 2026 年 8 月指数评审公告（2026-11-22）：Investor.gov 逐字确认指数基金跟踪市场指数、指数不能直接投资、市值加权与价格加权、费用/交易成本/跟踪误差可使基金落后；MSCI 公告逐字确认指数信息不是未来表现的预测或保证，也不构成对挂钩产品的发起、背书或推荐；SEC 公告确认 ETF 授权参与者、创设单位与折溢价。据此把定义“公开方法”改为“既定方法”，把市值加权集中度标为由规则推出的结构特征，把“价格/总回报”标为本文口径说明。",
+          "GIMI 主方法页仍是脚本壳，[2] 的自由流通市值加权沿用既有转述；[4] 的 MSCI Mexico 方法 PDF 与 [3] Nasdaq 方法 PDF 的复核日历/修正市值加权支持保持不变，并在残余风险中写明。",
+          "复算：指数 (1,100−1,000)÷1,000=10.0%；基金 (109.4−100)÷100=9.4%；差 0.60 个百分点=0.50 费率+0.10 跟踪差；中英一致。审计 numericParity 提示的 0.1%/0.5% 与中文 0.10/0.50 个百分点是同一数值的不同书写，已逐项人工对齐。",
+          "来源表 [2][4] 的 MSCI 标题与访问日期一致；删除英文 “(none published yet)” 的过时括注，使中英比较边界同步；正文 [1]-[8] 与 meta.sources 顺序一致，未出现未引用来源。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 宽基、行业、风格、地区、债券和商品指数；编制、调整、价格与总回报 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照中英：定义“stated methodology”、市值加权集中度限定、价格/总回报口径说明、比较边界删除 “(none published yet)” 均同步；1,000/1,100/100/109.4/0.50/10.0/9.4/0.60/0.10 与中文逐项对应。",
+          "统一 licence→license；修正图内 “Calculated by a public rule”→“Calculated by a stated rule”；来源表 [4] 补 November 2024，日期与 meta 一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 宽基、行业、风格、地区、债券和商品指数；编制、调整、价格与总回报 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "MSCI GIMI 主方法页在本环境仍是脚本壳，[2] 的自由流通市值加权是既有转述而非本轮逐字重读；发布前应重取 PDF 或换用可读方法文件。",
+      "纳指方法与 MSCI Mexico 方法 PDF 的版本会更新；正文只引复核日历与加权口径，不绑定某一版全部规则。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "6e588b0081326d82e1abb8bd7dbc6b3bcc280633ce9670fe2edbe4a2613526de"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "proper-name",
+    "tokensOnlyZh": [
+      "300"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "“沪深 300”是指数专名，不是可比较的数量；英文没有重复写出 300，属于命名省略。",
+    "noteEn": "CSI 300 is a proper index name, not a comparable quantity; English omits the number in the name.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

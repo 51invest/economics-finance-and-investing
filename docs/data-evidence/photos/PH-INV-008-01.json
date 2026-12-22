@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-INV-008-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Boekhoudkundig_document_van_Zeeberg_AAIGEM-082.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Boekhoudkundig_document_van_Zeeberg_AAIGEM-082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Boekhoudkundig document van Zeeberg AAIGEM-082.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Erfgoedcel Denderland",
+  "credit": "Erfgoedcel Denderland / eigen werk",
+  "dateCreated": "",
+  "description": "Document van Zeeberg.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "a08830986c1a417077148fdcc4499ee49335e40c06820749c76ffd091499f4ca"
+}

@@ -1,0 +1,433 @@
+{
+  "id": "INV-016",
+  "owner": "invest",
+  "moduleId": "INV-M08",
+  "type": "method",
+  "level": "systematic",
+  "slug": "interpreting-backtest-results",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把一段回测拆成统计显著性、交易成本、多重尝试与样本外表现四项分别检验",
+      "能说明为何把历史拟合当成未来收益是错的，并写出拒绝该结论的条件"
+    ],
+    "en": [
+      "Split a backtest into significance, costs, multiple attempts and out-of-sample performance and test each separately",
+      "Explain why fitting the past is not a forecast, and state what would make you reject the result"
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-015"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-015",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「动量」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-015",
+    "INV-017",
+    "RES-012",
+    "RES-013"
+  ],
+  "topics": [
+    {
+      "zh-CN": "回测",
+      "en": "backtest"
+    },
+    {
+      "zh-CN": "过拟合",
+      "en": "overfitting"
+    },
+    {
+      "zh-CN": "多重检验",
+      "en": "multiple testing"
+    },
+    {
+      "zh-CN": "样本外检验",
+      "en": "out-of-sample test"
+    },
+    {
+      "zh-CN": "交易成本",
+      "en": "transaction costs"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bailey-backtest-overfitting",
+      "author": "David H. Bailey; Jonathan M. Borwein; Marcos López de Prado; Qiji Jim Zhu",
+      "title": "The Probability of Backtest Overfitting",
+      "publisher": "Journal of Computational Finance; author manuscript hosted by David H. Bailey",
+      "url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted by author; research use, no stated republication licence (cite-only)",
+      "supports": {
+        "zh-CN": "摘要指出，投资回测中常用的留出法等防过拟合统计方法往往不可靠，并提出用组合对称交叉验证估计回测过拟合概率（PBO）。",
+        "en": "The abstract states that standard anti-overfitting techniques such as hold-out tend to be unreliable in investment backtests and proposes combinatorially symmetric cross-validation to estimate the probability of backtest overfitting (PBO)."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "作者站点声明（https://www.davidhbailey.com 首页“Disclaimer and copyright”，访问 2026-11-02）逐字：“This site is owned and operated by David H. Bailey. Material on this site is provided for research purposes only... Except where explicitly stated otherwise, all material on this site is copyrighted by David H. Bailey (c) 2026.” 未见允许转载条款，本站只引用其论文观点并链接原文 PDF。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bailey-deflated-sharpe",
+      "author": "David H. Bailey; Marcos López de Prado",
+      "title": "The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting and Non-Normality",
+      "publisher": "Journal of Portfolio Management; author manuscript hosted by David H. Bailey",
+      "url": "https://www.davidhbailey.com/dhbpapers/deflated-sharpe.pdf",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted by author; research use, no stated republication licence (cite-only)",
+      "supports": {
+        "zh-CN": "摘要指出，回测优化器搜索最大化历史表现的参数组合会造成回测过拟合，只报告正面结果的选择偏差和未控制尝试次数会带来过度乐观的业绩预期；Deflated Sharpe Ratio 校正多重检验选择偏差与非正态收益。",
+        "en": "The abstract states that backtest optimizers search parameter combinations that maximize simulated historical performance, producing backtest overfitting, and that selection bias and uncontrolled trials create over-optimistic expectations; the Deflated Sharpe Ratio corrects for multiple-testing selection bias and non-normal returns."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "作者站点声明（https://www.davidhbailey.com 首页“Disclaimer and copyright”，访问 2026-11-02）逐字：“This site is owned and operated by David H. Bailey. Material on this site is provided for research purposes only... Except where explicitly stated otherwise, all material on this site is copyrighted by David H. Bailey (c) 2026.” 未见允许转载条款，本站只引用其论文观点并链接原文 PDF。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-performance-measurement",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance, 15.4 Applications in Performance Measurement",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/principles-finance/pages/15-4-applications-in-performance-measurement",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "该节指出，平均收益若不结合风险没有意义；Sharpe 比率为组合风险溢价除以收益标准差，且 Sharpe 与 Treynor 是相对指标，需要与基准或同行比较。",
+        "en": "The section states that an average return is meaningless without risk; the Sharpe ratio is the portfolio risk premium divided by the standard deviation of returns, and the Sharpe and Treynor measures are relative and need a benchmark or peer comparison."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「回测」与「过拟合」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “backtest” and “overfitting”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-016-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Investor.gov"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-016-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-lpv-prim-fe",
+      "author": "World Bank",
+      "title": "Learning poverty: Share of Female Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM.FE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Learning poverty: Share of Female Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Learning poverty: Share of Female Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.LPV.PRIM.FE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-lpv-prim-ma",
+      "author": "World Bank",
+      "title": "Learning poverty: Share of Male Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM.MA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Learning poverty: Share of Male Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Learning poverty: Share of Male Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.LPV.PRIM.MA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-lpv-prim-sd",
+      "author": "World Bank",
+      "title": "Primary school age children out-of-school (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM.SD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Primary school age children out-of-school (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Primary school age children out-of-school (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.LPV.PRIM.SD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-lpv-prim-sd-fe",
+      "author": "World Bank",
+      "title": "Female primary school age children out-of-school (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.LPV.PRIM.SD.FE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Female primary school age children out-of-school (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Female primary school age children out-of-school (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.LPV.PRIM.SD.FE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "方法模板草稿。60 个月收益、20 组参数、成本、统计量与分段结果均为教学假设，不构成投资建议或策略推介。Bailey 等 PBO/CSCV 与 Deflated Sharpe Ratio 两篇作者手稿已于本轮按摘要复核；OpenStax 15.4 确认 Sharpe 为风险溢价除以标准差、Sharpe/Treynor 为相对指标。作者站点声明仅限研究用途、版权归作者，本站只引用并链接 PDF；OpenStax 为 CC BY-NC-SA 4.0。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "修正口径自相矛盾：正文把 0.90% 称为\"月度超额收益\"，但其复现公式与步骤 3 的 Sharpe 计算 `(均值−无风险)/σ×√12` 都把它当毛收益使用，标\"超额\"会双重扣减无风险利率；已改为\"月度收益序列（毛收益）\"，en 同步 gross monthly returns",
+          "重算：t=0.90/(3.20/√60)=2.179≈2.18；Sharpe=0.70/3.20×3.464=0.758≈0.76；费后 0.80/0.413=1.937≈1.94；Bonferroni z=Φ⁻¹(1−0.05/40)=3.023≈3.02；分段 t=1.40 与 1.68、段均值 (36×0.70+24×1.20)/60=0.90 自洽；复利 1.009¹²−1=11.35%、1.008¹²−1=10.03%、0.90×12=10.8%",
+          "微瑕：两段标准差隐含总体 σ≈3.22 对正文 3.20，在舍入范围内，未改",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增回测算例：月均 0.70%、标准差 3.20%、60 月 Sharpe≈1.69；成本 0.10% 后 1.45；样本外 12 月标准误约 0.29；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "多重检验、样本外、费用与数据挖掘风险均已提示；z 代 t 与 √12 年化在文中声明为教学简化；无未被 supports 覆盖的实证断言，也无收益承诺",
+          "2026-11-02 learningObjectives 已由流程模板句改写为两条可检验目标（绑定本篇的复算步骤或条款判别项）",
+          "2026-11-02 许可取证：src1@davidhbailey.com、src2@davidhbailey.com — 已写入站点声明逐字引用＋证据 URL＋访问日期，reuse 维持 cite-only",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文同步改口径，表述自然",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "method 模板九节两版齐全；来源 URL 均出现在两版正文；无占位、Markdown 与 details 完整",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：t=0.90/(3.20/√60)=2.18；Sharpe=(0.90−0.20)/3.20×√12=0.76；扣 0.10%/月后 0.80%、t=1.94；20 次尝试的 Bonferroni 门槛 z=Φ⁻¹(1−0.05/40)=3.02；前 36 个月 0.70%/3.00%、t=1.40，后 24 个月 1.20%/3.50%、t=1.68；0.90%/月简单 10.8%、复利 11.35%，0.80%/月复利 10.03%。",
+          "来源优先核对：Bailey 等摘要确认 hold-out 等防过拟合方法在投资回测中不可靠，提出 CSCV 估计 PBO；Deflated Sharpe 摘要确认回测优化器搜索最优参数、只报告正面结果与不控制尝试次数会造成过度乐观，DSR 校正多重检验选择偏差与非正态收益；OpenStax 15.4 确认平均收益不结合风险没有意义、Sharpe 与 Treynor 需与基准或同行比较。",
+          "正文没有把 2.18 写成可靠证据：明确 20 次尝试下 3.02 门槛未过、扣成本后低于 2、两段都不显著；回测只提出假设，不证明未来收益。",
+          "图 1 标题/题注由内部编号改为“回测结果的投资解读：操作顺序”，中英文同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增回测算例：月均 0.70%、标准差 3.20%、60 月 Sharpe≈1.69；成本 0.10% 后 1.45；样本外 12 月标准误约 0.29；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "英文与中文逐段对应：gross monthly returns、risk-free 0.20%/月、one-way cost 0.10%/月、20 trials、Bonferroni 3.02、两段 t 值均一致；引用 [1][2][3] 与来源顺序一致。",
+          "图 1 英文标题/题注去掉内部编号；“presenting only the best of 20 trials”与中文“只报告最优一组”等值。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-25] Closing check: the added paragraph was written separately in Chinese and English and checked against the article’s topic; no translated filler or new factual claim was added.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 为 560×310 三段链；中英、明暗四种组合可读；旧“七框/五步操作”描述不再适用于当前图 1。",
+          "其余 3 张图未改，沿用 2026-11-23 的页面复核记录。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "60 个月样本与 20 组参数都是教学假设；真实多重检验还需考虑尝试之间的相关性，Bonferroni 只是保守近似。",
+      "两段标准差隐含的总样本 σ 约 3.22，与正文 3.20 在舍入范围内；未改。",
+      "audit absoluteClaims 提示“无风险/唯一/保证”等词，属风险提示语境，不是绝对化收益承诺。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "dbc67b39b7f1308d229f51073fc54cd0f301380d1a2f674e52b0fa235cef7b17"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

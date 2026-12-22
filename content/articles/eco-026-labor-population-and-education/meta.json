@@ -1,0 +1,602 @@
+{
+  "id": "ECO-026",
+  "owner": "economics",
+  "moduleId": "ECO-M15",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "labor-population-and-education",
+  "learningObjectives": {
+    "zh-CN": [
+      "能画出劳动供给与需求曲线，并说明最低工资、技能溢价和人口老龄化各自移动哪一条曲线",
+      "能用折现现金流比较一项教育投入的私人回报，并写出关键假设"
+    ],
+    "en": [
+      "Draw labor supply and demand and state which curve a minimum wage, a skills premium and population ageing each shift",
+      "Compare the private return to an education investment with discounted cash flow and state the key assumptions"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「经济学」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-017",
+    "ECO-024",
+    "ECO-014"
+  ],
+  "topics": [
+    {
+      "zh-CN": "劳动市场",
+      "en": "labor market"
+    },
+    {
+      "zh-CN": "人力资本",
+      "en": "human capital"
+    },
+    {
+      "zh-CN": "人口老龄化",
+      "en": "population ageing"
+    },
+    {
+      "zh-CN": "教育回报",
+      "en": "returns to education"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-labor-productivity",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 20.2 Labor Productivity and Economic Growth",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/20-2-labor-productivity-and-economic-growth",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "劳动生产率是单位劳动投入创造的产出价值；人力资本、技术变化与规模经济是其决定因素；人均 GDP 的持续增长依赖生产率提高或互补的资本增加；复合增长可用 GDP 期初值 × (1 + 增长率)^年数 计算。",
+        "en": "Labor productivity is the value each employed person creates per unit of input; human capital, technological change, and economies of scale are its determinants; sustained GDP-per-capita growth depends on productivity or complementary capital; compound growth follows GDP start × (1 + growth rate)^years."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-unemployment",
+      "author": "World Bank",
+      "title": "Unemployment, total (% of total labor force) (modeled ILO estimate)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "supports": {
+        "zh-CN": "失业者指处于工作年龄、没有工作、可以工作并正在寻找工作的人；该指标以劳动力百分比表示，来源为 ILO。",
+        "en": "The unemployed are working-age persons without work, available, and seeking employment; the indicator is expressed as a percentage of the total labor force and sourced from the ILO."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank terms: data are made available under CC BY 4.0 with attribution; evidence https://datacatalog.worldbank.org/public-licenses and https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets. Checked 2026-10-30.",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "openstax-econ-labor-markets",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 4.1 Demand and Supply at Work in Labor Markets",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/4-1-demand-and-supply-at-work-in-labor-markets",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "劳动市场由劳动供给与需求决定工资和就业数量；劳动需求来自企业对劳动边际贡献的评估，劳动供给来自参与、工时与技能选择。",
+        "en": "Labor markets set wages and employment through labor supply and demand; labor demand reflects the marginal contribution of labor, while supply reflects participation, hours and skill choices."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "worldbank-wdr-2018-learning",
+      "author": "World Bank",
+      "title": "World Development Report 2018: Learning to Realize Education's Promise",
+      "publisher": "World Bank",
+      "url": "https://documents1.worldbank.org/curated/en/816941569915893983/pdf/World-Development-Report-2018-Learning-to-Realize-Educations-Promise.pdf",
+      "license": "CC BY 3.0 IGO",
+      "supports": {
+        "zh-CN": "教育既可能形成人力资本、提高生产率，也可能作为信号向雇主传递能力；报告强调就学年限不等于学习，并讨论学习质量、技能回报与教育政策。",
+        "en": "Education can build human capital and raise productivity, and can also signal ability to employers; the report stresses that schooling is not the same as learning and discusses learning quality, returns and education policy."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "un-wpp-2024",
+      "author": "United Nations Department of Economic and Social Affairs, Population Division",
+      "title": "World Population Prospects 2024: Summary of Results",
+      "publisher": "United Nations",
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf",
+      "license": "United Nations publication; citation only",
+      "licenseNote": "仅引用与链接，未转载原文；具体许可以发布页为准。",
+      "supports": {
+        "zh-CN": "2024 年全球人口约 82 亿；预计 2080 年前后 65 岁及以上人口将超过 18 岁以下人口；老龄化国家需考虑生产率、终身学习、照护与社保可持续性。",
+        "en": "The global population was about 8.2 billion in 2024; persons aged 65+ are projected to outnumber those under 18 around the 2080s; ageing countries need to consider productivity, lifelong learning, care and social-protection sustainability."
+      },
+      "citeAs": [
+        "United Nations"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-026-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-026-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-hd-hcip-educ-fe",
+      "author": "World Bank",
+      "title": "Human capital index plus (HCI+): education pillar score, female (scale 0–188) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/HD_HCIP_EDUC_FE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Human capital index plus (HCI+): education pillar score, female (scale 0–188)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Human capital index plus (HCI+): education pillar score, female (scale 0–188)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator HD_HCIP_EDUC_FE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-hd-hcip-educ-ma",
+      "author": "World Bank",
+      "title": "Human capital index plus (HCI+): education pillar score, male (scale 0–188) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/HD_HCIP_EDUC_MA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Human capital index plus (HCI+): education pillar score, male (scale 0–188)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Human capital index plus (HCI+): education pillar score, male (scale 0–188)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator HD_HCIP_EDUC_MA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-hd-hcip-educ-to",
+      "author": "World Bank",
+      "title": "Human capital index plus (HCI+): education pillar score, total (scale 0–188) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/HD_HCIP_EDUC_TO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Human capital index plus (HCI+): education pillar score, total (scale 0–188)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Human capital index plus (HCI+): education pillar score, total (scale 0–188)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator HD_HCIP_EDUC_TO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sl-tlf-advn-fe-zs",
+      "author": "World Bank",
+      "title": "Labor force with advanced education, female (% of female working-age population with advanced education) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.TLF.ADVN.FE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Labor force with advanced education, female (% of female working-age population with advanced education)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Labor force with advanced education, female (% of female working-age population with advanced education)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SL.TLF.ADVN.FE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sl-tlf-basc-fe-zs",
+      "author": "World Bank",
+      "title": "Labor force with basic education, female (% of female working-age population with basic education) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.TLF.BASC.FE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Labor force with basic education, female (% of female working-age population with basic education)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Labor force with basic education, female (% of female working-age population with basic education)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SL.TLF.BASC.FE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-026-tertiary-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SE.TER.ENRR: School enrollment, tertiary (% gross)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.TER.ENRR",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国高等教育扩招水平的近期差异；毛入学率可能超过 100%，且不直接衡量教育质量或回报。",
+        "en": "Used to show recent differences in tertiary enrolment expansion; gross ratios can exceed 100% and do not directly measure quality or returns."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SE.TER.ENRR, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-026-edu-expenditure-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SE.XPD.TOTL.GD.ZS: Government expenditure on education, total (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国公共教育投入强度的近期水平；该口径只含政府支出且样本期较短，不含家庭教育支出，也不等于教育质量。",
+        "en": "Used to show recent public education spending intensity; the series covers government outlays only over a short window, excludes household spending and does not equal education quality."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SE.XPD.TOTL.GD.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-026-secondary-enrolment-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SE.SEC.ENRR: School enrollment, secondary (% gross)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.ENRR",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国中等教育覆盖的长期变化；毛入学率按在校生数与适龄人口之比计算，可能超过 100%，不反映留级、辍学或学习结果。",
+        "en": "Used to show long-run changes in secondary education coverage; the gross ratio divides enrolment by the age-appropriate population, can exceed 100% and does not capture repetition, dropouts or learning outcomes."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SE.SEC.ENRR, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-026-tertiary-gpi-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SE.ENR.TERT.FM.ZS: School enrollment, tertiary (gross), gender parity index (GPI)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.ENR.TERT.FM.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国高等教育入学性别差距的近期变化；指数大于 1 表示女性毛入学率高于男性，该指数不衡量学科结构或毕业后收入差距。",
+        "en": "Used to show recent changes in the gender gap in tertiary enrolment; a value above 1 means female enrolment exceeds male enrolment, and the index does not capture field of study or later earnings gaps."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SE.ENR.TERT.FM.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-026-primary-enrolment-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SE.PRM.ENRR: School enrollment, primary (% gross)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.PRM.ENRR",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国初等教育覆盖的近况；毛入学率通常接近或超过 100%，不反映入学年龄偏差、完成率或教育质量。",
+        "en": "Used to show recent primary education coverage; gross ratios are near or above 100% and do not capture age distortion, completion or quality."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SE.PRM.ENRR, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐节核对劳动供需、技能溢价、匹配迁移、家庭老龄化、教育回报与 NPV 算例；[3] 支撑劳动供需与工资，[4] 支撑人力资本/信号，[5] 支撑 65+ 人口预测与政策方向，[2] 支撑失业口径提醒。",
+          "NPV 算例复算：12,000×15.372=184,464，减 160,000 得 24,464；折现率改为 8% 时现值低于成本，符号转负，文中判断正确。搜寻匹配、迁移与家庭分工段落为概念性归纳，未写成统计事实。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（SE.TER.ENRR，2013—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SE.XPD.TOTL.GD.ZS，2017—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SE.SEC.ENRR，1991—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SE.ENR.TERT.FM.ZS，2013—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SE.PRM.ENRR，2013—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段核对术语、时态、主谓一致、冠词与搭配；human capital / skills premium / private and social returns / signalling 对应；修正 net migration gain 与个别搭配；无未译段落。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (SE.TER.ENRR, 2013–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.XPD.TOTL.GD.ZS, 2017–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.SEC.ENRR, 1991–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.ENR.TERT.FM.ZS, 2013–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.PRM.ENRR, 2013–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21：新增世界银行公开数据图（SE.TER.ENRR，2013—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（SE.XPD.TOTL.GD.ZS，2017—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SE.SEC.ENRR，1991—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SE.ENR.TERT.FM.ZS，2013—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SE.PRM.ENRR，2013—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "基础覆盖模块导论草稿；状态 writing、noindex，不进入公开目录。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "OpenStax 20.2 原文确认 human capital 是 accumulated knowledge (from education and experience), skills, and expertise，并说明其与劳动生产率和工资的关系；正文定义与“教育—技能—生产率”链一致。",
+          "复算教育回报：5%、30 年年金系数 15.372，12,000×15.372=184,464，减 160,000 得 24,464；8% 时系数约 11.258，现值约 135,094，净现值为负，文中“符号转负”成立。",
+          "本轮发现并修正中英文来源表重复编号：原表在 [1][2] 后又重复 1./2.，已合并为 1–5，与 meta.sources 五条一一对应。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 劳动供需、工资、匹配、迁移、家庭、老龄化、教育回报 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Added a World Bank public-data figure (SE.TER.ENRR, 2013–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.XPD.TOTL.GD.ZS, 2017–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.SEC.ENRR, 1991–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.ENR.TERT.FM.ZS, 2013–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.PRM.ENRR, 2013–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照：human capital/skills premium/search and matching/migration/population ageing/private and social returns/signalling 均对应；英文无未译段落。",
+          "英文来源表同样删除了重复的 1./2.，保留 1–5 与中文、meta.sources 对齐；NPV 数字与中文一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 劳动供需、工资、匹配、迁移、家庭、老龄化、教育回报 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (SE.TER.ENRR, 2013–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.XPD.TOTL.GD.ZS, 2017–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.SEC.ENRR, 1991–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.ENR.TERT.FM.ZS, 2013–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.PRM.ENRR, 2013–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21: Added a World Bank public-data figure (SE.TER.ENRR, 2013–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (SE.XPD.TOTL.GD.ZS, 2017–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.SEC.ENRR, 1991–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.ENR.TERT.FM.ZS, 2013–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SE.PRM.ENRR, 2013–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "教育回报算例为教学假设，未估计能力选择或家庭背景造成的偏差；不能当作某国实际回报率。",
+      "UN WPP 为 citation-only，正文只作老龄化方向性引用；搜寻匹配、迁移与家庭分工段落为概念归纳，未绑定单一统计来源。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "12ad8f9b308bbd5fca5f129cb7abcfbea5f480645b608ea7d27f19a7da18e823"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

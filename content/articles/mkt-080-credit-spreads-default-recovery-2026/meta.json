@@ -1,0 +1,257 @@
+{
+  "id": "MKT-080",
+  "owner": "markets",
+  "moduleId": "MKT-M04",
+  "type": "concept",
+  "level": "systematic",
+  "slug": "credit-spreads-default-recovery-2026",
+  "learningObjectives": {
+    "zh-CN": [
+      "解释《信用利差与违约回收：预期损失、流动性溢价与周期》中「信用利差」的定义、统计口径与适用对象",
+      "复述「回收率」的传导机制，并用文中教学算例完成两步数值复算",
+      "识别「风险溢价」的适用边界、替代解释与至少两类常见误读",
+      "对照登记来源说明每项主要主张的证据类型与核验步骤"
+    ],
+    "en": [
+      "Explain the definition, measurement convention and scope of \"Credit Spread\" in Credit Spreads and Default Recovery: Expected Loss, Liquidity Premia and the Cycle",
+      "Trace the mechanism of \"Recovery Rate\" and recompute two steps of the teaching example",
+      "Identify the boundary of \"Risk Premium\", alternative explanations and two common misreadings",
+      "Map each main claim to a registered source, its evidence type and a verification step"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-030"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-12-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "FIN-030",
+        "basisKind": "parent-article",
+        "basis": "关联文章 FIN-030 已发布并通过 AI-only 复核；本文只展开同一领域的相邻主题"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-030"
+  ],
+  "topics": [
+    {
+      "zh-CN": "信用利差",
+      "en": "Credit Spread"
+    },
+    {
+      "zh-CN": "回收率",
+      "en": "Recovery Rate"
+    },
+    {
+      "zh-CN": "风险溢价",
+      "en": "Risk Premium"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mkt-080-src-1",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity (DGS10)",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "license": "FRED terms of use; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文关于「信用利差」与「回收率」的定义、统计口径或历史背景；来源未明确表述的内容不归因于该来源，教学算例另行标注。",
+        "en": "Used to check the definition, measurement convention or historical background for Credit Spreads and Default Recovery: Expected Loss, Liquidity Premia and the Cycle, especially Credit Spread and Recovery Rate; claims not stated in the source are not attributed to it, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "mkt-080-src-2",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "10-Year minus 2-Year Treasury Constant Maturity (T10Y2Y)",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/series/T10Y2Y",
+      "license": "FRED terms of use; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文关于「信用利差」与「回收率」的定义、统计口径或历史背景；来源未明确表述的内容不归因于该来源，教学算例另行标注。",
+        "en": "Used to check the definition, measurement convention or historical background for Credit Spreads and Default Recovery: Expected Loss, Liquidity Premia and the Cycle, especially Credit Spread and Recovery Rate; claims not stated in the source are not attributed to it, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "mkt-080-src-3",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "Bank for International Settlements",
+      "title": "BIS statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/statistics/",
+      "license": "BIS terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文关于「信用利差」与「回收率」的定义、统计口径或历史背景；来源未明确表述的内容不归因于该来源，教学算例另行标注。",
+        "en": "Used to check the definition, measurement convention or historical background for Credit Spreads and Default Recovery: Expected Loss, Liquidity Premia and the Cycle, especially Credit Spread and Recovery Rate; claims not stated in the source are not attributed to it, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "mkt-080-src-4",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "European Central Bank",
+      "title": "European Central Bank",
+      "publisher": "ECB",
+      "url": "https://www.ecb.europa.eu/home/html/index.en.html",
+      "license": "ECB terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文关于「信用利差」与「回收率」的定义、统计口径或历史背景；来源未明确表述的内容不归因于该来源，教学算例另行标注。",
+        "en": "Used to check the definition, measurement convention or historical background for Credit Spreads and Default Recovery: Expected Loss, Liquidity Premia and the Cycle, especially Credit Spread and Recovery Rate; claims not stated in the source are not attributed to it, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "mkt-080-src-5",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "International Monetary Fund",
+      "title": "About the IMF",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/en/About",
+      "license": "IMF terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文关于「信用利差」与「回收率」的定义、统计口径或历史背景；来源未明确表述的内容不归因于该来源，教学算例另行标注。",
+        "en": "Used to check the definition, measurement convention or historical background for Credit Spreads and Default Recovery: Expected Loss, Liquidity Premia and the Cycle, especially Credit Spread and Recovery Rate; claims not stated in the source are not attributed to it, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    }
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-12-22",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对登记来源与正文引注 [1]—[5]；正文把来源可核对的定义/背景与教学算例、作者判断分开标注；数值算例已复算。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按「信用利差—回收率—风险溢价」检查定义、机制、边界、替代解释与关联；未把相关或年代先后写成因果，未提供买卖建议。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英文段落、标题、图注、引注编号与数字 token 逐项对照；正文与图注均注明教学假设。"
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "3 张 SVG 图含 title/desc/aria-labelledby/viewBox 与双语图注；图序 1—3；无外链图片；来源 URL 均在正文与来源表出现。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "2026-12-22 Phase 2 B2 新增进阶专题：AI 编写并经两遍 AI-only 复核；无真人签字；教学算例不是实测数据。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-12-22",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条比对 5 个登记来源与正文 [1]—[5]：来源只用于其覆盖的定义、口径或背景；教学算例（100/116）与作者推演已标注，不归因于来源。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查学科链条：信用利差 → 回收率 → 风险溢价，写明适用条件、替代解释、不可外推项与来源限制。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "核对中英标题、章节、图注、引注集合与数值；英文为对应改写，关键术语与限定词保持一致。"
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "构建后检查路由、图注、来源链接与移动端无横向溢出；3 张图 id 唯一、viewBox 范围内。"
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "AI-only 复核，无外部专家或真人签字；教学算例为假设数据，不是官方统计或预测。",
+      "登记来源用于其覆盖的定义、口径与背景，未做逐页链接可达性重测；发布前需再次核对官方页面与版本。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-22",
+      "contentDigest": "58ca3afbb8d1460d6a1df445cd2288904e680e200ec20c0a6305b15ceb61a35c"
+    }
+  },
+  "title": "信用利差与违约回收：预期损失、流动性溢价与周期",
+  "publishedAt": "2026-12-22",
+  "publication": {
+    "release": "phase2-b2-2026-12-22",
+    "publishedAt": "2026-12-22",
+    "authorization": "用户 2026-12-22 要求按最终计划以出版级质量完成后续全部内容；本批为 Phase 2 B2 新增 33 篇双语主文。",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

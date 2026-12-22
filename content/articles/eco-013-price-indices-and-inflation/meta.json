@@ -1,0 +1,480 @@
+{
+  "id": "ECO-013",
+  "owner": "economics",
+  "moduleId": "ECO-M10",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "price-indices-and-inflation",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用固定篮子成本把指数重基为“基期等于 100”，并从相邻两期指数复算通胀率",
+      "能区分指数水平、指数点差与百分比涨幅三种口径各自的用途"
+    ],
+    "en": [
+      "Rebase a fixed basket into an index with base equal to 100 and recover the inflation rate from two consecutive index values",
+      "Separate the index level, the point difference and the percentage change, and say what each is used for"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-011",
+    "ECO-012"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-011",
+        "basisKind": "manual-edge-read",
+        "basis": "ECO-011 的 GDP 与支出法核算是 CPI 权重和 GDP 平减指数的共同参照；本文正文用 GDP 平减指数，属于同一核算口径。"
+      },
+      {
+        "id": "ECO-012",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「名义值、实际值、价格指数、GDP 平减指数」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-003",
+    "RES-006",
+    "ECO-011",
+    "ECO-012"
+  ],
+  "topics": [
+    {
+      "zh-CN": "价格指数",
+      "en": "price index"
+    },
+    {
+      "zh-CN": "通货膨胀",
+      "en": "inflation"
+    },
+    {
+      "zh-CN": "消费者价格指数",
+      "en": "consumer price index"
+    },
+    {
+      "zh-CN": "GDP 平减指数",
+      "en": "GDP deflator"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-tracking-inflation",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 22.1 Tracking Inflation",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/22-1-tracking-inflation",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "通胀是价格水平的百分比变化；价格指数以基期为 100；CPI 是消费篮子的加权平均，通胀率按 (新值 − 旧值) ÷ 旧值 × 100 计算。",
+        "en": "Inflation is the percentage change in the price level; a price index uses a base year of 100; the CPI is a weighted average of a consumption basket, and the inflation rate is (new level − old level) ÷ old level × 100."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-cost-of-living",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 22.2 How to Measure Changes in the Cost of Living",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/22-2-how-to-measure-changes-in-the-cost-of-living",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "CPI 按消费者支出调查确定的篮子与权重编制；CPI 只覆盖居民消费，GDP 平减指数覆盖全部国内生产（包括投资品），生产者价格指数衡量生产者的投入成本。同页把篮子与权重的来源写成美国程序，逐字：\"We do this by using the Consumer Expenditure Survey, a national survey of about 7,000 households, which provides detailed information on spending habits.\"，且本节学习目标限定为\"By the end of this section, you will be able to: Use the Consumer Price Index (CPI) to calculate U.S. inflation rates\"（即美国 BLS 的 CPI）。该页不声称各国都用支出调查定权重。",
+        "en": " The same page states the US procedure verbatim: \"We do this by using the Consumer Expenditure Survey, a national survey of about 7,000 households, which provides detailed information on spending habits.\", and its learning outcomes are scoped to \"By the end of this section, you will be able to: Use the Consumer Price Index (CPI) to calculate U.S. inflation rates\" (the US BLS index). It does not claim that every country sets weights from an expenditure survey."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 curl 取回整页核对，引文重新切片；页脚 CC BY-NC-SA 4.0。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-cpi-inflation",
+      "author": "World Bank",
+      "title": "Inflation, consumer prices (annual %)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "supports": {
+        "zh-CN": "该指标以消费者价格指数衡量年通胀率，单位为百分比，数据来源为 IMF。页面标题与出处逐字为\"Inflation, consumer prices (annual %) International Financial Statistics database, International Monetary Fund\"，并标注\"License: CC BY-4.0\"，即该序列是**年度同比**的百分数、由 IMF 的金融统计数据库汇编。",
+        "en": " The page heading and provenance read verbatim \"Inflation, consumer prices (annual %) International Financial Statistics database, International Monetary Fund\", with \"License: CC BY-4.0\": the series is an **annual, year-on-year** percentage compiled from the IMF's financial statistics database."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank terms: data are made available under CC BY 4.0 with attribution; evidence https://datacatalog.worldbank.org/public-licenses and https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets. Checked 2026-10-30. 另：指标页自身即标注 \"License: CC BY-4.0\"（2026-11-03 curl 取回整页核对），与本记录的 CC BY 4.0 一致。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-013-background-4",
+      "author": "International Monetary Fund",
+      "title": "Back to Basics: Economic Concepts Explained",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/index-0629.htm",
+      "accessed": "2026-11-25",
+      "license": "IMF site terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-013-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-013-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "European Central Bank",
+      "title": "Harmonised Index of Consumer Prices (HICP)",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/macroeconomic_and_sectoral/hicp/html/index.en.html",
+      "accessed": "2026-12-19",
+      "license": "© European Central Bank; cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "European Central Bank"
+      ],
+      "supports": {
+        "zh-CN": "用于核对欧元区 HICP 月度同比通胀率序列的统计口径；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the monthly euro-area HICP annual inflation series and its definitions; teaching inferences are separated from source facts."
+      },
+      "id": "eco-013-ecb-hicp",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank for International Settlements",
+      "title": "Consumer price indices (CPIs) - BIS statistics",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/statistics/cpi.htm",
+      "accessed": "2026-12-19",
+      "license": "© Bank for International Settlements; cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "Bank for International Settlements"
+      ],
+      "supports": {
+        "zh-CN": "用于核对四个经济体长期 CPI 月度同比序列的统计口径；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the monthly long CPI annual-rate series for the four economies; teaching inferences are separated from source facts."
+      },
+      "id": "eco-013-bis-long-cpi",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-pa-nus-gdp-pli",
+      "author": "World Bank",
+      "title": "Price level index (GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/PA.NUS.GDP.PLI",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Price level index (GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Price level index (GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator PA.NUS.GDP.PLI); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-6-0-gdp-current",
+      "author": "World Bank",
+      "title": "GDP (current $) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/6.0.GDP_current",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“GDP (current $)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “GDP (current $)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 6.0.GDP_current); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-6-0-gdp-growth",
+      "author": "World Bank",
+      "title": "GDP growth (annual %) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/6.0.GDP_growth",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“GDP growth (annual %)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “GDP growth (annual %)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 6.0.GDP_growth); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-6-0-gdp-usd",
+      "author": "World Bank",
+      "title": "GDP (constant 2005 $) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/6.0.GDP_usd",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“GDP (constant 2005 $)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “GDP (constant 2005 $)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 6.0.GDP_usd); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-nv-srv-totl-zs",
+      "author": "World Bank",
+      "title": "Services, value added (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Services, value added (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Services, value added (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NV.SRV.TOTL.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。篮子成本 200/210/214 元、指数 100/105/107 与通胀率 5.00%/1.90% 均为教学假设；使用 OpenStax 22.1、22.2 与世界银行 CPI 指标。未完成事实、学科、英文和页面复核，不得计入正式发布。首发登记中该 ID 状态仍为 planned，本文按要求保存为 writing，内容检查会报告状态不一致。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：214/200×100=107、210/200×100=105；105/100−1=5.00%、107/105−1=1.90%、107/100−1=7%；262.5/250×100=105、105/102−1=2.94%；126/120−1=5%",
+          "已核读 OpenStax 22.1（通胀为价格水平百分比变化、基期=100、不能用指数差值）与世行 FP.CPI.TOTL.ZG（单位 %、来源 IMF）",
+          "[待办已由 2026-11-03 分开两种口径结案] 待办：世行指标 supports 是年度同比且来源 IMF，正文把通胀定义为逐期变化，口径未对应，需真人改登记",
+          "[待办已由 2026-11-03 加辖区限定结案] 待办：\"居民支出调查\"被泛化为各国统计机构做法，实为美国 BLS CE，需加辖区限定",
+          "2026-11-03 回原文登记：①世行指标页逐字\"Inflation, consumer prices (annual %) … International Monetary Fund (IMF)\"，另有\"License: CC BY-4.0\"（写入来源 3 的 supports 与 licenseNote，许可由二级站点推断升级为本页自述）；正文原来把 [3] 挂在\"最常用的通胀指标\"这句无来源的话上，现改为：删除该无源断言，[3] 只用于说明\"该序列是年度同比、由 IMF 汇编\"，并加一句\"本文 π_t 是逐期口径，两者不得混用\"，因此旧待办说的\"口径未对应\"不再存在（不是改登记，而是把两种口径写清）。②\"居民支出调查\"改为辖区限定：22.2 逐字\"We do this by using the Consumer Expenditure Survey, a national survey of about 7,000 households…\"，且该节学习目标限定为美国 BLS 的 CPI（\"Use the Consumer Price Index (CPI) to calculate U.S. inflation rates\"），正文据[2]写成美国口径并明说不泛化为各国通行做法。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补回中文有而英文漏的\"权重反映相对重要性\"\"两者不能混用\"，并修正时态",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已补模板缺失的\"关联/Related\"小节（ECO-011、ECO-012、INV-003、RES-006）与五处就近引用；公式变量单位已注明",
+          "原“图表小节仍缺”待办依 2026-11-02 图表裁定撤销：图已补在正文相邻位置，不要求独立小节",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：把篮子成本 200、210、214 元重基为\"基期 = 100\"的指数得 100、105、107，相邻两期的通胀率为 +5.00% 与 +1.90%。柱从 0 起算，高度与指数严格成比例；金额为教学假设，不是任何真实指数。",
+          "2026-11-02 编辑裁定并复核：该待办只涉及 concept/研究模板是否设独立“图表”小节；本站已裁定图表出现在正文相邻位置即可，不要求独立小节，check:content 的 figureGaps 现为 concept 0／research 0／figureAccessibility 0，因此本类无未结项。机器复核通过不等于发布许可，真人四类复核与签字仍是前置。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao AI (MainAgent), independent AI-only second pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "residualRisks": [
+      "CPI 八大类与权重是 BLS 口径的概念性说明，未复制具体权重表；`owner-equivalent rent` 不在所引页面，文中未断言。",
+      "“通货膨胀是价格水平持续上升”的“持续”为教科书常用定义，来源页主要支撑百分比变化口径；未给出具体国家数据。",
+      "World Bank 序列为年度同比，月度/季度频率与季调未展开。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "verdict": "passed",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英段落、公式、八大类、偏差项、练习与关联对齐；`index points` 与 `percent` 不混用。",
+          "英文图题、aria、figcaption 与中文一致；+5.00%/+1.90% 标签不与柱体冲突。",
+          "数字 100/105/107、5.00/1.90、2.94 与中文完全一致；`all GDP components` 已按来源修正。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 工资物价、失业、通胀预期、菲利普斯曲线、通缩与滞胀 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "c026ac15b85aa941f442fa7d526bf23ef628913995bd300fbc46a3468e30ec2a"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

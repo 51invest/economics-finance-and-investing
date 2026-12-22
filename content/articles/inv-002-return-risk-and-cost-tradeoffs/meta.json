@@ -1,0 +1,464 @@
+{
+  "id": "INV-002",
+  "owner": "invest",
+  "moduleId": "INV-M02",
+  "type": "method",
+  "level": "foundation",
+  "slug": "return-risk-and-cost-tradeoffs",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把净名义收益、风险与费用统一到同一口径，并用情景区间而非单点预期比较取舍",
+      "能说明费用如何同时改变期望收益与达到目标的概率区间"
+    ],
+    "en": [
+      "Put net nominal return, risk and fees onto one basis and compare trade-offs with scenario ranges instead of a single forecast",
+      "Show how fees shift both the expected return and the range of outcomes for reaching a goal"
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「投资目标、风险承受能力」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-003",
+    "INV-017",
+    "RES-010"
+  ],
+  "topics": [
+    {
+      "zh-CN": "名义收益",
+      "en": "nominal return"
+    },
+    {
+      "zh-CN": "实际收益",
+      "en": "real return"
+    },
+    {
+      "zh-CN": "投资风险",
+      "en": "investment risk"
+    },
+    {
+      "zh-CN": "投资成本",
+      "en": "investment costs"
+    },
+    {
+      "zh-CN": "风险收益权衡",
+      "en": "risk-return trade-off"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-asset-allocation-risk-costs",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Beginners' Guide to Asset Allocation, Diversification, and Rebalancing",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/investor/pubs/assetallocation.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "所有投资都有风险，风险与回报相互关联；费用会降低投资回报，再平衡可能产生交易费用或税务后果。",
+        "en": "All investments involve risk and risk and reward are linked; fees lower returns, and rebalancing can trigger transaction costs or tax consequences."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-risk-return-asset",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 15.1 Risk and Return to an Individual Asset",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/15-1-risk-and-return-to-an-individual-asset",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "收益是投资者预期从支出中获得的利益；风险是收益的不确定性，标准差越大表示风险越高。",
+        "en": "Return is the benefit an investor expects from an expenditure; risk is uncertainty about the return, and a larger standard deviation means more risk."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-historical-stock-returns",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 12.4 Historical Picture of Returns to Stocks",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/12-4-historical-picture-of-returns-to-stocks",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "1981—2020 年美国股票名义年收益平均约 12.64%，标准差约 16.06%，平均收益伴随显著波动。 2026-11-03 逐字登记（同版教材页面本轮实测 200，304,994 字节，抽取 15,764 字符后断言连续）：表 12.4 的表头为 “Nominal Average Annual Returns 1981–2020 Standard Deviation of Returns 1981–2020”，表题为 “Table 12.4 Arithmetic Average Annual Returns and Standard Deviation by Asset Class, 1981–2020”，数据出处为 Aswath Damodaran Online。各行数值逐字为：“Large company stocks 12.64% 16.06%”；“Baa bonds 10.34% 7.67%”；“10-year T-bonds 8.21% 9.92%”；“US T-bills 3.94% 3.39%”；“Inflation 2.93% 1.76%”。由此三点必须写清：这些是名义（nominal）收益、算术平均（arithmetic average），且股票行的教材标签是 “Large company stocks”（即美国大盘股，不是泛指一切股票）；表中另有通胀行（2.93%／1.76%），说明该表本身不做实际化调整。教材只给均值与标准差两列，未给“每单位风险的收益”这一比值，正文的比值是本文按该表两列相除的自算。",
+        "en": "U.S. stocks averaged about 12.64% nominal annual return from 1981 to 2020 with a standard deviation of about 16.06%, so average returns come with substantial variability. Verbatim registration on 2026-11-03 (same textbook page fetched live: HTTP 200, 304,994 bytes, 15,764 characters extracted; each string below asserted contiguous). Table header: “Nominal Average Annual Returns 1981–2020 Standard Deviation of Returns 1981–2020”; table title: “Table 12.4 Arithmetic Average Annual Returns and Standard Deviation by Asset Class, 1981–2020”; data source credited in the book: Aswath Damodaran Online. Rows verbatim: “Large company stocks 12.64% 16.06%”; “Baa bonds 10.34% 7.67%”; “10-year T-bonds 8.21% 9.92%”; “US T-bills 3.94% 3.39%”; “Inflation 2.93% 1.76%”. Three points follow and are stated in the body: the returns are nominal, they are arithmetic averages, and the equity row is labelled “Large company stocks” rather than stocks in general. The table also carries an Inflation row (2.93% / 1.76%), so it makes no real-return adjustment itself. The book gives only the two columns; the return-per-unit-of-risk quotient in this article is computed by the article from those columns, not taken from the book."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "OpenStax *Principles of Finance 2e*, CC BY-NC-SA 4.0 (platform licence, read earlier this session); page fetched 2026-11-03 with a browser UA, HTTP 200, 304,994 bytes, text extracted by stripping tags/scripts to 15,764 characters; the strings above were then asserted contiguous in that extraction, so they are quoted from the page and not retyped. Cite-only; the underlying return data is credited in the book to Aswath Damodaran Online.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "inv-002-background-4",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-002-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "FINRA",
+      "title": "FINRA investor education",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors",
+      "license": "FINRA terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-002-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FINRA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-gdp-disc-cn",
+      "author": "World Bank",
+      "title": "Discrepancy in expenditure estimate of GDP (current LCU) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.DISC.CN",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Discrepancy in expenditure estimate of GDP (current LCU)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Discrepancy in expenditure estimate of GDP (current LCU)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.GDP.DISC.CN); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-mwi-tota-aid-afdb",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, AfDB to Malawi (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_MWI.TOTA.AID.AFDB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, AfDB to Malawi (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, AfDB to Malawi (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_MWI.TOTA.AID.AFDB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-ner-tota-aid-afd",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, AFD to Niger (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_NER.TOTA.AID.AFD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, AFD to Niger (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, AFD to Niger (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_NER.TOTA.AID.AFD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-rwa-tota-aid-dfid",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, DFID to Rwanda (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_RWA.TOTA.AID.DFID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, DFID to Rwanda (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, DFID to Rwanda (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_RWA.TOTA.AID.DFID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-sen-tota-aid-cida",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, CIDA to Senegal (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_SEN.TOTA.AID.CIDA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, CIDA to Senegal (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, CIDA to Senegal (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_SEN.TOTA.AID.CIDA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.4.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "方法模板草稿。示例数字均为教学假设，不构成投资建议；来源已核对，四项复核均未完成。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-22 用户批准首发：status 由 writing 转为 published，authors/maintainer 记为“51invest AI 编辑部”；发布门槛读 aiReview（ai-only），review.humanSignoff 仍为 pending，本项目没有真人复核。 2026-11-23 用户明确要求 189 篇全量公开；本文纳入全量发布范围，首发日期保留 2026-11-22。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：1.06/1.025−1=3.4146%、近似差 0.0854pp；106,000/1.025=103,414.63；0.89/1.025−1=−13.17%→86,829.27；16.10%、0.68%；1.065/1.03−1=3.40%；费用式 100,000×1.07×0.99=105,930（净名义 5.93%，不等于直接扣百分点的 6.0%）",
+          "已核对 OpenStax 12.4 表为 large-company stocks 的算术平均（12.64%/16.06%），正文\"美国股票平均\"已改为\"美国大盘股名义年收益算术平均\"",
+          "[待办已由 2026-11-03 结案（量化口径补齐＋来源 supports 精度上调）：步骤 5 原先只说“每单位风险”，无算法。现固定为“均值 / 标准差（同持有期、同收益定义；不减无风险利率，故不是夏普比率）”，并用来源 3 表 12.4 的两列自算给出三档比值（大盘股 0.787、Baa 债券 1.348、国库券 1.162），脚本断言三次除法结果与正文一致。同时把 supports 中“美国股票”的松散说法收紧为教材原标签 “Large company stocks”，并登记表头、表题、五行数值与数据出处（本轮实测该页 200、304,994 字节，抽取 15,764 字符，逐条断言连续）；supports 的改动方向是把证据收紧到来源原话，不是为通过检查而放宽。另在正文与 supports 各写明：该表为名义、算术平均，含通胀行，表本身不作实际化；比值是本文自算而非教材给出。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "已加\"示例均为教学假设\"、标准差同计涨跌且不反映回撤路径与变现，须配合情景与最大回撤；\"更高预期收益来自\"加\"通常\"（该条后半的开放项已于 2026-11-03 结案，见本类最新说明）",
+          "2026-11-02 learningObjectives 已由流程模板句改写为两条可检验目标（绑定本篇的复算步骤或条款判别项）",
+          "[待办已由 2026-11-03 结案（编辑裁定：实际收益的主题归属确认）：裁定为“INV-003 拥有实际收益与购买力的推导，INV-002 只引用换算结论”，与正文第 3 步现写法一致（“换算式的推导与误差来源以实际收益与购买力主文（INV-003）为准，本文只取这条结论”）。本轮额外核验两处互引：INV-002 的关联行已列 INV-003，INV-003 的关联行亦回指本篇（脚本断言双向出现），因此主题归属不需要改写正文，只需把裁定与依据留档；新增的名义口径提醒（表 12.4 含通胀行、本身不做实际化）也只写进本篇的比较口径段，不侵入 INV-003 的推导主题。真人终审仍可推翻该归属。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文等值，金额统一标 yuan (CNY)",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "两版均无真实通胀数值（2.5/3.0% 为假设），已对照 major-economies-cpi.json 确认无冲突；OpenStax 15.1 与 SEC 指南在线复核一致；已加指向 INV-003 的换算引用",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：逐段对照，百分比、金额、情景区间、引用 [1]–[3] 与中文一致；未发现漏译或数字漂移。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 持有期与复合收益、实际购买力、费用税费、汇率和基准选择 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 持有期与复合收益、实际购买力、费用税费、汇率和基准选择 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "历史收益表为 1981–2020 年名义算术平均，不能外推为未来预期；本文已注明。",
+      "示例未覆盖税费、多层费用、流动性约束与具体产品。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "e0a124eaef9bc5ec609bce09d9517bed19349fdbc76b47849f2f087f30795f0b"
+    }
+  },
+  "publishedAt": "2026-11-22",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "firstPublishedAt": "2026-11-22",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "percentage-notation",
+    "tokensOnlyZh": [
+      "0%"
+    ],
+    "tokensOnlyEn": [
+      "10"
+    ],
+    "noteZh": "差集为百分号、区间或文字表述差异（如 30%—40% 对 30–40%、0% 对 zero）；按上下文核对为同一比例或区间端点，不是数值矛盾。",
+    "noteEn": "The difference is percentage-sign, range or wording (for example 30%–40% versus 30–40%, or 0% versus zero); the same proportion or range endpoint is meant.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

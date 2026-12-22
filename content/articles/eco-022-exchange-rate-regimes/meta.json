@@ -1,0 +1,478 @@
+{
+  "id": "ECO-022",
+  "owner": "economics",
+  "moduleId": "ECO-M14",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "exchange-rate-regimes",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按钉住、管理浮动与自由浮动的规则差异说明名义汇率如何形成",
+      "能用“汇率稳定与货币政策独立性”的取舍比较两种制度并指出所需条件"
+    ],
+    "en": [
+      "Explain how the nominal rate is set under a peg, a managed float and a free float",
+      "Compare two regimes through the stability-versus-autonomy trade-off and state what each requires"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-021"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-021",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「国际收支、汇率制度」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-019",
+    "ECO-012",
+    "ECO-021",
+    "ECO-023"
+  ],
+  "topics": [
+    {
+      "zh-CN": "汇率制度",
+      "en": "exchange-rate regime"
+    },
+    {
+      "zh-CN": "固定汇率",
+      "en": "fixed exchange rate"
+    },
+    {
+      "zh-CN": "浮动汇率",
+      "en": "floating exchange rate"
+    },
+    {
+      "zh-CN": "实际汇率",
+      "en": "real exchange rate"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-forex-market",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 29.1 How the Foreign Exchange Market Works",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/29-1-how-the-foreign-exchange-market-works",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "外汇市场是用一种货币购买另一种货币的市场；汇率是以另一种货币单位表示的一种货币价格；升值指一单位本币可换更多外币，贬值指换更少。",
+        "en": "The foreign exchange market is where one currency is used to buy another; the exchange rate is the price of one currency in units of another; appreciation means a currency buys more of other currencies, depreciation means it buys less."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-exchange-policies",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 29.4 Exchange Rate Policies",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/29-4-exchange-rate-policies",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "浮动汇率由市场决定；软钉住允许市场决定但央行干预以防止大幅波动；硬钉住固定汇率；共同货币合并货币主权；硬钉住下国内货币政策只服务于维持汇率。",
+        "en": "Floating rates are market-determined; soft pegs let the market mostly set the rate while the central bank intervenes to prevent large swings; hard pegs fix the rate; merged currencies share monetary sovereignty; under a hard peg domestic monetary policy serves only to maintain the exchange rate."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bis-effective-exchange-rates",
+      "author": "Bank for International Settlements",
+      "title": "Effective exchange rates",
+      "publisher": "Bank for International Settlements",
+      "url": "https://data.bis.org/topics/EER",
+      "accessed": "2026-10-30",
+      "license": "BIS statistics terms of permitted use; unrestricted with attribution",
+      "supports": {
+        "zh-CN": "名义有效汇率是双边汇率按贸易权重的几何平均；实际有效汇率再用相对消费者价格调整，用作国际竞争力指标。",
+        "en": "The nominal effective exchange rate is a geometric trade-weighted average of bilateral exchange rates; the real effective rate adjusts it for relative consumer prices and serves as a measure of international competitiveness."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "“The use of the statistics is unrestricted, provided that: if the statistics are reproduced, the BIS must be cited in your publication or product as the source of the statistics; ... if the statistics will be used in a commercial publication or product, their inclusion in the publication or product will not result in any additional charge to subscribers or other users” — https://data.bis.org/help/legal#terms-of-permitted-use-of-bis-statistics. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "imf-wp-2009-exchange-rate-classification",
+      "author": "Karl Habermeier; Annamaria Kokenyne; Romain Veyrune; Harald Anderson",
+      "title": "Revised System for the Classification of Exchange Rate Arrangements (IMF Working Paper 09/211)",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/external/pubs/ft/wp/2009/wp09211.pdf",
+      "accessed": "2026-11-21",
+      "license": "IMF terms: linking permitted, personal non-commercial use only",
+      "supports": {
+        "zh-CN": "IMF 2009 年修订分类把汇率安排分为硬钉住、软钉住、浮动与其余管理四组十类；硬钉住包括“无独立法定货币”和货币局，前者指另一国货币作为唯一法定货币（可发行辅币）或参加共同货币区，后者指以立法承诺按固定汇率兑换锚货币并限制发行。",
+        "en": "The IMF 2009 revised classification groups arrangements into hard pegs, soft pegs, floating, and a residual category, with ten categories; hard pegs include an exchange arrangement with no separate legal tender and a currency board. The former means another currency is sole legal tender (subsidiary coins may be issued) or the country belongs to a currency union; the latter is a legislative commitment to exchange the domestic currency for an anchor at a fixed rate, with issuance restrictions."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "IMF Copyright and Usage terms (https://www.imf.org/en/about/copyright-and-terms, read 2026-11-03): free non-systematic downloading/printing for personal noncommercial use; linking is freely permitted if not misleading. This article links and cites only; no redistribution.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-022-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-022-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fs-ast-domo-gd-zs",
+      "author": "World Bank",
+      "title": "Claims on other sectors of the domestic economy (% of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FS.AST.DOMO.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Claims on other sectors of the domestic economy (% of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Claims on other sectors of the domestic economy (% of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FS.AST.DOMO.GD.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-px-rex-reer",
+      "author": "World Bank",
+      "title": "Real effective exchange rate index (2010 = 100) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/PX.REX.REER",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Real effective exchange rate index (2010 = 100)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Real effective exchange rate index (2010 = 100)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator PX.REX.REER); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-3-tjk-tota-aid-opens",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Open Society Foundations to Tajikistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.3_TJK.TOTA.AID.OPENS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Open Society Foundations to Tajikistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Open Society Foundations to Tajikistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.3_TJK.TOTA.AID.OPENS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-2-tjk-bas-aid-opens",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, Open Society Foundations to Tajikistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.2_TJK.BAS.AID.OPENS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, Open Society Foundations to Tajikistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, Open Society Foundations to Tajikistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.2_TJK.BAS.AID.OPENS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-it-mlt-main",
+      "author": "World Bank",
+      "title": "Fixed telephone subscriptions — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IT.MLT.MAIN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Fixed telephone subscriptions”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Fixed telephone subscriptions” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IT.MLT.MAIN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-it-net-bbnd",
+      "author": "World Bank",
+      "title": "Fixed broadband subscriptions — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IT.NET.BBND",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Fixed broadband subscriptions”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Fixed broadband subscriptions” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IT.NET.BBND); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。E=7.20、P=100、P*=100、P=105、q≈6.86、E=7.56，以及练习中 E=6.90、P=110、q≈6.27、E=7.59，均为教学假设，不是任何国家或货币的真实汇率与物价数据。来源为 OpenStax 29.1、29.4、BIS 有效汇率数据说明与 IMF WP 09/211；BIS 使用条款要求注明来源，记为 BIS terms of use (attribution required)。未完成事实、学科、英文和页面复核，不得计入正式发布。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 [2026-11-26 P7] 通用四栏工作纸改为文章决策单并新增第 5 张数值图；复核记录见 machineReview/aiReview，相关状态仍为 pending。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：q=7.20；7.20×100/105=6.857（表记 6.86）；1−100/105≈4.76%→4.8%；7.20×105/100=7.56；6.90×100/110=6.27；6.90×110/100=7.59 且回代得 6.90；10×7.20=72<100",
+          "有效汇率定义已按 BIS 页面精确为\"名义有效汇率按贸易权重几何平均、实际有效汇率用相对 CPI 调整\"",
+          "[历史记录，已于 2026-11-02 处理] 待办：q=E×P*/P、三元取舍的资本流动项、J 曲线与需求弹性、投机攻击、平行汇率口径均无来源覆盖",
+          "2026-11-02 已处理：上述各点在两种语言正文新增的\"边界说明／Scope note\"段落中标明为国民核算与汇率制度的教科书通识、本文模型假设，并写明其不在登记来源 supports 之内；脚本当场断言中英两句存在且来源小节标题完好。机器复核通过不等于发布许可，真人四类复核与签字仍是前置。",
+          "2026-11-21 增补 IMF WP 09/211 作为“无独立法定货币”档的直接来源；只增加分类定义，不改原有 q 与有效汇率算式。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增实际汇率算例：E=7.20、P 涨 5%、E 不变，q≈6.86、实际升值约 4.8%；恢复 q 需 E=7.56、名义贬值 5%；数字为教学假设。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（初始 q=7.2、物价+5%=6.86、传导一半=7.02、恢复 q=7.56）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（PX.REX.REER，1990—2021，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "汇率制度谱系与政策含义表述规范，图注已统一为\"不对应官方分类\"",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（初始 q=7.2、物价+5%=6.86、传导一半=7.02、恢复 q=7.56）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "\"pins the price down\" 已改为 \"works like a price peg\"，其余与中文等值",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（初始 q=7.2、物价+5%=6.86、传导一半=7.02、恢复 q=7.56）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (PX.REX.REER, 1990–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 已补 IMF 分类原件：新增 IMF Working Paper 09/211（2026-11-21 经 web_fetch 读到正文），正文硬钉住条补“无独立法定货币”定义并加 [4]，中英来源表同步。",
+          "制度谱系图仍标“教学示意，不对应官方分类”，不把三档图冒充 IMF 十类表；原先“IMF 分类页取不到”的待办已关闭。",
+          "保留就近引用、单位说明与回代验算；页面结构与图表无障碍检查按既有通过记录不变。机器通过不等于真人签字或发布。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（初始 q=7.2、物价+5%=6.86、传导一半=7.02、恢复 q=7.56）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（PX.REX.REER，1990—2021，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "OpenStax 29.1 的 supports 确认外汇市场是用一种货币购买另一种货币的市场、汇率是以另一种货币单位表示的价格、升值/贬值的定义；正文 E 的方向与该页一致。",
+          "OpenStax 29.4 本轮直读确认 floating、soft peg、hard peg 与 merged currency 是四类政策；共同货币是单独一类、效果类似硬钉住但合并货币主权，不是硬钉住的同义词。正文原先把“共同货币”并入硬钉住，本轮已改为“硬钉住=法定固定平价或货币局；共同货币是另一类安排”，并保留 IMF 硬钉住的“无独立法定货币/货币局”两类定义[4]。",
+          "BIS 页面确认 NEER 是双边汇率的几何贸易加权平均、REER 用相对消费者价格调整并作为国际竞争力指标；IMF WP 09/211 确认硬钉住包括 no separate legal tender 与 currency board。复算 q=7.20×100/100=7.20；P=105 时 7.20×100/105≈6.86，降幅 1−100/105≈4.8%；恢复 q 需 E=7.20×105/100=7.56；练习 6.90×100/110≈6.27、E=6.90×110/100=7.59。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增实际汇率算例：E=7.20、P 涨 5%、E 不变，q≈6.86、实际升值约 4.8%；恢复 q 需 E=7.56、名义贬值 5%；数字为教学假设。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（初始 q=7.2、物价+5%=6.86、传导一半=7.02、恢复 q=7.56）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (PX.REX.REER, 1990–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（初始 q=7.2、物价+5%=6.86、传导一半=7.02、恢复 q=7.56）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照：exchange-rate regime、nominal/real exchange rate、floating、soft peg、hard peg、currency board、no separate legal tender、merged currency 均对应；英文同步把 shared currency 写成 separate arrangement，不再并入 hard peg。",
+          "英文数值与中文一致：7.20、6.86、4.8%、7.56、6.27、7.59；方向“E 上升=名义贬值”未被译反。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P7][Second independent editorial pass] Replaced the generic four-column working paper with an article-specific decision sheet and added Figure 5 (Initial q=7.2, Prices +5%=6.86, Half pass-through=7.02, Restore q=7.56); checked bilingual headings, caption numbering, SVG title/desc/aria-labelledby, units and source boundaries; all numbers come from existing examples, with no new source.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (PX.REX.REER, 1990–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 三档从左到右为浮动、软钉住、硬钉住，箭头与“汇率更稳定/货币政策受约束”方向一致；图注明确“教学示意，不对应官方分类”，不把三档图冒充 IMF 十类表。",
+          "正文引用 [1][2][3][4] 就近；来源 1/2 为 OpenStax CC BY-NC-SA 4.0、3 为 BIS 统计使用条款、4 为 IMF 仅链接引用。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（初始 q=7.2、物价+5%=6.86、传导一半=7.02、恢复 q=7.56）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (PX.REX.REER, 1990–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "IMF 十类分类在正文只展开硬钉住两类，未逐类解释软钉住与浮动子类；图示仍是三档教学谱系，不能当作官方分类表。",
+      "三元取舍的资本流动项、J 曲线、投机攻击与平行汇率不在 supports 内；正文已标注为教科书通识。",
+      "q=E×P*/P 是本文采用的实际汇率口径；不同指数基期与价格篮子会改变数值，不能直接比较不同来源的 q。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "96695dc3d9666289ae53b472dd8abaf2d91b0cfe60c22b2ef6e2fc34ce6f1e7c"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

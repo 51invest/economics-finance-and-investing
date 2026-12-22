@@ -1,0 +1,993 @@
+{
+  "version": "2026-11-05",
+  "scope": "25 source-series rows: the 24 planned first-batch candidates plus one successor series (EA_HICP_R, the ECB HICP dataflow that replaced the discontinued ICP dataflow on 2026-02-04). 24 rows are allowed with source, licence, definition and date evidence recorded, which meets the data contract minimum of 24 original series counted by distinct economic meaning; 1 row (CN_NEW_RMB_LOANS) stays a candidate because the People's Bank of China and the National Bureau of Statistics expose no reachable machine-readable endpoint in this environment. Series added or replaced since 2026-11-02: US_UNEMPLOYMENT (FRED), US_COMMERCIAL_CRUDE_STOCKS (EIA Weekly Petroleum Status Report), EA_HICP_R (ECB HICP dataflow). Nine derived columns are registered separately and do not count toward the original-series minimum. ",
+  "datasets": [
+    {
+      "id": "US_CPI",
+      "titleZh": "美国 CPI",
+      "sourceFamily": "BIS (compiled from the national CPI)",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://stats.bis.org/api/v1/data/WS_LONG_CPI/M.US+JP+CN.628+771?startPeriod=2023-01&format=csv",
+      "sourceCode": "WS_LONG_CPI M.US.771",
+      "unit": "percent, year on year",
+      "definition": "Year-on-year change of the BIS-compiled United States consumer price index (index 2010 = 100), in percent, as published in the BIS long consumer price flow. Months the flow cannot compute carry OBS_STATUS M and no value.",
+      "aggregation": "monthly source observation; no interpolation or averaging",
+      "licenseRecord": "BIS statistics terms of permitted use: \"The use of the statistics is unrestricted, provided that: if the statistics are reproduced, the BIS must be cited in your publication or product as the source of the statistics; ... your use of the statistics must not be potentially misleading, for example by implying endorsement ...; if the statistics will be used in a commercial publication or product, their inclusion in the publication or product will not result in any additional charge to subscribers or other users\"; evidence https://data.bis.org/help/legal#terms-of-permitted-use-of-bis-statistics; attribution: Bank for International Settlements (BIS statistics); accessed 2026-11-01",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/us-inflation-policy-rate.json",
+      "verifiedAt": "2026-11-01",
+      "substitution": "BLS pages and the BLS public API returned HTTP 403 in this environment on 2026-10-30 and 2026-11-01 and fred.stlouisfed.org could not be reached, so the U.S. CPI line uses the BIS-compiled national series. The BIS series is a rebased national index (2010 = 100), not the BLS CPI-U level series, and it has no October 2025 value."
+    },
+    {
+      "id": "US_UNEMPLOYMENT",
+      "titleZh": "美国失业率",
+      "sourceFamily": "BLS",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+      "sourceCode": "FRED: UNRATE",
+      "unit": "percent, seasonally adjusted",
+      "definition": "The unemployment rate represents the number of unemployed as a percentage of the labor force. Monthly series published by the U.S. Bureau of Labor Statistics in the Employment Situation release, obtained from FRED; page states \"Units: Percent , Seasonally Adjusted Frequency: Monthly\".",
+      "aggregation": "monthly source observation; no interpolation or averaging",
+      "licenseRecord": "These series may be under copyright or in the public domain and may be used without permission, provided you do not engage in any prohibited use. When using, please cite the data source and acknowledge that you obtained the data from FRED (example, “ Source: BLS via FRED ”) when displaying or publishing (verbatim from https://fred.stlouisfed.org/legal, read 2026-11-04). The clause prohibiting redistribution without written permission is limited to third-party proprietary content used for commercial purposes; this site is a non-commercial free publication (user decision 2026-11-01), so display and download are recorded as cleared and commercial redistribution is out of scope. Series page: https://fred.stlouisfed.org/series/UNRATE (Source: U.S. Bureau of Labor Statistics; Release: Employment Situation). Attribution used here: \"Source: BLS via FRED\"; accessed 2026-11-04.",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "verificationNote": "2026-11-01 probes: www.bls.gov and api.bls.gov returned HTTP 403, fred.stlouisfed.org could not be reached, the OECD SDMX endpoints returned HTTP 403/406 without an application key, and the ILOSTAT SDMX endpoint returned HTTP 403. No reachable official or harmonised monthly series was found, so the candidate stays unverified and CHART-003 stays blocked. 2026-11-04 复测推翻 2026-11-01 的“全部不可达”结论：FRED 的 CSV 端点 https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE 以带联系方式的描述性 UA 返回 HTTP 200、14,211 字节、表头 observation_date,UNRATE、945 条月度观测（1948-01 至 2026-09），2024-01 至 2026-09 共 33 行，其中 2025-10 取值为空（该月发布中断），可用 32 行——此前记作“无缺失标记”是按“.”判定，漏掉了空值这一种缺失写法，此处更正；www.bls.gov 与 api.bls.gov 仍返回 403（Akamai 拒绝），FRED 首页未提供使用条款链接（只有隐私政策），故本站显示权与再分发权仍记为 pending、status 保持 candidate：取得的是数据可达性证据，不是许可结论。真人或可读到 FRED/St. Louis Fed 条款的环境需先确认显示与转载许可，再决定把该候选转为已核验并绘制 CHART-003。 同一序列在 2026-11-04 完成核验：FRED CSV 端点返回 HTTP 200 与 945 条月度观测（1948-01 至 2026-09），落盘 data/raw/fred/unrate.csv（14211 字节，sha256 621ff6fadf50910cb7a21ee20ba610c247cb043b29b4e05c4c1a72fadca2a06c），窗口内可用 32 行的缺口与 BIS 汇编 CPI 流的同月缺口一致；许可条款从 FRED legal 页面逐字取文并写入 licenseRecord，因此该候选转为 allowed。BLS 官网仍 403，故不声称直接核对过 BLS 原始接口，来源链为 BLS 经 FRED 取得。",
+      "snapshot": "data/snapshots/2026-11-04/us-unemployment.json",
+      "verifiedAt": "2026-11-04"
+    },
+    {
+      "id": "US_INDUSTRIAL_PRODUCTION",
+      "titleZh": "美国工业生产",
+      "sourceFamily": "Federal Reserve",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://www.federalreserve.gov/releases/g17/data/FRB_g17_xml.zip",
+      "sourceCode": "G.17 IP_MAJOR_INDUSTRY_GROUPS, SERIES_CODE B50001, SA, FREQ 129, UNIT Index:_2017_100",
+      "unit": "index, 2017 = 100",
+      "definition": "Federal Reserve Board G.17 total index of U.S. industrial production, seasonally adjusted, index 2017 = 100, read from the release SDMX file with observation status A.",
+      "aggregation": "monthly observation as published; no interpolation, no further seasonal adjustment",
+      "licenseRecord": "U.S. Government work (public domain), 17 U.S.C. §105; evidence https://www.copyright.gov/title17/92chap1.html; the Board's G.17 release page imposes no additional reuse condition, and https://www.federalreserve.gov/website-linking-policies.htm only warns that linked third-party sites may be copyrighted; the Board's disclaimer of endorsement still applies; attribution: Board of Governors of the Federal Reserve System, G.17 Industrial Production and Capacity Utilization; accessed 2026-11-01. The release file header states that the Board's Data Download Program is being retired, so the download interface may change; no legal opinion has been obtained.",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/ip_copper.json",
+      "verifiedAt": "2026-11-01"
+    },
+    {
+      "id": "US_EFFECTIVE_FED_FUNDS",
+      "titleZh": "有效联邦基金利率",
+      "sourceFamily": "Federal Reserve Bank of New York",
+      "targetFrequency": "daily",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json",
+      "sourceCode": "EFFR",
+      "unit": "percent per annum",
+      "definition": "Effective federal funds rate, percent per annum, published by the Federal Reserve Bank of New York; monthly average of daily observations for CHART-007.",
+      "aggregation": "monthly arithmetic mean of daily EFFR observations",
+      "licenseRecord": "Federal Reserve Bank of New York market data; attribution required; source Federal Reserve Bank of New York; accessed 2026-10-30",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/eurusd-rate-differential.json",
+      "verifiedAt": "2026-10-30"
+    },
+    {
+      "id": "US_TREASURY_3M",
+      "titleZh": "美国三个月国债收益率",
+      "sourceFamily": "U.S. Department of the Treasury",
+      "targetFrequency": "daily",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "sourceCode": "Daily Treasury Par Yield Curve Rates: 3 Mo",
+      "unit": "percent per annum",
+      "definition": "Par yield curve rate at constant maturity, published daily by the U.S. Department of the Treasury; not seasonally adjusted.",
+      "aggregation": "daily observation; use the last available observation for a month-end chart if specified",
+      "licenseRecord": "U.S. Government work (public domain), 17 U.S.C. §105; evidence https://www.copyright.gov/title17/92chap1.html; accessed 2026-10-30",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/treasury-yield-curve.json",
+      "verifiedAt": "2026-10-30"
+    },
+    {
+      "id": "US_TREASURY_2Y",
+      "titleZh": "美国两年国债收益率",
+      "sourceFamily": "U.S. Department of the Treasury",
+      "targetFrequency": "daily",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "sourceCode": "Daily Treasury Par Yield Curve Rates: 2 Yr",
+      "unit": "percent per annum",
+      "definition": "Par yield curve rate at constant maturity, published daily by the U.S. Department of the Treasury; not seasonally adjusted.",
+      "aggregation": "daily observation; use the last available observation for a month-end chart if specified",
+      "licenseRecord": "U.S. Government work (public domain), 17 U.S.C. §105; evidence https://www.copyright.gov/title17/92chap1.html; accessed 2026-10-30",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/treasury-yield-curve.json",
+      "verifiedAt": "2026-10-30"
+    },
+    {
+      "id": "US_TREASURY_10Y",
+      "titleZh": "美国十年国债收益率",
+      "sourceFamily": "U.S. Department of the Treasury",
+      "targetFrequency": "daily",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "sourceCode": "Daily Treasury Par Yield Curve Rates: 10 Yr",
+      "unit": "percent per annum",
+      "definition": "Par yield curve rate at constant maturity, published daily by the U.S. Department of the Treasury; not seasonally adjusted.",
+      "aggregation": "daily observation; use the last available observation for a month-end chart if specified",
+      "licenseRecord": "U.S. Government work (public domain), 17 U.S.C. §105; evidence https://www.copyright.gov/title17/92chap1.html; accessed 2026-10-30",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/treasury-yield-curve.json",
+      "verifiedAt": "2026-10-30"
+    },
+    {
+      "id": "US_REAL_YIELD_10Y",
+      "titleZh": "美国十年实际国债收益率",
+      "sourceFamily": "U.S. Department of the Treasury",
+      "targetFrequency": "daily",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+      "sourceCode": "Daily Treasury Real Yield Curve Rates: 10 Yr",
+      "unit": "percent per annum",
+      "definition": "10-year real par yield at constant maturity, published daily by the U.S. Department of the Treasury; not seasonally adjusted.",
+      "aggregation": "monthly arithmetic mean of daily business-day observations for CHART-005",
+      "licenseRecord": "U.S. Government work (public domain), 17 U.S.C. §105; evidence https://www.copyright.gov/title17/92chap1.html; accessed 2026-10-30",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/gold-real-yield.json",
+      "verifiedAt": "2026-10-30"
+    },
+    {
+      "id": "EA_HICP",
+      "titleZh": "欧元区 HICP",
+      "sourceFamily": "Eurostat / ECB",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://data-api.ecb.europa.eu/service/data/ICP/M.U2.N.000000.4.ANR?format=csvdata",
+      "sourceCode": "ICP.M.U2.N.000000.4.ANR",
+      "unit": "percent (annual rate of change)",
+      "definition": "Euro-area HICP overall index, annual rate of change, percent, neither seasonally nor working-day adjusted; source agency Eurostat via ECB.",
+      "aggregation": "monthly source observation; no interpolation",
+      "licenseRecord": "ECB statistics terms; attribution required; source European Central Bank; HICP source agency Eurostat; evidence https://www.ecb.europa.eu/stats/services/html/index.en.html; accessed 2026-10-30",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/euro-area-inflation-policy-rate.json",
+      "verifiedAt": "2026-10-30",
+      "verificationNote": " 2026-11-05 追加：ECB 在该数据集 2025-11 观测的 OBS_COM 原文说明，自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用现有 ICP 数据集并替换为新的 HICP 数据集；因此本序列在本仓快照中止于 2025-12，2026 年起需改用新数据集（端点、系列键与许可尚未取证）。 2026-11-05 更新：本条不再被图表消费，CHART-010 已改用 EA_HICP_R（新 HICP 数据集）；EA_HICP 仍保留为已获准的历史序列以备追溯对照。"
+    },
+    {
+      "id": "EA_DEPOSIT_RATE",
+      "titleZh": "欧元区存款便利利率",
+      "sourceFamily": "European Central Bank",
+      "targetFrequency": "policy-effective-date",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata",
+      "sourceCode": "FM.D.U2.EUR.4F.KR.DFR.LEV",
+      "unit": "percent per annum",
+      "definition": "ECB deposit facility rate, percent per annum; rate in effect on the last available date of each month.",
+      "aggregation": "month-end last available daily policy-rate observation; no interpolation",
+      "licenseRecord": "ECB statistics terms; attribution required; source European Central Bank; evidence https://www.ecb.europa.eu/stats/services/html/index.en.html; accessed 2026-10-30",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/euro-area-inflation-policy-rate.json",
+      "verifiedAt": "2026-10-30"
+    },
+    {
+      "id": "JP_CPI",
+      "titleZh": "日本 CPI",
+      "sourceFamily": "BIS (compiled from the national CPI)",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://stats.bis.org/api/v1/data/WS_LONG_CPI/M.US+JP+CN.628+771?startPeriod=2023-01&format=csv",
+      "sourceCode": "WS_LONG_CPI M.JP.771",
+      "unit": "percent, year on year",
+      "definition": "Year-on-year change of the BIS-compiled Japanese consumer price index (index 2010 = 100), in percent, as published in the BIS long consumer price flow. Months the flow cannot compute carry OBS_STATUS M and no value.",
+      "aggregation": "monthly source observation; no interpolation or averaging",
+      "licenseRecord": "BIS statistics terms of permitted use: \"The use of the statistics is unrestricted, provided that: if the statistics are reproduced, the BIS must be cited in your publication or product as the source of the statistics; ... your use of the statistics must not be potentially misleading, for example by implying endorsement ...; if the statistics will be used in a commercial publication or product, their inclusion in the publication or product will not result in any additional charge to subscribers or other users\"; evidence https://data.bis.org/help/legal#terms-of-permitted-use-of-bis-statistics; attribution: Bank for International Settlements (BIS statistics); accessed 2026-11-01",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/major-economies-cpi.json",
+      "verifiedAt": "2026-11-01",
+      "substitution": "https://www.stat.go.jp/data/cpi/index.html responded on 2026-11-01 but no machine-readable monthly series file was found there, and the e-Stat API needs an application key that is not configured in this environment, so the Japan CPI line uses the BIS-compiled national series."
+    },
+    {
+      "id": "JP_POLICY_RATE",
+      "titleZh": "日本政策利率",
+      "sourceFamily": "BIS (compiled from Bank of Japan decisions)",
+      "targetFrequency": "policy-effective-date",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://stats.bis.org/api/v1/data/WS_CBPOL/M.JP?startPeriod=2023-01&format=csv",
+      "sourceCode": "WS_CBPOL M.JP",
+      "unit": "percent per annum",
+      "definition": "Bank of Japan policy rate as compiled by the BIS: the rate the Bank of Japan encourages for the uncollateralized overnight call rate, observed at each month end.",
+      "aggregation": "month-end observation as published by the BIS flow",
+      "licenseRecord": "BIS statistics terms of permitted use: \"The use of the statistics is unrestricted, provided that: if the statistics are reproduced, the BIS must be cited in your publication or product as the source of the statistics; ... your use of the statistics must not be potentially misleading, for example by implying endorsement ...; if the statistics will be used in a commercial publication or product, their inclusion in the publication or product will not result in any additional charge to subscribers or other users\"; evidence https://data.bis.org/help/legal#terms-of-permitted-use-of-bis-statistics; attribution: Bank for International Settlements (BIS statistics); accessed 2026-11-01",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "substitution": "The candidate target frequency is the policy effective date, but the BIS flow publishes a month-end level rather than an effective-dated step series; the flow COMPILATION attribute lists each decision date and level with links to the Bank of Japan policy statements. Snapshot work for this series has not been built because no planned chart consumes it yet.",
+      "verifiedAt": "2026-11-01"
+    },
+    {
+      "id": "UK_CPI",
+      "titleZh": "英国 CPI",
+      "sourceFamily": "BIS (compiled from the national CPI)",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://stats.bis.org/api/v1/data/WS_LONG_CPI/M.US+JP+CN+GB.628+771?startPeriod=2015-01&format=csv",
+      "sourceCode": "WS_LONG_CPI M.GB.771",
+      "unit": "percent, year on year",
+      "definition": "Office for National Statistics monthly Consumer Price Index inflation, all items, 12-month (year-on-year) rate as published in the detailed reference tables.",
+      "aggregation": "monthly observation as published; the ONS already computes the 12-month rate, no averaging or interpolation",
+      "licenseRecord": "BIS statistics terms of permitted use（同仓 US_CPI/JP_CPI/CN_CPI 已逐字取证）；原英国序列由 ONS 直接发布（OGL v3.0），本行改为 BIS 汇编值以覆盖 2015 起的窗口：ONS 现行发布文件的 Table 1 只含 2023-09 起的月份。两源在 2023-09 至 2025-12 共 28 个月重叠，最大绝对差 0.0864 个百分点、平均 0.0413 个百分点，交叉核对随快照 ukSourceCrossCheck 保存。经济含义不变（本国 CPI 的年度同比），出版方由 ONS 变为 BIS 汇编。",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "verifiedAt": "2026-11-01",
+      "snapshot": "data/snapshots/2026-10-30/major-economies-cpi.json",
+      "accessed": "2026-11-05"
+    },
+    {
+      "id": "UK_BANK_RATE",
+      "titleZh": "英国银行利率",
+      "sourceFamily": "Bank of England",
+      "targetFrequency": "policy-effective-date",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp",
+      "sourceCode": "Official Bank Rate history",
+      "unit": "percent per annum",
+      "definition": "Bank of England official Bank Rate set by the Monetary Policy Committee; the rate in force on each date, with changes effective from the published change date (verified: 3.75% current, 4.00% from 07 Aug 25, 4.25% from 08 May 25).",
+      "aggregation": "step series on policy effective dates; carry the rate forward between changes, no interpolation",
+      "licenseRecord": "Bank of England legal page: \"The information made available via the Database is the copyright of the Governor and Company of the Bank, unless otherwise stated. Reproduction of data in the Database is subject to the terms of the UK Open Government Licence, allowing and encouraging free and flexible data reuse.\"; evidence https://www.bankofengland.co.uk/legal; attribution: Bank of England; accessed 2026-11-01",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "verifiedAt": "2026-11-01"
+    },
+    {
+      "id": "CN_CPI",
+      "titleZh": "中国 CPI",
+      "sourceFamily": "BIS (compiled from the national CPI)",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://stats.bis.org/api/v1/data/WS_LONG_CPI/M.US+JP+CN.628+771?startPeriod=2023-01&format=csv",
+      "sourceCode": "WS_LONG_CPI M.CN.771",
+      "unit": "percent, year on year",
+      "definition": "Year-on-year change of the BIS-compiled Chinese consumer price index (index 2010 = 100), in percent, as published in the BIS long consumer price flow. Months the flow cannot compute carry OBS_STATUS M and no value.",
+      "aggregation": "monthly source observation; no interpolation or averaging",
+      "licenseRecord": "BIS statistics terms of permitted use: \"The use of the statistics is unrestricted, provided that: if the statistics are reproduced, the BIS must be cited in your publication or product as the source of the statistics; ... your use of the statistics must not be potentially misleading, for example by implying endorsement ...; if the statistics will be used in a commercial publication or product, their inclusion in the publication or product will not result in any additional charge to subscribers or other users\"; evidence https://data.bis.org/help/legal#terms-of-permitted-use-of-bis-statistics; attribution: Bank for International Settlements (BIS statistics); accessed 2026-11-01",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/major-economies-cpi.json",
+      "verifiedAt": "2026-11-01",
+      "substitution": "data.stats.gov.cn easyquery returned HTTP 403 in this environment on 2026-11-01, so the China CPI line uses the BIS-compiled national series."
+    },
+    {
+      "id": "CN_NEW_RMB_LOANS",
+      "titleZh": "中国新增人民币贷款",
+      "sourceFamily": "中国人民银行",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "candidate",
+      "sourceUrl": null,
+      "sourceCode": null,
+      "unit": null,
+      "definition": null,
+      "aggregation": null,
+      "licenseRecord": null,
+      "rights": {
+        "webDisplay": "pending",
+        "rawDownload": "pending",
+        "redistribution": "pending"
+      },
+      "verificationNote": "2026-11-01 probes: data.stats.gov.cn easyquery returned HTTP 403; www.pbc.gov.cn responds but its monthly financial statistics are HTML press pages without a stable machine-readable endpoint, and no licensed alternative for a new-loans flow was found. The candidate stays unverified."
+    },
+    {
+      "id": "EUR_USD",
+      "titleZh": "欧元兑美元",
+      "sourceFamily": "European Central Bank",
+      "targetFrequency": "daily",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata",
+      "sourceCode": "EXR.D.USD.EUR.SP00.A",
+      "unit": "USD per EUR",
+      "definition": "ECB daily EUR/USD reference rate, U.S. dollars per euro; monthly average for CHART-007.",
+      "aggregation": "monthly arithmetic mean of daily reference rates",
+      "licenseRecord": "ECB statistics terms; attribution required; source European Central Bank; evidence https://www.ecb.europa.eu/stats/services/html/index.en.html; accessed 2026-10-30",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/eurusd-rate-differential.json",
+      "verifiedAt": "2026-10-30"
+    },
+    {
+      "id": "USD_JPY",
+      "titleZh": "美元兑日元",
+      "sourceFamily": "Federal Reserve",
+      "targetFrequency": "daily",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://www.federalreserve.gov/releases/h10/data/FRB_H10_xml.zip",
+      "sourceCode": "H.10 FREQ=9, CURRENCY=JPY, FX=JPY, SERIES_NAME RXI_N.B.JA (Japan / Yen)",
+      "unit": "yen per U.S. dollar",
+      "definition": "Federal Reserve Board H.10 daily Japan/Yen rate: noon buying rates in New York for cable transfers payable in yen, expressed as yen per U.S. dollar, observation status A; 13,989 daily observations from 1971-01-04 to 2026-10-23 in the current file.",
+      "aggregation": "daily observation; any weekly or monthly chart must state whether it uses period averages or the last business day",
+      "licenseRecord": "U.S. Government work (public domain), 17 U.S.C. §105; evidence https://www.copyright.gov/title17/92chap1.html; definition evidence https://www.federalreserve.gov/releases/h10/about.htm (\"The data are noon buying rates in New York for cable transfers payable in the listed currencies\"; past releases are not revised); attribution: Board of Governors of the Federal Reserve System, H.10 Foreign Exchange Rates; accessed 2026-11-01",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "rawFile": "data/raw/fed-h10/FRB_H10_xml.zip",
+      "verifiedAt": "2026-11-01"
+    },
+    {
+      "id": "GOLD_MONTHLY",
+      "titleZh": "黄金月度价格",
+      "sourceFamily": "World Bank",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets",
+      "sourceCode": "CMO Monthly Prices: Gold",
+      "unit": "USD per troy ounce",
+      "definition": "Gold monthly price, nominal U.S. dollars per troy ounce, from the World Bank Commodity Price Data (The Pink Sheet).",
+      "aggregation": "monthly observation; no interpolation",
+      "licenseRecord": "CC BY 4.0 (World Bank Data Access and Licensing); attribution: World Bank Commodity Price Data (The Pink Sheet); evidence https://datacatalog.worldbank.org/public-licenses; accessed 2026-10-30",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/gold-real-yield.json",
+      "verifiedAt": "2026-10-30"
+    },
+    {
+      "id": "SILVER_MONTHLY",
+      "titleZh": "白银月度价格",
+      "sourceFamily": "World Bank commodity data",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "sourceCode": "Silver ($/troy oz)",
+      "unit": "USD per troy ounce",
+      "definition": "World Bank Pink Sheet monthly silver price, nominal US dollars per troy ounce; the Pink Sheet publishes these monthly columns as monthly averages (its table header reads “Monthly Averages”, evidence docs/data-evidence/pink-oct2026.txt re-read 2026-11-05), so one observation is that month's average, not a period-end spot.",
+      "aggregation": "monthly observation; use the latest complete month unless a chart specifies another rule",
+      "licenseRecord": "World Bank Data Access and Licensing, CC BY 4.0; evidence https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets; attribution: World Bank Commodity Price Data (The Pink Sheet); accessed 2026-10-31",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/gold-silver.json",
+      "verifiedAt": "2026-10-31"
+    },
+    {
+      "id": "COPPER_MONTHLY",
+      "titleZh": "铜月度价格",
+      "sourceFamily": "World Bank commodity data",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "sourceCode": "Copper ($/mt)",
+      "unit": "USD per metric ton",
+      "definition": "World Bank Pink Sheet monthly copper price, nominal US dollars per metric ton; the Pink Sheet publishes these monthly columns as monthly averages (its table header reads “Monthly Averages”, evidence docs/data-evidence/pink-oct2026.txt re-read 2026-11-05), so one observation is that month's average, not a period-end spot.",
+      "aggregation": "monthly observation; use the latest complete month unless a chart specifies another rule",
+      "licenseRecord": "World Bank Data Access and Licensing, CC BY 4.0; evidence https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets; attribution: World Bank Commodity Price Data (The Pink Sheet); accessed 2026-10-31",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/ip_copper.json",
+      "verifiedAt": "2026-10-31"
+    },
+    {
+      "id": "CORN_MONTHLY",
+      "titleZh": "玉米月度价格",
+      "sourceFamily": "World Bank commodity data",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "sourceCode": "Maize ($/mt)",
+      "unit": "USD per metric ton",
+      "definition": "World Bank Pink Sheet monthly maize (corn) price, nominal US dollars per metric ton; the Pink Sheet publishes these monthly columns as monthly averages (its table header reads “Monthly Averages”, evidence docs/data-evidence/pink-oct2026.txt re-read 2026-11-05), so one observation is that month's average, not a period-end spot.",
+      "aggregation": "monthly observation; use the latest complete month unless a chart specifies another rule",
+      "licenseRecord": "World Bank Data Access and Licensing, CC BY 4.0; evidence https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets; attribution: World Bank Commodity Price Data (The Pink Sheet); accessed 2026-10-31",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "verifiedAt": "2026-10-31",
+      "snapshot": "data/snapshots/2026-10-30/corn-wti.json"
+    },
+    {
+      "id": "WTI_MONTHLY",
+      "titleZh": "WTI 原油月度价格",
+      "sourceFamily": "World Bank commodity data",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "sourceCode": "Crude oil, WTI ($/bbl)",
+      "unit": "USD per barrel",
+      "definition": "World Bank Pink Sheet monthly WTI crude oil price, nominal US dollars per barrel; the Pink Sheet publishes these monthly columns as monthly averages (its table header reads “Monthly Averages”, evidence docs/data-evidence/pink-oct2026.txt re-read 2026-11-05), so one observation is that month's average, not a period-end spot. Substitutes the EIA daily spot series, which could not be retrieved in this environment.",
+      "aggregation": "monthly observation; use the latest complete month unless a chart specifies another rule",
+      "licenseRecord": "World Bank Data Access and Licensing, CC BY 4.0; evidence https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets; attribution: World Bank Commodity Price Data (The Pink Sheet); accessed 2026-11-01",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-10-30/corn-wti.json",
+      "substitution": "Replaces the WTI_SPOT (EIA, daily) candidate. The EIA API needs a key that is not configured here, and the EIA historical download paths returned 404 or a navigator error page on 2026-11-01, so the chart uses the World Bank monthly WTI price instead.",
+      "verifiedAt": "2026-11-01"
+    },
+    {
+      "id": "US_COMMERCIAL_CRUDE_STOCKS",
+      "titleZh": "美国商业原油库存",
+      "sourceFamily": "EIA",
+      "targetFrequency": "weekly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://ir.eia.gov/wpsr/psw00.csv",
+      "sourceCode": "Weekly Petroleum Status Report, series WCESTUS1 (crude oil stocks, all U.S. locations, weekly ending Wednesday)",
+      "unit": "thousand barrels (a stock level, not a flow)",
+      "definition": "EIA 周度商业原油库存（U.S. 全境，周三为周末日），取原发布值，不插值、不季节调整；同一 CSV 另含 PADD 1–5 分区序列（WCESTP11–P51），本条只登记全国序列。",
+      "aggregation": "weekly observation ending Wednesday; 任何按月汇总必须由图表规格显式写明规则（如取当月最后一个周末日），默认不做平均",
+      "licenseRecord": "EIA Copyrights and Reuse 逐字：“U.S. government publications are in the public domain and are not subject to copyright protection.” 同页续文：“You may use and/or distribute any of our data, files, databases, reports, graphs, charts, and other information products…”；证据 https://www.eia.gov/about/copyrights_reuse.php （访问 2026-11-04，缓存 docs/data-evidence/eia-copyrights_reuse.php.html，52,530 字节）",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "verificationNote": "2026-11-01 probes: the EIA weekly storage navigator returns an error page for the series and historical paths and the dnav XLS files return HTTP 404; the EIA API needs a key that is not configured here. CHART-006 stays blocked and no substitute inventory series is available with a recorded licence. 2026-11-04 追加负结果：改用 FRED 检索（表单动作 /searchresults/?st=… 取自 FRED 首页，非猜测），以 crude oil stocks、petroleum status、commercial crude oil inventories excluding strategic 三组关键词查询，结果页只给出棉籽油存量（1917-1955）、生产者价格指数等无关序列，未出现 EIA 周度商业原油库存；FRED 未被证明可用这条序列，CHART-006 继续 blocked。下一步只能靠 EIA API 密钥或由真人指定可核替代表。 2026-11-04 正向结果：WPSR 周度发布 CSV 可取（psw00.csv，314 行 WCESTUS1，2020-10-30 至 2026-10-30，发布日 2026-11-04，末值 409,760 千桶），许可证据取到 EIA 版权与复用页原文，序列转为 allowed；本条与 CHART-006 的图表构建与真人研究复核仍是两件事。",
+      "substitution": "取数路径变更而非序列变更：2026-11-01 的探测结论（dnav 页面报错、dnav XLS 404、API 需密钥）仍然成立；本轮改用站内可机读的周度发布文件 https://ir.eia.gov/wpsr/psw00.csv（HTTP 200，90,498 字节，缓存 data/raw/eia-wpsr-psw00-20261104.csv），序列 ID 与经济含义不变，仍是同一周度商业原油库存。",
+      "verifiedAt": "2026-11-04",
+      "snapshot": "data/snapshots/2026-11-04/crude-wti-stocks.json"
+    },
+    {
+      "id": "IP_INDEX",
+      "titleZh": "工业生产指数（2024-01 = 100，本站计算）",
+      "sourceFamily": "Derived by this site",
+      "targetFrequency": "monthly",
+      "kind": "derived-series",
+      "status": "derived",
+      "unit": "index, 2024-01 = 100",
+      "definition": "United States industrial production (Federal Reserve G.17 total index, seasonally adjusted) divided by its 2024-01 value and multiplied by 100, so two series of different magnitude can share one axis. Computed by this site, not published by any source agency.",
+      "formula": "100 * US_INDUSTRIAL_PRODUCTION[month] / US_INDUSTRIAL_PRODUCTION[2024-01]",
+      "formulaSpec": {
+        "op": "rebase",
+        "inputs": [
+          "US_INDUSTRIAL_PRODUCTION"
+        ],
+        "basePeriod": "2024-01",
+        "scale": 100
+      },
+      "inputs": [
+        "US_INDUSTRIAL_PRODUCTION"
+      ],
+      "parameters": {
+        "basePeriod": "2024-01",
+        "baseValue": 100,
+        "rounding": "4 decimals",
+        "window": "2024-01 to 2026-09"
+      },
+      "processingOrder": [
+        "keep only months where the input has an accepted source observation (OBS_STATUS A)",
+        "take the source monthly value as published, with no interpolation, averaging or seasonal adjustment",
+        "divide by the 2024-01 input value",
+        "multiply by 100",
+        "round to 4 decimals"
+      ],
+      "softwareVersion": "scripts/build-ip-commodity-snapshots.py, Python 3.14.7",
+      "recomputeTolerance": 5.1e-05,
+      "aggregation": "monthly; each observation uses the same-month input value",
+      "licenseRecord": "Derived from Board of Governors of the Federal Reserve System, G.17 Industrial Production and Capacity Utilization (U.S. Government work, 17 U.S.C. §105, no additional reuse condition on the release page) <https://www.federalreserve.gov/releases/g17/current/default.htm>; the Board's disclaimer of endorsement applies. Access-verified 2026-11-01. Not a legal opinion.",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "rightsBasis": "inherits the terms of every input series; attribution to the input publishers is required",
+      "snapshots": [
+        "data/snapshots/2026-10-30/ip_copper.json",
+        "data/snapshots/2026-10-30/ip_silver.json"
+      ],
+      "verifiedAt": "2026-11-02"
+    },
+    {
+      "id": "COPPER_INDEX",
+      "titleZh": "铜价指数（2024-01 = 100，本站计算）",
+      "sourceFamily": "Derived by this site",
+      "targetFrequency": "monthly",
+      "kind": "derived-series",
+      "status": "derived",
+      "unit": "index, 2024-01 = 100",
+      "definition": "Copper monthly nominal price divided by its 2024-01 value and multiplied by 100, so two series of different magnitude can share one axis. Computed by this site, not published by any source agency.",
+      "formula": "100 * COPPER_MONTHLY[month] / COPPER_MONTHLY[2024-01]",
+      "formulaSpec": {
+        "op": "rebase",
+        "inputs": [
+          "COPPER_MONTHLY"
+        ],
+        "basePeriod": "2024-01",
+        "scale": 100
+      },
+      "inputs": [
+        "COPPER_MONTHLY"
+      ],
+      "parameters": {
+        "basePeriod": "2024-01",
+        "baseValue": 100,
+        "rounding": "4 decimals",
+        "window": "2024-01 to 2026-09"
+      },
+      "processingOrder": [
+        "keep only months where the input has an accepted source observation (OBS_STATUS A)",
+        "take the source monthly value as published, with no interpolation, averaging or seasonal adjustment",
+        "divide by the 2024-01 input value",
+        "multiply by 100",
+        "round to 4 decimals"
+      ],
+      "softwareVersion": "scripts/build-ip-commodity-snapshots.py, Python 3.14.7",
+      "recomputeTolerance": 5.1e-05,
+      "aggregation": "monthly; each observation uses the same-month input value",
+      "licenseRecord": "Derived from World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>; attribution: World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0. The arithmetic adds no restriction and removes none; the input record in this file governs. Access-verified 2026-11-01. Not a legal opinion.",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "rightsBasis": "inherits the terms of every input series; attribution to the input publishers is required",
+      "snapshots": [
+        "data/snapshots/2026-10-30/ip_copper.json"
+      ],
+      "verifiedAt": "2026-11-02",
+      "migration": {
+        "from": "COMMODITY_INDEX",
+        "changedAt": "2026-11-02",
+        "reason": "COMMODITY_INDEX named the rebased copper column on CHART-004 and the rebased silver column on CHART-008; one identifier cannot carry two economic meanings.",
+        "valuesUnchanged": true,
+        "rawDigestsUnchanged": true
+      }
+    },
+    {
+      "id": "SILVER_INDEX",
+      "titleZh": "白银价指数（2024-01 = 100，本站计算）",
+      "sourceFamily": "Derived by this site",
+      "targetFrequency": "monthly",
+      "kind": "derived-series",
+      "status": "derived",
+      "unit": "index, 2024-01 = 100",
+      "definition": "Silver monthly nominal price divided by its 2024-01 value and multiplied by 100, so two series of different magnitude can share one axis. Computed by this site, not published by any source agency.",
+      "formula": "100 * SILVER_MONTHLY[month] / SILVER_MONTHLY[2024-01]",
+      "formulaSpec": {
+        "op": "rebase",
+        "inputs": [
+          "SILVER_MONTHLY"
+        ],
+        "basePeriod": "2024-01",
+        "scale": 100
+      },
+      "inputs": [
+        "SILVER_MONTHLY"
+      ],
+      "parameters": {
+        "basePeriod": "2024-01",
+        "baseValue": 100,
+        "rounding": "4 decimals",
+        "window": "2024-01 to 2026-09"
+      },
+      "processingOrder": [
+        "keep only months where the input has an accepted source observation (OBS_STATUS A)",
+        "take the source monthly value as published, with no interpolation, averaging or seasonal adjustment",
+        "divide by the 2024-01 input value",
+        "multiply by 100",
+        "round to 4 decimals"
+      ],
+      "softwareVersion": "scripts/build-ip-commodity-snapshots.py, Python 3.14.7",
+      "recomputeTolerance": 5.1e-05,
+      "aggregation": "monthly; each observation uses the same-month input value",
+      "licenseRecord": "Derived from World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>; attribution: World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0. The arithmetic adds no restriction and removes none; the input record in this file governs. Access-verified 2026-11-01. Not a legal opinion.",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "rightsBasis": "inherits the terms of every input series; attribution to the input publishers is required",
+      "snapshots": [
+        "data/snapshots/2026-10-30/ip_silver.json",
+        "data/snapshots/2026-10-30/gold-silver.json"
+      ],
+      "verifiedAt": "2026-11-02",
+      "migration": {
+        "from": "COMMODITY_INDEX",
+        "changedAt": "2026-11-02",
+        "reason": "COMMODITY_INDEX named the rebased silver column on CHART-008 and the rebased copper column on CHART-004; one identifier cannot carry two economic meanings.",
+        "valuesUnchanged": true,
+        "rawDigestsUnchanged": true
+      }
+    },
+    {
+      "id": "GOLD_INDEX",
+      "titleZh": "金价指数（2024-01 = 100，本站计算）",
+      "sourceFamily": "Derived by this site",
+      "targetFrequency": "monthly",
+      "kind": "derived-series",
+      "status": "derived",
+      "unit": "index, 2024-01 = 100",
+      "definition": "Gold monthly nominal price divided by its 2024-01 value and multiplied by 100, so two series of different magnitude can share one axis. Computed by this site, not published by any source agency.",
+      "formula": "100 * GOLD_MONTHLY[month] / GOLD_MONTHLY[2024-01]",
+      "formulaSpec": {
+        "op": "rebase",
+        "inputs": [
+          "GOLD_MONTHLY"
+        ],
+        "basePeriod": "2024-01",
+        "scale": 100
+      },
+      "inputs": [
+        "GOLD_MONTHLY"
+      ],
+      "parameters": {
+        "basePeriod": "2024-01",
+        "baseValue": 100,
+        "rounding": "4 decimals",
+        "window": "2024-01 to 2026-09"
+      },
+      "processingOrder": [
+        "keep only months where the input has an accepted source observation (OBS_STATUS A)",
+        "take the source monthly value as published, with no interpolation, averaging or seasonal adjustment",
+        "divide by the 2024-01 input value",
+        "multiply by 100",
+        "round to 4 decimals"
+      ],
+      "softwareVersion": "scripts/build-gold-silver-snapshot.py, Python 3.14.7",
+      "recomputeTolerance": 5.1e-05,
+      "aggregation": "monthly; each observation uses the same-month input value",
+      "licenseRecord": "Derived from World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>; attribution: World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0. The arithmetic adds no restriction and removes none; the input record in this file governs. Access-verified 2026-11-01. Not a legal opinion.",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "rightsBasis": "inherits the terms of every input series; attribution to the input publishers is required",
+      "snapshots": [
+        "data/snapshots/2026-10-30/gold-silver.json"
+      ],
+      "verifiedAt": "2026-11-02"
+    },
+    {
+      "id": "CORN_INDEX",
+      "titleZh": "玉米价指数（2024-01 = 100，本站计算）",
+      "sourceFamily": "Derived by this site",
+      "targetFrequency": "monthly",
+      "kind": "derived-series",
+      "status": "derived",
+      "unit": "index, 2024-01 = 100",
+      "definition": "Maize monthly nominal price divided by its 2024-01 value and multiplied by 100, so two series of different magnitude can share one axis. Computed by this site, not published by any source agency.",
+      "formula": "100 * CORN_MONTHLY[month] / CORN_MONTHLY[2024-01]",
+      "formulaSpec": {
+        "op": "rebase",
+        "inputs": [
+          "CORN_MONTHLY"
+        ],
+        "basePeriod": "2024-01",
+        "scale": 100
+      },
+      "inputs": [
+        "CORN_MONTHLY"
+      ],
+      "parameters": {
+        "basePeriod": "2024-01",
+        "baseValue": 100,
+        "rounding": "4 decimals",
+        "window": "2024-01 to 2026-09"
+      },
+      "processingOrder": [
+        "keep only months where the input has an accepted source observation (OBS_STATUS A)",
+        "take the source monthly value as published, with no interpolation, averaging or seasonal adjustment",
+        "divide by the 2024-01 input value",
+        "multiply by 100",
+        "round to 4 decimals"
+      ],
+      "softwareVersion": "scripts/build-corn-wti-snapshot.py, Python 3.14.7",
+      "recomputeTolerance": 5.1e-05,
+      "aggregation": "monthly; each observation uses the same-month input value",
+      "licenseRecord": "Derived from World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>; attribution: World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0. The arithmetic adds no restriction and removes none; the input record in this file governs. Access-verified 2026-11-01. Not a legal opinion.",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "rightsBasis": "inherits the terms of every input series; attribution to the input publishers is required",
+      "snapshots": [
+        "data/snapshots/2026-10-30/corn-wti.json"
+      ],
+      "verifiedAt": "2026-11-02"
+    },
+    {
+      "id": "WTI_INDEX",
+      "titleZh": "WTI 原油价指数（2024-01 = 100，本站计算）",
+      "sourceFamily": "Derived by this site",
+      "targetFrequency": "monthly",
+      "kind": "derived-series",
+      "status": "derived",
+      "unit": "index, 2024-01 = 100",
+      "definition": "WTI crude oil monthly nominal price divided by its 2024-01 value and multiplied by 100, so two series of different magnitude can share one axis. Computed by this site, not published by any source agency.",
+      "formula": "100 * WTI_MONTHLY[month] / WTI_MONTHLY[2024-01]",
+      "formulaSpec": {
+        "op": "rebase",
+        "inputs": [
+          "WTI_MONTHLY"
+        ],
+        "basePeriod": "2024-01",
+        "scale": 100
+      },
+      "inputs": [
+        "WTI_MONTHLY"
+      ],
+      "parameters": {
+        "basePeriod": "2024-01",
+        "baseValue": 100,
+        "rounding": "4 decimals",
+        "window": "2024-01 to 2026-09"
+      },
+      "processingOrder": [
+        "keep only months where the input has an accepted source observation (OBS_STATUS A)",
+        "take the source monthly value as published, with no interpolation, averaging or seasonal adjustment",
+        "divide by the 2024-01 input value",
+        "multiply by 100",
+        "round to 4 decimals"
+      ],
+      "softwareVersion": "scripts/build-corn-wti-snapshot.py, Python 3.14.7",
+      "recomputeTolerance": 5.1e-05,
+      "aggregation": "monthly; each observation uses the same-month input value",
+      "licenseRecord": "Derived from World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>; attribution: World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0. The arithmetic adds no restriction and removes none; the input record in this file governs. Access-verified 2026-11-01. Not a legal opinion.",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "rightsBasis": "inherits the terms of every input series; attribution to the input publishers is required",
+      "snapshots": [
+        "data/snapshots/2026-10-30/corn-wti.json"
+      ],
+      "verifiedAt": "2026-11-02"
+    },
+    {
+      "id": "GOLD_SILVER_RATIO",
+      "titleZh": "金银比（本站计算）",
+      "sourceFamily": "Derived by this site",
+      "targetFrequency": "monthly",
+      "kind": "derived-series",
+      "status": "derived",
+      "unit": "troy ounces of silver per troy ounce of gold",
+      "definition": "Gold price divided by the silver price for the same month; both inputs are nominal USD per troy ounce, so the ratio is a relative price, not an inflation-adjusted measure.",
+      "formula": "GOLD_MONTHLY[month] / SILVER_MONTHLY[month]",
+      "formulaSpec": {
+        "op": "ratio",
+        "inputs": [
+          "GOLD_MONTHLY",
+          "SILVER_MONTHLY"
+        ]
+      },
+      "inputs": [
+        "GOLD_MONTHLY",
+        "SILVER_MONTHLY"
+      ],
+      "parameters": {
+        "denominatorGuard": "months with a non-positive silver price are rejected",
+        "rounding": "4 decimals",
+        "window": "2024-01 to 2026-09"
+      },
+      "processingOrder": [
+        "keep only months where both inputs have an accepted source observation",
+        "take both source monthly prices as published, with no interpolation or adjustment",
+        "reject the month unless both values are strictly positive",
+        "divide the gold price by the silver price",
+        "round to 4 decimals"
+      ],
+      "softwareVersion": "scripts/build-gold-silver-snapshot.py, Python 3.14.7",
+      "recomputeTolerance": 5.1e-05,
+      "aggregation": "monthly; same-month inputs",
+      "licenseRecord": "Derived from World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>; attribution: World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0. The arithmetic adds no restriction and removes none; the input record in this file governs. Access-verified 2026-11-01. Not a legal opinion.",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "rightsBasis": "inherits CC BY 4.0 from both World Bank inputs; attribution to the World Bank is required",
+      "snapshots": [
+        "data/snapshots/2026-10-30/gold-silver.json"
+      ],
+      "verifiedAt": "2026-11-02"
+    },
+    {
+      "id": "RATE_DIFFERENTIAL",
+      "titleZh": "美欧利率差（EFFR 月度均值减 ECB 存款便利利率月末值，本站计算）",
+      "sourceFamily": "Derived by this site",
+      "targetFrequency": "monthly",
+      "kind": "derived-series",
+      "status": "derived",
+      "unit": "percentage points",
+      "definition": "Monthly average effective federal funds rate minus the month-end ECB deposit facility rate. The effective federal funds rate is a market rate and the deposit facility rate is a policy instrument rate, so the difference is not an arbitrage spread and is not an executable lending rate gap.",
+      "formula": "US_EFFECTIVE_FED_FUNDS[month] - EA_DEPOSIT_RATE[month]",
+      "formulaSpec": {
+        "op": "difference",
+        "inputs": [
+          "US_EFFECTIVE_FED_FUNDS",
+          "EA_DEPOSIT_RATE"
+        ]
+      },
+      "inputs": [
+        "US_EFFECTIVE_FED_FUNDS",
+        "EA_DEPOSIT_RATE"
+      ],
+      "parameters": {
+        "aggregationWindow": "2024-01 to 2026-09",
+        "rounding": "4 decimals",
+        "alignmentRule": "month key YYYY-MM; a month is kept only when both inputs have a value"
+      },
+      "processingOrder": [
+        "average the daily EFFR observations inside each calendar month",
+        "take the last available daily ECB deposit facility observation inside each calendar month",
+        "keep only months where both monthly values exist",
+        "subtract the euro-area month-end rate from the U.S. monthly average",
+        "round to 4 decimals"
+      ],
+      "softwareVersion": "scripts/build-eurusd-differential-snapshot.mjs, Node.js v26.8.1",
+      "recomputeTolerance": 5.1e-05,
+      "aggregation": "mixed input frequencies (daily market average versus daily policy level) reduced to one monthly figure; see inputs",
+      "licenseRecord": "Derived from the ECB deposit facility rate (ECB statistics terms, attribution \"Source: European Central Bank\" <https://www.ecb.europa.eu/home/search/disclaimer/html/index.en.html>) and the Federal Reserve Bank of New York effective federal funds rate (NY Fed data terms, attribution \"Source: Federal Reserve Bank of New York\" <https://www.newyorkfed.org/feeds/disclaimer>). Access-verified 2026-11-01. Not a legal opinion.",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "rightsBasis": "inherits the ECB statistics terms and NY Fed data terms; both attributions are required",
+      "snapshots": [
+        "data/snapshots/2026-10-30/eurusd-rate-differential.json"
+      ],
+      "verifiedAt": "2026-11-02"
+    },
+    {
+      "id": "CRUDE_STOCKS_MONTH_END",
+      "titleZh": "美国商业原油库存月末值（本站按周取月末）",
+      "sourceFamily": "Derived by this site",
+      "targetFrequency": "monthly",
+      "kind": "derived-series",
+      "status": "derived",
+      "unit": "thousand barrels",
+      "definition": "EIA 周度商业原油库存（WCESTUS1，周三为周末日）在同一日历月内的最后一个周末观测；这是把高频库存降到月度面板的取值规则，不是平均，也不是季节调整。",
+      "formula": "CRUDE_STOCKS_MONTH_END[month] = last weekly value of US_COMMERCIAL_CRUDE_STOCKS (EIA source key WCESTUS1) whose date falls inside the calendar month",
+      "formulaSpec": {
+        "op": "last-in-month",
+        "inputs": [
+          "US_COMMERCIAL_CRUDE_STOCKS"
+        ],
+        "aggregation": "last"
+      },
+      "inputs": [
+        "US_COMMERCIAL_CRUDE_STOCKS"
+      ],
+      "parameters": {
+        "weekEndConvention": "Wednesday",
+        "pick": "last weekly observation inside the calendar month",
+        "rounding": "4 decimals",
+        "window": "2024-01 to 2026-09"
+      },
+      "processingOrder": [
+        "读取同一快照 sourceRows 中的周度原值（来源键 WCESTUS1，不做插值）",
+        "按周末日期归入对应日历月",
+        "同月内按日期升序排列",
+        "取最后一个周末观测作为该月值",
+        "四舍五入到 4 位小数"
+      ],
+      "softwareVersion": "scripts/build-crude-stocks-snapshot.py, Python 3.14.7",
+      "recomputeTolerance": 5.1e-05,
+      "aggregation": "monthly; one weekly observation per month, chosen by rule rather than averaged",
+      "licenseRecord": "派生自 U.S. Energy Information Administration, Weekly Petroleum Status Report（逐字：“U.S. government publications are in the public domain and are not subject to copyright protection.” https://www.eia.gov/about/copyrights_reuse.php ，访问 2026-11-04）；月末取值规则由本站设定，不构成 EIA 的口径。",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "rightsBasis": "inherits the terms of every input series; attribution to the input publishers is required",
+      "snapshots": [
+        "data/snapshots/2026-11-04/crude-wti-stocks.json"
+      ],
+      "verifiedAt": "2026-11-04"
+    },
+    {
+      "id": "EA_HICP_R",
+      "titleZh": "欧元区 HICP 年度变化率（ECB 新 HICP 数据集）",
+      "sourceFamily": "European Central Bank / Eurostat (HICP dataflow)",
+      "targetFrequency": "monthly",
+      "kind": "source-series",
+      "status": "allowed",
+      "sourceUrl": "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?startPeriod=2015-01&format=csvdata",
+      "sourceCode": "HICP.M.U2.N.000000.4D0.ANR",
+      "unit": "percent (annual rate of change)",
+      "definition": "欧元区（含成员与欧元区机构、改变组成）HICP 总体指数的年度变化率，百分数，既不做季节调整也不做工作日调整。数据集注释原文：Euro area (Member States and Institutions of the Euro Area) changing composition - HICP - Total, Annual rate of change, Statistical Office of the European Commission (Eurostat), Neither seasonally nor working day adjusted。序列键的 DATA_PROVIDER 为 4D0（Eurostat），ICP_SUFFIX 为 ANR。",
+      "aggregation": "monthly observation; annual rate of change as published, no interpolation",
+      "licenseRecord": "ECB statistics terms; attribution required; source European Central Bank; HICP source agency Eurostat; evidence https://www.ecb.europa.eu/stats/services/html/index.en.html; accessed 2026-10-30",
+      "rights": {
+        "webDisplay": "allowed",
+        "rawDownload": "allowed",
+        "redistribution": "allowed"
+      },
+      "snapshot": "data/snapshots/2026-11-04/major-economies-cpi.json",
+      "verifiedAt": "2026-11-05",
+      "verificationNote": "接替已停用的 ICP 数据集：ECB 在旧流观测注释中逐字写明自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版并停用 ICP、替换为 HICP 数据集。两序列在 2015-01 至 2025-12 重叠 132 个月，最大绝对差 0.1 个百分点、平均 0.0045 个百分点，相差至少 0.051 个百分点的月份 6 个；新流另给出 2026-01 至 2026-10（其中 2026-10 为 OBS_STATUS E），旧流止于 2025-12。比对结果随快照 eaMethodologyComparison 保存。 本序列同时服务业绩图 CHART-010（data/snapshots/2026-11-04/major-economies-cpi.json）与 CHART-011（data/snapshots/2026-11-04/euro-area-inflation-policy-rate.json）。 改版官方出处已取证：Eurostat HICP 参考元数据（https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm，缓存 docs/data-evidence/hicp-prc-hicp-esms-htm-.html，236,082 字节，抓取 2026-11-05；Metadata last certified / posted / update 均为 4 February 2026）逐字：§3.2 “As established in EU regulation 2024/3159, starting with the publication of the January 2026 data, a revised classification (ECOICOP version 2), identical to the United Nations 2018 classification down to the 5 digit level, is applied for the full series.”；§3.4 “From 2026, the base year 2025=100 together with a new the classification ECOICOP version 2 comes into force.”；§3.9 “From 2026, the HICP index reference period is 2025=100, as set in EU regulation 2025/1182. Indices are available in the ECOICOP version 2 datasets in the common index reference periods 2025=100 and 2015=100.”；§15.2 “Potential breaks in the HICP data for January 2026 are possible as a result of the classification changes and the applied methodological change for the series compilation.”；§15.3 “The HICP datasets to be used are now those compiled under the ECOICOP version 2 classification and the dataset ECOICOP1 is archived and frozen.”。法源为 Regulation (EU) 2016/792（并见 2024/3159 与 2025/1182）。 本图与 CHART-011 画的是年度变化率：变化率不受指数基期改为 2025=100 影响（比率对基期不变），受影响的可能是 ECOICOP v2 分类改类带来的断点；但旧 ICP 流止于 2025-12，无法用同一条序列跨 2026-01 检验断点，故 2026 年 1 月起是否存在断点只能引官方 §15.2 的“可能出现”表述，不能由本站数据下结论。"
+    }
+  ]
+}

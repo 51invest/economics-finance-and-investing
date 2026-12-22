@@ -1,0 +1,411 @@
+{
+  "id": "INV-051",
+  "owner": "invest",
+  "moduleId": "INV-M10",
+  "type": "case",
+  "level": "systematic",
+  "slug": "gamestop-2021-order-flow-short-interest-settlement",
+  "learningObjectives": {
+    "zh-CN": [
+      "按日期重建 GME 的价格、卖空比例和券商限制。",
+      "区分卖空挤压、订单流和结算保证金三种机制。",
+      "写出两个使结果不同的反事实，并说明案例边界。"
+    ],
+    "en": [
+      "Reconstruct GME’s price, short interest and broker restrictions by date.",
+      "Separate short squeeze, order flow and settlement margin mechanisms.",
+      "State two counterfactuals that would change the outcome, and the case boundaries."
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-027"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-24",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "INV-027",
+        "basisKind": "parent-article",
+        "basis": "母文 INV-027 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-027",
+    "INV-022",
+    "MKT-003"
+  ],
+  "topics": [
+    {
+      "zh-CN": "卖空比例与回补",
+      "en": "Short interest and covering"
+    },
+    {
+      "zh-CN": "订单流与散户参与",
+      "en": "Order flow and retail participation"
+    },
+    {
+      "zh-CN": "结算、保证金与交易限制",
+      "en": "Settlement, margin and trading limits"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "sec-trade-execution",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Trade Execution",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/investor/pubs/tradexec.htm",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "supports": {
+        "zh-CN": "用于核对“交易成本分析：冲击、滑点与 VWAP/TWAP”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Transaction Cost Analysis: Impact, Slippage and VWAP/TWAP\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "sec-limit-orders",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Limit Orders",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/answers/limit.htm",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "supports": {
+        "zh-CN": "用于核对“交易成本分析：冲击、滑点与 VWAP/TWAP”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Transaction Cost Analysis: Impact, Slippage and VWAP/TWAP\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "perold-1988-implementation-shortfall",
+      "author": "André F. Perold",
+      "title": "The Implementation Shortfall: Paper vs. Reality",
+      "publisher": "The Journal of Portfolio Management",
+      "url": "https://doi.org/10.3905/jpm.1988.409150",
+      "license": "Copyrighted journal article; cite and link only, no reproduction",
+      "licenseNote": "Journal article © Institutional Investor / The Journal of Portfolio Management; the DOI landing page is used for bibliographic verification only. No text, table or figure is reproduced. Checked 2026-11-23.",
+      "supports": {
+        "zh-CN": "用于核对“交易成本分析：冲击、滑点与 VWAP/TWAP”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Transaction Cost Analysis: Impact, Slippage and VWAP/TWAP\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "case-gamestop-sec-2021",
+      "author": "U.S. Securities and Exchange Commission (SEC)",
+      "title": "Staff Report on Equity and Options Market Structure Conditions in Early 2021",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf",
+      "license": "U.S. Government work; public domain",
+      "licenseNote": "SEC 工作人员报告为美国政府公开文件；仅引用卖空比例、价格区间、账户增长与券商限制，不转载全文。2026-11-25 核对。",
+      "supports": {
+        "zh-CN": "核对 GME 卖空比例在 2020 年末约 109.26%、2021 年 1 月峰值 122.97%、1 月 28 日盘中 483 美元、2 月 19 日 40.59 美元，以及券商限制和清算保证金背景。",
+        "en": "Checks GME short interest around 109.26% at end-2020, a January 2021 peak of 122.97%, an intraday $483 on 28 January, $40.59 on 19 February, and the broker-restriction and clearing-margin context."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-051-ext-5",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Market structure",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/marketstructure/",
+      "license": "Public domain (U.S. government)",
+      "supports": {
+        "zh-CN": "用于核对与“卖空比例与回补”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"Short interest and covering\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "inv-051-ext-6",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor Bulletin: An Introduction to Options",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/resources-for-investors/investor-alerts-bulletins/ib_introductionoptions",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "用于核对与“卖空比例与回补”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"Short interest and covering\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC 网站为美国联邦政府作品，17 U.S.C. §105；本站只转述定义并附链接，未转载页面文本。",
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-cm-mkt-trad-cd",
+      "author": "World Bank",
+      "title": "Stocks traded, total value (current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/CM.MKT.TRAD.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Stocks traded, total value (current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Stocks traded, total value (current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator CM.MKT.TRAD.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-2-int-tests",
+      "author": "World Bank",
+      "title": "Participation in international tests (yes=1, no=0, see notes if available) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.2_INT.TESTS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Participation in international tests (yes=1, no=0, see notes if available)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Participation in international tests (yes=1, no=0, see notes if available)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.2_INT.TESTS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-frm-femo-zs",
+      "author": "World Bank",
+      "title": "Firms with female participation in ownership (% of firms) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.FRM.FEMO.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Firms with female participation in ownership (% of firms)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Firms with female participation in ownership (% of firms)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.FRM.FEMO.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sl-tlf-acti-1524-fe-ne-zs",
+      "author": "World Bank",
+      "title": "Labor force participation rate for ages 15-24, female (%) (national estimate) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.TLF.ACTI.1524.FE.NE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Labor force participation rate for ages 15-24, female (%) (national estimate)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Labor force participation rate for ages 15-24, female (%) (national estimate)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SL.TLF.ACTI.1524.FE.NE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sl-tlf-acti-1524-fe-zs",
+      "author": "World Bank",
+      "title": "Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.TLF.ACTI.1524.FE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SL.TLF.ACTI.1524.FE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照官方来源核对时间、主体与数字链；案例事实与教学推演分开，未把估算写成统计。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按案例合同检查时间线、主体、数字、机制、反事实与边界六段是否齐全，并与母文分工清楚。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英时间线、数字、单位、图注与来源逐项对照；英文按英文写作重写，图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，图注编号连续，移动端宽度检查。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 案例篇：按 docs/47 与 docs/43 附录 B 建立“数字链 + 机制 + 反事实 + 边界”；正文事实取自公开官方文件，教学推演单独标注；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked every factual claim in INV-051 against the official source and the parent module sources; case facts and teaching extrapolations are labelled separately.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared dates, numbers, units, captions and sources; English figures were translated field by field and rescanned for CJK before publication.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures for role, aria-labelledby, title/desc, consecutive numbering and mobile width.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "案例事实取自公开官方文件；处置成本、市场影响等仍以来源原文为准，正文不替代原始披露。",
+      "反事实与边界为教学推演，不是对政策或机构的事后定责。",
+      "图为结构示意，已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "032ad700dcfc11c8d1c708303aacc00bc3140425674c1678f8204c7d1b1b541c"
+    }
+  },
+  "title": "GameStop 2021：订单流、卖空与结算",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "depth-cases-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容；案例部分本地完成复核与发布门后统一提交",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

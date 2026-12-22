@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-10-30",
+  "seriesId": "US_INFLATION_POLICY_RATE",
+  "titleZh": "美国通胀与政策利率",
+  "titleEn": "U.S. inflation and the effective federal funds rate",
+  "sources": [
+    {
+      "name": "Bank for International Settlements",
+      "dataset": "Consumer prices statistics (long series), monthly annual rate of change",
+      "seriesKey": "WS_LONG_CPI M.US.771",
+      "url": "https://stats.bis.org/api/v1/data/WS_LONG_CPI/M.US+JP+CN.628+771?startPeriod=2023-01&format=csv",
+      "definition": "Year-on-year change of the BIS-compiled U.S. consumer price index (2010 = 100), in percent. Months the flow could not compute carry OBS_STATUS M and no value.",
+      "license": "BIS statistics terms of permitted use; the BIS must be cited as the source. Source: Bank for International Settlements."
+    },
+    {
+      "name": "Federal Reserve Bank of New York",
+      "dataset": "Effective federal funds rate (EFFR)",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json",
+      "definition": "Effective federal funds rate, percent per annum; monthly average of daily observations.",
+      "license": "Federal Reserve Bank of New York market data; attribution required. Source: Federal Reserve Bank of New York."
+    }
+  ],
+  "definition": "Monthly U.S. consumer price inflation (BIS annual rate of change) paired with the monthly average effective federal funds rate. Months without a source value are excluded: 2025-10.",
+  "units": {
+    "US_CPI": "percent, year on year",
+    "US_EFFECTIVE_FED_FUNDS": "percent per annum"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "the BIS long consumer price flow carries no adjustment dimension, so the published annual rate is used as is; EFFR is a daily market rate and is not seasonally adjusted",
+  "derived": {
+    "US_CPI": "Source monthly observation from the BIS flow, no interpolation.",
+    "US_EFFECTIVE_FED_FUNDS": "Arithmetic mean of NY Fed daily EFFR observations in the month."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2026-09"
+  },
+  "retrievedAt": "2026-11-05T00:04:39.953Z",
+  "license": {
+    "name": "BIS statistics terms of permitted use and Federal Reserve Bank of New York data terms; attribution required",
+    "attribution": "Sources: Bank for International Settlements (BIS statistics); Federal Reserve Bank of New York.",
+    "note": "BIS terms require citing the BIS as the source, forbid implying BIS endorsement, and require that inclusion in a commercial product adds no charge to users. This record is not a legal opinion."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/bis/long-cpi.csv",
+      "bytes": 43892,
+      "sha256": "9b53172f49bd0547ba5cd487d9064e624dba46731be6e1854d0c7f4fd0f9ec80"
+    },
+    {
+      "file": "data/raw/nyfed/effr.json",
+      "bytes": 201443,
+      "sha256": "9330c6164cb82cbcebfff676d6e64712500cfa4ef811c361f57fc81ddc67fb77"
+    }
+  ],
+  "quality": {
+    "observations": 32,
+    "missingValues": 1,
+    "missingMonths": [
+      "2025-10"
+    ],
+    "minDate": "2024-01",
+    "maxDate": "2026-09",
+    "cpiMinimum": 2.3113,
+    "cpiMaximum": 4.2487,
+    "effrMinimum": 3.6252,
+    "effrMaximum": 5.33
+  },
+  "observations": [
+    {
+      "month": "2024-01",
+      "US_CPI": 3.0909,
+      "US_EFFECTIVE_FED_FUNDS": 5.33
+    },
+    {
+      "month": "2024-02",
+      "US_CPI": 3.1532,
+      "US_EFFECTIVE_FED_FUNDS": 5.33
+    },
+    {
+      "month": "2024-03",
+      "US_CPI": 3.4774,
+      "US_EFFECTIVE_FED_FUNDS": 5.33
+    },
+    {
+      "month": "2024-04",
+      "US_CPI": 3.3574,
+      "US_EFFECTIVE_FED_FUNDS": 5.33
+    },
+    {
+      "month": "2024-05",
+      "US_CPI": 3.269,
+      "US_EFFECTIVE_FED_FUNDS": 5.33
+    },
+    {
+      "month": "2024-06",
+      "US_CPI": 2.9714,
+      "US_EFFECTIVE_FED_FUNDS": 5.33
+    },
+    {
+      "month": "2024-07",
+      "US_CPI": 2.8948,
+      "US_EFFECTIVE_FED_FUNDS": 5.33
+    },
+    {
+      "month": "2024-08",
+      "US_CPI": 2.5307,
+      "US_EFFECTIVE_FED_FUNDS": 5.33
+    },
+    {
+      "month": "2024-09",
+      "US_CPI": 2.4406,
+      "US_EFFECTIVE_FED_FUNDS": 5.13
+    },
+    {
+      "month": "2024-10",
+      "US_CPI": 2.5979,
+      "US_EFFECTIVE_FED_FUNDS": 4.83
+    },
+    {
+      "month": "2024-11",
+      "US_CPI": 2.7494,
+      "US_EFFECTIVE_FED_FUNDS": 4.6458
+    },
+    {
+      "month": "2024-12",
+      "US_CPI": 2.8881,
+      "US_EFFECTIVE_FED_FUNDS": 4.4848
+    },
+    {
+      "month": "2025-01",
+      "US_CPI": 3.0005,
+      "US_EFFECTIVE_FED_FUNDS": 4.33
+    },
+    {
+      "month": "2025-02",
+      "US_CPI": 2.8215,
+      "US_EFFECTIVE_FED_FUNDS": 4.33
+    },
+    {
+      "month": "2025-03",
+      "US_CPI": 2.3907,
+      "US_EFFECTIVE_FED_FUNDS": 4.33
+    },
+    {
+      "month": "2025-04",
+      "US_CPI": 2.3113,
+      "US_EFFECTIVE_FED_FUNDS": 4.33
+    },
+    {
+      "month": "2025-05",
+      "US_CPI": 2.3549,
+      "US_EFFECTIVE_FED_FUNDS": 4.33
+    },
+    {
+      "month": "2025-06",
+      "US_CPI": 2.6692,
+      "US_EFFECTIVE_FED_FUNDS": 4.33
+    },
+    {
+      "month": "2025-07",
+      "US_CPI": 2.7049,
+      "US_EFFECTIVE_FED_FUNDS": 4.33
+    },
+    {
+      "month": "2025-08",
+      "US_CPI": 2.9162,
+      "US_EFFECTIVE_FED_FUNDS": 4.33
+    },
+    {
+      "month": "2025-09",
+      "US_CPI": 3.0127,
+      "US_EFFECTIVE_FED_FUNDS": 4.2262
+    },
+    {
+      "month": "2025-11",
+      "US_CPI": 2.7351,
+      "US_EFFECTIVE_FED_FUNDS": 3.8767
+    },
+    {
+      "month": "2025-12",
+      "US_CPI": 2.6771,
+      "US_EFFECTIVE_FED_FUNDS": 3.7309
+    },
+    {
+      "month": "2026-01",
+      "US_CPI": 2.3864,
+      "US_EFFECTIVE_FED_FUNDS": 3.64
+    },
+    {
+      "month": "2026-02",
+      "US_CPI": 2.4141,
+      "US_EFFECTIVE_FED_FUNDS": 3.64
+    },
+    {
+      "month": "2026-03",
+      "US_CPI": 3.2564,
+      "US_EFFECTIVE_FED_FUNDS": 3.64
+    },
+    {
+      "month": "2026-04",
+      "US_CPI": 3.8108,
+      "US_EFFECTIVE_FED_FUNDS": 3.64
+    },
+    {
+      "month": "2026-05",
+      "US_CPI": 4.2487,
+      "US_EFFECTIVE_FED_FUNDS": 3.628
+    },
+    {
+      "month": "2026-06",
+      "US_CPI": 3.5314,
+      "US_EFFECTIVE_FED_FUNDS": 3.6252
+    },
+    {
+      "month": "2026-07",
+      "US_CPI": 3.3648,
+      "US_EFFECTIVE_FED_FUNDS": 3.6283
+    },
+    {
+      "month": "2026-08",
+      "US_CPI": 3.3965,
+      "US_EFFECTIVE_FED_FUNDS": 3.63
+    },
+    {
+      "month": "2026-09",
+      "US_CPI": 3.7377,
+      "US_EFFECTIVE_FED_FUNDS": 3.749
+    }
+  ]
+}

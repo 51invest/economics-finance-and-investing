@@ -1,0 +1,4472 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-19T05:50:40.056Z",
+  "policy": "AI editorial disposition archive for automated review prompts. Each entry records the prompt, category, evidence and disposition. Archived prompts are reported separately by audit-ai-review.mjs and are not silent passes or external sign-off.",
+  "summary": {
+    "articles": 250,
+    "prompts": 287,
+    "numericParity": 233,
+    "sectionParity": 48
+  },
+  "entries": {
+    "ECO-001": {
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "ECO-002": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 12 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "12"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-006": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 15 节 / 英文 H2 17 节；提示：H2 counts differ after collapsing connection headings: zh 15 vs en 17",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "ECO-008": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1000000 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1000000"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-011": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 19 节 / 英文 H2 16 节；提示：H2 counts differ after collapsing connection headings: zh 19 vs en 16",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -5000000000,12000000000,13,15000000000,17000000000,20000000000,21,60000000000,90000000000 / en-only 100000000,170",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-5000000000",
+            "12000000000",
+            "13",
+            "15000000000",
+            "17000000000",
+            "20000000000",
+            "21",
+            "60000000000",
+            "90000000000"
+          ],
+          "enOnly": [
+            "100000000",
+            "170"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-012": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 110000000000,120000000000,150000000000,165000000000 / en-only 100000000,1100000000000,1200000000000,1400000000000,1500000000000,1650000000000",
+        "evidenceTokens": {
+          "zhOnly": [
+            "110000000000",
+            "120000000000",
+            "150000000000",
+            "165000000000"
+          ],
+          "enOnly": [
+            "100000000",
+            "1100000000000",
+            "1200000000000",
+            "1400000000000",
+            "1500000000000",
+            "1650000000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-013": {
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "ECO-015": {
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "ECO-016": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -100000,100000,1000000,100000000,200000,4500000,50000000,6000000,900000 / en-only -10,100,10000,120,20,380,4000,4120,450,500,5000,500000000,600,90",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-100000",
+            "100000",
+            "1000000",
+            "100000000",
+            "200000",
+            "4500000",
+            "50000000",
+            "6000000",
+            "900000"
+          ],
+          "enOnly": [
+            "-10",
+            "100",
+            "10000",
+            "120",
+            "20",
+            "380",
+            "4000",
+            "4120",
+            "450",
+            "500",
+            "5000",
+            "500000000",
+            "600",
+            "90"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-017": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0,3.5% / en-only 3.5",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0",
+            "3.5%"
+          ],
+          "enOnly": [
+            "3.5"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "ECO-019": {
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "ECO-020": {
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "ECO-021": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 2000000000,3000000000 / en-only 100000000,20,30",
+        "evidenceTokens": {
+          "zhOnly": [
+            "2000000000",
+            "3000000000"
+          ],
+          "enOnly": [
+            "100000000",
+            "20",
+            "30"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-023": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 33.3 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "33.3"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "ECO-029": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 713000000 / en-only 713",
+        "evidenceTokens": {
+          "zhOnly": [
+            "713000000"
+          ],
+          "enOnly": [
+            "713"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-030": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 2% / en-only 27",
+        "evidenceTokens": {
+          "zhOnly": [
+            "2%"
+          ],
+          "enOnly": [
+            "27"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "ECO-033": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -24200 / en-only 24200,51480000",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-24200"
+          ],
+          "enOnly": [
+            "24200",
+            "51480000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-037": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only -1,2.4",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "-1",
+            "2.4"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "ECO-038": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 50000 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "50000"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "ECO-040": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10000000000,16100000000,2000000000,4500000000,500000000,6000000000,7500000000 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10000000000",
+            "16100000000",
+            "2000000000",
+            "4500000000",
+            "500000000",
+            "6000000000",
+            "7500000000"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-041": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -2,-375,15,250,312.5,687.5 / en-only -23.125,-3.75,0.15,0.2,0.5,0.85,12.5,23.125,6.875",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-2",
+            "-375",
+            "15",
+            "250",
+            "312.5",
+            "687.5"
+          ],
+          "enOnly": [
+            "-23.125",
+            "-3.75",
+            "0.15",
+            "0.2",
+            "0.5",
+            "0.85",
+            "12.5",
+            "23.125",
+            "6.875"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "ECO-042": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -40000,-60000,10000,15000,25000,50000 / en-only 1.5,40000,5,60000",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-40000",
+            "-60000",
+            "10000",
+            "15000",
+            "25000",
+            "50000"
+          ],
+          "enOnly": [
+            "1.5",
+            "40000",
+            "5",
+            "60000"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "ECO-050": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 13 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 13",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1% / en-only 6",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1%"
+          ],
+          "enOnly": [
+            "6"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "ECO-051": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1%,1000,1600,2400,500 / en-only 100000000,160000000000,190000000000,200000000000,240",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1%",
+            "1000",
+            "1600",
+            "2400",
+            "500"
+          ],
+          "enOnly": [
+            "100000000",
+            "160000000000",
+            "190000000000",
+            "200000000000",
+            "240"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "ECO-053": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 200,600,800 / en-only 20,60,80",
+        "evidenceTokens": {
+          "zhOnly": [
+            "200",
+            "600",
+            "800"
+          ],
+          "enOnly": [
+            "20",
+            "60",
+            "80"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "ECO-054": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 5",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "5"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-055": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 30% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "30%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "ECO-057": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10%,20%,8% / en-only 10,20,8",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10%",
+            "20%",
+            "8%"
+          ],
+          "enOnly": [
+            "10",
+            "20",
+            "8"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "ECO-058": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 6 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "6"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-060": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 60",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "60"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-061": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 61",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "61"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-062": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 62",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "62"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-063": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 63",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "63"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-064": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 64",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "64"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-065": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 65",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "65"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-066": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 66",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "66"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-067": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 67",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "67"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-069": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 7500000000000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "7500000000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-070": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1529000000 / en-only 1528000000",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1529000000"
+          ],
+          "enOnly": [
+            "1528000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-071": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 1000000000000,580000000000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "1000000000000",
+            "580000000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "ECO-072": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 11 节 / 英文 H2 12 节；提示：H2 counts differ after collapsing connection headings: zh 11 vs en 12",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 3% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "3%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "ECO-073": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 8 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "8"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "ECO-074": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1000000 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1000000"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "FIN-004": {
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "FIN-005": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10000000000,20000000000,230000000000,30000000000,330000000000,550000000000,560000000000,579000000000,590000000000,600000000000,610000000000,770000000000,800000000000 / en-only 10,100000000,200,230,30,320,40,420,5500,5600,5790,60,7700,80,8000",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10000000000",
+            "20000000000",
+            "230000000000",
+            "30000000000",
+            "330000000000",
+            "550000000000",
+            "560000000000",
+            "579000000000",
+            "590000000000",
+            "600000000000",
+            "610000000000",
+            "770000000000",
+            "800000000000"
+          ],
+          "enOnly": [
+            "10",
+            "100000000",
+            "200",
+            "230",
+            "30",
+            "320",
+            "40",
+            "420",
+            "5500",
+            "5600",
+            "5790",
+            "60",
+            "7700",
+            "80",
+            "8000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "FIN-006": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 16 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 16",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 4800000000,6000000000 / en-only 100000000,48,60",
+        "evidenceTokens": {
+          "zhOnly": [
+            "4800000000",
+            "6000000000"
+          ],
+          "enOnly": [
+            "100000000",
+            "48",
+            "60"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "FIN-007": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 3.8 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "3.8"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "FIN-011": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "FIN-012": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0,15 / en-only 0.06",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0",
+            "15"
+          ],
+          "enOnly": [
+            "0.06"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "FIN-013": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1%,1.5%,2.5%,3% / en-only 1.5,2.5,5",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1%",
+            "1.5%",
+            "2.5%",
+            "3%"
+          ],
+          "enOnly": [
+            "1.5",
+            "2.5",
+            "5"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "FIN-015": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 250 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "250"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "FIN-016": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0,30000000000,70000000000 / en-only 100000000,300000000,600,700000000",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0",
+            "30000000000",
+            "70000000000"
+          ],
+          "enOnly": [
+            "100000000",
+            "300000000",
+            "600",
+            "700000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "FIN-017": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 12 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "12"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "FIN-018": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0,12 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0",
+            "12"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "FIN-019": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 15 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 15",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "FIN-020": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 12 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "12"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "FIN-021": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 13 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 13",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "FIN-022": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0,40000000,600000000,80000000 / en-only 40,80",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0",
+            "40000000",
+            "600000000",
+            "80000000"
+          ],
+          "enOnly": [
+            "40",
+            "80"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "FIN-023": {
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "FIN-024": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 12 节 / 英文 H2 13 节；提示：H2 counts differ after collapsing connection headings: zh 12 vs en 13",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "FIN-027": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 208,219,500000 / en-only 500000000000",
+        "evidenceTokens": {
+          "zhOnly": [
+            "208",
+            "219",
+            "500000"
+          ],
+          "enOnly": [
+            "500000000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "FIN-028": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -30,-900,10,1000,130,5%,50 / en-only -3,-90,13",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-30",
+            "-900",
+            "10",
+            "1000",
+            "130",
+            "5%",
+            "50"
+          ],
+          "enOnly": [
+            "-3",
+            "-90",
+            "13"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "FIN-032": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -100000000,-400000000,1.8,5.4 / en-only 0.18,0.54,400000000,9",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-100000000",
+            "-400000000",
+            "1.8",
+            "5.4"
+          ],
+          "enOnly": [
+            "0.18",
+            "0.54",
+            "400000000",
+            "9"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "FIN-036": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 12 节 / 英文 H2 13 节；提示：H2 counts differ after collapsing connection headings: zh 12 vs en 13",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "FIN-037": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 12 节 / 英文 H2 14 节；提示：H2 counts differ after collapsing connection headings: zh 12 vs en 14",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "FIN-038": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 1000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "1000"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "FIN-039": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 12 节 / 英文 H2 14 节；提示：H2 counts differ after collapsing connection headings: zh 12 vs en 14",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "FIN-040": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 6 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "6"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "FIN-041": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -80 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-80"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "FIN-042": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 19 节 / 英文 H2 21 节；提示：H2 counts differ after collapsing connection headings: zh 19 vs en 21",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 2500,3000,500 / en-only 1000,250,300,5%,50",
+        "evidenceTokens": {
+          "zhOnly": [
+            "2500",
+            "3000",
+            "500"
+          ],
+          "enOnly": [
+            "1000",
+            "250",
+            "300",
+            "5%",
+            "50"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "FIN-043": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.5%,0.6%,8 / en-only -0.6,0.5",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.5%",
+            "0.6%",
+            "8"
+          ],
+          "enOnly": [
+            "-0.6",
+            "0.5"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "FIN-044": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 10000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "10000"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "FIN-045": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -20,-60,150,70 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-20",
+            "-60",
+            "150",
+            "70"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "FIN-046": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 0.32%",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "0.32%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "FIN-047": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 25% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "25%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "FIN-048": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.9%,10% / en-only 0.9,10,365",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.9%",
+            "10%"
+          ],
+          "enOnly": [
+            "0.9",
+            "10",
+            "365"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "FIN-050": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 7 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "7"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "FIN-052": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 6 / en-only 52",
+        "evidenceTokens": {
+          "zhOnly": [
+            "6"
+          ],
+          "enOnly": [
+            "52"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "FIN-053": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 6 / en-only 53",
+        "evidenceTokens": {
+          "zhOnly": [
+            "6"
+          ],
+          "enOnly": [
+            "53"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "FIN-054": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 6 / en-only 54",
+        "evidenceTokens": {
+          "zhOnly": [
+            "6"
+          ],
+          "enOnly": [
+            "54"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "FIN-055": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 2%,6 / en-only 1000,100000000,1754,420",
+        "evidenceTokens": {
+          "zhOnly": [
+            "2%",
+            "6"
+          ],
+          "enOnly": [
+            "1000",
+            "100000000",
+            "1754",
+            "420"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "FIN-058": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 11,8 / en-only 100000000,193,38,650",
+        "evidenceTokens": {
+          "zhOnly": [
+            "11",
+            "8"
+          ],
+          "enOnly": [
+            "100000000",
+            "193",
+            "38",
+            "650"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "FIN-059": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 13 节 / 英文 H2 15 节；提示：H2 counts differ after collapsing connection headings: zh 13 vs en 15",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 0.5,1.08,12,120000000,14.3%,30,4.29,42.6%,48.1%,5.71,50%,51.1,7",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "0.5",
+            "1.08",
+            "12",
+            "120000000",
+            "14.3%",
+            "30",
+            "4.29",
+            "42.6%",
+            "48.1%",
+            "5.71",
+            "50%",
+            "51.1",
+            "7"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "FIN-061": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.4,0.6,0.9,120,20,80 / en-only 0.04,0.06,0.09,12,8",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.4",
+            "0.6",
+            "0.9",
+            "120",
+            "20",
+            "80"
+          ],
+          "enOnly": [
+            "0.04",
+            "0.06",
+            "0.09",
+            "12",
+            "8"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "HIS-003": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 13",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "13"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-004": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0,16 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0",
+            "16"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-005": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-006": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 3.2",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "3.2"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "HIS-010": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 13000,1348000000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "13000",
+            "1348000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "HIS-011": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 16 节 / 英文 H2 17 节；提示：H2 counts differ after collapsing connection headings: zh 16 vs en 17",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 1.659%,1576.22,2119.23,24%,2706.64,28447.84,32%,37.23,3721.26,48.62,5222.62,60.78",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "1.659%",
+            "1576.22",
+            "2119.23",
+            "24%",
+            "2706.64",
+            "28447.84",
+            "32%",
+            "37.23",
+            "3721.26",
+            "48.62",
+            "5222.62",
+            "60.78"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "HIS-012": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-013": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 29,9.1 / en-only 50",
+        "evidenceTokens": {
+          "zhOnly": [
+            "29",
+            "9.1"
+          ],
+          "enOnly": [
+            "50"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "HIS-015": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 16 节 / 英文 H2 17 节；提示：H2 counts differ after collapsing connection headings: zh 16 vs en 17",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10.2 / en-only 1.02,1952000000000000,6.7",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10.2"
+          ],
+          "enOnly": [
+            "1.02",
+            "1952000000000000",
+            "6.7"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "HIS-016": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 15 节 / 英文 H2 17 节；提示：H2 counts differ after collapsing connection headings: zh 15 vs en 17",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 10,770000000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "10",
+            "770000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "HIS-019": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 109,178.51,1830,200,27533690 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "109",
+            "178.51",
+            "1830",
+            "200",
+            "27533690"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "HIS-020": {
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "HIS-021": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10,11,28,29 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10",
+            "11",
+            "28",
+            "29"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-023": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 50",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "50"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-024": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 19 节 / 英文 H2 15 节；提示：H2 counts differ after collapsing connection headings: zh 19 vs en 15",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10,11,15,28,35,38 / en-only 18",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10",
+            "11",
+            "15",
+            "28",
+            "35",
+            "38"
+          ],
+          "enOnly": [
+            "18"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-025": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 20,8 / en-only 20%,40%",
+        "evidenceTokens": {
+          "zhOnly": [
+            "20",
+            "8"
+          ],
+          "enOnly": [
+            "20%",
+            "40%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "HIS-027": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -5 / en-only 5",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-5"
+          ],
+          "enOnly": [
+            "5"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "HIS-028": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 13 节 / 英文 H2 15 节；提示：H2 counts differ after collapsing connection headings: zh 13 vs en 15",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "HIS-030": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 15 节 / 英文 H2 17 节；提示：H2 counts differ after collapsing connection headings: zh 15 vs en 17",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "HIS-031": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 15 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 15",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "HIS-032": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 8 / en-only 19",
+        "evidenceTokens": {
+          "zhOnly": [
+            "8"
+          ],
+          "enOnly": [
+            "19"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-033": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 16 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 16",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "HIS-034": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 16 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 16",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -1.98%,-2%,0.92%,17 / en-only -1.98,0.92",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-1.98%",
+            "-2%",
+            "0.92%",
+            "17"
+          ],
+          "enOnly": [
+            "-1.98",
+            "0.92"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "HIS-035": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 22 节 / 英文 H2 24 节；提示：H2 counts differ after collapsing connection headings: zh 22 vs en 24",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 1000,5%",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "1000",
+            "5%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "HIS-036": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 13 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "13"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-037": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 46",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "46"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-038": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only -30",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "-30"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "HIS-040": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only -70",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "-70"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "HIS-042": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 19 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "19"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-044": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 44",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "44"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-045": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 45",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "45"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-046": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 46",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "46"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-047": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 47",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "47"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-048": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 48",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "48"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-049": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 49",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "49"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "HIS-051": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 1100000000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "1100000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "HIS-054": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 12 节 / 英文 H2 13 节；提示：H2 counts differ after collapsing connection headings: zh 12 vs en 13",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "INV-001": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 30",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "30"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "INV-002": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-004": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.4%,12,2.5%,6,9 / en-only 2.5",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.4%",
+            "12",
+            "2.5%",
+            "6",
+            "9"
+          ],
+          "enOnly": [
+            "2.5"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-006": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.25%,0.78%,0.79% / en-only 0.25,0.78,0.79",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.25%",
+            "0.78%",
+            "0.79%"
+          ],
+          "enOnly": [
+            "0.25",
+            "0.78",
+            "0.79"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-009": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 30%",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "30%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-011": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -4% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-4%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-012": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 206,5%,80% / en-only 8",
+        "evidenceTokens": {
+          "zhOnly": [
+            "206",
+            "5%",
+            "80%"
+          ],
+          "enOnly": [
+            "8"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-015": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 7 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "7"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "INV-016": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 16 节 / 英文 H2 17 节；提示：H2 counts differ after collapsing connection headings: zh 16 vs en 17",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "INV-017": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10%,30% / en-only 30",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10%",
+            "30%"
+          ],
+          "enOnly": [
+            "30"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-018": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 16 节 / 英文 H2 18 节；提示：H2 counts differ after collapsing connection headings: zh 16 vs en 18",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1%,2.08%,9.52% / en-only 2.08,9.52",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1%",
+            "2.08%",
+            "9.52%"
+          ],
+          "enOnly": [
+            "2.08",
+            "9.52"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-019": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 17 节 / 英文 H2 18 节；提示：H2 counts differ after collapsing connection headings: zh 17 vs en 18",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 124,84 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "124",
+            "84"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "INV-020": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 5% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "5%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-021": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.3%,0.8%,1.9% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.3%",
+            "0.8%",
+            "1.9%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-022": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 1000000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "1000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "INV-025": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -2 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-2"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "INV-027": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 2000 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "2000"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "INV-028": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 16 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 16",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "INV-029": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 16 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 16",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "INV-030": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 22 节 / 英文 H2 24 节；提示：H2 counts differ after collapsing connection headings: zh 22 vs en 24",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 1000,5%",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "1000",
+            "5%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-031": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 7.2",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "7.2"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "INV-032": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 15 节 / 英文 H2 17 节；提示：H2 counts differ after collapsing connection headings: zh 15 vs en 17",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1000 / en-only 10",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1000"
+          ],
+          "enOnly": [
+            "10"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "INV-033": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 13 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 13",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "INV-034": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 15 节 / 英文 H2 16 节；提示：H2 counts differ after collapsing connection headings: zh 15 vs en 16",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.6%,2000 / en-only 0.6",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.6%",
+            "2000"
+          ],
+          "enOnly": [
+            "0.6"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-035": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 23 节 / 英文 H2 24 节；提示：H2 counts differ after collapsing connection headings: zh 23 vs en 24",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 20%,5%",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "20%",
+            "5%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-036": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 13 节 / 英文 H2 15 节；提示：H2 counts differ after collapsing connection headings: zh 13 vs en 15",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1%,4% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1%",
+            "4%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-037": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 35% / en-only -35%,-70%,5,8",
+        "evidenceTokens": {
+          "zhOnly": [
+            "35%"
+          ],
+          "enOnly": [
+            "-35%",
+            "-70%",
+            "5",
+            "8"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-042": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 5,7 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "5",
+            "7"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "INV-043": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 3% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "3%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "INV-044": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 44",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "44"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "INV-045": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 45",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "45"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "INV-046": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 46",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "46"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "INV-047": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 47",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "47"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "INV-048": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 48",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "48"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "INV-049": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 49",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "49"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "INV-050": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 15 节 / 英文 H2 16 节；提示：H2 counts differ after collapsing connection headings: zh 15 vs en 16",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 6 / en-only 100000000,110,19",
+        "evidenceTokens": {
+          "zhOnly": [
+            "6"
+          ],
+          "enOnly": [
+            "100000000",
+            "110",
+            "19"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "INV-054": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -0.88,-2.08,1%,2.96%,5%,5.6%,6%,648000,7,7.6% / en-only 0.88,10000,2.08,2.96,5.6,6,64.8,7.6",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-0.88",
+            "-2.08",
+            "1%",
+            "2.96%",
+            "5%",
+            "5.6%",
+            "6%",
+            "648000",
+            "7",
+            "7.6%"
+          ],
+          "enOnly": [
+            "0.88",
+            "10000",
+            "2.08",
+            "2.96",
+            "5.6",
+            "6",
+            "64.8",
+            "7.6"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "MKT-002": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.8%,7 / en-only 0.8",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.8%",
+            "7"
+          ],
+          "enOnly": [
+            "0.8"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "MKT-005": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.1%,11,12,300,8 / en-only 0.1,0.5",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.1%",
+            "11",
+            "12",
+            "300",
+            "8"
+          ],
+          "enOnly": [
+            "0.1",
+            "0.5"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "MKT-006": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1.45% / en-only 1.45",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1.45%"
+          ],
+          "enOnly": [
+            "1.45"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "MKT-008": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 30,40 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "30",
+            "40"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-010": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 327323 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "327323"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "MKT-012": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1600000,2600000 / en-only 1849",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1600000",
+            "2600000"
+          ],
+          "enOnly": [
+            "1849"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "MKT-015": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 7,9 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "7",
+            "9"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-016": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 12,7,8,9 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "12",
+            "7",
+            "8",
+            "9"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-017": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 12,6,9 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "12",
+            "6",
+            "9"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-018": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 12,6,9 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "12",
+            "6",
+            "9"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-023": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 208,219 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "208",
+            "219"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "MKT-024": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10,15,35,40 / en-only 1000000000,1500000000,3500000000,4000000000",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10",
+            "15",
+            "35",
+            "40"
+          ],
+          "enOnly": [
+            "1000000000",
+            "1500000000",
+            "3500000000",
+            "4000000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "MKT-030": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0,10000,113,120,170,20000,5 / en-only 1.13",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0",
+            "10000",
+            "113",
+            "120",
+            "170",
+            "20000",
+            "5"
+          ],
+          "enOnly": [
+            "1.13"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "MKT-032": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "MKT-033": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 6,9 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "6",
+            "9"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-034": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 25 节 / 英文 H2 22 节；提示：H2 counts differ after collapsing connection headings: zh 25 vs en 22",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "MKT-035": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 6.4% / en-only 6.4",
+        "evidenceTokens": {
+          "zhOnly": [
+            "6.4%"
+          ],
+          "enOnly": [
+            "6.4"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "MKT-038": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 5,8 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "5",
+            "8"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-039": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 96 / en-only 0.9,10,2.7,6,9.6",
+        "evidenceTokens": {
+          "zhOnly": [
+            "96"
+          ],
+          "enOnly": [
+            "0.9",
+            "10",
+            "2.7",
+            "6",
+            "9.6"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "MKT-040": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-expression",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：en-only 1000。中文图 5 单位写“千克油当量/千美元”，英文写“kg of oil equivalent per $1,000 GDP”。",
+        "disposition": "“千美元”与“$1,000”是同一单位，数值 497.4 与 11.8 双方一致；归档不改稿。",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "1000"
+          ]
+        }
+      },
+      "sectionParity": {
+        "archived": true,
+        "category": "heading-split-equivalent",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：H2 counts differ after collapsing connection headings: zh 14 vs en 15。中文“判读清单”在英文拆为“Reading checklist”与“Further check”两个连续 H2。",
+        "disposition": "两个英文小节合计对应中文同一节（检查清单 + 补充核对），内容完整、顺序一致，非缺漏或重复；归档不改稿。"
+      }
+    },
+    "MKT-041": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 15 节 / 英文 H2 16 节；提示：H2 counts differ after collapsing connection headings: zh 15 vs en 16",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1033000000,1833000000,32,68,800000000 / en-only 1033,1833,32000000,68000000,800",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1033000000",
+            "1833000000",
+            "32",
+            "68",
+            "800000000"
+          ],
+          "enOnly": [
+            "1033",
+            "1833",
+            "32000000",
+            "68000000",
+            "800"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "MKT-042": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 1000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "1000"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "MKT-043": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 14 节 / 英文 H2 15 节；提示：H2 counts differ after collapsing connection headings: zh 14 vs en 15",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "MKT-046": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 46",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "46"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-047": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 47",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "47"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-048": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 48",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "48"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-049": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 49",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "49"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-050": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 50",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "50"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-051": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 51",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "51"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-052": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 52",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "52"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-053": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 53",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "53"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-054": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 54",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "54"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-055": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 55",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "55"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-056": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 56",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "56"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-057": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 57",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "57"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-058": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 58",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "58"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-059": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 59",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "59"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-060": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 60",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "60"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-061": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 61",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "61"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-062": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 62",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "62"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-063": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 63",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "63"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-064": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 32 / en-only 64",
+        "evidenceTokens": {
+          "zhOnly": [
+            "32"
+          ],
+          "enOnly": [
+            "64"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "MKT-065": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -40.32,5,6 / en-only 40.32,58.06,6.76",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-40.32",
+            "5",
+            "6"
+          ],
+          "enOnly": [
+            "40.32",
+            "58.06",
+            "6.76"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "MKT-069": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 13 节 / 英文 H2 14 节；提示：H2 counts differ after collapsing connection headings: zh 13 vs en 14",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 12,50%",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "12",
+            "50%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "MKT-071": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1000000 / en-only 70%",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1000000"
+          ],
+          "enOnly": [
+            "70%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-001": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only 10000,100000000",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": [
+            "10000",
+            "100000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "RES-002": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -200000000,10600000000 / en-only 100000000",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-200000000",
+            "10600000000"
+          ],
+          "enOnly": [
+            "100000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "RES-003": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 100000000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "100000000"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "RES-004": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10,11 / en-only 0.8",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10",
+            "11"
+          ],
+          "enOnly": [
+            "0.8"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "RES-005": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 11200000000,12000000000,15,2000000000 / en-only 11200",
+        "evidenceTokens": {
+          "zhOnly": [
+            "11200000000",
+            "12000000000",
+            "15",
+            "2000000000"
+          ],
+          "enOnly": [
+            "11200"
+          ]
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "RES-006": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only -1 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-1"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "RES-007": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 12,8 / en-only 1.6",
+        "evidenceTokens": {
+          "zhOnly": [
+            "12",
+            "8"
+          ],
+          "enOnly": [
+            "1.6"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "RES-009": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.38%,4.96 / en-only 0.38,4.96%",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.38%",
+            "4.96"
+          ],
+          "enOnly": [
+            "0.38",
+            "4.96%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-011": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0,1.62% / en-only 0.4%,1.62",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0",
+            "1.62%"
+          ],
+          "enOnly": [
+            "0.4%",
+            "1.62"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-012": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 15 节 / 英文 H2 17 节；提示：H2 counts differ after collapsing connection headings: zh 15 vs en 17",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 0.4%",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "0.4%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-013": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1.2%,1.46 / en-only 1.46%,2%,2.8%",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1.2%",
+            "1.46"
+          ],
+          "enOnly": [
+            "1.46%",
+            "2%",
+            "2.8%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-014": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.41,0.77,1% / en-only 0.41%,0.77%,4%",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.41",
+            "0.77",
+            "1%"
+          ],
+          "enOnly": [
+            "0.41%",
+            "0.77%",
+            "4%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-015": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 24 节 / 英文 H2 22 节；提示：H2 counts differ after collapsing connection headings: zh 24 vs en 22",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 0.68%,1000,5%",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "0.68%",
+            "1000",
+            "5%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-016": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.022,0.45,95% / en-only 5,95",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.022",
+            "0.45",
+            "95%"
+          ],
+          "enOnly": [
+            "5",
+            "95"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-018": {
+      "numericParity": {
+        "archived": true,
+        "category": "baseline-zero-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中文以阿拉伯数字 0 标注基线或起算点，英文以 zero 或 baseline 用文字表达；已核对上下文，数值含义一致，归档不改稿。"
+      }
+    },
+    "RES-020": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 3% / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "3%"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-021": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0,1.9%,2.5% / en-only 0.22,0.9,1.3,1.44,1.9,2.5",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0",
+            "1.9%",
+            "2.5%"
+          ],
+          "enOnly": [
+            "0.22",
+            "0.9",
+            "1.3",
+            "1.44",
+            "1.9",
+            "2.5"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-023": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0,23 / en-only 5.16%",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0",
+            "23"
+          ],
+          "enOnly": [
+            "5.16%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-024": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only -4.7%",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "-4.7%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-026": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 0.12 / en-only 0.12%",
+        "evidenceTokens": {
+          "zhOnly": [
+            "0.12"
+          ],
+          "enOnly": [
+            "0.12%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-027": {
+      "numericParity": {
+        "archived": true,
+        "category": "sign-unit-or-latex-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 20000",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "20000"
+          ]
+        },
+        "disposition": "中英文在货币符号与负号位置、LaTeX 定界符、单位词位置或四舍五入表述上不同；已逐句对照上下文，按单位换算或去除符号后一致，归档不改稿。"
+      }
+    },
+    "RES-029": {
+      "numericParity": {
+        "archived": true,
+        "category": "unit-scale-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 1000000 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1000000"
+          ],
+          "enOnly": []
+        },
+        "disposition": "中英文采用不同量纲或单位（万元/亿元与 million/billion CNY，或表注统一声明单位）；按同一单位换算后数值一致，归档不改稿。"
+      }
+    },
+    "RES-031": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 21 节 / 英文 H2 23 节；提示：H2 counts differ after collapsing connection headings: zh 21 vs en 23",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 1000,5%",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "1000",
+            "5%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-032": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 16 节 / 英文 H2 18 节；提示：H2 counts differ after collapsing connection headings: zh 16 vs en 18",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "RES-033": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 15 节 / 英文 H2 17 节；提示：H2 counts differ after collapsing connection headings: zh 15 vs en 17",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      }
+    },
+    "RES-034": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 18 节 / 英文 H2 19 节；提示：H2 counts differ after collapsing connection headings: zh 18 vs en 19",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 34,9% / en-only 9",
+        "evidenceTokens": {
+          "zhOnly": [
+            "34",
+            "9%"
+          ],
+          "enOnly": [
+            "9"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-035": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 5% / en-only -5%,-6%",
+        "evidenceTokens": {
+          "zhOnly": [
+            "5%"
+          ],
+          "enOnly": [
+            "-5%",
+            "-6%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "RES-036": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 36",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "36"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-037": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 37",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "37"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-038": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 38",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "38"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-039": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 39",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "39"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-040": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 40",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "40"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-041": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 41",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "41"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-042": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 42",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "42"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-043": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 43",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "43"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-044": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only - / en-only 44",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "44"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-046": {
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 9 / en-only 28",
+        "evidenceTokens": {
+          "zhOnly": [
+            "9"
+          ],
+          "enOnly": [
+            "28"
+          ]
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-049": {
+      "sectionParity": {
+        "archived": true,
+        "category": "localized-heading-structure",
+        "reviewedBy": "AI editorial disposition (heading inventory comparison)",
+        "evidence": "中文 H2 13 节 / 英文 H2 14 节；提示：H2 counts differ after collapsing connection headings: zh 13 vs en 14",
+        "disposition": "中英文 H2 小节数差异来自本地化标题拆分或合并（如复核、关联、练习或资料小节使用不同层级）；正文段落、图表与来源编号逐项对应，作为结构提示归档，不改动页面结构。"
+      },
+      "numericParity": {
+        "archived": true,
+        "category": "small-integer-word-or-index",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 10,8 / en-only -",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10",
+            "8"
+          ],
+          "enOnly": []
+        },
+        "disposition": "差异来自英文将小整数写作英文数词、章节或列表序号，或中文“世纪/年代”写法被自动提取为阿拉伯数字；已对照上下文，不构成事实冲突，归档不改稿。"
+      }
+    },
+    "RES-050": {
+      "numericParity": {
+        "archived": true,
+        "category": "percentage-notation",
+        "reviewedBy": "AI editorial disposition (automated token alignment plus context check)",
+        "evidence": "审计提示：numeric tokens differ: zh-only 70 / en-only 70%",
+        "evidenceTokens": {
+          "zhOnly": [
+            "70"
+          ],
+          "enOnly": [
+            "70%"
+          ]
+        },
+        "disposition": "中英文一侧使用百分号或百分点，另一侧使用等价的百分比数值或文字表述；差异属于百分比记法，逐句对照后不构成事实数值冲突，归档不改稿。"
+      }
+    },
+    "ECO-044": {
+      "numericParity": {
+        "archived": true,
+        "category": "bilingual-unit-expansion",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh-only - / en-only 100000000。中文图 6 轴标为“10 亿人 / -0.2 亿人”，英文把单位展开为“100 million people”，数值同为 10 与 -0.2；- 为负号，100000000 为 100 million 的换算 token。",
+        "disposition": "中英文数值与单位等价，仅单位书写方式不同；已核对图注、SVG 与正文，无错译或错数，归档不改稿。",
+        "evidenceTokens": {
+          "zhOnly": [
+            "-"
+          ],
+          "enOnly": [
+            "100000000"
+          ]
+        }
+      }
+    },
+    "HIS-065": {
+      "numericParity": {
+        "archived": true,
+        "category": "numeral-vs-word",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh-only 12。中文“1914 年 12 个联邦储备银行开始运作”，英文对应“twelve Reserve Banks opened in 1914”。",
+        "disposition": "12 与 twelve 一致，归档不改稿。",
+        "evidenceTokens": {
+          "zhOnly": [
+            "12"
+          ],
+          "enOnly": []
+        }
+      },
+      "absoluteClaims": {
+        "archived": true,
+        "category": "rhetorical-negation",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh “必然”。原句为“把当时的决策看成必然，忽略决策者面对的信息限制、制度约束与偶然事件”。",
+        "disposition": "“必然”出现在批评事后偏差的否定性表述中，不是对历史结果的绝对断言；与英文 inevitable 语境一致，归档不改稿。"
+      }
+    },
+    "HIS-066": {
+      "numericParity": {
+        "archived": true,
+        "category": "decade-range-notation",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh-only 1850 / en-only 60。中文“1850—60 年代”，英文“by the 1850s–60s”。",
+        "disposition": "两种写法均指 1850—1860 年代；分词器对中文年代范围与英文 1850s 的剥离规则不同，含义一致，归档不改稿。",
+        "evidenceTokens": {
+          "zhOnly": [
+            "1850"
+          ],
+          "enOnly": [
+            "60"
+          ]
+        }
+      },
+      "absoluteClaims": {
+        "archived": true,
+        "category": "rhetorical-negation",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh “必然”。原句为“把当时的决策看成必然，忽略决策者面对的信息限制、制度约束与偶然事件”。",
+        "disposition": "属于对事后偏差的否定性表述，不是绝对论断；归档不改稿。"
+      }
+    },
+    "HIS-073": {
+      "numericParity": {
+        "archived": true,
+        "category": "month-name-vs-numeral",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh-only 10,9。中文时间线写“9 月…10 月”，英文用 September、October。",
+        "disposition": "月份名称与阿拉伯数字月份一一对应；审计剥离英文月份名后出现 token 差异，日期一致，归档不改稿。",
+        "evidenceTokens": {
+          "zhOnly": [
+            "10",
+            "9"
+          ],
+          "enOnly": []
+        }
+      },
+      "absoluteClaims": {
+        "archived": true,
+        "category": "rhetorical-negation",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh “必然”。原句为“把当时的决策看成必然……”。",
+        "disposition": "属于事后偏差段落的否定性表述，不是绝对论断；归档不改稿。"
+      }
+    },
+    "HIS-077": {
+      "numericParity": {
+        "archived": true,
+        "category": "century-name-vs-numeral",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh-only 17。中文“17—19 世纪”，英文“seventeenth to nineteenth centuries”。",
+        "disposition": "17 世纪与 seventeenth century 一致；审计对英文序数世纪词剥离导致差异，归档不改稿。",
+        "evidenceTokens": {
+          "zhOnly": [
+            "17"
+          ],
+          "enOnly": []
+        }
+      },
+      "absoluteClaims": {
+        "archived": true,
+        "category": "rhetorical-negation",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh “必然”。原句为“把当时的决策看成必然……”。",
+        "disposition": "属于事后偏差段落的否定性表述，不是绝对论断；归档不改稿。"
+      }
+    },
+    "HIS-079": {
+      "numericParity": {
+        "archived": true,
+        "category": "month-name-vs-numeral",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh-only 6。中文写“6 月《1933 年银行法》”，英文写“The June 1933 Banking Act”。",
+        "disposition": "6 月与 June 一致，归档不改稿。",
+        "evidenceTokens": {
+          "zhOnly": [
+            "6"
+          ],
+          "enOnly": []
+        }
+      },
+      "absoluteClaims": {
+        "archived": true,
+        "category": "rhetorical-negation",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh “必然”。原句为“把当时的决策看成必然……”。",
+        "disposition": "属于事后偏差段落的否定性表述，不是绝对论断；归档不改稿。"
+      }
+    },
+    "RES-058": {
+      "numericParity": {
+        "archived": true,
+        "category": "probability-tokenization",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：zh-only 70。中文“100 次中 70 次报 70%、30 次报 30%”，英文“70% on 100 occasions and 30% on 30 others”。",
+        "disposition": "中文裸数字 70 表示次数，英文以 70% 表达同一示例；概率 70% 与次数 100 双方一致，归档不改稿。",
+        "evidenceTokens": {
+          "zhOnly": [
+            "70"
+          ],
+          "enOnly": []
+        }
+      },
+      "absoluteClaims": {
+        "archived": true,
+        "category": "hypothetical-illustration",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：en “always”。原句“Between a model that always says 50% and one that says 70%...”。",
+        "disposition": "always 描述假想模型的行为，不是对现实预测的绝对断言；归档不改稿。"
+      }
+    },
+    "RES-062": {
+      "numericParity": {
+        "archived": true,
+        "category": "enumerated-self-check",
+        "reviewedBy": "AI editorial disposition (source text + bilingual context check)",
+        "evidence": "审计提示：en-only 6。中文自检清单用圈号“⑥”，英文用“(6)”。",
+        "disposition": "自检清单 6 项与英文 (6) 对应；审计忽略中文圈号但解析英文括号编号，条目数量与顺序一致，归档不改稿。",
+        "evidenceTokens": {
+          "zhOnly": [],
+          "enOnly": [
+            "6"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,694 @@
+{
+  "id": "ECO-074",
+  "owner": "economics",
+  "moduleId": "ECO-M20",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "health-economics-insurance-moral-hazard-health-production",
+  "title": "卫生经济学：医疗保险、道德风险与健康生产",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把健康拆成医疗、行为、环境、遗传与收入等多个投入，并说明医疗的边际收益递减。",
+      "能用保费、共付率、风险池和 ICER 四个账本解释保险如何改变使用量、成本与健康产出。"
+    ],
+    "en": [
+      "Decompose health into medical care, behaviour, environment, genetics and income, and explain diminishing returns to medical input.",
+      "Use premium, copayment, risk-pool and ICER ledgers to explain how insurance changes utilisation, cost and health output."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-010"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-26",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "ECO-010",
+        "basisKind": "parent-article",
+        "basis": "ECO-010 提供稀缺、选择、机会成本与边际分析的基础；本文把这些工具用于健康与保险"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-069",
+    "ECO-073",
+    "FIN-061"
+  ],
+  "topics": [
+    {
+      "zh-CN": "卫生经济学",
+      "en": "health economics"
+    },
+    {
+      "zh-CN": "医疗保险",
+      "en": "health insurance"
+    },
+    {
+      "zh-CN": "道德风险",
+      "en": "moral hazard"
+    },
+    {
+      "zh-CN": "逆向选择",
+      "en": "adverse selection"
+    },
+    {
+      "zh-CN": "成本效果",
+      "en": "cost-effectiveness"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "eco074-who-uhc",
+      "author": "World Health Organization",
+      "title": "Universal health coverage (UHC)",
+      "publisher": "WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc)",
+      "license": "WHO terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对全民健康覆盖、服务可及与财务保护的定义。",
+        "en": "Used to check the definitions of universal health coverage, access and financial protection."
+      },
+      "citeAs": [
+        "WHO"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "eco074-cms-nhe",
+      "author": "Centers for Medicare & Medicaid Services",
+      "title": "National Health Expenditure Data: NHE Fact Sheet",
+      "publisher": "CMS",
+      "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet",
+      "license": "U.S. Government work; public domain",
+      "supports": {
+        "zh-CN": "用于核对美国国民医疗支出的规模、构成与增长口径。",
+        "en": "Used to check the level, composition and growth definitions of U.S. national health expenditure."
+      },
+      "citeAs": [
+        "CMS"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "eco074-oecd-health-glance",
+      "author": "OECD",
+      "title": "Health at a Glance 2023",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/publications/health-at-a-glance-2023_7a7e8a4e-en.html",
+      "license": "OECD terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对跨国医疗支出、可及性与健康结果的比较口径。",
+        "en": "Used to check cross-country definitions of health spending, access and outcomes."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "eco074-health-system-tracker",
+      "author": "Peterson-KFF Health System Tracker",
+      "title": "How has U.S. spending on healthcare changed over time?",
+      "publisher": "Peterson-KFF Health System Tracker",
+      "url": "https://www.healthsystemtracker.org/chart-collection/u-s-spending-healthcare-changed-time/",
+      "license": "Peterson-KFF terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对美国医疗支出随时间变化的图表与口径说明。",
+        "en": "Used to check the charts and definitions of U.S. health spending over time."
+      },
+      "citeAs": [
+        "Health System Tracker"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "eco074-commonwealth-fund",
+      "author": "Commonwealth Fund",
+      "title": "U.S. Health Care from a Global Perspective, 2022",
+      "publisher": "Commonwealth Fund",
+      "url": "https://www.commonwealthfund.org/publications/issue-briefs/2023/jan/us-health-care-global-perspective-2022",
+      "license": "Commonwealth Fund terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对美国与其他高收入国家在支出、可及性和健康结果的比较。",
+        "en": "Used to check comparisons of spending, access and outcomes between the United States and other high-income countries."
+      },
+      "citeAs": [
+        "Commonwealth Fund"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-074-src-6",
+      "author": "Sendhil Mullainathan and Richard H. Thaler",
+      "title": "Behavioral Economics",
+      "publisher": "Econlib, The Concise Encyclopedia of Economics",
+      "url": "https://www.econlib.org/library/Enc/BehavioralEconomics.html",
+      "accessed": "2026-10-30",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "作为同模块（ECO-M20）的背景延伸来源，用于对照相关制度、统计口径或术语背景；不用于支持本文新增的具体数字或因果结论。",
+        "en": "Background further-reading source from the same module (ECO-M20) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. Before any reproduction, Liberty Fund’s reuse statement must be re-checked; this article remains cite-only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-per-si-allsi-adq-pop-tot",
+      "author": "World Bank",
+      "title": "Adequacy of social insurance programs (% of total welfare of beneficiary households) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/per_si_allsi.adq_pop_tot",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Adequacy of social insurance programs (% of total welfare of beneficiary households)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Adequacy of social insurance programs (% of total welfare of beneficiary households)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator per_si_allsi.adq_pop_tot); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-110600",
+      "author": "World Bank",
+      "title": "110600:HEALTH - HHC (Category) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/110600",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“110600:HEALTH - HHC (Category)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “110600:HEALTH - HHC (Category)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 110600); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9080000",
+      "author": "World Bank",
+      "title": "9080000:ACTUAL HEALTH — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9080000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“9080000:ACTUAL HEALTH”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “9080000:ACTUAL HEALTH” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9080000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-fno-ha",
+      "author": "World Bank",
+      "title": "Land under fonio production (hectares) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.FNO.HA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Land under fonio production (hectares)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Land under fonio production (hectares)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.FNO.HA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-mlt-ha",
+      "author": "World Bank",
+      "title": "Land under millet production (hectares) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.MLT.HA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Land under millet production (hectares)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Land under millet production (hectares)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.MLT.HA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-prd-crel-mt",
+      "author": "World Bank",
+      "title": "Cereal production (metric tons) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.PRD.CREL.MT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Cereal production (metric tons)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Cereal production (metric tons)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.PRD.CREL.MT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-074-healthexp-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SH.XPD.CHEX.GD.ZS: Current health expenditure (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国卫生支出规模的长期差异；支出占比不反映健康结果、保障覆盖或道德风险程度。",
+        "en": "Used to show long-run differences in health spending; the spending share does not reveal health outcomes, coverage or moral hazard."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SH.XPD.CHEX.GD.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-074-oop-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SH.XPD.OOPC.CH.ZS: Out-of-pocket expenditure (% of current health expenditure)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国医疗保障覆盖下个人直接支付的比例；自付比例高意味着家庭面临更大的医疗支出风险，但该指标不区分必要治疗与自选服务。",
+        "en": "Used to show the share of health spending paid directly by households; a high share means greater financial risk for families, though the measure does not distinguish necessary care from elective services."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SH.XPD.OOPC.CH.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-074-health-exp-pc-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SH.XPD.CHEX.PC.CD: Current health expenditure per capita (current US$)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国人均卫生投入的长期差距；现价美元受汇率与价格水平影响，高支出不直接等于更好的健康结果。",
+        "en": "Used to show long-run gaps in health spending per person; current-dollar figures reflect exchange rates and price levels and higher spending does not directly imply better health outcomes."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SH.XPD.CHEX.PC.CD, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-074-hospital-beds-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SH.MED.BEDS.ZS: Hospital beds (per 1,000 people)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.MED.BEDS.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国医院住院资源的长期水平；床位数反映投入端的供给能力，不衡量床位使用效率、护理质量或可及性。",
+        "en": "Used to show long-run hospital inpatient capacity; bed counts measure supply on the input side and say nothing about occupancy efficiency, nursing quality or access."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SH.MED.BEDS.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-074-physicians-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SH.MED.PHYS.ZS: Physicians (per 1,000 people)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国执业医生密度的长期变化；医生数按执业注册口径统计，不反映地区分布、专科结构或医生工作时间。",
+        "en": "Used to show long-run changes in physician density; counts use licensing registers and do not capture regional distribution, specialty mix or working hours."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SH.MED.PHYS.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-074-under5-mortality-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SH.DYN.MORT: Mortality rate, under-5 (per 1,000 live births)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.DYN.MORT",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国健康结果的长期改善；儿童死亡率对基础医疗、营养与公共卫生敏感，但不代表成人疾病负担或医疗支出效率。",
+        "en": "Used to show long-run improvements in health outcomes; under-5 mortality is sensitive to basic care, nutrition and public health but does not represent adult disease burden or spending efficiency."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SH.DYN.MORT, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-074-dpt-immunisation-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SH.IMM.IDPT: Immunization, DPT (% of children ages 12-23 months)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.IMM.IDPT",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国基础公共卫生服务覆盖的长期水平；接种率来自行政报告或调查估计，不反映疫苗效力、及时性或以其他疫苗接种情况。",
+        "en": "Used to show long-run coverage of basic public health services; the rate comes from administrative reports or survey estimates and does not capture vaccine effectiveness, timeliness or other immunisations."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SH.IMM.IDPT, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-074-govt-health-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SH.XPD.GHED.CH.ZS: Domestic general government health expenditure (% of current health expenditure)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.XPD.GHED.CH.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国医疗保障中公共筹资的比重；政府支出份额高不等于个人自付低，因为私人保险与自费支出也在分母之内。",
+        "en": "Used to show the public share of health financing; a high government share does not automatically mean low out-of-pocket costs because private insurance and direct payments remain in the denominator."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SH.XPD.GHED.CH.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-074-maternal-mortality-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SH.STA.MMRT: Maternal mortality ratio (modeled estimate, per 100,000 live births)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.STA.MMRT",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国孕产妇健康的长期变化；该序列是模拟估计值，受登记完整性、生育年龄结构与产科服务可及性影响。",
+        "en": "Used to show long-run changes in maternal health; the series is a modelled estimate shaped by registration completeness, maternal age structure and access to obstetric care."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SH.STA.MMRT, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照 WHO、CMS、OECD、Health System Tracker 与 Commonwealth Fund 核对制度与支出口径；教学数字与官方统计分开。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（SH.XPD.CHEX.GD.ZS，2004—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.XPD.OOPC.CH.ZS，2000—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.XPD.CHEX.PC.CD，2000—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.MED.BEDS.ZS，2000—2021，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.MED.PHYS.ZS，1991—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.DYN.MORT，1969—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.IMM.IDPT，1983—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.XPD.GHED.CH.ZS，2000—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.STA.MMRT，1985—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按卫生经济学合同检查健康生产、保险、道德风险、逆向选择、支付方式与成本效果六环；没有把医疗支出等同于健康。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英公式、数字、单位、图注、来源和关联行逐项对照；英文正文无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.CHEX.GD.ZS, 2004–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.OOPC.CH.ZS, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.CHEX.PC.CD, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.MED.BEDS.ZS, 2000–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.MED.PHYS.ZS, 1991–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.DYN.MORT, 1969–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.IMM.IDPT, 1983–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.GHED.CH.ZS, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.STA.MMRT, 1985–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，图注与正文数字一致。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（SH.XPD.CHEX.GD.ZS，2004—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.XPD.OOPC.CH.ZS，2000—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.XPD.CHEX.PC.CD，2000—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.MED.BEDS.ZS，2000—2021，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.MED.PHYS.ZS，1991—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.DYN.MORT，1969—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.IMM.IDPT，1983—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.XPD.GHED.CH.ZS，2000—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SH.STA.MMRT，1985—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "独立复核对照五个来源与正文制度口径；保费、风险池、ICER 算例的数字可复算，教学假设已标明。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：按计划补充 1—2 条同模块已复核公开来源作为背景延伸来源；supports 明确标注仅用于背景对照，不用于支持新增数字或因果结论。",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.CHEX.GD.ZS, 2004–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.OOPC.CH.ZS, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.CHEX.PC.CD, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.MED.BEDS.ZS, 2000–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.MED.PHYS.ZS, 1991–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.DYN.MORT, 1969–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.IMM.IDPT, 1983–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.GHED.CH.ZS, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.STA.MMRT, 1985–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查健康生产函数的边界、道德风险的正反例、逆向选择的螺旋条件与支付方式的权衡；没有把保险写成单向福利。",
+          "[2026-11-26 P6] New article: checked the article-specific argument chain, the teaching example, source supports and exercise coverage before recording the digest.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段比较中英数字、公式、图注和来源；英文术语与中文正文口径一致。",
+          "[2026-11-26 P6] New article: compared Chinese and English figures, numbers, captions and source lines; no Chinese remains in the English body.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.CHEX.GD.ZS, 2004–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.OOPC.CH.ZS, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.CHEX.PC.CD, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.MED.BEDS.ZS, 2000–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.MED.PHYS.ZS, 1991–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.DYN.MORT, 1969–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.IMM.IDPT, 1983–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.GHED.CH.ZS, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.STA.MMRT, 1985–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查四图的 role、aria-labelledby、title/desc、编号与移动宽度；图注写明教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.CHEX.GD.ZS, 2004–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.OOPC.CH.ZS, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.CHEX.PC.CD, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.MED.BEDS.ZS, 2000–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.MED.PHYS.ZS, 1991–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.DYN.MORT, 1969–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.IMM.IDPT, 1983–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.XPD.GHED.CH.ZS, 2000–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SH.STA.MMRT, 1985–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "各国医保制度、价格与统计口径差异很大，本文只做概念与算例，不构成制度比较结论。",
+      "正文数字为教学假设，不是 CMS、OECD 或 Commonwealth Fund 的实测值。",
+      "图为结构示意，审美与版式仍需页面测试确认。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "50ebfb478ee490b8a98bf10c7353246098b556fce1ad8c392bf56c76a775636c"
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-26",
+  "updated": "2026-12-21",
+  "notes": "2026-11-26 P6 广度主文：卫生经济学；双语正文、四图、五源、十练习；AI-only 复核，历史人类签字层保持 pending。",
+  "publishedAt": "2026-11-26",
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "number-format",
+    "tokensOnlyZh": [
+      "1000000"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "中文写“覆盖 100 万人”，英文写“a million people”；自动 token 差集只把中文数字展开成 1000000，英文单词未进入数字提取，语义与量级一致。",
+    "noteEn": "The Chinese text says 1,000,000 people and the English text says a million people; the token difference comes from number formatting and word-form extraction, not a numeric contradiction.",
+    "evidence": {
+      "report": ".preview/content-audit.json",
+      "audit": ".preview/ai-review-audit.json"
+    }
+  }
+}

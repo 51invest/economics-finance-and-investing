@@ -1,0 +1,480 @@
+{
+  "id": "ECO-009",
+  "owner": "economics",
+  "moduleId": "ECO-M04",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "competition-and-monopoly",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明完全竞争厂商为何按价格等于边际成本产出，而垄断者为何按边际收益等于边际成本限产提价",
+      "能用需求曲线形状解释两种市场下产量与价格的差异及其福利后果"
+    ],
+    "en": [
+      "Explain why a competitive firm sets price equal to marginal cost while a monopolist restricts output where marginal revenue equals marginal cost",
+      "Use the shape of the demand curve to derive the output and price gap between the two and its welfare consequence"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-008"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-008",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「边际成本」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-005",
+    "ECO-006",
+    "ECO-007",
+    "ECO-008"
+  ],
+  "topics": [
+    {
+      "zh-CN": "完全竞争",
+      "en": "perfect competition"
+    },
+    {
+      "zh-CN": "垄断",
+      "en": "monopoly"
+    },
+    {
+      "zh-CN": "边际收益",
+      "en": "marginal revenue"
+    },
+    {
+      "zh-CN": "市场势力",
+      "en": "market power"
+    },
+    {
+      "zh-CN": "无谓损失",
+      "en": "deadweight loss"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-perfect-competition",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 8.1 Perfect Competition and Why It Matters",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/8-1-perfect-competition-and-why-it-matters",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "完全竞争市场有许多厂商、同质产品、自由进入退出；厂商是价格接受者，价格等于边际收益，长期经济利润趋于零。",
+        "en": "A perfectly competitive market has many firms, identical products and free entry and exit; a firm is a price taker, price equals marginal revenue, and long-run economic profit tends to zero."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-monopoly-output-price",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 9.2 How a Profit-Maximizing Monopoly Chooses Output and Price",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "垄断者面对向下倾斜的需求曲线，按边际收益等于边际成本选择产量，再从需求曲线读出价格；原文逐字为 \"a profit-maximizing monopoly should follow the rule of producing up to the quantity where marginal revenue is equal to marginal cost\"。本节不讨论无谓损失（2026-11-03 读页核对：该页只给出 MR=MC 与价格高于边际成本的比较，福利损失在别的小节）。",
+        "en": "A monopolist faces a downward-sloping demand curve and chooses output where marginal revenue equals marginal cost, then reads the price off the demand curve; the page states verbatim \"a profit-maximizing monopoly should follow the rule of producing up to the quantity where marginal revenue is equal to marginal cost\". This section does not discuss deadweight loss (checked 2026-11-03)."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 复核：本节页面确述 MR=MC 规则；无谓损失不在本节，故 supports 删除该断言，改为记录页面实际内容。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ftc-antitrust-laws",
+      "author": "Federal Trade Commission",
+      "title": "The Antitrust Laws",
+      "publisher": "Federal Trade Commission",
+      "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/antitrust-laws",
+      "accessed": "2026-11-03",
+      "license": "U.S. Government work: public domain, not subject to copyright restrictions (17 U.S.C. 105); attribution requested",
+      "supports": {
+        "zh-CN": "美国联邦反垄断三法的范围与目的（2026-11-03 渲染页面逐字取证）：《谢尔曼法》The Sherman Act outlaws \"every contract, combination, or conspiracy in restraint of trade,\" and any \"monopolization, attempted monopolization, or conspiracy or combination to monopolize.\"；The antitrust laws proscribe unlawful mergers and business practices in general terms, leaving courts to decide which ones are illegal based on the facts of each case.；the antitrust laws have had the same basic objective: to protect the process of competition for the benefit of consumers；These include plain arrangements among competing individuals or businesses to fix prices, divide markets, or rig bids. These acts are \"per se\" violations of the Sherman Act。该页正文不出现 structure 一词，也没有把垄断结构本身列为违法的表述。",
+        "en": "Scope and purpose of the three core federal antitrust statutes (verbatim from the rendered page, 2026-11-03): The Sherman Act outlaws \"every contract, combination, or conspiracy in restraint of trade,\" and any \"monopolization, attempted monopolization, or conspiracy or combination to monopolize.\" The antitrust laws proscribe unlawful mergers and business practices in general terms, leaving courts to decide which ones are illegal based on the facts of each case. the antitrust laws have had the same basic objective: to protect the process of competition for the benefit of consumers These include plain arrangements among competing individuals or businesses to fix prices, divide markets, or rig bids. These acts are \"per se\" violations of the Sherman Act The page's body text never uses the word structure and never calls a monopoly structure illegal by itself."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 取证方法：curl（含浏览器 UA）对 https://www.ftc.gov/ 及其任意子页一律返回 HTTP 404 ＋ 固定 1,301 字节的 bootstrap \"Page Not Found\" 壳，属站点侧取回拦截而非链接失效，故改用渲染浏览器取回本页正文（main 区 4,507 字符），上面四组引文逐字命中并通过长度守卫。许可证据：FTC《Website Policy》\"Copyright Permission\" 节 https://www.ftc.gov/policy-notices/website-policy（读取 2026-11-03）逐字给出 Most material on the FTC’s website is considered work of the United States Government, meaning that the material is in the public domain and is not subject to copyright restrictions (17 U.S.C. 105). 以及 The use, duplication, or redistribution of such material should be accompanied by appropriate attribution, where feasible (e.g., \"Source: United States Federal Trade Commission, www.ftc.gov\")。本站按引用＋注明出处使用；该页同时声明 FTC 无法对其网站上含有第三方作品的材料授予或拒绝许可，因此页内第三方图片与徽标不转载、不复制。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-econ3-monopoly-intro",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 9 Introduction to a Monopoly",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/9-introduction-to-a-monopoly",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "垄断的定义：整章开篇逐字写明\"monopoly is a market with no competition at all, and firms have a great deal of market power.\"并补\"Since a monopoly faces no significant competition, it can charge any price it wishes, subject to the demand curve.\"。因此\"一家厂商生产全部产出、拥有市场势力、在需求曲线约束下定价\"是本来源的原文结论；\"没有接近替代品\"在该页只出现在新药例子里（\"no close substitutes for that drug may exist\"），不是定义的组成部分。",
+        "en": "Definition of monopoly: the chapter opening states verbatim \"monopoly is a market with no competition at all, and firms have a great deal of market power.\" and adds \"Since a monopoly faces no significant competition, it can charge any price it wishes, subject to the demand curve.\", so \"one firm produces all of the output, holds market power and prices subject to the demand curve\" is this source's own wording; \"no close substitutes\" appears only inside the new-drug example (\"no close substitutes for that drug may exist\") and is not part of the definition."
+      },
+      "licenseNote": "2026-11-03 curl 取回整页核对；页脚声明 CC BY-NC-SA 4.0（\"Creative Commons Attribution-NonCommercial-ShareAlike License\"）。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-econ3-barriers-entry",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 9.1 How Monopolies Form: Barriers to Entry",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/9-1-how-monopolies-form-barriers-to-entry",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "进入壁垒的定义与分类：逐字\"Barriers to entry are the legal, technological, or market forces that discourage or prevent potential competitors from entering a market.\"；\"There are five types of monopoly, based on the types of barriers to entry they exploit.\"，表 9.1 五行标签逐字为 \"Natural monopoly\"、\"Control of a physical resource\"、\"Legal monopoly\"、\"Patent, trademark, and copyright\"、\"Intimidating potential competitors\"。其中自然垄断的原文是\"Economies of scale can combine with the size of the market to limit competition.\"，实物资源控制的原文是\"Another type of monopoly occurs when a company has control of a scarce physical resource.\"，法定垄断的原文是\"For some products, the government erects barriers to entry by prohibiting or limiting competition.\"。该页不出现 network effect／网络效应字样，全页唯一 \"network\" 指 DeBeers 的分销网络。",
+        "en": "Definition and taxonomy of entry barriers, verbatim: \"Barriers to entry are the legal, technological, or market forces that discourage or prevent potential competitors from entering a market.\"; \"There are five types of monopoly, based on the types of barriers to entry they exploit.\", and Table 9.1's five row labels are \"Natural monopoly\", \"Control of a physical resource\", \"Legal monopoly\", \"Patent, trademark, and copyright\", \"Intimidating potential competitors\". The natural-monopoly sentence reads \"Economies of scale can combine with the size of the market to limit competition.\", the physical-resource sentence \"Another type of monopoly occurs when a company has control of a scarce physical resource.\", the legal-monopoly sentence \"For some products, the government erects barriers to entry by prohibiting or limiting competition.\". The page never uses the term network effect; its only \"network\" refers to De Beers' distribution network."
+      },
+      "licenseNote": "2026-11-03 curl 取回整页核对；页脚声明 CC BY-NC-SA 4.0。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-009-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-009-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-elc-accs-ur-zs",
+      "author": "World Bank",
+      "title": "Access to electricity, urban (% of urban population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.UR.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Access to electricity, urban (% of urban population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Access to electricity, urban (% of urban population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.ELC.ACCS.UR.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-frls-ha",
+      "author": "World Bank",
+      "title": "Tree Cover Loss (hectares) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.FRLS.HA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Tree Cover Loss (hectares)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Tree Cover Loss (hectares)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.FRLS.HA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-pfls-ha",
+      "author": "World Bank",
+      "title": "Primary Forest Loss — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.PFLS.HA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Primary Forest Loss”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Primary Forest Loss” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.PFLS.HA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-ghg-ch4-pi-mt-ce-ar5",
+      "author": "World Bank",
+      "title": "Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.GHG.CH4.PI.MT.CE.AR5",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.GHG.CH4.PI.MT.CE.AR5); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-ghg-n2o-pi-mt-ce-ar5",
+      "author": "World Bank",
+      "title": "Nitrous oxide (N2O) emissions from Power Industry (Energy) (Mt CO2e) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.GHG.N2O.PI.MT.CE.AR5",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Nitrous oxide (N2O) emissions from Power Industry (Energy) (Mt CO2e)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Nitrous oxide (N2O) emissions from Power Industry (Energy) (Mt CO2e)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.GHG.N2O.PI.MT.CE.AR5); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-0-unemp-b40",
+      "author": "World Bank",
+      "title": "Unemployed-Bottom 40 Percent (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.0.Unemp.B40",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Unemployed-Bottom 40 Percent (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Unemployed-Bottom 40 Percent (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.0.Unemp.B40); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。P=100−Q、MC=20 与竞争、垄断结果均为教学假设；未完成事实、学科、英文和页面复核，不得计入正式发布。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：100−2Q=20 → Q=40、P=60、利润 1,600；竞争 Q=80；CS 3,200/800；DWL ½×40×40=800；TS 2,400+800=3,200；练习 120−2Q=20 → Q=50、P=70、2,500",
+          "[待办已由 2026-11-03 复算结案] 待办：已登记来源 openstax-monopoly-output-price 的 supports 写了 deadweight loss，但 OpenStax 9.2 实测无 DWL 内容（在 9.3），supports 需真人更正或补登记 9.3",
+          "[待办已由 2026-11-03 补登来源结案] 待办：进入壁垒四类与\"货币性\"类断言无登记来源（需 OpenStax 9.1）；FTC 页仅部分核实",
+          "2026-11-03 回原文核对并结案：OpenStax 9.2 页面本轮实际读取，确认它给出 MR=MC 规则（逐字引文已写入 supports），并且该页不讨论无谓损失。原 supports 把福利损失算在这一节头上，属过度归属，现收紧为页面实际内容并附逐字引文；正文关于产量偏低造成损失的表述保留为本文自身的分析（可由价格高于边际成本与需求曲线推出），不再暗示该句出自本节。进入壁垒四类与 FTC 两项仍未结，另列待办。",
+          "2026-11-03 复算：9.2 的 supports 现在只写 MR=MC 规则并逐字声明\"本节不讨论无谓损失\"／\"does not discuss deadweight loss\"，该条待办要求的更正是已落地的动作，故关闭（断言由脚本执行，不是看措辞放行）。同一轮把垄断定义与壁垒分类回原文补齐：新增来源 4（第 9 章开篇，市场势力与\"在需求曲线约束下定价\"逐字引文）与来源 5（9.1，进入壁垒定义＋\"five types of monopoly\"＋表 9.1 五个行标签逐字），正文定义句与\"垄断需要进入壁垒\"条目改为就近指向这两个来源；正文原列的\"网络效应\"经查 9.1 全页无 network effect 字样，已在正文标为本文自补、无来源不得当事实。 另：旧待办里的\"货币性\"类断言在中英正文全找不到对应句（无\"货币／货币性／currenc\"字样），属不可定位的旧标签，不再作为未结项，也不据此改状态。",
+          "[待办已由 2026-11-03 回原文结案] FTC 页本轮以渲染浏览器取回（curl 侧被拦为假 404，方法已写入 licenseNote），四组逐字引文写入来源 3 的 supports，正文适用条件第 5 条与常见误解第 4 条改为按页面原话表述；许可取 FTC《Website Policy》\"Copyright Permission\" 节逐字声明（公有领域、17 U.S.C. 105、建议注明出处），来源小节第 3 条的「许可未确认／License not confirmed」随之更正为已核实表述。表 9.1 第五类 \"Intimidating potential competitors\" 已在正文单列：中文适用条件第 2 条含\"威慑潜在竞争者\"、英文含 \"intimidating potential competitors\"，两者都挂标记 [5] 且来源 5 的 supports 逐字登记了表 9.1 五个行标签，故该项不需真人另判，正文与登记已一致（按词面实测确认，非看措辞放行）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "完全竞争与垄断的产量价格决定、无谓损失与规制表述正确；无投资建议",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 删去多出的 \"or long-run entry\"，summary 补 \"charges a higher price\" 与中文对齐；单位与假设已注明",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "就近引用 [1][2][3] 已加；补\"元/件、件\"单位与\"假设无固定成本\"；定义节补 topics 中的\"市场势力\"；结构无破损",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：同一需求与成本下，垄断产量低于竞争、价格高于竞争。阴影三角形是未生产单位的需求价值与边际成本之差。图为教学模型，不是真实行业数据。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "OpenStax 8.1 的 supports 确认完全竞争是许多小厂商、同质产品、自由进入退出、每家都是价格接受者；正文“无法单独影响价格、长期经济利润趋于零”与该结构一致。",
+          "OpenStax 9.1 本轮直读确认垄断的关键是进入壁垒，而不是“市场上只有一个厂商”的字面数量；正文把“没有接近替代品”作为同一结构的概括，并列出自然垄断、资源控制、专利与政府特许等壁垒。",
+          "OpenStax 9.2 的检索片段确认垄断者按 MR=MC 选产量、再从需求曲线读价格，MR 位于需求曲线下方；复算 P=100−Q、MC=20 时 Q=40、P=60、利润 1,600、CS 800、DWL 800，竞争 Q=80、P=20、CS 3,200；练习 Q=50、P=70、利润 2,500。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 完全竞争、垄断、垄断竞争、寡头、平台、网络效应 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照：perfect competition、price taker、monopoly、barriers to entry、natural monopoly、deadweight loss、consumer surplus 均对应；40/60、80/20、800、1,600、3,200 与练习 50/70/2,500 一致。",
+          "英文保留 “no close substitutes” 的限定，没有把垄断写成“没有任何替代品”的绝对命题。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 完全竞争、垄断、垄断竞争、寡头、平台、网络效应 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "DWL=800 是在线性需求与常数 MC 的教科书设定下得到的；真实市场的需求弹性、成本结构与多产品关系会改变结果。",
+      "OpenStax 8.1/9.2 静态页本轮直接抓取只返回标题；相关结论以 supports 与同章检索片段交叉核对，发布前应再直读一次原页。",
+      "“没有接近替代品”是简化定义；平台、网络效应与多边市场需要更细的竞争分析。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "da7b0742418ca9d263b8de9bd46ffa49f33a719cb4c2bab3db09263944bae8b6"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

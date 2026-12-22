@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-10-30",
+  "seriesId": "MAJOR_ECONOMIES_CPI",
+  "titleZh": "主要经济体通胀比较",
+  "titleEn": "Consumer price inflation in major economies",
+  "sources": [
+    {
+      "name": "Bank for International Settlements",
+      "dataset": "Consumer prices statistics (long series), monthly annual rate of change",
+      "seriesKey": "WS_LONG_CPI M.{US,JP,CN}.771",
+      "url": "https://stats.bis.org/api/v1/data/WS_LONG_CPI/M.US+JP+CN.628+771?startPeriod=2023-01&format=csv",
+      "topic": "https://data.bis.org/topics/CPI",
+      "definition": "Year-on-year change of the BIS-compiled national consumer price index (2010 = 100), in percent.",
+      "license": "BIS statistics terms of permitted use; the BIS must be cited as the source.",
+      "attribution": "Bank for International Settlements (BIS statistics)."
+    },
+    {
+      "name": "European Central Bank",
+      "dataset": "HICP - Overall index, annual rate of change, euro area (changing composition)",
+      "seriesKey": "ICP.M.U2.N.000000.4.ANR",
+      "url": "https://data-api.ecb.europa.eu/service/data/ICP/M.U2.N.000000.4.ANR?format=csvdata",
+      "definition": "Euro-area HICP overall index, annual rate of change, percent, neither seasonally nor working-day adjusted; source agency Eurostat.",
+      "license": "ECB statistics terms; attribution required.",
+      "attribution": "European Central Bank / Eurostat HICP."
+    },
+    {
+      "name": "Office for National Statistics",
+      "dataset": "Consumer price inflation detailed reference tables, Table 1 (CPI index and 12-month rate)",
+      "seriesKey": "D7G7",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/consumerpriceinflation",
+      "file": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/consumerpriceinflation/current/consumerpriceinflationdetailedreferencetables.xlsx",
+      "definition": "UK CPI all items, percentage change over 12 months, as published in Table 1 of the detailed reference tables.",
+      "license": "Open Government Licence v3.0.",
+      "attribution": "Office for National Statistics, Consumer price inflation, UK."
+    }
+  ],
+  "definition": "Monthly consumer price inflation, year on year, for the United States, Japan and China (BIS long consumer price series), the euro area (ECB HICP annual rate) and the United Kingdom (ONS Table 1 12-month rate). Each line keeps its own national definition; months without a value in any series are excluded: 2025-10.",
+  "units": {
+    "US_CPI": "percent, year on year",
+    "JP_CPI": "percent, year on year",
+    "CN_CPI": "percent, year on year",
+    "EA_HICP": "percent (annual rate of change)",
+    "UK_CPI": "percent, year on year"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "the BIS long consumer price flow carries no adjustment dimension; the ECB series is neither seasonally nor working-day adjusted; the ONS 12-month rate is taken as published in Table 1",
+  "derived": {
+    "US_CPI": "Source monthly observation, no interpolation.",
+    "JP_CPI": "Source monthly observation, no interpolation.",
+    "CN_CPI": "Source monthly observation, no interpolation.",
+    "EA_HICP": "Source monthly observation, no interpolation.",
+    "UK_CPI": "Source monthly observation as published, rounded to one decimal by the ONS table."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2025-12"
+  },
+  "retrievedAt": "2026-11-01",
+  "license": {
+    "name": "BIS statistics terms of permitted use, ECB statistics terms and Open Government Licence v3.0",
+    "attribution": "Sources: Bank for International Settlements (BIS statistics); European Central Bank / Eurostat HICP; Office for National Statistics, Consumer price inflation, UK (OGL v3.0).",
+    "note": "BIS terms require citing the BIS as the source, forbid implying BIS endorsement, and require that inclusion in a commercial product adds no charge to users. Comparing national CPI rates across countries is a comparison of published national measures, not a harmonised index. This record is not a legal opinion."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/bis/long-cpi.csv",
+      "bytes": 10563,
+      "sha256": "4006071cc7fa9d83a776fa7a577b3f0f0f99256b909077637bb6e103aa0d8565"
+    },
+    {
+      "file": "data/raw/ecb/hicp.csv",
+      "bytes": 98839,
+      "sha256": "a511b279c5da5db278c4b21ce8aa9b87ad6de7a86c68f66dd079d11c061588c7"
+    },
+    {
+      "file": "data/raw/ons/cpi-detailed-reference-tables.xlsx",
+      "bytes": 2133619,
+      "sha256": "09f14d43828713c26397d6dd97b14aa7d49230391f1852a07ffdc58f6c86a145"
+    }
+  ],
+  "quality": {
+    "observations": 23,
+    "missingValues": 1,
+    "missingMonths": [
+      "2025-10"
+    ],
+    "minDate": "2024-01",
+    "maxDate": "2025-12",
+    "ranges": {
+      "US_CPI": [
+        2.311289,
+        3.477385
+      ],
+      "JP_CPI": [
+        2.022245,
+        3.979058
+      ],
+      "CN_CPI": [
+        -0.802499,
+        0.800019
+      ],
+      "EA_HICP": [
+        1.7,
+        2.8
+      ],
+      "UK_CPI": [
+        1.7,
+        4.0
+      ]
+    }
+  },
+  "observations": [
+    {
+      "month": "2024-01",
+      "US_CPI": 3.0909,
+      "JP_CPI": 2.139,
+      "CN_CPI": -0.8025,
+      "EA_HICP": 2.8,
+      "UK_CPI": 4.0
+    },
+    {
+      "month": "2024-02",
+      "US_CPI": 3.1532,
+      "JP_CPI": 2.7987,
+      "CN_CPI": 0.7017,
+      "EA_HICP": 2.6,
+      "UK_CPI": 3.4
+    },
+    {
+      "month": "2024-03",
+      "US_CPI": 3.4774,
+      "JP_CPI": 2.6795,
+      "CN_CPI": 0.0988,
+      "EA_HICP": 2.4,
+      "UK_CPI": 3.2
+    },
+    {
+      "month": "2024-04",
+      "US_CPI": 3.3574,
+      "JP_CPI": 2.5586,
+      "CN_CPI": 0.2969,
+      "EA_HICP": 2.4,
+      "UK_CPI": 2.3
+    },
+    {
+      "month": "2024-05",
+      "US_CPI": 3.269,
+      "JP_CPI": 2.7689,
+      "CN_CPI": 0.2972,
+      "EA_HICP": 2.6,
+      "UK_CPI": 2.0
+    },
+    {
+      "month": "2024-06",
+      "US_CPI": 2.9714,
+      "JP_CPI": 2.766,
+      "CN_CPI": 0.1984,
+      "EA_HICP": 2.5,
+      "UK_CPI": 2.0
+    },
+    {
+      "month": "2024-07",
+      "US_CPI": 2.8948,
+      "JP_CPI": 2.7542,
+      "CN_CPI": 0.5012,
+      "EA_HICP": 2.6,
+      "UK_CPI": 2.2
+    },
+    {
+      "month": "2024-08",
+      "US_CPI": 2.5307,
+      "JP_CPI": 3.0655,
+      "CN_CPI": 0.6,
+      "EA_HICP": 2.2,
+      "UK_CPI": 2.2
+    },
+    {
+      "month": "2024-09",
+      "US_CPI": 2.4406,
+      "JP_CPI": 2.529,
+      "CN_CPI": 0.4,
+      "EA_HICP": 1.7,
+      "UK_CPI": 1.7
+    },
+    {
+      "month": "2024-10",
+      "US_CPI": 2.5979,
+      "JP_CPI": 2.2989,
+      "CN_CPI": 0.3,
+      "EA_HICP": 2.0,
+      "UK_CPI": 2.3
+    },
+    {
+      "month": "2024-11",
+      "US_CPI": 2.7494,
+      "JP_CPI": 2.9319,
+      "CN_CPI": 0.2,
+      "EA_HICP": 2.2,
+      "UK_CPI": 2.6
+    },
+    {
+      "month": "2024-12",
+      "US_CPI": 2.8881,
+      "JP_CPI": 3.6688,
+      "CN_CPI": 0.1,
+      "EA_HICP": 2.4,
+      "UK_CPI": 2.5
+    },
+    {
+      "month": "2025-01",
+      "US_CPI": 3.0005,
+      "JP_CPI": 3.9791,
+      "CN_CPI": 0.5,
+      "EA_HICP": 2.5,
+      "UK_CPI": 3.0
+    },
+    {
+      "month": "2025-02",
+      "US_CPI": 2.8215,
+      "JP_CPI": 3.5602,
+      "CN_CPI": -0.7,
+      "EA_HICP": 2.3,
+      "UK_CPI": 2.8
+    },
+    {
+      "month": "2025-03",
+      "US_CPI": 2.3907,
+      "JP_CPI": 3.5491,
+      "CN_CPI": -0.1,
+      "EA_HICP": 2.2,
+      "UK_CPI": 2.6
+    },
+    {
+      "month": "2025-04",
+      "US_CPI": 2.3113,
+      "JP_CPI": 3.6383,
+      "CN_CPI": -0.0969,
+      "EA_HICP": 2.2,
+      "UK_CPI": 3.5
+    },
+    {
+      "month": "2025-05",
+      "US_CPI": 2.3549,
+      "JP_CPI": 3.6269,
+      "CN_CPI": -0.0972,
+      "EA_HICP": 1.9,
+      "UK_CPI": 3.4
+    },
+    {
+      "month": "2025-06",
+      "US_CPI": 2.6692,
+      "JP_CPI": 3.4161,
+      "CN_CPI": 0.1016,
+      "EA_HICP": 2.0,
+      "UK_CPI": 3.6
+    },
+    {
+      "month": "2025-07",
+      "US_CPI": 2.7049,
+      "JP_CPI": 3.1959,
+      "CN_CPI": -0.0012,
+      "EA_HICP": 2.0,
+      "UK_CPI": 3.8
+    },
+    {
+      "month": "2025-08",
+      "US_CPI": 2.9162,
+      "JP_CPI": 2.8718,
+      "CN_CPI": -0.4,
+      "EA_HICP": 2.0,
+      "UK_CPI": 3.8
+    },
+    {
+      "month": "2025-09",
+      "US_CPI": 3.0127,
+      "JP_CPI": 2.8777,
+      "CN_CPI": -0.3,
+      "EA_HICP": 2.2,
+      "UK_CPI": 3.8
+    },
+    {
+      "month": "2025-11",
+      "US_CPI": 2.7351,
+      "JP_CPI": 2.7467,
+      "CN_CPI": 0.7,
+      "EA_HICP": 2.1,
+      "UK_CPI": 3.2
+    },
+    {
+      "month": "2025-12",
+      "US_CPI": 2.6771,
+      "JP_CPI": 2.0222,
+      "CN_CPI": 0.8,
+      "EA_HICP": 1.9,
+      "UK_CPI": 3.4
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-ECO-032-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Shanghai_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Shanghai skyline.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Rose Abrams",
+  "credit": "Own work",
+  "dateCreated": "2011-04-19 12:27:25",
+  "description": "skyline of central Shanghai",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "005d50099c550b6c68bdf323983aa38f45e61556948575a948400f4ada149cc5"
+}

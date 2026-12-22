@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-ECO-031-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Cabell_County_Courthouse.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Cabell_County_Courthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Cabell County Courthouse.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "JaGa",
+  "credit": "Own work",
+  "dateCreated": "2007-11-12",
+  "description": "View of the Cabell County Courthouse in Huntington, West Virginia.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "d2fc281b8b58a3d75df80719edb456704c76050da62668f028045e51fade41a5"
+}

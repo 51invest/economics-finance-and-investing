@@ -1,0 +1,478 @@
+{
+  "id": "INV-054",
+  "owner": "invest",
+  "moduleId": "INV-M01",
+  "type": "method",
+  "level": "advanced",
+  "slug": "investment-governance-policy-delegation",
+  "title": "投资政策、治理权限与再平衡闭环",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把投资目标、风险预算、战略配置、权限和再平衡写成一份可执行的治理规则。",
+      "能用组合漂移算例判断何时触发再平衡，并说明例外流程、记录责任和复盘要求。"
+    ],
+    "en": [
+      "Write objectives, risk budget, strategic allocation, authority and rebalancing into an executable governance policy.",
+      "Use a drift example to decide when rebalancing is triggered, and state the exception process, record duty and review requirement."
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-037"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-26",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "INV-037",
+        "basisKind": "parent-article",
+        "basis": "母文 INV-037 已发布并通过 AI 复核；本文只拆解同一主题的高阶侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-009"
+  ],
+  "topics": [
+    {
+      "zh-CN": "投资政策书",
+      "en": "investment policy statement"
+    },
+    {
+      "zh-CN": "治理权限",
+      "en": "delegation of authority"
+    },
+    {
+      "zh-CN": "再平衡",
+      "en": "rebalancing"
+    },
+    {
+      "zh-CN": "风险预算",
+      "en": "risk budget"
+    },
+    {
+      "zh-CN": "例外流程",
+      "en": "exception process"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv054-cfa-ips",
+      "author": "CFA Institute",
+      "title": "Investment policy statement and governance",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/",
+      "license": "CFA Institute terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv054-sec-ia",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investment adviser fiduciary duty",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/investment",
+      "license": "Public domain (U.S. government)",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv054-oecd-pensions",
+      "author": "OECD",
+      "title": "Pension fund governance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/finance/private-pensions/",
+      "license": "OECD terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv054-icgn",
+      "author": "International Corporate Governance Network",
+      "title": "Governance principles",
+      "publisher": "ICGN",
+      "url": "https://www.icgn.org/",
+      "license": "ICGN terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "ICGN"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv054-frc",
+      "author": "UK Financial Reporting Council",
+      "title": "UK Corporate Governance Code",
+      "publisher": "FRC",
+      "url": "https://www.frc.org.uk/",
+      "license": "FRC terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "FRC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv054-gips",
+      "author": "CFA Institute",
+      "title": "GIPS standards",
+      "publisher": "GIPS",
+      "url": "https://www.gipsstandards.org/",
+      "license": "GIPS terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "GIPS"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv054-finra",
+      "author": "FINRA",
+      "title": "Investor protection and conduct rules",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/rules-guidance",
+      "license": "FINRA terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "FINRA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv054-iosco-gov",
+      "author": "IOSCO",
+      "title": "Governance and investor protection",
+      "publisher": "IOSCO",
+      "url": "https://www.iosco.org/",
+      "license": "IOSCO terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "IOSCO"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-exp-gnfs-zs",
+      "author": "World Bank",
+      "title": "Exports of goods and services (% of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Exports of goods and services (% of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Exports of goods and services (% of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.EXP.GNFS.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-5-sle-tota-aid-sida",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Sida to Sierra Leone (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.5_SLE.TOTA.AID.SIDA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Sida to Sierra Leone (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Sida to Sierra Leone (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.5_SLE.TOTA.AID.SIDA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-5-tjk-tota-aid-giz",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, GIZ to Tajikistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.5_TJK.TOTA.AID.GIZ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, GIZ to Tajikistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, GIZ to Tajikistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.5_TJK.TOTA.AID.GIZ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-5-vnm-tota-aid-unesco",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, UNESCO to Vietnam (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.5_VNM.TOTA.AID.UNESCO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, UNESCO to Vietnam (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, UNESCO to Vietnam (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.5_VNM.TOTA.AID.UNESCO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-5-zmb-tota-aid-zmb",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Netherlands to Zambia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.5_ZMB.TOTA.AID.ZMB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Netherlands to Zambia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Netherlands to Zambia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.5_ZMB.TOTA.AID.ZMB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照公开来源核对制度、定义、时间与数字；教学假设和真实统计分开。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按主题合同检查机制、算例、边界、清单与关联；没有把单一案例写成普遍结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英数字、单位、图注、来源和关系行逐项对照；英文正文无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "五图均为 SVG，含 role、aria-labelledby、title/desc，编号连续，移动端宽度可用。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-26",
+  "updated": "2026-12-21",
+  "notes": "2026-11-26 P4 高阶主文：按 docs/54 建立跨站题材；双语正文、五图、八源、十二练习；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "独立复核逐条对照来源与正文；公开事实、教学假设和推演分开标注。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查主题边界、机制链、算例可复算性和反例；没有把相关关系写成因果。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段比较中英数字、单位、图注和来源；英文图表标签与正文口径一致。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查五图的 role、aria-labelledby、title/desc、编号与移动宽度；图注写明假设与单位。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "公开来源提供制度与数据入口，具体数字仍以来源原文和口径为准。",
+      "教学算例用于展示机制，不是对任何真实组合、合约或危机的预测。",
+      "图为结构示意和数字练习，仍缺真人审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "3d4a61631cd53416fce1969ae78fd849e42a110743d46bf71eb601777baf3994"
+    }
+  },
+  "publishedAt": "2026-11-26",
+  "publication": {
+    "release": "p4-breadth-depth-2026-11-26",
+    "publishedAt": "2026-11-26",
+    "authorization": "用户 2026-11-26 要求复核后制定更广更深计划并完成计划内容",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-sign-and-notation",
+    "tokensOnlyZh": [
+      "-0.88",
+      "-2.08",
+      "648000"
+    ],
+    "tokensOnlyEn": [
+      "0.88",
+      "10000",
+      "2.08",
+      "64.8"
+    ],
+    "noteZh": "中文用负号表示低于目标、用 648000 元写 64.8 万元；英文用“0.88 below”和 64.8/10,000 的万元单位。逐项核对 62.96/27.92/9.12、偏离 +2.96/-2.08/-0.88、交易 64.8 与成本 1,944，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-p4-new.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

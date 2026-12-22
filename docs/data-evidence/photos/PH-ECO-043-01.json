@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-ECO-043-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Brazil_data_center_of_the_Wikimedia_Foundation.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Brazil_data_center_of_the_Wikimedia_Foundation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Brazil data center of the Wikimedia Foundation.png",
+  "institution": "Wikimedia Commons",
+  "author": "Arzhel Younsi",
+  "credit": "https://diff.wikimedia.org/2024/07/26/the-journey-to-open-our-first-data-center-in-south-america/brazil-center-normal/ https://diff.wikimedia.org/wp-content/uploads/2024/07/brazil-center-normal.png https://web.archive.org/web/20240807133207/https://diff.wikimedia.org/2024/07/26/the-journey-to-open-our-first-data-center-in-south-america/brazil-center-normal/",
+  "dateCreated": "2024-07",
+  "description": "New server in São Paulo to buffer the load of Wikipedia calls.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "095443f26adb15a47b485e03f94d3740002701ce6e0babdd8d1345a7fb2b9b09"
+}

@@ -1,0 +1,1345 @@
+{
+  "eaMethodologyComparison": {
+    "oldSeriesKey": "ICP.M.U2.N.000000.4.ANR",
+    "newSeriesKey": "HICP.M.U2.N.000000.4D0.ANR",
+    "overlapMonths": 132,
+    "first": "2015-01",
+    "last": "2025-12",
+    "maxAbsDifferencePercentagePoints": 0.1,
+    "meanAbsDifferencePercentagePoints": 0.0045,
+    "monthsAtLeast005Apart": 6,
+    "newOnlyMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09"
+    ]
+  },
+  "revisionNotes": [
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "Introduction of harmonised treatment of price reductions in Portugal as of Jan98",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "Introduction of harmonised treatment of price reductions in Luxembourg as of Jan99",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "Introduction of harmonised treatment of price reductions in Belgium as of Jan00",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "Introduction of harmonised treatment of price reductions in Spain and Italy as of Jan01",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "Introduction of regulation (EC) No 701/2006 on the temporal coverage of price collection in the HICP in Italy. Collection after October 2006 took place between the 1st and the 21st of the reference month. Until September 2006 the collection period was between the 16th of the previous month and the 15th of the reference month.",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "Introduction of methodological changes to the German HICP including - new basket, updated of volume structure of the weights, introduction of explicit weights for outlets and implementation of regulation (EC) No 701/2006 on the temporal coverage of price collection in the HICP",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "Implementation of HICP Regulation No. 33/2009 on the treatment of seasonal products in the Spanish HICP. Also reallocation of rented holiday apartments from COICOP accomodation services (11.2.0) to actual rentals (04.1.1) in the Spanish HICP.  These changes have a distorting impact on the annual rates of change in 2010.  See Box 3 in the April 2011 ECB Monthly Bulletin for details.",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "Implementation of HICP Regulation No. 33/2009 on the treatment of seasonal products in the HICPs of DE, EE, GR, FR, IT, CY, LU, MT, PT, SI, SK. The Regulation had particularly large impacts on clothing and footwear and to a lesser extent fruit and vegetables. In addition, NL implemented a new methodology for package holidays and air transport. These changes have a distorting impact on the annual rates of change in 2011.  See Box 3 in the April 2011 ECB Monthly Bulletin for details.",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "Implementation of HICP Regulation No. 33/2009 on the treatment of seasonal products in the Austrian HICP.  See Box 3 in the April 2011 ECB Monthly Bulletin for details.",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "Implementation of HICP Regulation No. 114/2010 on the quality of HICP weights in the HICPs of DE, IE, CY, LU, MT, AT, FI.  See Box 3 in the April 2012 ECB Monthly Bulletin for details.",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    },
+    {
+      "seriesId": "EA_HICP_R",
+      "verbatim": "As of 4 February 2026 onwards, the euro area HICP inflation will undergo major methodological changes, according to the announcement by Eurostat. On the same day, the ECB will also discontinue the current Indices of Consumer Prices - ICP dataset  and replace it with a new HICP dataset that will accurately reflect the methodological changes by Eurostat.",
+      "column": "ECB SDMX 注释字段（新 HICP 流为 COMMENT_OBS，旧 ICP 流为 OBS_COM）",
+      "effect": "这些注释由 ECB 随观测发布，记录历次方法论变更（如价格折扣的协调处理、条例 (EC) No 701/2006、No 33/2009、No 114/2010 与德国 HICP 调整），其中一条明确说明：自 2026-02-04 起欧元区 HICP 按 Eurostat 方法论改版，ECB 同日停用 ICP 数据集并替换为 HICP 数据集。本快照的欧元区线因此改取新流的 HICP.M.U2.N.000000.4D0.ANR，可比性差异量化在 eaMethodologyComparison。"
+    }
+  ],
+  "sourceRetrievedAt": {
+    "BIS": "2026-11-05",
+    "ECB": "2026-11-05",
+    "ONS": "2026-11-04"
+  },
+  "nonActualObservations": {
+    "ECB_ICP_discontinued": [
+      "2025-06: OBS_STATUS E",
+      "2025-10: OBS_STATUS E"
+    ]
+  },
+  "ukSourceCrossCheck": {
+    "months": 37,
+    "first": "2023-09",
+    "last": "2026-09",
+    "maxAbsDifferencePercentagePoints": 0.0942,
+    "meanAbsDifferencePercentagePoints": 0.0401,
+    "onsTable": "Table 1, column F (12-month rate, all items CPI)",
+    "note": "ONS 直接发布值与 BIS 编制的英国 CPI 同比并列比较用；本图英国线取 BIS 编制值，ONS 值仅作交叉核对，不参与绘图。"
+  },
+  "schemaVersion": 1,
+  "snapshotId": "2026-11-04",
+  "seriesId": "MAJOR_ECONOMIES_CPI",
+  "titleZh": "主要经济体通胀比较",
+  "titleEn": "Consumer price inflation in major economies",
+  "sources": [
+    {
+      "name": "Bank for International Settlements",
+      "dataset": "Consumer prices statistics (long series), monthly annual rate of change",
+      "seriesKey": "WS_LONG_CPI M.{US,JP,CN,GB}.771",
+      "url": "https://stats.bis.org/api/v1/data/WS_LONG_CPI/M.US+JP+CN+GB.628+771?startPeriod=2015-01&format=csv",
+      "topic": "https://data.bis.org/topics/CPI",
+      "definition": "Year-on-year change of the BIS-compiled national consumer price index (2010 = 100), in percent.",
+      "license": "BIS statistics terms of permitted use; the BIS must be cited as the source.",
+      "attribution": "Bank for International Settlements (BIS statistics)."
+    },
+    {
+      "name": "European Central Bank",
+      "dataset": "Indices of Consumer Prices (HICP dataflow) - Total, annual rate of change, euro area (changing composition)",
+      "seriesKey": "HICP.M.U2.N.000000.4D0.ANR",
+      "url": "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?startPeriod=2015-01&format=csvdata",
+      "definition": "Euro-area HICP total, annual rate of change, percent, neither seasonally nor working-day adjusted; compiled by Eurostat and published by the ECB in the HICP dataflow that replaced the ICP dataflow on 2026-02-04.",
+      "license": "ECB statistics terms; attribution required.",
+      "attribution": "European Central Bank / Eurostat HICP."
+    },
+    {
+      "name": "Office for National Statistics",
+      "dataset": "Consumer price inflation detailed reference tables, Table 1 (CPI index and 12-month rate)",
+      "seriesKey": "D7G7",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/consumerpriceinflation",
+      "file": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/consumerpriceinflation/current/consumerpriceinflationdetailedreferencetables.xlsx",
+      "role": "cross-check only; the plotted UK line comes from the BIS series above",
+      "definition": "UK CPI all items, percentage change over 12 months, as published in Table 1 of the detailed reference tables. The current release file carries only recent months (2023-09 onwards in the 2026-11-05 download), so it cannot cover the 2015-01 to 2025-12 window; it is kept here to cross-check the BIS-compiled UK series.",
+      "license": "Open Government Licence v3.0.",
+      "attribution": "Office for National Statistics, Consumer price inflation, UK (cross-check)."
+    }
+  ],
+  "definition": "Monthly consumer price inflation, year on year, for the United States, Japan and China (BIS long consumer price series), the euro area (ECB HICP annual rate) and the United Kingdom (BIS long consumer price series). Each line keeps its own national definition; months without a value in any series are excluded: 2025-10.",
+  "units": {
+    "US_CPI": "percent, year on year",
+    "JP_CPI": "percent, year on year",
+    "CN_CPI": "percent, year on year",
+    "EA_HICP_R": "percent (annual rate of change)",
+    "UK_CPI": "percent, year on year"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "the BIS long consumer price flow carries no adjustment dimension; the ECB series is neither seasonally nor working-day adjusted; the ONS 12-month rate is taken as published in Table 1",
+  "derived": {
+    "US_CPI": "Source monthly observation, no interpolation.",
+    "JP_CPI": "Source monthly observation, no interpolation.",
+    "CN_CPI": "Source monthly observation, no interpolation.",
+    "EA_HICP_R": "Source monthly annual-rate observation from the ECB HICP dataflow (key `HICP.M.U2.N.000000.4D0.ANR`), no interpolation.",
+    "UK_CPI": "Source monthly observation as published, rounded to one decimal by the ONS table."
+  },
+  "observationPeriod": {
+    "start": "2015-01",
+    "end": "2026-09"
+  },
+  "retrievedAt": "2026-11-05",
+  "license": {
+    "name": "BIS statistics terms of permitted use, ECB statistics terms and Open Government Licence v3.0",
+    "attribution": "Sources: Bank for International Settlements (BIS statistics); European Central Bank / Eurostat HICP; Office for National Statistics, Consumer price inflation, UK (OGL v3.0).",
+    "note": "BIS terms require citing the BIS as the source, forbid implying BIS endorsement, and require that inclusion in a commercial product adds no charge to users. Comparing national CPI rates across countries is a comparison of published national measures, not a harmonised index. This record is not a legal opinion."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/bis/long-cpi.csv",
+      "bytes": 43892,
+      "sha256": "9b53172f49bd0547ba5cd487d9064e624dba46731be6e1854d0c7f4fd0f9ec80"
+    },
+    {
+      "file": "data/raw/ecb/hicp-new.csv",
+      "bytes": 53748,
+      "sha256": "ba9ce0f77b077a3cb138d8ff17a39fb9a6f7665cfccc62768155a85782d559a9"
+    },
+    {
+      "file": "data/raw/ons/cpi-detailed-reference-tables.xlsx",
+      "bytes": 2133619,
+      "sha256": "09f14d43828713c26397d6dd97b14aa7d49230391f1852a07ffdc58f6c86a145"
+    }
+  ],
+  "quality": {
+    "observations": 140,
+    "missingValues": 1,
+    "missingMonths": [
+      "2025-10"
+    ],
+    "minDate": "2015-01",
+    "maxDate": "2026-09",
+    "ranges": {
+      "US_CPI": [
+        -0.199517,
+        9.059758
+      ],
+      "JP_CPI": [
+        -1.117318,
+        4.352679
+      ],
+      "CN_CPI": [
+        -0.802499,
+        5.620142
+      ],
+      "EA_HICP_R": [
+        -0.6,
+        10.6
+      ],
+      "UK_CPI": [
+        -0.1998,
+        11.091549
+      ]
+    }
+  },
+  "observations": [
+    {
+      "month": "2015-01",
+      "US_CPI": -0.0893,
+      "JP_CPI": 2.4619,
+      "CN_CPI": 0.9026,
+      "EA_HICP_R": -0.6,
+      "UK_CPI": 0.303
+    },
+    {
+      "month": "2015-02",
+      "US_CPI": -0.0251,
+      "JP_CPI": 2.2274,
+      "CN_CPI": 1.6021,
+      "EA_HICP_R": -0.3,
+      "UK_CPI": 0.0
+    },
+    {
+      "month": "2015-03",
+      "US_CPI": -0.0736,
+      "JP_CPI": 2.3392,
+      "CN_CPI": 1.603,
+      "EA_HICP_R": -0.1,
+      "UK_CPI": 0.0
+    },
+    {
+      "month": "2015-04",
+      "US_CPI": -0.1995,
+      "JP_CPI": 0.6873,
+      "CN_CPI": 1.7019,
+      "EA_HICP_R": 0.2,
+      "UK_CPI": -0.1998
+    },
+    {
+      "month": "2015-05",
+      "US_CPI": -0.0399,
+      "JP_CPI": 0.5708,
+      "CN_CPI": 1.4037,
+      "EA_HICP_R": 0.6,
+      "UK_CPI": 0.1
+    },
+    {
+      "month": "2015-06",
+      "US_CPI": 0.1238,
+      "JP_CPI": 0.3425,
+      "CN_CPI": 1.4991,
+      "EA_HICP_R": 0.5,
+      "UK_CPI": 0.0
+    },
+    {
+      "month": "2015-07",
+      "US_CPI": 0.1696,
+      "JP_CPI": 0.2283,
+      "CN_CPI": 1.7075,
+      "EA_HICP_R": 0.6,
+      "UK_CPI": 0.1001
+    },
+    {
+      "month": "2015-08",
+      "US_CPI": 0.1951,
+      "JP_CPI": 0.1139,
+      "CN_CPI": 2.0074,
+      "EA_HICP_R": 0.4,
+      "UK_CPI": 0.0998
+    },
+    {
+      "month": "2015-09",
+      "US_CPI": -0.0361,
+      "JP_CPI": 0.0,
+      "CN_CPI": 1.6022,
+      "EA_HICP_R": 0.2,
+      "UK_CPI": -0.0997
+    },
+    {
+      "month": "2015-10",
+      "US_CPI": 0.1706,
+      "JP_CPI": 0.2278,
+      "CN_CPI": 1.3005,
+      "EA_HICP_R": 0.4,
+      "UK_CPI": -0.0996
+    },
+    {
+      "month": "2015-11",
+      "US_CPI": 0.5018,
+      "JP_CPI": 0.2288,
+      "CN_CPI": 1.5047,
+      "EA_HICP_R": 0.1,
+      "UK_CPI": 0.1998
+    },
+    {
+      "month": "2015-12",
+      "US_CPI": 0.7295,
+      "JP_CPI": 0.1143,
+      "CN_CPI": 1.7011,
+      "EA_HICP_R": 0.2,
+      "UK_CPI": 0.1998
+    },
+    {
+      "month": "2016-01",
+      "US_CPI": 1.3731,
+      "JP_CPI": -0.1144,
+      "CN_CPI": 1.9035,
+      "EA_HICP_R": 0.3,
+      "UK_CPI": 0.2014
+    },
+    {
+      "month": "2016-02",
+      "US_CPI": 1.0178,
+      "JP_CPI": 0.2294,
+      "CN_CPI": 2.3052,
+      "EA_HICP_R": -0.1,
+      "UK_CPI": 0.3015
+    },
+    {
+      "month": "2016-03",
+      "US_CPI": 0.8525,
+      "JP_CPI": 0.0,
+      "CN_CPI": 2.4092,
+      "EA_HICP_R": 0.0,
+      "UK_CPI": 0.5015
+    },
+    {
+      "month": "2016-04",
+      "US_CPI": 1.1251,
+      "JP_CPI": -0.2275,
+      "CN_CPI": 2.4069,
+      "EA_HICP_R": -0.3,
+      "UK_CPI": 0.3003
+    },
+    {
+      "month": "2016-05",
+      "US_CPI": 1.0193,
+      "JP_CPI": -0.454,
+      "CN_CPI": 2.0978,
+      "EA_HICP_R": -0.1,
+      "UK_CPI": 0.2997
+    },
+    {
+      "month": "2016-06",
+      "US_CPI": 0.9973,
+      "JP_CPI": -0.3413,
+      "CN_CPI": 1.9979,
+      "EA_HICP_R": 0.1,
+      "UK_CPI": 0.3992
+    },
+    {
+      "month": "2016-07",
+      "US_CPI": 0.8271,
+      "JP_CPI": -0.4556,
+      "CN_CPI": 1.8994,
+      "EA_HICP_R": 0.2,
+      "UK_CPI": 0.6
+    },
+    {
+      "month": "2016-08",
+      "US_CPI": 1.0629,
+      "JP_CPI": -0.5688,
+      "CN_CPI": 1.4936,
+      "EA_HICP_R": 0.2,
+      "UK_CPI": 0.5982
+    },
+    {
+      "month": "2016-09",
+      "US_CPI": 1.4638,
+      "JP_CPI": -0.4545,
+      "CN_CPI": 2.1003,
+      "EA_HICP_R": 0.4,
+      "UK_CPI": 0.8982
+    },
+    {
+      "month": "2016-10",
+      "US_CPI": 1.636,
+      "JP_CPI": 0.1136,
+      "CN_CPI": 2.3051,
+      "EA_HICP_R": 0.5,
+      "UK_CPI": 0.8973
+    },
+    {
+      "month": "2016-11",
+      "US_CPI": 1.6925,
+      "JP_CPI": 0.5708,
+      "CN_CPI": 2.4044,
+      "EA_HICP_R": 0.6,
+      "UK_CPI": 1.0967
+    },
+    {
+      "month": "2016-12",
+      "US_CPI": 2.0746,
+      "JP_CPI": 0.3425,
+      "CN_CPI": 2.1032,
+      "EA_HICP_R": 1.1,
+      "UK_CPI": 1.5952
+    },
+    {
+      "month": "2017-01",
+      "US_CPI": 2.5,
+      "JP_CPI": 0.4582,
+      "CN_CPI": 2.6124,
+      "EA_HICP_R": 1.7,
+      "UK_CPI": 1.9095
+    },
+    {
+      "month": "2017-02",
+      "US_CPI": 2.738,
+      "JP_CPI": 0.2288,
+      "CN_CPI": 0.7949,
+      "EA_HICP_R": 2.0,
+      "UK_CPI": 2.3046
+    },
+    {
+      "month": "2017-03",
+      "US_CPI": 2.3806,
+      "JP_CPI": 0.1143,
+      "CN_CPI": 0.8952,
+      "EA_HICP_R": 1.5,
+      "UK_CPI": 2.2954
+    },
+    {
+      "month": "2017-04",
+      "US_CPI": 2.1997,
+      "JP_CPI": 0.3421,
+      "CN_CPI": 1.196,
+      "EA_HICP_R": 1.9,
+      "UK_CPI": 2.6946
+    },
+    {
+      "month": "2017-05",
+      "US_CPI": 1.8749,
+      "JP_CPI": 0.4561,
+      "CN_CPI": 1.6074,
+      "EA_HICP_R": 1.4,
+      "UK_CPI": 2.8884
+    },
+    {
+      "month": "2017-06",
+      "US_CPI": 1.6335,
+      "JP_CPI": 0.4566,
+      "CN_CPI": 1.504,
+      "EA_HICP_R": 1.3,
+      "UK_CPI": 2.6839
+    },
+    {
+      "month": "2017-07",
+      "US_CPI": 1.728,
+      "JP_CPI": 0.4577,
+      "CN_CPI": 1.3963,
+      "EA_HICP_R": 1.3,
+      "UK_CPI": 2.5845
+    },
+    {
+      "month": "2017-08",
+      "US_CPI": 1.939,
+      "JP_CPI": 0.6865,
+      "CN_CPI": 1.7018,
+      "EA_HICP_R": 1.5,
+      "UK_CPI": 2.8741
+    },
+    {
+      "month": "2017-09",
+      "US_CPI": 2.233,
+      "JP_CPI": 0.6849,
+      "CN_CPI": 1.503,
+      "EA_HICP_R": 1.6,
+      "UK_CPI": 2.9674
+    },
+    {
+      "month": "2017-10",
+      "US_CPI": 2.0411,
+      "JP_CPI": 0.227,
+      "CN_CPI": 1.7055,
+      "EA_HICP_R": 1.4,
+      "UK_CPI": 2.9644
+    },
+    {
+      "month": "2017-11",
+      "US_CPI": 2.2026,
+      "JP_CPI": 0.5675,
+      "CN_CPI": 1.6069,
+      "EA_HICP_R": 1.5,
+      "UK_CPI": 3.1558
+    },
+    {
+      "month": "2017-12",
+      "US_CPI": 2.1091,
+      "JP_CPI": 1.0239,
+      "CN_CPI": 1.7073,
+      "EA_HICP_R": 1.3,
+      "UK_CPI": 2.9441
+    },
+    {
+      "month": "2018-01",
+      "US_CPI": 2.0705,
+      "JP_CPI": 1.3683,
+      "CN_CPI": 1.3003,
+      "EA_HICP_R": 1.3,
+      "UK_CPI": 2.9586
+    },
+    {
+      "month": "2018-02",
+      "US_CPI": 2.2118,
+      "JP_CPI": 1.484,
+      "CN_CPI": 2.7223,
+      "EA_HICP_R": 1.1,
+      "UK_CPI": 2.7424
+    },
+    {
+      "month": "2018-03",
+      "US_CPI": 2.3597,
+      "JP_CPI": 1.1416,
+      "CN_CPI": 1.8983,
+      "EA_HICP_R": 1.4,
+      "UK_CPI": 2.439
+    },
+    {
+      "month": "2018-04",
+      "US_CPI": 2.4627,
+      "JP_CPI": 0.5682,
+      "CN_CPI": 1.5942,
+      "EA_HICP_R": 1.2,
+      "UK_CPI": 2.4295
+    },
+    {
+      "month": "2018-05",
+      "US_CPI": 2.801,
+      "JP_CPI": 0.681,
+      "CN_CPI": 1.4925,
+      "EA_HICP_R": 2.0,
+      "UK_CPI": 2.4201
+    },
+    {
+      "month": "2018-06",
+      "US_CPI": 2.8715,
+      "JP_CPI": 0.6818,
+      "CN_CPI": 1.592,
+      "EA_HICP_R": 2.0,
+      "UK_CPI": 2.4201
+    },
+    {
+      "month": "2018-07",
+      "US_CPI": 2.9495,
+      "JP_CPI": 0.9112,
+      "CN_CPI": 1.797,
+      "EA_HICP_R": 2.2,
+      "UK_CPI": 2.5194
+    },
+    {
+      "month": "2018-08",
+      "US_CPI": 2.6992,
+      "JP_CPI": 1.25,
+      "CN_CPI": 2.1053,
+      "EA_HICP_R": 2.1,
+      "UK_CPI": 2.6012
+    },
+    {
+      "month": "2018-09",
+      "US_CPI": 2.277,
+      "JP_CPI": 1.1338,
+      "CN_CPI": 2.3064,
+      "EA_HICP_R": 2.1,
+      "UK_CPI": 2.4015
+    },
+    {
+      "month": "2018-10",
+      "US_CPI": 2.5225,
+      "JP_CPI": 1.359,
+      "CN_CPI": 2.4063,
+      "EA_HICP_R": 2.3,
+      "UK_CPI": 2.3992
+    },
+    {
+      "month": "2018-11",
+      "US_CPI": 2.1766,
+      "JP_CPI": 0.7901,
+      "CN_CPI": 2.0995,
+      "EA_HICP_R": 1.9,
+      "UK_CPI": 2.2945
+    },
+    {
+      "month": "2018-12",
+      "US_CPI": 1.9102,
+      "JP_CPI": 0.2252,
+      "CN_CPI": 1.7942,
+      "EA_HICP_R": 1.5,
+      "UK_CPI": 2.0972
+    },
+    {
+      "month": "2019-01",
+      "US_CPI": 1.5512,
+      "JP_CPI": 0.225,
+      "CN_CPI": 1.6957,
+      "EA_HICP_R": 1.4,
+      "UK_CPI": 1.8199
+    },
+    {
+      "month": "2019-02",
+      "US_CPI": 1.5201,
+      "JP_CPI": 0.225,
+      "CN_CPI": 1.4887,
+      "EA_HICP_R": 1.5,
+      "UK_CPI": 1.8112
+    },
+    {
+      "month": "2019-03",
+      "US_CPI": 1.8625,
+      "JP_CPI": 0.5643,
+      "CN_CPI": 2.214,
+      "EA_HICP_R": 1.4,
+      "UK_CPI": 1.9048
+    },
+    {
+      "month": "2019-04",
+      "US_CPI": 1.9964,
+      "JP_CPI": 0.904,
+      "CN_CPI": 2.5228,
+      "EA_HICP_R": 1.7,
+      "UK_CPI": 2.0873
+    },
+    {
+      "month": "2019-05",
+      "US_CPI": 1.7902,
+      "JP_CPI": 0.6764,
+      "CN_CPI": 2.9276,
+      "EA_HICP_R": 1.2,
+      "UK_CPI": 1.9849
+    },
+    {
+      "month": "2019-06",
+      "US_CPI": 1.6485,
+      "JP_CPI": 0.6772,
+      "CN_CPI": 2.9306,
+      "EA_HICP_R": 1.3,
+      "UK_CPI": 1.9849
+    },
+    {
+      "month": "2019-07",
+      "US_CPI": 1.8115,
+      "JP_CPI": 0.5643,
+      "CN_CPI": 3.0301,
+      "EA_HICP_R": 1.0,
+      "UK_CPI": 1.9849
+    },
+    {
+      "month": "2019-08",
+      "US_CPI": 1.7498,
+      "JP_CPI": 0.3367,
+      "CN_CPI": 3.0291,
+      "EA_HICP_R": 1.0,
+      "UK_CPI": 1.784
+    },
+    {
+      "month": "2019-09",
+      "US_CPI": 1.7113,
+      "JP_CPI": 0.2242,
+      "CN_CPI": 3.2348,
+      "EA_HICP_R": 0.8,
+      "UK_CPI": 1.7824
+    },
+    {
+      "month": "2019-10",
+      "US_CPI": 1.764,
+      "JP_CPI": 0.2235,
+      "CN_CPI": 3.9539,
+      "EA_HICP_R": 0.7,
+      "UK_CPI": 1.4995
+    },
+    {
+      "month": "2019-11",
+      "US_CPI": 2.0513,
+      "JP_CPI": 0.5599,
+      "CN_CPI": 4.6869,
+      "EA_HICP_R": 1.0,
+      "UK_CPI": 1.4019
+    },
+    {
+      "month": "2019-12",
+      "US_CPI": 2.2851,
+      "JP_CPI": 0.7865,
+      "CN_CPI": 4.6869,
+      "EA_HICP_R": 1.3,
+      "UK_CPI": 1.3072
+    },
+    {
+      "month": "2020-01",
+      "US_CPI": 2.4866,
+      "JP_CPI": 0.7856,
+      "CN_CPI": 5.6201,
+      "EA_HICP_R": 1.4,
+      "UK_CPI": 1.7874
+    },
+    {
+      "month": "2020-02",
+      "US_CPI": 2.3349,
+      "JP_CPI": 0.5612,
+      "CN_CPI": 5.42,
+      "EA_HICP_R": 1.2,
+      "UK_CPI": 1.6854
+    },
+    {
+      "month": "2020-03",
+      "US_CPI": 1.5393,
+      "JP_CPI": 0.5612,
+      "CN_CPI": 4.5632,
+      "EA_HICP_R": 0.7,
+      "UK_CPI": 1.4953
+    },
+    {
+      "month": "2020-04",
+      "US_CPI": 0.3291,
+      "JP_CPI": 0.224,
+      "CN_CPI": 3.5229,
+      "EA_HICP_R": 0.3,
+      "UK_CPI": 0.8364
+    },
+    {
+      "month": "2020-05",
+      "US_CPI": 0.1179,
+      "JP_CPI": 0.224,
+      "CN_CPI": 2.4888,
+      "EA_HICP_R": 0.1,
+      "UK_CPI": 0.5561
+    },
+    {
+      "month": "2020-06",
+      "US_CPI": 0.6457,
+      "JP_CPI": 0.1121,
+      "CN_CPI": 2.4913,
+      "EA_HICP_R": 0.3,
+      "UK_CPI": 0.6487
+    },
+    {
+      "month": "2020-07",
+      "US_CPI": 0.9861,
+      "JP_CPI": 0.2245,
+      "CN_CPI": 2.6981,
+      "EA_HICP_R": 0.4,
+      "UK_CPI": 1.1121
+    },
+    {
+      "month": "2020-08",
+      "US_CPI": 1.3096,
+      "JP_CPI": 0.0,
+      "CN_CPI": 2.3924,
+      "EA_HICP_R": -0.2,
+      "UK_CPI": 0.1845
+    },
+    {
+      "month": "2020-09",
+      "US_CPI": 1.3713,
+      "JP_CPI": -0.2237,
+      "CN_CPI": 1.6798,
+      "EA_HICP_R": -0.3,
+      "UK_CPI": 0.553
+    },
+    {
+      "month": "2020-10",
+      "US_CPI": 1.1821,
+      "JP_CPI": -0.5574,
+      "CN_CPI": 0.4738,
+      "EA_HICP_R": -0.3,
+      "UK_CPI": 0.7387
+    },
+    {
+      "month": "2020-11",
+      "US_CPI": 1.1745,
+      "JP_CPI": -1.0022,
+      "CN_CPI": -0.5293,
+      "EA_HICP_R": -0.3,
+      "UK_CPI": 0.3687
+    },
+    {
+      "month": "2020-12",
+      "US_CPI": 1.362,
+      "JP_CPI": -1.1148,
+      "CN_CPI": 0.1658,
+      "EA_HICP_R": -0.3,
+      "UK_CPI": 0.6452
+    },
+    {
+      "month": "2021-01",
+      "US_CPI": 1.3998,
+      "JP_CPI": -0.6682,
+      "CN_CPI": -0.2264,
+      "EA_HICP_R": 0.9,
+      "UK_CPI": 0.7394
+    },
+    {
+      "month": "2021-02",
+      "US_CPI": 1.6762,
+      "JP_CPI": -0.558,
+      "CN_CPI": -0.4305,
+      "EA_HICP_R": 0.9,
+      "UK_CPI": 0.4604
+    },
+    {
+      "month": "2021-03",
+      "US_CPI": 2.6198,
+      "JP_CPI": -0.4464,
+      "CN_CPI": 0.2779,
+      "EA_HICP_R": 1.3,
+      "UK_CPI": 0.7366
+    },
+    {
+      "month": "2021-04",
+      "US_CPI": 4.1597,
+      "JP_CPI": -1.1173,
+      "CN_CPI": 0.8858,
+      "EA_HICP_R": 1.6,
+      "UK_CPI": 1.4747
+    },
+    {
+      "month": "2021-05",
+      "US_CPI": 4.9927,
+      "JP_CPI": -0.7821,
+      "CN_CPI": 1.4969,
+      "EA_HICP_R": 2.0,
+      "UK_CPI": 2.1198
+    },
+    {
+      "month": "2021-06",
+      "US_CPI": 5.3915,
+      "JP_CPI": -0.4479,
+      "CN_CPI": 1.1896,
+      "EA_HICP_R": 1.9,
+      "UK_CPI": 2.4862
+    },
+    {
+      "month": "2021-07",
+      "US_CPI": 5.3655,
+      "JP_CPI": -0.224,
+      "CN_CPI": 0.8885,
+      "EA_HICP_R": 2.2,
+      "UK_CPI": 2.0165
+    },
+    {
+      "month": "2021-08",
+      "US_CPI": 5.2513,
+      "JP_CPI": -0.3356,
+      "CN_CPI": 0.5857,
+      "EA_HICP_R": 3.0,
+      "UK_CPI": 3.2228
+    },
+    {
+      "month": "2021-09",
+      "US_CPI": 5.3903,
+      "JP_CPI": 0.2242,
+      "CN_CPI": 0.3876,
+      "EA_HICP_R": 3.4,
+      "UK_CPI": 3.0247
+    },
+    {
+      "month": "2021-10",
+      "US_CPI": 6.2219,
+      "JP_CPI": 0.1121,
+      "CN_CPI": 1.3893,
+      "EA_HICP_R": 4.1,
+      "UK_CPI": 4.1247
+    },
+    {
+      "month": "2021-11",
+      "US_CPI": 6.809,
+      "JP_CPI": 0.5624,
+      "CN_CPI": 2.4107,
+      "EA_HICP_R": 4.9,
+      "UK_CPI": 5.1423
+    },
+    {
+      "month": "2021-12",
+      "US_CPI": 7.0364,
+      "JP_CPI": 0.7892,
+      "CN_CPI": 1.3944,
+      "EA_HICP_R": 5.0,
+      "UK_CPI": 5.4029
+    },
+    {
+      "month": "2022-01",
+      "US_CPI": 7.4799,
+      "JP_CPI": 0.4484,
+      "CN_CPI": 0.7943,
+      "EA_HICP_R": 5.1,
+      "UK_CPI": 5.4128
+    },
+    {
+      "month": "2022-02",
+      "US_CPI": 7.8711,
+      "JP_CPI": 1.0101,
+      "CN_CPI": 0.7958,
+      "EA_HICP_R": 5.9,
+      "UK_CPI": 6.1412
+    },
+    {
+      "month": "2022-03",
+      "US_CPI": 8.5425,
+      "JP_CPI": 1.2332,
+      "CN_CPI": 1.3037,
+      "EA_HICP_R": 7.4,
+      "UK_CPI": 7.0384
+    },
+    {
+      "month": "2022-04",
+      "US_CPI": 8.2586,
+      "JP_CPI": 2.4859,
+      "CN_CPI": 2.0087,
+      "EA_HICP_R": 7.5,
+      "UK_CPI": 8.9918
+    },
+    {
+      "month": "2022-05",
+      "US_CPI": 8.5815,
+      "JP_CPI": 2.4775,
+      "CN_CPI": 2.0128,
+      "EA_HICP_R": 8.1,
+      "UK_CPI": 9.0253
+    },
+    {
+      "month": "2022-06",
+      "US_CPI": 9.0598,
+      "JP_CPI": 2.3622,
+      "CN_CPI": 2.4975,
+      "EA_HICP_R": 8.6,
+      "UK_CPI": 9.434
+    },
+    {
+      "month": "2022-07",
+      "US_CPI": 8.5248,
+      "JP_CPI": 2.5814,
+      "CN_CPI": 2.6991,
+      "EA_HICP_R": 8.9,
+      "UK_CPI": 10.0629
+    },
+    {
+      "month": "2022-08",
+      "US_CPI": 8.2627,
+      "JP_CPI": 2.9181,
+      "CN_CPI": 2.5002,
+      "EA_HICP_R": 9.1,
+      "UK_CPI": 9.8127
+    },
+    {
+      "month": "2022-09",
+      "US_CPI": 8.2017,
+      "JP_CPI": 3.0201,
+      "CN_CPI": 2.7976,
+      "EA_HICP_R": 9.9,
+      "UK_CPI": 10.1423
+    },
+    {
+      "month": "2022-10",
+      "US_CPI": 7.7454,
+      "JP_CPI": 3.6954,
+      "CN_CPI": 2.0994,
+      "EA_HICP_R": 10.6,
+      "UK_CPI": 11.0915
+    },
+    {
+      "month": "2022-11",
+      "US_CPI": 7.1103,
+      "JP_CPI": 3.8031,
+      "CN_CPI": 1.6027,
+      "EA_HICP_R": 10.1,
+      "UK_CPI": 10.655
+    },
+    {
+      "month": "2022-12",
+      "US_CPI": 6.4544,
+      "JP_CPI": 4.0268,
+      "CN_CPI": 1.8022,
+      "EA_HICP_R": 9.2,
+      "UK_CPI": 10.5126
+    },
+    {
+      "month": "2023-01",
+      "US_CPI": 6.4101,
+      "JP_CPI": 4.3527,
+      "CN_CPI": 2.0952,
+      "EA_HICP_R": 8.6,
+      "UK_CPI": 10.0087
+    },
+    {
+      "month": "2023-02",
+      "US_CPI": 6.0356,
+      "JP_CPI": 3.2222,
+      "CN_CPI": 1.0009,
+      "EA_HICP_R": 8.5,
+      "UK_CPI": 10.449
+    },
+    {
+      "month": "2023-03",
+      "US_CPI": 4.985,
+      "JP_CPI": 3.3223,
+      "CN_CPI": 0.6963,
+      "EA_HICP_R": 6.9,
+      "UK_CPI": 10.0769
+    },
+    {
+      "month": "2023-04",
+      "US_CPI": 4.9303,
+      "JP_CPI": 3.4179,
+      "CN_CPI": 0.0991,
+      "EA_HICP_R": 6.9,
+      "UK_CPI": 8.6667
+    },
+    {
+      "month": "2023-05",
+      "US_CPI": 4.0476,
+      "JP_CPI": 3.1868,
+      "CN_CPI": 0.1985,
+      "EA_HICP_R": 6.1,
+      "UK_CPI": 8.6921
+    },
+    {
+      "month": "2023-06",
+      "US_CPI": 2.9692,
+      "JP_CPI": 3.2967,
+      "CN_CPI": 0.0,
+      "EA_HICP_R": 5.5,
+      "UK_CPI": 7.9639
+    },
+    {
+      "month": "2023-07",
+      "US_CPI": 3.1778,
+      "JP_CPI": 3.2823,
+      "CN_CPI": -0.3023,
+      "EA_HICP_R": 5.3,
+      "UK_CPI": 6.8571
+    },
+    {
+      "month": "2023-08",
+      "US_CPI": 3.6651,
+      "JP_CPI": 3.1625,
+      "CN_CPI": 0.0988,
+      "EA_HICP_R": 5.2,
+      "UK_CPI": 6.6613
+    },
+    {
+      "month": "2023-09",
+      "US_CPI": 3.6997,
+      "JP_CPI": 3.0402,
+      "CN_CPI": 0.0,
+      "EA_HICP_R": 4.3,
+      "UK_CPI": 6.6236
+    },
+    {
+      "month": "2023-10",
+      "US_CPI": 3.2411,
+      "JP_CPI": 3.3477,
+      "CN_CPI": -0.197,
+      "EA_HICP_R": 2.9,
+      "UK_CPI": 4.5959
+    },
+    {
+      "month": "2023-11",
+      "US_CPI": 3.1373,
+      "JP_CPI": 2.9095,
+      "CN_CPI": -0.4991,
+      "EA_HICP_R": 2.4,
+      "UK_CPI": 3.9463
+    },
+    {
+      "month": "2023-12",
+      "US_CPI": 3.3521,
+      "JP_CPI": 2.5806,
+      "CN_CPI": -0.3022,
+      "EA_HICP_R": 2.9,
+      "UK_CPI": 3.9308
+    },
+    {
+      "month": "2024-01",
+      "US_CPI": 3.0909,
+      "JP_CPI": 2.139,
+      "CN_CPI": -0.8025,
+      "EA_HICP_R": 2.8,
+      "UK_CPI": 4.0348
+    },
+    {
+      "month": "2024-02",
+      "US_CPI": 3.1532,
+      "JP_CPI": 2.7987,
+      "CN_CPI": 0.7017,
+      "EA_HICP_R": 2.6,
+      "UK_CPI": 3.4402
+    },
+    {
+      "month": "2024-03",
+      "US_CPI": 3.4774,
+      "JP_CPI": 2.6795,
+      "CN_CPI": 0.0988,
+      "EA_HICP_R": 2.4,
+      "UK_CPI": 3.1808
+    },
+    {
+      "month": "2024-04",
+      "US_CPI": 3.3574,
+      "JP_CPI": 2.5586,
+      "CN_CPI": 0.2969,
+      "EA_HICP_R": 2.4,
+      "UK_CPI": 2.3773
+    },
+    {
+      "month": "2024-05",
+      "US_CPI": 3.269,
+      "JP_CPI": 2.7689,
+      "CN_CPI": 0.2972,
+      "EA_HICP_R": 2.6,
+      "UK_CPI": 1.9802
+    },
+    {
+      "month": "2024-06",
+      "US_CPI": 2.9714,
+      "JP_CPI": 2.766,
+      "CN_CPI": 0.1984,
+      "EA_HICP_R": 2.5,
+      "UK_CPI": 1.9772
+    },
+    {
+      "month": "2024-07",
+      "US_CPI": 2.8948,
+      "JP_CPI": 2.7542,
+      "CN_CPI": 0.5012,
+      "EA_HICP_R": 2.6,
+      "UK_CPI": 2.2154
+    },
+    {
+      "month": "2024-08",
+      "US_CPI": 2.5307,
+      "JP_CPI": 3.0655,
+      "CN_CPI": 0.6,
+      "EA_HICP_R": 2.2,
+      "UK_CPI": 2.2848
+    },
+    {
+      "month": "2024-09",
+      "US_CPI": 2.4406,
+      "JP_CPI": 2.529,
+      "CN_CPI": 0.4,
+      "EA_HICP_R": 1.7,
+      "UK_CPI": 1.6667
+    },
+    {
+      "month": "2024-10",
+      "US_CPI": 2.5979,
+      "JP_CPI": 2.2989,
+      "CN_CPI": 0.3,
+      "EA_HICP_R": 2.0,
+      "UK_CPI": 2.2727
+    },
+    {
+      "month": "2024-11",
+      "US_CPI": 2.7494,
+      "JP_CPI": 2.9319,
+      "CN_CPI": 0.2,
+      "EA_HICP_R": 2.2,
+      "UK_CPI": 2.5816
+    },
+    {
+      "month": "2024-12",
+      "US_CPI": 2.8881,
+      "JP_CPI": 3.6688,
+      "CN_CPI": 0.1,
+      "EA_HICP_R": 2.4,
+      "UK_CPI": 2.5719
+    },
+    {
+      "month": "2025-01",
+      "US_CPI": 3.0005,
+      "JP_CPI": 3.9791,
+      "CN_CPI": 0.5,
+      "EA_HICP_R": 2.5,
+      "UK_CPI": 2.9658
+    },
+    {
+      "month": "2025-02",
+      "US_CPI": 2.8215,
+      "JP_CPI": 3.5602,
+      "CN_CPI": -0.7,
+      "EA_HICP_R": 2.3,
+      "UK_CPI": 2.7967
+    },
+    {
+      "month": "2025-03",
+      "US_CPI": 2.3907,
+      "JP_CPI": 3.5491,
+      "CN_CPI": -0.1,
+      "EA_HICP_R": 2.2,
+      "UK_CPI": 2.6316
+    },
+    {
+      "month": "2025-04",
+      "US_CPI": 2.3113,
+      "JP_CPI": 3.6383,
+      "CN_CPI": -0.0969,
+      "EA_HICP_R": 2.2,
+      "UK_CPI": 3.5206
+    },
+    {
+      "month": "2025-05",
+      "US_CPI": 2.3549,
+      "JP_CPI": 3.6269,
+      "CN_CPI": -0.0972,
+      "EA_HICP_R": 1.9,
+      "UK_CPI": 3.3607
+    },
+    {
+      "month": "2025-06",
+      "US_CPI": 2.6692,
+      "JP_CPI": 3.4161,
+      "CN_CPI": 0.1016,
+      "EA_HICP_R": 2.0,
+      "UK_CPI": 3.5794
+    },
+    {
+      "month": "2025-07",
+      "US_CPI": 2.7049,
+      "JP_CPI": 3.1959,
+      "CN_CPI": -0.0012,
+      "EA_HICP_R": 2.0,
+      "UK_CPI": 3.8864
+    },
+    {
+      "month": "2025-08",
+      "US_CPI": 2.9162,
+      "JP_CPI": 2.8718,
+      "CN_CPI": -0.4,
+      "EA_HICP_R": 2.0,
+      "UK_CPI": 3.723
+    },
+    {
+      "month": "2025-09",
+      "US_CPI": 3.0127,
+      "JP_CPI": 2.8777,
+      "CN_CPI": -0.3,
+      "EA_HICP_R": 2.2,
+      "UK_CPI": 3.8003
+    },
+    {
+      "month": "2025-11",
+      "US_CPI": 2.7351,
+      "JP_CPI": 2.7467,
+      "CN_CPI": 0.7,
+      "EA_HICP_R": 2.1,
+      "UK_CPI": 3.2568
+    },
+    {
+      "month": "2025-12",
+      "US_CPI": 2.6771,
+      "JP_CPI": 2.0222,
+      "CN_CPI": 0.8,
+      "EA_HICP_R": 2.0,
+      "UK_CPI": 3.3186
+    },
+    {
+      "month": "2026-01",
+      "US_CPI": 2.3864,
+      "JP_CPI": 1.5106,
+      "CN_CPI": 0.2,
+      "EA_HICP_R": 1.7,
+      "UK_CPI": 3.0281
+    },
+    {
+      "month": "2026-02",
+      "US_CPI": 2.4141,
+      "JP_CPI": 1.3145,
+      "CN_CPI": 1.3,
+      "EA_HICP_R": 1.9,
+      "UK_CPI": 3.0147
+    },
+    {
+      "month": "2026-03",
+      "US_CPI": 3.2564,
+      "JP_CPI": 1.4113,
+      "CN_CPI": 1.0,
+      "EA_HICP_R": 2.6,
+      "UK_CPI": 3.2967
+    },
+    {
+      "month": "2026-04",
+      "US_CPI": 3.8108,
+      "JP_CPI": 1.3039,
+      "CN_CPI": 1.2,
+      "EA_HICP_R": 3.0,
+      "UK_CPI": 2.822
+    },
+    {
+      "month": "2026-05",
+      "US_CPI": 4.2487,
+      "JP_CPI": 1.5,
+      "CN_CPI": 1.2,
+      "EA_HICP_R": 3.2,
+      "UK_CPI": 2.8902
+    },
+    {
+      "month": "2026-06",
+      "US_CPI": 3.5314,
+      "JP_CPI": 1.7017,
+      "CN_CPI": 1.0,
+      "EA_HICP_R": 2.8,
+      "UK_CPI": 2.5918
+    },
+    {
+      "month": "2026-07",
+      "US_CPI": 3.3648,
+      "JP_CPI": 1.8981,
+      "CN_CPI": 0.5,
+      "EA_HICP_R": 2.9,
+      "UK_CPI": 2.8058
+    },
+    {
+      "month": "2026-08",
+      "US_CPI": 3.3965,
+      "JP_CPI": 1.8943,
+      "CN_CPI": 0.8,
+      "EA_HICP_R": 3.2,
+      "UK_CPI": 3.0869
+    },
+    {
+      "month": "2026-09",
+      "US_CPI": 3.7377,
+      "JP_CPI": 2.0979,
+      "CN_CPI": 0.9,
+      "EA_HICP_R": 3.8,
+      "UK_CPI": 3.4458
+    }
+  ]
+}

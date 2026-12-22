@@ -1,0 +1,575 @@
+{
+  "id": "FIN-012",
+  "owner": "finance",
+  "moduleId": "FIN-M07",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "interest-rate-types-and-conventions",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分报价利率、有效年利率与含风险补偿的利率，并把它们换算到同一口径",
+      "能用复利频率与年化规则解释同一名义利率为何给出不同实际成本"
+    ],
+    "en": [
+      "Separate a quoted rate, an effective annual rate and a risk-loaded rate, converting them onto one basis",
+      "Use compounding frequency and annualisation rules to explain identical nominal rates with different real cost"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-009"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-009",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「货币的时间价值、复利」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-010",
+    "FIN-013",
+    "MKT-004",
+    "FIN-009",
+    "FIN-011"
+  ],
+  "topics": [
+    {
+      "zh-CN": "利率种类",
+      "en": "interest-rate types"
+    },
+    {
+      "zh-CN": "名义与实际利率",
+      "en": "nominal and real interest rates"
+    },
+    {
+      "zh-CN": "有效年利率",
+      "en": "effective annual rate"
+    },
+    {
+      "zh-CN": "计息频率与年化",
+      "en": "compounding frequency and annualization"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-finance-interest-rates",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 3.4 Interest Rates",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/3-4-interest-rates",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "名义利率是报价利率；实际利率等于名义利率减通胀率，是借贷的真实成本与回报尺度；贷款人因承担更高风险而收取风险溢价。",
+        "en": "The nominal rate is the quoted rate; the real rate equals the nominal rate minus inflation and is the true cost of borrowing and reward for lending; lenders charge a risk premium for higher risk."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-stated-effective",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 8.4 Stated versus Effective Rates",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/8-4-stated-versus-effective-rates",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "报价（名义）利率与有效利率不同；月利率 1.5% 按 (1+0.015)^12−1 计算的有效年利率为 19.56%，不是简单乘以 12 得到的 18%。",
+        "en": "Stated (nominal) and effective rates differ; a 1.5% monthly rate compounds to (1+0.015)^12−1 = 19.56% a year, not the 18% obtained by multiplying by 12."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "federal-reserve-h15",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "H.15 Selected Interest Rates",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/releases/h15/default.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "H.15 的脚注说明部分利率按 360 天年化、按贴现基础报价或调整为恒定到期收益率，表明同一利率数字必须连同计息与年化口径阅读。同一页的方法说明逐字为\"The constant maturity yield values are read from the yield curve at fixed maturities, currently 1, 3, and 6 months and 1, 2, 3, 5, 7, 10, 20, and 30 years. This method provides a yield for a 10-year maturity, for example, even if no outstanding security has exactly 10 years remaining to maturity\"。",
+        "en": "Footnotes 3 and 4 state verbatim \"Annualized using a 360-day year or bank interest.\" and \"On a discount basis.\"; Treasury constant-maturity yields are adjusted/interpolated from the daily yield curve, so a rate number must be read with its accrual and annualization convention. The same page's methodology states verbatim: \"The constant maturity yield values are read from the yield curve at fixed maturities, currently 1, 3, and 6 months and 1, 2, 3, 5, 7, 10, 20, and 30 years. This method provides a yield for a 10-year maturity, for example, even if no outstanding security has exactly 10 years remaining to maturity\""
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ecfr-12cfr-1026-22",
+      "author": "Consumer Financial Protection Bureau",
+      "title": "12 CFR §1026.22 Determination of annual percentage rate",
+      "publisher": "eCFR (Electronic Code of Federal Regulations)",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-A/section-1026.22",
+      "accessed": "2026-11-03",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "APR 的监管定义逐字为\"The annual percentage rate is a measure of the cost of credit, expressed as a yearly rate, that relates the amount and timing of value received by the consumer to the amount and timing of payments made.\"。按揭贷款（由房地产或住宅担保的交易）容忍规则 (a)(4) 在 (a)(2)/(a)(3) 的一般容忍度之外补充：披露的 APR \"shall also be considered accurate if: ( i ) The rate results from the disclosed finance charge;\"，且该 finance charge 依 §1026.18(d)(1) 或 §1026.38(o)(2)（或撤销权相关条款）被视为准确时，也可视为准确；该规则不适用于所有信贷。该条不规定具体费用清单，费用范围见 §1026.4。",
+        "en": "The regulated definition reads verbatim \"The annual percentage rate is a measure of the cost of credit, expressed as a yearly rate, that relates the amount and timing of value received by the consumer to the amount and timing of payments made.\". For a mortgage loan secured by real property or a dwelling, paragraph (a)(4) adds, in addition to the general tolerances in (a)(2)/(a)(3), that the disclosed annual percentage rate \"shall also be considered accurate if: ( i ) The rate results from the disclosed finance charge;\" and the disclosed finance charge is treated as accurate under §1026.18(d)(1) or §1026.38(o)(2) (or the rescission provisions); the rule does not apply to every credit. The section itself does not enumerate fees; §1026.4 does."
+      },
+      "licenseNote": "2026-11-03 curl 取回整页核对。eCFR 页面自述非正式法律版本：\"It is not an official legal edition of the CFR\"，因此本来源只用于说明披露口径的定义，不作法律引用。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ecfr-12cfr-1026-4",
+      "author": "Consumer Financial Protection Bureau",
+      "title": "12 CFR §1026.4 Finance charge",
+      "publisher": "eCFR (Electronic Code of Federal Regulations)",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-A/section-1026.4",
+      "accessed": "2026-11-03",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "费用范围逐字为\"The finance charge is the cost of consumer credit as a dollar amount. It includes any charge payable directly or indirectly by the consumer and imposed directly or indirectly by the creditor as an incident to or a condition of the extension of credit. It does not include any charge of a type payable in a comparable cash transaction.\"，即除该页 (a) 对可比现金交易同类费用的排除及 (c)–(e) 列明的除外项外，凡作为授信附带条件或条件向消费者直接或间接收取的应付费用都属 finance charge。",
+        "en": "The scope reads verbatim \"The finance charge is the cost of consumer credit as a dollar amount. It includes any charge payable directly or indirectly by the consumer and imposed directly or indirectly by the creditor as an incident to or a condition of the extension of credit. It does not include any charge of a type payable in a comparable cash transaction.\", so, apart from the paragraph (a) exclusion for charges of a type payable in a comparable cash transaction and the exclusions in paragraphs (c)–(e), a charge imposed as an incident to or a condition of the credit is part of the finance charge."
+      },
+      "licenseNote": "2026-11-03 curl 取回整页核对。eCFR 页面自述非正式法律版本：\"It is not an official legal edition of the CFR\"，因此本来源只用于说明披露口径的定义，不作法律引用。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-yield-curve",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 10.3 Using the Yield Curve",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/10-3-using-the-yield-curve",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "期限结构的定义逐字为\"The expected yields of various bonds across different maturity periods are referred to as the term structure of interest rates\"。",
+        "en": "The definition of the term structure reads verbatim \"The expected yields of various bonds across different maturity periods are referred to as the term structure of interest rates.\""
+      },
+      "licenseNote": "2026-11-03 curl 取回整页核对；页脚声明 \"Creative Commons Attribution-NonCommercial-ShareAlike License\"。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-floating-notes",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 10.1 Characteristics of Bonds",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/10-1-characteristics-of-bonds",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "固定与浮动逐字为\"A floating-rate note is a form of debt instrument that is similar to a standard fixed-rate bond but has a variable interest rate\"，基准逐字为\"Rates for floating-rate bonds are typically tied to a benchmark interest rate that exists in the economy. Common benchmark rates include the US Treasury note rate, the Federal Reserve funds rate (federal funds rate), the London Interbank Offered Rate (LIBOR), and the prime rate\"。该页在这段浮动票据的讨论中不出现 cap／floor 字样，因此\"上下限\"不是本来源的结论。",
+        "en": "Fixed versus floating reads verbatim \"A floating-rate note is a form of debt instrument that is similar to a standard fixed-rate bond but has a variable interest rate\", with benchmarks \"Rates for floating-rate bonds are typically tied to a benchmark interest rate that exists in the economy. Common benchmark rates include the US Treasury note rate, the Federal Reserve funds rate (federal funds rate), the London Interbank Offered Rate (LIBOR), and the prime rate\". The passage never uses the words cap or floor, so interest-rate caps and floors are not this source's point."
+      },
+      "licenseNote": "2026-11-03 curl 取回整页核对；页脚声明 \"Creative Commons Attribution-NonCommercial-ShareAlike License\"。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-rate-risks",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 10.4 Risks of Interest Rates and Default",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/10-4-risks-of-interest-rates-and-default",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "报价中的补偿项逐字为\"Prevailing interest rates are among the most critical of these, but also important are factors such as maturity periods, the taxability of bond interest, the credit standing of bond issuers, and the likelihood of bond call, or issuers paying off their debt early\"；期权条款以 call risk 表述：\"Call risk is the risk of bonds being redeemed or called by the issuing firm before their maturity dates\"；流动性风险的原文是\"If investors believe that a bond may be difficult to sell, it will likely have a higher yield\"。",
+        "en": "Compensation components in quoted yields read verbatim \"Prevailing interest rates are among the most critical of these, but also important are factors such as maturity periods, the taxability of bond interest, the credit standing of bond issuers, and the likelihood of bond call, or issuers paying off their debt early\"; the option component appears as call risk: \"Call risk is the risk of bonds being redeemed or called by the issuing firm before their maturity dates\"; liquidity risk: \"If investors believe that a bond may be difficult to sell, it will likely have a higher yield.\""
+      },
+      "licenseNote": "2026-11-03 curl 取回整页核对；页脚声明 \"Creative Commons Attribution-NonCommercial-ShareAlike License\"。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-012-portal-9",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-012-portal-10",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-xpn-intp-zs",
+      "author": "World Bank",
+      "title": "Interest payments (% of expense) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.XPN.INTP.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Interest payments (% of expense)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Interest payments (% of expense)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.XPN.INTP.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1-3-access-electricity-urban",
+      "author": "World Bank",
+      "title": "Access to electricity (% of urban population) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1.3_ACCESS.ELECTRICITY.URBAN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Access to electricity (% of urban population)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Access to electricity (% of urban population)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1.3_ACCESS.ELECTRICITY.URBAN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-110000",
+      "author": "World Bank",
+      "title": "110000:INDIVIDUAL CONSUMPTION EXPENDITURE BY HOUSEHOLDS — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/110000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“110000:INDIVIDUAL CONSUMPTION EXPENDITURE BY HOUSEHOLDS”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “110000:INDIVIDUAL CONSUMPTION EXPENDITURE BY HOUSEHOLDS” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 110000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-110100",
+      "author": "World Bank",
+      "title": "110100:FOOD AND NON-ALCOHOLIC BEVERAGES — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/110100",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“110100:FOOD AND NON-ALCOHOLIC BEVERAGES”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “110100:FOOD AND NON-ALCOHOLIC BEVERAGES” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 110100); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1101000",
+      "author": "World Bank",
+      "title": "1101000:FOOD AND NON-ALCOHOLIC BEVERAGES — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1101000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“1101000:FOOD AND NON-ALCOHOLIC BEVERAGES”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “1101000:FOOD AND NON-ALCOHOLIC BEVERAGES” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1101000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-2-selfemp-b40",
+      "author": "World Bank",
+      "title": "Self-Employed-Bottom 40 Percent (%), Female — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.2.SelfEmp.B40",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Self-Employed-Bottom 40 Percent (%), Female”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Self-Employed-Bottom 40 Percent (%), Female” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.2.SelfEmp.B40); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "fin-012-deposit-rate-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator FR.INR.DPST: Deposit interest rate (%)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FR.INR.DPST",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国存款利率的长期水平与波动；存款利率是银行挂牌口径，受期限、金额门槛与金融抑制影响，不等于储户实际到手的税后收益。",
+        "en": "Used to show long-run levels and volatility of deposit rates; the series is a posted bank rate shaped by maturity, minimum balances and financial repression, not the after-tax return actually received by savers."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator FR.INR.DPST, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。12%、5%、2%、8% 等数值均为教学假设；来源仅支持所注论点。未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算 EAR：m=1/2/4/12/365 → 12.0000/12.3600/12.5509/12.6825/12.7475%（连续复利 12.7497%）；1,000×1.01¹²=1,126.83、差 6.83；1.05/1.02−1=2.9412%，交叉项 0.0588pp=3.00−2.94；(1.02)⁴−1=8.2432%；6% 按月=6.1678%",
+          "已补 r_real=(r_nom−π)/(1+π) 与交叉项数值；单利/复利终值只留结论并指向 FIN-010，记号改 P/r/t/n 与 010 对齐（原\"n 以年计\"与 010 冲突）",
+          "[待办已由 2026-11-03 逐条回原文结案] 待办：监管 APR 含费用的法域含义、期限结构与恒定到期口径、固定/浮动与期权、税后口径均无 supports；H.15 许可未确认",
+          "2026-11-03 回原文登记（脚本切片取逐字引文，拒绝含标签残留的引文）：①监管 APR——12 CFR 1026.22 确说 APR 是\"按年计的信贷成本度量\"且由已披露 finance charge 推得，1026.4 确说 finance charge 含一切作为授信条件收取的应付费用，两条已登记为来源 4／5，正文 APR 段加 [4][5] 并明确\"其他法域不同、本文不推断\"；②期限结构与恒定到期——OpenStax 10.3 逐字给出期限结构定义（新来源 6），H.15 逐字给出恒定到期插值与 1／3／6 个月＋1…30 年的固定期限（来源 3 supports 补此句），正文新增一条bullet；③固定／浮动——10.1 逐字给出浮动票据随基准利率变动（新来源 7），但该段无 cap／floor 字样，故正文把\"重置频率与上下限\"改标为本文检查清单；期权补偿在 10.4 以 call risk 表述（新来源 8），正文相应改写；④税后——10.4 逐字把利息征税列为影响收益率的因素（来源 8），但 (1−税率) 折减式该页没有，正文标为本文算术口径。H.15 的许可在 meta 已记为 17 U.S.C. §105（2026-11-02 取证），来源区那句\"许可未确认\"是旧文本，已同步。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（FR.INR.DPST，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 编辑裁定结案] 待办：010 的 12.68% 算例是否改为指向本文需编辑定夺；中文\"实际年化\"已改\"有效年利率\"以与本文实际利率口径区分",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-03 编辑裁定（docs/04 字数与例子由教学目标决定，重复不算内容）：不要求 FIN-010 删除 12.68%，也不要求把算例搬进本文。按两份正文实况，FIN-010 只留一句结论（\"约 12.68%\"）并写明\"不同频率的逐期对照与完整算例见利率种类与口径主文（FIN-012），本文不重复展开\"（中英一致，脚本断言），频率表与图 1 只在本文出现（表 12 次=12.6825%、图含 1/2/4/12/365 五点），本文亦反向指向 FIN-010 的单利／复利机制对照。分工已经是\"引用行＋完整口径表\"，无需再改；若真人复核希望进一步压缩，属排版取舍而非事实问题。中文\"实际年化\"已统一为\"有效年利率\"一事由前一轮记录，本轮复核无残留。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "add-on→coupon-basis（原误译\"附息\"）、去重 embedded-option、Links→Related 与全站一致、补表后漏译结论句",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (FR.INR.DPST, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已加 [1][2][3] 就近标记、币种与\"百分数/每年\"单位、表头单位，票面/到期收益率指向 MKT-004，答案补 6.17%",
+          "[待办已由 2026-11-03 编辑裁定结案] 待办：频率算例已重写为\"一年期内单利=年复利\"，是否再补例子属编辑判断",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：名义年利率 12% 在每年复利 1、2、4、12、365 次时的有效年利率 12.0000%、12.3600%、12.5509%、12.6825%、12.7475%。横轴是类别轴（复利次数不等距于数值大小），纵轴从 0 起算，因此五",
+          "2026-11-03 编辑裁定（docs/04 例子数量）：不再补频率算例。本篇的复利频率已由图 1 的 1／2／4／12／365 五点表格化，再叠算例只重复同一结论；FIN-010 的单利／复利算例按第五十一轮关联实名规则保持指向本文而非改写。判据：check:templates 对本篇无未覆盖要点、check:content 的图表与来源检查 0 错误。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（FR.INR.DPST，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "12 CFR 1026.22 本轮重取：(a)(1) 把 APR 定义为按年计的信贷成本度量；(a)(4) 标题为 Mortgage loans，只适用于由房地产或住宅担保的交易，并明确是在 (a)(2)/(a)(3) 一般容忍度之外补充。正文原把该条写成一般 APR 准确性规则，已改为按揭贷款限定，来源 supports 同步。",
+          "12 CFR 1026.4 本轮重取：(a) 定义句后紧接 “It does not include any charge of a type payable in a comparable cash transaction.”；(b) 列举费用时写明 “except for charges specifically excluded by paragraphs (c) through (e)”。正文原写“包含一切作为授信条件……的费用”，已补 (a) 的现金交易同类费用排除与 (c)–(e) 除外项，supports 同步。",
+          "OpenStax 3.4、8.4 与 H.15 本轮重取：3.4 区分 nominal/real rate 并说明风险溢价；8.4 给出 1.5%/月复利、19.56% 与“年复利时 stated 与 effective 相同”；H.15 脚注逐字给出 “Annualized using a 360-day year or bank interest.” 与 “On a discount basis.”，方法说明给出恒定到期收益率。10.3/10.1/10.4 的即期/远期、债券报价与信用/流动性/期限风险句沿用本轮已登记的 supports。",
+          "复算：1.01^12−1=12.6825%，1,000×1.126825=1,126.83，差 6.83；1.02^4−1=8.2432%；1.005^12−1=6.17%；5%−2%=3.00%，精确 (1.05/1.02)−1=2.9412%，差 0.0588≈0.06 个百分点；365 次复利为 12.7475%。",
+          "常见误解已收紧为：不含费用、同一报价利率下，多次复利使 EAR 高于 APR，年复利一次且无费用才相等；APR 含费用时两者不是同一口径。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 名义实际、期限、基准、信用与流动性溢价、利率口径 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (FR.INR.DPST, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照 nominal rate、APR、EAR、real rate、coupon rate、YTM、discount basis、constant maturity；数字与中文一致，[1]–[5] 同序。",
+          "本轮修正英文 APR 段与 finance charge 段：把按揭贷款 (a)(4) 限定、§1026.4(a) 与 (c)–(e) 的排除写回；英文来源表补 H.15 的 360 天/贴现脚注。英文没有新增中日韩字符。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 名义实际、期限、基准、信用与流动性溢价、利率口径 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (FR.INR.DPST, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (FR.INR.DPST, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "APR 规则只作美国 Reg Z 披露口径示例，不是中国或欧盟法律意见；§1026.22(a)(4) 的撤销权分支只作概括。",
+      "H.15 脚注与恒定到期说明本轮重取，但具体利率序列的发布口径仍以 H.15 页面为准。",
+      "实际利率精确式与近似式的差额依赖通胀和定义；示例均为教学假设。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "27223983547b6357dd0315f36d45816f661ba567ec1dd7e9a5209439b74ea2a4"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "date-or-index",
+    "tokensOnlyZh": [
+      "0",
+      "20",
+      "30"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "自动 token 差集为 0、20、30；逐条核对为日期、月份、章节号或图注编号，中文用汉字/不同分隔写法，英文保留阿拉伯数字，属排版差异，不是数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

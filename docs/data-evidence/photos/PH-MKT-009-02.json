@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-009-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Gold_bullion_1.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Gold_bullion_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Gold bullion 1.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Szaaman",
+  "credit": "Own work",
+  "dateCreated": "2009-09-27",
+  "description": "Gold bar with a weight of 400 troy-ounces (12.441 kg). Gold bars of this size are usually used only for banking purposes",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "bf3ebc54a16aaa894cb1652496430f0b2d1535211b89dcda03a6667a98ad36c0"
+}

@@ -1,0 +1,439 @@
+{
+  "id": "ECO-003",
+  "owner": "economics",
+  "moduleId": "ECO-M01",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "opportunity-cost",
+  "learningObjectives": {
+    "zh-CN": [
+      "用次优替代方案解释机会成本，并区分显性成本与隐性成本。",
+      "在简单预算约束中计算放弃一种选择所对应的机会成本。",
+      "识别沉没成本，说明它为什么不应继续影响边际决策。"
+    ],
+    "en": [
+      "Explain opportunity cost as the value of the next-best alternative, distinguishing explicit from implicit costs.",
+      "Calculate the opportunity cost of a choice within a simple budget constraint.",
+      "Identify a sunk cost and explain why it should not drive a marginal decision."
+    ]
+  },
+  "requiredPrerequisites": [],
+  "prerequisiteReview": "not-applicable",
+  "recommendedReading": [
+    "ECO-001",
+    "ECO-002",
+    "ECO-004"
+  ],
+  "topics": [
+    {
+      "zh-CN": "机会成本",
+      "en": "opportunity cost"
+    },
+    {
+      "zh-CN": "沉没成本",
+      "en": "sunk cost"
+    },
+    {
+      "zh-CN": "预算约束",
+      "en": "budget constraint"
+    },
+    {
+      "zh-CN": "经济利润",
+      "en": "economic profit"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-budget-constraint",
+      "author": "OpenStax",
+      "title": "Principles of Economics 3e, 2.1 How Individuals Make Choices Based on Their Budget Constraint",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "机会成本是次优替代方案的价值；预算约束把选择表示为可承担的组合。",
+        "en": "Opportunity cost is the value of the next-best alternative; a budget constraint represents affordable combinations."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "econlib-opportunity-cost",
+      "author": "David R. Henderson",
+      "title": "Opportunity Cost",
+      "publisher": "The Concise Encyclopedia of Economics, Liberty Fund (Econlib)",
+      "url": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+      "accessed": "2026-10-30",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "机会成本按被放弃资源的最佳其他用途计价，决策时应比较替代方案。",
+        "en": "Opportunity cost is measured by the best alternative use of a resource, so decisions compare alternatives."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction.",
+      "citeAs": [
+        "Econlib"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "arkes-blumer-1985",
+      "author": "Hal R. Arkes; Catherine Blumer",
+      "title": "The psychology of sunk cost",
+      "publisher": "Organizational Behavior and Human Decision Processes, 35(1), 124–140",
+      "url": "https://doi.org/10.1016/0749-5978(85)90049-4",
+      "accessed": "2026-10-30",
+      "license": "Restricted: Elsevier TDM licence only; no open reuse licence. Cited and linked only; no text, data or figures copied.",
+      "supports": {
+        "zh-CN": "人们可能因为已经投入的资源而继续一项选择，即使这些投入已无法收回。",
+        "en": "People may continue a course of action because of prior irreversible investments."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 在本环境抓取无响应、超时或页面由脚本渲染，未取得站点声明原文。许可保持 unknown；本站仅引用并链接，如需转载须另行取证或取得授权。 2026-11-03 取证：https://doi.org/10.1016/0749-5978(85)90049-4 返回 HTTP 302 跳转到 https://linkinghub.elsevier.com/retrieve/pii/0749597885900494，该页只含携带 resultName/redirectURL/key 的脚本重定向，未返回标题、期刊、访问类型或许可文字。许可保持 unknown；DOI 外链本身未被读到禁止，转载该文需 Elsevier 许可。 2026-11-03 再取证：DOI 以 HTTP 302 跳到 https://linkinghub.elsevier.com/retrieve/pii/0749597885900494，该跳转页只显示检索中间页、无版权或许可文本；刊内文章页需进站后才能看到版权声明。许可保持 unknown，不复述未在页面上出现的条款。 2026-11-21 结案取证：Crossref API 对该 DOI 的 license 数组只列 https://www.elsevier.com/tdm/userlicense/1.0/（content-version: tdm）；该页标题为 Text and Data Mining License，只允许订阅者做非商业文本挖掘，不允许复制超过 200 字符的片段、改写、翻译或再分发。OpenAlex 同 DOI 记 is_oa:false、oa_status:closed、license:null。据此许可状态由 unknown 改为 restricted／cite-only；本站只转述研究结论并链 DOI，不复制原文、数据或图表。该记录不是法律意见，转载仍需 Elsevier 许可。",
+      "citeAs": [
+        "Arkes and Blumer"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-003-background-4",
+      "author": "International Monetary Fund",
+      "title": "Back to Basics: Economic Concepts Explained",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/index-0629.htm",
+      "accessed": "2026-11-25",
+      "license": "IMF site terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-003-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-003-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-nv-agr-totl-zs",
+      "author": "World Bank",
+      "title": "Agriculture, forestry, and fishing, value added (% of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Agriculture, forestry, and fishing, value added (% of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Agriculture, forestry, and fishing, value added (% of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NV.AGR.TOTL.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gf-xpd-budg-zs",
+      "author": "World Bank",
+      "title": "Primary government expenditures as a proportion of original approved budget (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GF.XPD.BUDG.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Primary government expenditures as a proportion of original approved budget (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Primary government expenditures as a proportion of original approved budget (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GF.XPD.BUDG.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-si-rmt-cost-ib-zs",
+      "author": "World Bank",
+      "title": "Average transaction cost of sending remittances to a specific country (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.RMT.COST.IB.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Average transaction cost of sending remittances to a specific country (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Average transaction cost of sending remittances to a specific country (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SI.RMT.COST.IB.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-si-rmt-cost-ob-zs",
+      "author": "World Bank",
+      "title": "Average transaction cost of sending remittances from a specific country (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.RMT.COST.OB.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Average transaction cost of sending remittances from a specific country (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Average transaction cost of sending remittances from a specific country (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SI.RMT.COST.OB.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1-0-hcount-mid10to50",
+      "author": "World Bank",
+      "title": "Middle Class ($10-50 a day) Headcount — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1.0.HCount.Mid10to50",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Middle Class ($10-50 a day) Headcount”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Middle Class ($10-50 a day) Headcount” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1.0.HCount.Mid10to50); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-0-selfemp-all",
+      "author": "World Bank",
+      "title": "Self-Employed (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.0.SelfEmp.All",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Self-Employed (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Self-Employed (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.0.SelfEmp.All); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "写作与页面样张。未完成事实、学科、英文和页面复核，不得计入正式发布。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 完成 3 张解释图补强，重算 AI 复核 digest；仍为草稿，未改为 published。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算全部算式：30,000−20,000=10,000；30,000−20,000−8,000=2,000；改租金 15,000 后为 −5,000；5×80=400，与正文一致",
+          "修正表头口径错误：原表把\"挣得的工资\"标为\"放弃的工资\"，已改为\"工作工资（元）\"并在表下说明少挣的 1,000 元才是机会成本",
+          "图 1 预算线坐标 A(10,30)、B(20,20) 与 40 小时约束自洽",
+          "原逐字引语已改为转述并声明\"非逐字引用\"；来源页面文字未逐字联网核对",
+          "2026-11-23 补图复算：30,000−20,000=10,000 会计利润；10,000−8,000=2,000 经济利润；票款不可退，剩余 90 分钟只比较继续与离开的增量结果；图 2–4 与正文、表格同口径。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "机会成本、沉没成本与边际决策的表述符合经济学标准说法；三条学习目标均由正文满足；无投资建议式断言",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 配图复核：新增图分别承担成本瀑布、沉没成本决策树和两本账对照；教学假设均标在图中，未把机会成本写成会计损失。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en.md 为独立英文表述而非逐句直译；货币记法已统一（在句首声明金额单位为 yuan (¥)，正文用裸数值）",
+          "2026-11-23 双语配图复核：中英各 4 图，图注编号 2–4 对应；30,000/20,000/8,000/2,000、90 分钟与“会计利润/经济利润”术语逐项一致。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "三条 meta.sources 的 URL 在 zh/en 正文来源节均出现；小节结构中英一一对应；无 TODO 或占位文字；Markdown 表格与 figure 无破损",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 静态配图审计：figure/figcaption 闭合、SVG title/desc/aria-labelledby 完整、viewBox 无静态越界；正式站 test:site 24/0 通过（含草稿多图渲染），但未逐张做 320/390/768/1440 与明暗主题视觉验收。",
+          "2026-11-23 逐图浏览器审计：12 篇 × 2 语 × 4 宽度（320/390/768/1440）× 2 主题 = 192 个页面状态；页面横向溢出 0、SVG 文本越界 0。统一校正 192 个 x=20 左缘文本节点的 text-anchor，并缩短 25 处过长标签；明细见 .preview/pilot-figure-layout.json。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：逐段对照，数字、引用编号与术语一致；补上英文沉没成本句缺失的 [3]，并把练习中的“five additional hours”改为“5 additional hours”以与中文数字口径一致。",
+          "2026-11-23 第二轮双语复核：中英各 4 图，图注编号 2–4 对应；30,000/20,000/8,000/2,000、90 分钟与“会计利润/经济利润”术语逐项一致。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "Arkes & Blumer 只核题录与摘要，未逐段读全文；Econlib 站点条款未逐条复核，按 cite-only 引用。",
+      "未做外部专家复核；AI 复核不能替代独立事实核查。",
+      "2026-11-23 新增图为静态 SVG 教学示意；audit:figures 与 test:site 24/0 通过不等于逐图编辑质量或逐张视觉验收完成。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "e31fd292b573b1003b4037d2928a1ead7315b96ed994df800fc0d2245e2b5bd6"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

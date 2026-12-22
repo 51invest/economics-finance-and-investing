@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-RES-017-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Global_monthly_temperature_record.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Global_monthly_temperature_record.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Global monthly temperature record.png",
+  "institution": "Wikimedia Commons",
+  "author": "Glen Fergus",
+  "credit": "Own work",
+  "dateCreated": "2010-04-15",
+  "description": "Global monthly land- ocean temperature estimates from eight different sources",
+  "licenseName": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 3.0\"; UsageTerms = \"Creative Commons Attribution 3.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "eda2354382edf6ac617744900f907c462cbf5838acb61422e61159a093481e78"
+}

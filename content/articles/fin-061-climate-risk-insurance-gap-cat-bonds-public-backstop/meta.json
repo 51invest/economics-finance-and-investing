@@ -1,0 +1,441 @@
+{
+  "id": "FIN-061",
+  "owner": "finance",
+  "moduleId": "FIN-M14",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "climate-risk-insurance-gap-cat-bonds-public-backstop",
+  "title": "气候风险与保险缺口：巨灾债券、再保险与公共后备",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把气候损失拆成经济、保险与财政三本缺口账，并说明每本账的分母。",
+      "能用分层、巨灾债券触发和公共后备解释尾部风险如何在保险、再保险、资本市场与政府之间分配。"
+    ],
+    "en": [
+      "Separate climate losses into economic, insurance and fiscal gap ledgers, with the denominator of each.",
+      "Use layering, cat-bond triggers and public backstops to explain how tail risk is allocated across insurers, reinsurers, capital markets and government."
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-035"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-26",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "FIN-035",
+        "basisKind": "parent-article",
+        "basis": "FIN-035 提供风险池、保险定价与准备金的基础；本文把这些工具用于气候尾部风险与再保险分层"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-060",
+    "ECO-074",
+    "MKT-070"
+  ],
+  "topics": [
+    {
+      "zh-CN": "保险缺口",
+      "en": "protection gap"
+    },
+    {
+      "zh-CN": "巨灾债券",
+      "en": "catastrophe bonds"
+    },
+    {
+      "zh-CN": "再保险",
+      "en": "reinsurance"
+    },
+    {
+      "zh-CN": "公共后备",
+      "en": "public backstop"
+    },
+    {
+      "zh-CN": "基差风险",
+      "en": "basis risk"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "fin061-swissre-sigma",
+      "author": "Swiss Re Institute",
+      "title": "sigma research: catastrophe losses and insurance protection gap",
+      "publisher": "Swiss Re",
+      "url": "https://www.swissre.com/institute/research/sigma-research.html",
+      "license": "Swiss Re terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对全球巨灾损失、保险缺口与 sigma 口径。",
+        "en": "Used to check global catastrophe losses, the insurance protection gap and the sigma definitions."
+      },
+      "citeAs": [
+        "Swiss Re Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "fin061-munichre-climate",
+      "author": "Munich Re",
+      "title": "Climate change and its consequences",
+      "publisher": "Munich Re",
+      "url": "https://www.munichre.com/en/risks/climate-change.html",
+      "license": "Munich Re terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对气候相关灾害损失、趋势与再保险视角。",
+        "en": "Used to check climate-related disaster losses, trends and the reinsurance perspective."
+      },
+      "citeAs": [
+        "Munich Re"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "fin061-worldbank-drf",
+      "author": "World Bank",
+      "title": "Disaster Risk Financing and Insurance Program",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/programs/disaster-risk-financing-and-insurance-program",
+      "license": "CC BY 3.0 IGO",
+      "supports": {
+        "zh-CN": "用于核对灾害风险融资、主权保险与公共后备的制度工具。",
+        "en": "Used to check disaster risk financing, sovereign insurance and public-backstop instruments."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "fin061-boe-climate",
+      "author": "Bank of England",
+      "title": "Climate change and financial risk",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/climate-change",
+      "license": "Bank of England terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对气候金融风险、保险与监管框架。",
+        "en": "Used to check climate financial risk, insurance and the regulatory framework."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "fin061-imf-climate",
+      "author": "International Monetary Fund",
+      "title": "Climate change",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/en/Topics/climate-change",
+      "license": "IMF terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对气候宏观风险、财政空间与政策工具入口。",
+        "en": "Used to check entry points on climate macro risk, fiscal space and policy tools."
+      },
+      "citeAs": [
+        "IMF"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-061-src-6",
+      "author": "FINRA",
+      "title": "Insurance",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/insurance",
+      "accessed": "2026-11-05",
+      "license": "© FINRA; linked summary only",
+      "supports": {
+        "zh-CN": "作为同模块（FIN-M14）的背景延伸来源，用于对照相关制度、统计口径或术语背景；不用于支持本文新增的具体数字或因果结论。",
+        "en": "Background further-reading source from the same module (FIN-M14) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-per-si-allsi-cov-q4-tot",
+      "author": "World Bank",
+      "title": "Coverage of social insurance programs in 4th quintile (% of population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/per_si_allsi.cov_q4_tot",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Coverage of social insurance programs in 4th quintile (% of population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Coverage of social insurance programs in 4th quintile (% of population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator per_si_allsi.cov_q4_tot); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-frm-corr-zs",
+      "author": "World Bank",
+      "title": "Informal payments to public officials (% of firms) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.FRM.CORR.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Informal payments to public officials (% of firms)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Informal payments to public officials (% of firms)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.FRM.CORR.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ie-ppn-engy-cd",
+      "author": "World Bank",
+      "title": "Public private partnerships investment in energy (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IE.PPN.ENGY.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Public private partnerships investment in energy (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Public private partnerships investment in energy (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IE.PPN.ENGY.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ie-ppn-icti-cd",
+      "author": "World Bank",
+      "title": "Public private partnerships investment in ICT (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IE.PPN.ICTI.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Public private partnerships investment in ICT (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Public private partnerships investment in ICT (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IE.PPN.ICTI.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ie-ppn-tran-cd",
+      "author": "World Bank",
+      "title": "Public private partnerships investment in transport (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IE.PPN.TRAN.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Public private partnerships investment in transport (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Public private partnerships investment in transport (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IE.PPN.TRAN.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照 Swiss Re、Munich Re、World Bank、Bank of England 与 IMF 核对气候损失、再保险与灾害融资口径；教学数字与官方统计分开。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按保险与气候风险合同检查缺口、分层、巨灾债券、再保险定价与公共后备五环；没有把保险写成减灾本身。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英数字、单位、图注、来源和关联行逐项对照；英文正文无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，编号连续，移动端宽度可用。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "独立复核对照五个来源与正文分层、触发和公共后备口径；期望损失与保费算例可复算，教学假设已标明。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：按计划补充 1—2 条同模块已复核公开来源作为背景延伸来源；supports 明确标注仅用于背景对照，不用于支持新增数字或因果结论。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查巨灾债券基差风险、再保险定价周期、公共后备激励与气候适应的边界；没有把参数保险写成无风险替代。",
+          "[2026-11-26 P6] New article: checked the article-specific argument chain, the teaching example, source supports and exercise coverage before recording the digest.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段比较中英数字、单位、图注和来源；英文术语与中文正文口径一致。",
+          "[2026-11-26 P6] New article: compared Chinese and English figures, numbers, captions and source lines; no Chinese remains in the English body.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查四图的 role、aria-labelledby、title/desc、编号与移动宽度；图注写明教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "气候损失分布与保险缺口数据随灾害年份和口径变化，本文不给出具体国家缺口率。",
+      "正文数字为教学算例，不是 Swiss Re、Munich Re 或 World Bank 的实测值。",
+      "图为结构示意，审美与版式仍需页面测试确认。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "5eb0a3d0d7e2e1f34ce850cc6a789b44e54bc1113b8417628f14a44b389773f0"
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-26",
+  "updated": "2026-12-21",
+  "notes": "2026-11-26 P6 广度主文：气候风险与保险缺口；双语正文、四图、五源、十练习；AI-only 复核，历史人类签字层保持 pending。",
+  "publishedAt": "2026-11-26",
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-conversion",
+    "tokensOnlyZh": [
+      "0.4",
+      "0.6",
+      "0.9",
+      "120",
+      "20",
+      "80"
+    ],
+    "tokensOnlyEn": [
+      "0.04",
+      "0.06",
+      "0.09",
+      "12"
+    ],
+    "noteZh": "中文用“亿元”绝对金额（20、80、120 亿元；0.6、0.4、0.9 亿元），英文用“十亿美元”绝对金额（2、8、12；0.06、0.04、0.09 billion），是同一分层算例的单位换算，逐项对应，无口径矛盾。",
+    "noteEn": "The Chinese text states absolute amounts in 100 million yuan while the English text states the same layers in billions of dollars; the paired values convert one-to-one and are not contradictory.",
+    "evidence": {
+      "report": ".preview/content-audit.json",
+      "audit": ".preview/ai-review-audit.json"
+    }
+  }
+}

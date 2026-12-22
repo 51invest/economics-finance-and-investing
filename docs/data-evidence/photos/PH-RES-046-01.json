@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-RES-046-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:KH_St_Elisabeth_RV_2013_Aufwachraum_01.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/KH_St_Elisabeth_RV_2013_Aufwachraum_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:KH St Elisabeth RV 2013 Aufwachraum 01.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Photo: Andreas Praefcke",
+  "credit": "Self-photographed",
+  "dateCreated": "2013-02-24",
+  "description": "Ravensburg, Krankenhaus St. Elisabeth, Aufwachraum im neuen Bettenhaus (am Tag der offenen Tür 2013)",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "d9862fb895482dc966688d72c230c9222b461c386ec8eb56286bca358016e45c",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "d9862fb895482dc966688d72c230c9222b461c386ec8eb56286bca358016e45c",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-INV-003-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Aviso_empty_form.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Aviso_empty_form.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Aviso empty form.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Bogunilia",
+  "credit": "Own work",
+  "dateCreated": "2023-05-24 11:15:21",
+  "description": "Form of the bank document \"aviso\" (remittance advice).",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "a7debd21ebd436e3eaec5cc0a7de5eaeae1ce9d83739d9944e02e783329a8eab"
+}

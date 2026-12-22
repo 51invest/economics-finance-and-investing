@@ -1,0 +1,2418 @@
+{
+  "generatedAt": "2026-12-21T16:35:06.812Z",
+  "articles": 401,
+  "sourcesTotal": 4794,
+  "coreTotal": 4389,
+  "backgroundTotal": 405,
+  "backgroundShare": 0.0845,
+  "changedRoles": 0,
+  "rule": "Every article keeps at least five core sources; background sources are capped at 10% (and never above 15%) of its source list.",
+  "items": [
+    {
+      "id": "ECO-001",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-002",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-003",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-004",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-005",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-006",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-007",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-008",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-009",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-010",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-011",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-012",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-013",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-014",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-015",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "ECO-016",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-017",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-018",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-019",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-020",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-021",
+      "sources": 17,
+      "core": 16,
+      "background": 1
+    },
+    {
+      "id": "ECO-022",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-023",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "ECO-024",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-025",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-026",
+      "sources": 17,
+      "core": 16,
+      "background": 1
+    },
+    {
+      "id": "ECO-027",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "ECO-028",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "ECO-029",
+      "sources": 24,
+      "core": 23,
+      "background": 1
+    },
+    {
+      "id": "ECO-030",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-031",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-032",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "ECO-033",
+      "sources": 18,
+      "core": 17,
+      "background": 1
+    },
+    {
+      "id": "ECO-034",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-035",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-036",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-037",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-038",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-039",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-040",
+      "sources": 17,
+      "core": 16,
+      "background": 1
+    },
+    {
+      "id": "ECO-041",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-042",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "ECO-043",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "ECO-044",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "ECO-045",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "ECO-046",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-047",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-048",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "ECO-049",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-050",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "ECO-051",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-052",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-053",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "ECO-054",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-055",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-056",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "ECO-057",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-058",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-059",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-060",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-061",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-062",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-063",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-064",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "ECO-065",
+      "sources": 16,
+      "core": 15,
+      "background": 1
+    },
+    {
+      "id": "ECO-066",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-067",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "ECO-068",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "ECO-069",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-070",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-071",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-072",
+      "sources": 16,
+      "core": 15,
+      "background": 1
+    },
+    {
+      "id": "ECO-073",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-074",
+      "sources": 21,
+      "core": 20,
+      "background": 1
+    },
+    {
+      "id": "ECO-075",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "ECO-076",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "ECO-077",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-078",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "ECO-079",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "ECO-080",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "FIN-001",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-002",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "FIN-003",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-004",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "FIN-005",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-006",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-007",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-008",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-009",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "FIN-010",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-011",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-012",
+      "sources": 17,
+      "core": 16,
+      "background": 1
+    },
+    {
+      "id": "FIN-013",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-014",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "FIN-015",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-016",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-017",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-018",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "FIN-019",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "FIN-020",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-021",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-022",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-023",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "FIN-024",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-025",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-026",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "FIN-027",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-028",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "FIN-029",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-030",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-031",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-032",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-033",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "FIN-034",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-035",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-036",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-037",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-038",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-039",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-040",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-041",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-042",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-043",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-044",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "FIN-045",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-046",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "FIN-047",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "FIN-048",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-049",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-050",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "FIN-051",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-052",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-053",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "FIN-054",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "FIN-055",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "FIN-056",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-057",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-058",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-059",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "FIN-060",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-061",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "FIN-062",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "FIN-063",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "FIN-064",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "FIN-065",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "FIN-066",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "FIN-067",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "HIS-001",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-002",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-003",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-004",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-005",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "HIS-006",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "HIS-007",
+      "sources": 16,
+      "core": 15,
+      "background": 1
+    },
+    {
+      "id": "HIS-008",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-009",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "HIS-010",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "HIS-011",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-012",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "HIS-013",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-014",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-015",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "HIS-016",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-017",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-018",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-019",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-020",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "HIS-021",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-022",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-023",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-024",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-025",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-026",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "HIS-027",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "HIS-028",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-029",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "HIS-030",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-031",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-032",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "HIS-033",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-034",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-035",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-036",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-037",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-038",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "HIS-039",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-040",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "HIS-041",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-042",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-043",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-044",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-045",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-046",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-047",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-048",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-049",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-050",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-051",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-052",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-053",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "HIS-054",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "HIS-055",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-056",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-057",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-058",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "HIS-059",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "HIS-060",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "HIS-061",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "INV-001",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-002",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-003",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "INV-004",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-005",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-006",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "INV-007",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-008",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-009",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-010",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-011",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-012",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-013",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-014",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-015",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-016",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-017",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-018",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-019",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-020",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-021",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-022",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-023",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-024",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "INV-025",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "INV-026",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-027",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-028",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "INV-029",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-030",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-031",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-032",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-033",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-034",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-035",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "INV-036",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-037",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-038",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-039",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-040",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-041",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-042",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-043",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "INV-044",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-045",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-046",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-047",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-048",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-049",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "INV-050",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "INV-051",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-052",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-053",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "INV-054",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "INV-055",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "INV-056",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "INV-057",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "INV-058",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "INV-059",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "INV-060",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-001",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-002",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "MKT-003",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-004",
+      "sources": 16,
+      "core": 15,
+      "background": 1
+    },
+    {
+      "id": "MKT-005",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "MKT-006",
+      "sources": 17,
+      "core": 16,
+      "background": 1
+    },
+    {
+      "id": "MKT-007",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-008",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-009",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-010",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "MKT-011",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "MKT-012",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-013",
+      "sources": 21,
+      "core": 19,
+      "background": 2
+    },
+    {
+      "id": "MKT-014",
+      "sources": 24,
+      "core": 22,
+      "background": 2
+    },
+    {
+      "id": "MKT-015",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-016",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "MKT-017",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-018",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-019",
+      "sources": 15,
+      "core": 14,
+      "background": 1
+    },
+    {
+      "id": "MKT-020",
+      "sources": 20,
+      "core": 18,
+      "background": 2
+    },
+    {
+      "id": "MKT-021",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-022",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-023",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-024",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-025",
+      "sources": 16,
+      "core": 15,
+      "background": 1
+    },
+    {
+      "id": "MKT-026",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "MKT-027",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-028",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-029",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-030",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-031",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-032",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-033",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-034",
+      "sources": 14,
+      "core": 13,
+      "background": 1
+    },
+    {
+      "id": "MKT-035",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-036",
+      "sources": 19,
+      "core": 18,
+      "background": 1
+    },
+    {
+      "id": "MKT-037",
+      "sources": 21,
+      "core": 19,
+      "background": 2
+    },
+    {
+      "id": "MKT-038",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-039",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-040",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "MKT-041",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-042",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-043",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-044",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-045",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-046",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-047",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-048",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-049",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-050",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-051",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-052",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-053",
+      "sources": 16,
+      "core": 15,
+      "background": 1
+    },
+    {
+      "id": "MKT-054",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-055",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-056",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "MKT-057",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-058",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-059",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-060",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-061",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-062",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-063",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-064",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-065",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "MKT-066",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-067",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "MKT-068",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-069",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-070",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-071",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "MKT-072",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-073",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-074",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "MKT-075",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "MKT-076",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "MKT-077",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "RES-001",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "RES-002",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-003",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-004",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-005",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-006",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-007",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-008",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-009",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-010",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-011",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-012",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-013",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-014",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-015",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-016",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-017",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-018",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-019",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-020",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-021",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-022",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-023",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-024",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-025",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-026",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-027",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    },
+    {
+      "id": "RES-028",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-029",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-030",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-031",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-032",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-033",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-034",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-035",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-036",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-037",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-038",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-039",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-040",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-041",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-042",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-043",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-044",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-045",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-046",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-047",
+      "sources": 10,
+      "core": 9,
+      "background": 1
+    },
+    {
+      "id": "RES-048",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-049",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-050",
+      "sources": 11,
+      "core": 10,
+      "background": 1
+    },
+    {
+      "id": "RES-051",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-052",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-053",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-054",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-055",
+      "sources": 12,
+      "core": 11,
+      "background": 1
+    },
+    {
+      "id": "RES-056",
+      "sources": 13,
+      "core": 12,
+      "background": 1
+    }
+  ]
+}

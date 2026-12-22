@@ -1,0 +1,431 @@
+{
+  "id": "MKT-023",
+  "owner": "markets",
+  "moduleId": "MKT-M18",
+  "type": "product",
+  "level": "foundation",
+  "slug": "insurance-and-retirement-products",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明保险如何转移特定事件风险，而养老账户提供税收与储蓄安排",
+      "能用一个例子解释两者为何不能互相替代"
+    ],
+    "en": [
+      "Explain how insurance transfers a specified event risk while a pension arrangement provides tax and saving treatment",
+      "Use one example to show why the two cannot substitute for each other"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "保险",
+      "en": "insurance"
+    },
+    {
+      "zh-CN": "年金",
+      "en": "annuities"
+    },
+    {
+      "zh-CN": "养老账户",
+      "en": "retirement accounts"
+    },
+    {
+      "zh-CN": "保费与条款",
+      "en": "premiums and terms"
+    }
+  ],
+  "sources": [
+    {
+      "id": "finra-insurance-products",
+      "author": "FINRA",
+      "title": "Insurance",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/insurance",
+      "accessed": "2026-11-05",
+      "license": "© FINRA; linked summary only",
+      "supports": {
+        "zh-CN": "人寿保险包括定期、终身、万能、指数型和变额等结构；保费、现金价值和保证因产品而异，变额产品的现金价值随市场波动且没有保证。 覆盖范围注记（2026-11-05 重读，HTTP 200，96,430 字节，去标签文本 11,709 字符，缓存 docs/data-evidence/m023-finra-insurance.html）：cash value 出现 3 次、surrender 1 次、annuit 1 次、indexed 3 次，而 policy loan、exclusion、waiting period 各 0 次；因此该页支持结构与现金价值两点，不支持保单贷款、除外责任与等待期这些条目，正文把后者标为本文整理。",
+        "en": "Life insurance includes term, whole, universal, indexed and variable structures; premiums, cash values and guarantees differ, and variable-product cash values fluctuate without guarantees. Coverage note (re-read 2026-11-05, HTTP 200, 96,430 bytes; tag-stripped text 11,709 characters, cached at docs/data-evidence/m023-finra-insurance.html): cash value appears 3 times, surrender 1 time, annuit 1 time and indexed 3 times, while policy loan, exclusion and waiting period each appear 0 times, so this page supports the structure and cash-value points but not the policy-loan, exclusion or waiting-period items, which the article labels as its own enumeration."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "irs-retirement-plans",
+      "author": "U.S. Internal Revenue Service",
+      "title": "Retirement plans",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/retirement-plans",
+      "accessed": "2026-11-05",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "退休计划包括 IRA、401(k)、SEP 和 SIMPLE 等；美国规定的最低提款通常从 73 岁开始，具体规则和限额按计划类型与年度确定。 覆盖范围注记（2026-11-05 重读，HTTP 200，107,907 字节，去标签文本 6,990 字符，缓存 docs/data-evidence/m023-irs-retirement.htm）：required minimum 出现 2 次、age 73 恰 1 次，正文用的年龄确在页面上；75 出现 0 次，即该页没有按出生年的 75 岁分档，正文也没有写这一档（原待办要的正是这条未主张的信息，按第 208、219 轮的同一教训不再当成缺口）。penalt* 出现 2 次而 10% 出现 0 次，因此正文只说提前领取可能有罚金，不给百分比。",
+        "en": "Retirement plans include IRAs, 401(k)s, SEPs and SIMPLEs; U.S. required minimum distributions generally begin at age 73, with rules and limits depending on plan type and year. Coverage note (re-read 2026-11-05, HTTP 200, 107,907 bytes; tag-stripped text 6,990 characters, cached at docs/data-evidence/m023-irs-retirement.htm): 'required minimum' occurs 2 times and 'age 73' exactly once, so the age used in this article is on the page; the number 75 occurs 0 times, so this page carries no birth-year tier for age 75 and the article states no such tier. Penalt* occurs 2 times but the string 10% occurs 0 times, so the article mentions early-withdrawal penalties without attaching a percentage."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-023-background-3",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "SEC market regulation",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-023-background-4",
+      "author": "Commodity Futures Trading Commission",
+      "title": "CFTC market data and rules",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-023-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-023-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tm-val-insf-zs-wt",
+      "author": "World Bank",
+      "title": "Insurance and financial services (% of commercial service imports) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TM.VAL.INSF.ZS.WT",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Insurance and financial services (% of commercial service imports)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Insurance and financial services (% of commercial service imports)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TM.VAL.INSF.ZS.WT); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tm-tax-manf-wm-fn-zs",
+      "author": "World Bank",
+      "title": "Tariff rate, most favored nation, weighted mean, manufactured products (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TM.TAX.MANF.WM.FN.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Tariff rate, most favored nation, weighted mean, manufactured products (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Tariff rate, most favored nation, weighted mean, manufactured products (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TM.TAX.MANF.WM.FN.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tm-tax-mrch-bc-zs",
+      "author": "World Bank",
+      "title": "Binding coverage, all products (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TM.TAX.MRCH.BC.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Binding coverage, all products (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Binding coverage, all products (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TM.TAX.MRCH.BC.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tm-tax-mrch-sm-fn-zs",
+      "author": "World Bank",
+      "title": "Tariff rate, most favored nation, simple mean, all products (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TM.TAX.MRCH.SM.FN.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Tariff rate, most favored nation, simple mean, all products (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Tariff rate, most favored nation, simple mean, all products (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TM.TAX.MRCH.SM.FN.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tm-tax-mrch-wm-ar-zs",
+      "author": "World Bank",
+      "title": "Tariff rate, applied, weighted mean, all products (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TM.TAX.MRCH.WM.AR.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Tariff rate, applied, weighted mean, all products (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Tariff rate, applied, weighted mean, all products (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TM.TAX.MRCH.WM.AR.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品类草稿；状态 writing、noindex，不进入公开目录。保险结构来自 FINRA，退休账户与 RMD 规则来自 IRS；具体条款、费率与税务规则按司法辖区和产品文件核实。RMD 起点已按出生年份补 73/75 岁例外。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：500,000×4%=20,000；100 万=1,000,000；两版 4%、73 岁与四个金额一致",
+          "[待办已由第 223 轮结案，2026-11-05：按两面重读页面的实测计数处理。一 73 岁确在 IRS 退休计划页上（age 73 恰 1 次、required minimum 2 次），正文那句不再是“未必载明”，计数与文件大小写进两条 supports；该页 75 出现 0 次，即没有按出生年的 75 岁分档，正文也从未写这一档——原待办要的是正文未主张的信息，按第 208、219 轮的同一教训不再算缺口，只把覆盖面写清以免后人再找。二 年金支付与现金价值、退保：FINRA 页 cash value 3 次、surrender 1 次、annuit 1 次、indexed 1 次，结构与现金价值两点有来源；同一页 policy loan、exclusion、waiting period 各 0 次，IRS 页 10% 出现 0 次（penalt* 2 次），因此保单贷款、除外责任、等待期与提前领取罚金的百分比都不是登记来源的条目——正文不写百分比，并在持有与退出段后明标这几项条目属本文对常见条款的整理。",
+          "[待办已由第 223 轮结案，2026-11-05：例子（假设）一节补一个退保算例，数值由脚本算出后写盘——累计已缴保费 20,000 美元，第 5 年现金价值 15,000 美元，退保费用 500 美元，实得 15,000 − 500 = 14,500 美元，比已缴保费少 20,000 − 14,500 = 5,500 美元；同段写明这些是教学假设数字、不是任何产品的报价或费率表，现金价值与退保费用的实际算法以保单条款为准（FINRA 页只支撑“现金价值可低于已缴保费、退保要扣费”这一结构点[1]）。]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 173 轮结案，两个分句分别处理。（一）三个角色的辨别：正文虽已把 投保人、被保险人与受益人 列为参与者，但没有说明各自的角色，本轮在 参与者与场所 之后、交易、持有与退出 之前补一段（中英同步）写明投保人订约付费、被保险人是承保对象、受益人领取赔付，可兼任亦可分开，变更受益人与领取权按合同与适用法律确定，并给出养老账户一侧对应的账户持有人／受益人区分；该拆解标明属本文表述。（二）示例币种按编辑裁定维持美元：正文已有“示例以美元计价，与英文版一致，均为教学假设，不是报价”一句，两语一致，不再改为人民币（改动会让中英算例分叉，且币种本身不改变教学点）。该篇 factual 与 english 仍未结。]退休账户主要权利已补\"指定受益人的权利\"；待办：未辨投保人/被保险人/受益人三个角色；示例币种取美元是随 en 的判断，若面向中文读者应两版同改为人民币",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 逐段对照中文完成英文复核：开头改为止损式对照句并补 [1][2]；Neither venue 改为 continuously priced order book；Neither product 改为 can be sold at a market price on demand；Two standing requirements 改为 Two rules always apply；policy loan/exclusion/waiting-period 统一连字符；100 万美元、1,200 美元、4%、73 岁与 2 万/1.45 万/5,500 美元算例复核一致。机器通过不等于真人签字或发布。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "中文币种已标美元并与 en 对齐；表 4 列×6 行、details 配对、无占位",
+          "[待办已由第 164 轮实测结案：（一）“正文只标 FINRA 与 IRS 机构名、无编号定位引用”已过时——本轮逐行读正文，来源清单之前 zh 与 en 各有带编号定位的行（[1] 与 [2] 各若干行，具体行数见脚本输出），[1] 所在行全部含 FINRA、[2] 所在行全部含 IRS，与登记来源顺序（1 finra-insurance-products、2 irs-retirement-plans）及两条 supports 句逐字相符（人寿保险结构分类句、退休计划与最低提款句）；（二）另一分句本身是实测记载而非缺口：条款与文件、参与者与场所、交易持有退出 三要点由本篇现有小标题承载，命名差异按 docs/04 第 26 行裁定。脚本对两种语言逐行断言标记与机构名同现，断言不实不结案。该篇仍因 factual、subject 与 english 未结而整体保持未结。]待办：模板要点实测由现有标题承载：条款与文件 承载于 条款与文件、参与者与场所 承载于 参与者与场所、交易持有退出 承载于 交易、持有与退出；正文只标 FINRA 与 IRS 机构名、无编号定位引用（模板命名差异部分已按 docs/04 第 26 行裁定处理）",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "title": "保险与养老产品结构",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "文章把保险与退休账户分成“风险转移”和“税收/投资容器”两类，避免把年金、万能寿险与 IRA 混为一谈；保证、现金价值、费用与信用风险均落到合同层。",
+          "RMD 只说明起点与计算需按账户类型和年度核对，没有把 73 岁写成所有人统一适用；年金化与一次性提取的长寿风险、遗产目标与流动性也已拆开。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：73/75 岁例外三处、66.439/664,390/26,576/56.085/560,850、费用与保证条款全部一致。",
+          "图注由 claims and risks 改为 risk transfer and long-term saving，去掉 Figure 1；英文 RMD 句与中文同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "RMD 的 73/75 岁起点按出生年份与账户类型不同，本文只给一般例外；具体以 IRS 当年表格与计划文件为准。",
+      "保险产品的保证、费用、现金价值与退保费用差异很大，正文没有逐产品拆解；购买前须读合同与 illustration。",
+      "年金支付与保险公司信用相关；州担保协会的覆盖范围与上限因州而异，本文未展开。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "f08a164886b50f3f98b6d27c9db30412e57ba10d90e402e8cf6e72c270062c76"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

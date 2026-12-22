@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-071-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Magnetron_detail.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Magnetron_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Magnetron detail.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Schrauber5",
+  "credit": "Own work",
+  "dateCreated": "2019-06-29",
+  "description": "1) Central heated cathode 2) Copper anode 3) Permanent magnet 4) Cavity resonators for microwaves 5) Coaxial line to couple out the microwave 6) Outlet pin Notes: cathode may contain radioactive thorium, insulating ceramic may contain BeO, complete outlet pin emits radiation",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "cd8f524b480cb32c9463217920880bc43ceba59a16a12de46774e5e57a6d46a3"
+}

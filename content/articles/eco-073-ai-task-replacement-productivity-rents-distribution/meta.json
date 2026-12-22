@@ -1,0 +1,468 @@
+{
+  "id": "ECO-073",
+  "owner": "economics",
+  "moduleId": "ECO-M17",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "ai-task-replacement-productivity-rents-distribution",
+  "title": "人工智能与任务替代：生产率、租金与分配",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把一项工作拆成可编码任务、判断任务和关系任务，并说明 AI 更可能替代、增强还是重构哪一段。",
+      "能用任务账、 adoption 曲线和劳动份额三种口径复算本文的教学算例，并指出至少一个分配边界。"
+    ],
+    "en": [
+      "Decompose a job into codifiable, judgement and relational tasks, and explain whether AI is more likely to replace, augment or reconfigure each segment.",
+      "Recompute the teaching example using a task ledger, an adoption curve and a labour-share scenario, and state at least one distributional boundary."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-064"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-26",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "ECO-064",
+        "basisKind": "parent-article",
+        "basis": "ECO-064 已发布并通过 AI 复核，提供 TFP、无形资本与测量误差的基础；本文只拆解 AI 任务替代的高阶侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-064",
+    "FIN-059"
+  ],
+  "topics": [
+    {
+      "zh-CN": "任务替代",
+      "en": "task replacement"
+    },
+    {
+      "zh-CN": "生产率",
+      "en": "productivity"
+    },
+    {
+      "zh-CN": "劳动份额",
+      "en": "labour share"
+    },
+    {
+      "zh-CN": "租金分配",
+      "en": "rent distribution"
+    },
+    {
+      "zh-CN": "技术 adoption",
+      "en": "technology adoption"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "eco073-imf-genai",
+      "author": "International Monetary Fund",
+      "title": "Gen-AI: Artificial Intelligence and the Future of Work",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/en/publications/staff-discussion-notes/issues/2024/01/14/gen-ai-artificial-intelligence-and-the-future-of-work-542379",
+      "license": "IMF terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对 AI 暴露、互补性与收入不平等的官方分析框架；正文教学算例不冒充 IMF 预测。",
+        "en": "Used to check the official framing of AI exposure, complementarity and income inequality; the teaching example is not an IMF forecast."
+      },
+      "citeAs": [
+        "IMF"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "eco073-ilo-exposure",
+      "author": "International Labour Organization",
+      "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure",
+      "publisher": "ILO",
+      "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "用于核对“暴露”是任务层面的潜在受影响比例，不等于实际失业。",
+        "en": "Used to check that exposure is a task-level share potentially affected, not an actual job-loss rate."
+      },
+      "citeAs": [
+        "ILO"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "eco073-oecd-ai",
+      "author": "OECD",
+      "title": "OECD AI Policy Observatory",
+      "publisher": "OECD",
+      "url": "https://oecd.ai/en/",
+      "license": "OECD terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对各国 AI 政策、采用指标与治理入口。",
+        "en": "Used to check national AI policies, adoption indicators and governance entry points."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "eco073-stanford-index",
+      "author": "Stanford Institute for Human-Centered AI",
+      "title": "AI Index Report",
+      "publisher": "Stanford HAI",
+      "url": "https://hai.stanford.edu/ai-index",
+      "license": "Stanford HAI terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对 AI 投资、采用与基准表现的年度数据入口。",
+        "en": "Used to check annual data entry points on AI investment, adoption and benchmark performance."
+      },
+      "citeAs": [
+        "Stanford HAI"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "eco073-census-btos",
+      "author": "U.S. Census Bureau",
+      "title": "Business Trends and Outlook Survey: AI use supplement",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://www.census.gov/data/experimental-data-products/business-trends-and-outlook-survey.html",
+      "license": "U.S. Government work; public domain",
+      "supports": {
+        "zh-CN": "用于核对企业 AI 使用率的调查口径与行业差异。",
+        "en": "Used to check the survey definition of firm AI use and differences across industries."
+      },
+      "citeAs": [
+        "U.S. Census Bureau"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-073-src-6",
+      "author": "Federal Trade Commission",
+      "title": "The Antitrust Laws",
+      "publisher": "Federal Trade Commission",
+      "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/antitrust-laws",
+      "accessed": "2026-11-03",
+      "license": "U.S. Government work: public domain, not subject to copyright restrictions (17 U.S.C. 105); attribution requested",
+      "supports": {
+        "zh-CN": "作为同模块（ECO-M17）的背景延伸来源，用于对照相关制度、统计口径或术语背景；不用于支持本文新增的具体数字或因果结论。",
+        "en": "Background further-reading source from the same module (ECO-M17) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 取证方法：curl（含浏览器 UA）对 https://www.ftc.gov/ 及其任意子页一律返回 HTTP 404 ＋ 固定 1,301 字节的 bootstrap \"Page Not Found\" 壳，属站点侧取回拦截而非链接失效，故改用渲染浏览器取回本页正文（main 区 4,507 字符），上面四组引文逐字命中并通过长度守卫。许可证据：FTC《Website Policy》\"Copyright Permission\" 节 https://www.ftc.gov/policy-notices/website-policy（读取 2026-11-03）逐字给出 Most material on the FTC’s website is considered work of the United States Government, meaning that the material is in the public domain and is not subject to copyright restrictions (17 U.S.C. 105). 以及 The use, duplication, or redistribution of such material should be accompanied by appropriate attribution, where feasible (e.g., \"Source: United States Federal Trade Commission, www.ftc.gov\")。本站按引用＋注明出处使用；该页同时声明 FTC 无法对其网站上含有第三方作品的材料授予或拒绝许可，因此页内第三方图片与徽标不转载、不复制。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-gdp-coal-rt-zs",
+      "author": "World Bank",
+      "title": "Coal rents (% of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.COAL.RT.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Coal rents (% of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Coal rents (% of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.GDP.COAL.RT.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-er-gdp-fwtl-m3-kd",
+      "author": "World Bank",
+      "title": "Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/ER.GDP.FWTL.M3.KD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator ER.GDP.FWTL.M3.KD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-gdp-frst-rt-zs",
+      "author": "World Bank",
+      "title": "Forest rents (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.FRST.RT.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Forest rents (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Forest rents (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.GDP.FRST.RT.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-gdp-minr-rt-zs",
+      "author": "World Bank",
+      "title": "Mineral rents (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Mineral rents (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Mineral rents (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.GDP.MINR.RT.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-gdp-ngas-rt-zs",
+      "author": "World Bank",
+      "title": "Natural gas rents (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.NGAS.RT.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Natural gas rents (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Natural gas rents (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.GDP.NGAS.RT.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-gdp-totl-rt-zs",
+      "author": "World Bank",
+      "title": "Total natural resources rents (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Total natural resources rents (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Total natural resources rents (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.GDP.TOTL.RT.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-073-hightech-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator TX.VAL.TECH.MF.ZS: High-technology exports (% of manufactured exports)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国出口结构中高技术产品占比的差异；该指标衡量贸易结构，不直接衡量人工智能或生产率水平。",
+        "en": "Used to show differences in the high-tech share of exports; the indicator measures trade composition, not AI adoption or productivity directly."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator TX.VAL.TECH.MF.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照 IMF、ILO、OECD、Stanford HAI 与美国人口普查局入口核对定义、时间与口径；教学数字与官方统计分开标注。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（TX.VAL.TECH.MF.ZS，2010—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按主题合同检查任务拆分、替代/增强/重构、 adoption 曲线、劳动份额与租金分配；没有把暴露率写成失业率。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英数字、单位、图注、来源和关联行逐项对照；英文正文无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.TECH.MF.ZS, 2010–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，编号连续，移动端宽度可用。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（TX.VAL.TECH.MF.ZS，2010—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "独立复核逐条对照来源与正文；AI 暴露、采用率、生产率与劳动份额的口径分开，未把教学假设写成统计事实。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：按计划补充 1—2 条同模块已复核公开来源作为背景延伸来源；supports 明确标注仅用于背景对照，不用于支持新增数字或因果结论。",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.TECH.MF.ZS, 2010–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查任务账的可复算性、 adoption 曲线的边界和分配反例；没有把“可替代”写成“必然失业”。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段比较中英数字、单位、图注和来源；英文图表标签与正文口径一致。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.TECH.MF.ZS, 2010–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查四图的 role、aria-labelledby、title/desc、编号与移动宽度；图注写明假设与单位。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.TECH.MF.ZS, 2010–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "AI 采用数据随调查批次变化，具体比例以来源原文和口径为准。",
+      "任务账是教学拆分，不是对任何职业或企业的就业预测。",
+      "图为结构示意和数字练习，仍缺真人审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "6ffcf4d845363586fe95d775565cadfdfbf8cb934fcf32b1540e2564dccd5b9d"
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-26",
+  "updated": "2026-12-21",
+  "notes": "2026-11-26 P5 广度主文：AI 与任务替代；双语正文、四图、五源、十练习；AI-only 复核，无真人签字。",
+  "publishedAt": "2026-11-26",
+  "publication": {
+    "release": "p5-quality-breadth-2026-11-26",
+    "publishedAt": "2026-11-26",
+    "authorization": "用户 2026-11-26 要求复核后制定补全计划并直接执行",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

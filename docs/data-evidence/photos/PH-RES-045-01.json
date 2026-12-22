@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-RES-045-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Austin_Community_College_Highland_Mall_Campus_4.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Austin_Community_College_Highland_Mall_Campus_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Austin Community College Highland Mall Campus 4.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Kurt Kaiser",
+  "credit": "Own work",
+  "dateCreated": "2017-06-29",
+  "description": "classroom",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "3bd119b241a797f6bd93354a4b792523ad3f19a00a21883adc8461e9e6aaad00",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "3bd119b241a797f6bd93354a4b792523ad3f19a00a21883adc8461e9e6aaad00",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

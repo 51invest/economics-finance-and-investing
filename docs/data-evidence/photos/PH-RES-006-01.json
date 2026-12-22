@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-RES-006-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:USGS_Earth_Explorer_screen_shot_showing_Data_Sets_to_search_example_(96842).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/USGS_Earth_Explorer_screen_shot_showing_Data_Sets_to_search_example_%2896842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:USGS Earth Explorer screen shot showing Data Sets to search example (96842).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Figure developed by Greg Vaughan. Yellowstone Volcano Observatory",
+  "credit": "USGS Earth Explorer screen shot showing Data Sets to search example",
+  "dateCreated": "2021-10-02 23:59:59",
+  "description": "USGS Earth Explorer screen shot showing example of selecting the Data Sets to search.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "be29a4051f80764fb8e1f738ef0ff1cc892a31857052396a9dd32fa66d987d08"
+}

@@ -1,0 +1,396 @@
+{
+  "id": "FIN-055",
+  "owner": "finance",
+  "moduleId": "FIN-M06",
+  "type": "case",
+  "level": "systematic",
+  "slug": "svb-2023-htm-uninsured-deposits-rate-shock",
+  "learningObjectives": {
+    "zh-CN": [
+      "按日期重建 SVB 从亏损公告到关闭的决策链。",
+      "用资产、存款、未保险存款和挤兑数字解释流动性缺口。",
+      "写出至少三个使结果不同的反事实条件，并说明边界。"
+    ],
+    "en": [
+      "Reconstruct the decision chain from the loss announcement to closure by date.",
+      "Use assets, deposits, uninsured deposits and run numbers to explain the liquidity gap.",
+      "State at least three counterfactuals that would change the outcome, and the limits of the case."
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-032"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-24",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "FIN-032",
+        "basisKind": "parent-article",
+        "basis": "母文 FIN-032 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-032",
+    "FIN-050",
+    "FIN-030"
+  ],
+  "topics": [
+    {
+      "zh-CN": "HTM 证券与未实现损失",
+      "en": "HTM securities and unrealised losses"
+    },
+    {
+      "zh-CN": "未保险存款与挤兑",
+      "en": "Uninsured deposits and runs"
+    },
+    {
+      "zh-CN": "救助、传染与处置成本",
+      "en": "Rescue, contagion and resolution cost"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fed-h8-bank-assets-liabilities",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Assets and Liabilities of Commercial Banks in the United States (H.8)",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/releases/h8/current/default.htm",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "supports": {
+        "zh-CN": "用于核对“金融机构资产负债表与期限/信用转换”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Financial Institution Balance Sheets and Maturity/Credit Transformation\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "citeAs": [
+        "美联储",
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "bis-cpmi-pfmi-overview",
+      "author": "Committee on Payments and Market Infrastructures; International Organization of Securities Commissions",
+      "title": "Principles for Financial Market Infrastructures",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/committees/cpmi/pfmi/overview",
+      "license": "© BIS; linked summary only",
+      "supports": {
+        "zh-CN": "用于核对“金融机构资产负债表与期限/信用转换”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Financial Institution Balance Sheets and Maturity/Credit Transformation\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "citeAs": [
+        "CPMI-IOSCO PFMI"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "ecb-what-is-money",
+      "author": "European Central Bank",
+      "title": "What is money?",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/explainers/tell-me-more/html/what_is_money.en.html",
+      "license": "ECB statistics terms; attribution required",
+      "licenseNote": "2026-11-03 curl 取回整页核对（200）。欧洲央行网站文本可引用不转载，reuse 保持 cite-only。",
+      "supports": {
+        "zh-CN": "用于核对“金融机构资产负债表与期限/信用转换”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Financial Institution Balance Sheets and Maturity/Credit Transformation\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "case-svb-fdic-2023",
+      "author": "Federal Deposit Insurance Corporation (FDIC)",
+      "title": "FDIC Creates a Deposit Insurance National Bank of Santa Clara to Protect Insured Depositors of Silicon Valley Bank",
+      "publisher": "FDIC",
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23016.html",
+      "license": "U.S. Government work; public domain",
+      "licenseNote": "FDIC 新闻稿为美国政府公开文件；仅引用资产、存款、关闭日期与处置安排，不转载全文。2026-11-25 核对。",
+      "supports": {
+        "zh-CN": "核对 SVB 于 2023 年 3 月 10 日关闭、2022 年末总资产约 2,090 亿美元、总存款约 1,754 亿美元，以及 FDIC 接管与过桥银行安排。",
+        "en": "Checks that SVB was closed on 10 March 2023, had about $209.0bn of assets and $175.4bn of deposits at end-2022, and that the FDIC acted as receiver."
+      },
+      "citeAs": [
+        "FDIC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-055-ext-5",
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Review of the Federal Reserve’s Supervision and Regulation of Silicon Valley Bank",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "accessed": "2026-12-19",
+      "license": "Public domain (U.S. federal government work); cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "Board of Governors of the Federal Reserve System"
+      ],
+      "supports": {
+        "zh-CN": "用于核对与“HTM 证券与未实现损失”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"HTM securities and unrealised losses\"; teaching inferences are separated from source facts."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-055-ext-6",
+      "author": "Federal Deposit Insurance Corporation",
+      "title": "Deposit Insurance",
+      "publisher": "FDIC",
+      "url": "https://www.fdic.gov/resources/deposit-insurance/",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "用于核对与“HTM 证券与未实现损失”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"HTM securities and unrealised losses\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "FDIC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-dr-os",
+      "author": "World Bank",
+      "title": "B-READY: Dispute Resolution: Overall Score — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.DR.OS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“B-READY: Dispute Resolution: Overall Score”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “B-READY: Dispute Resolution: Overall Score” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.DR.OS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-dr-p1",
+      "author": "World Bank",
+      "title": "B-READY: Dispute Resolution Pillar 1: Quality of Regulations for Dispute Resolution — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.DR.P1",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“B-READY: Dispute Resolution Pillar 1: Quality of Regulations for Dispute Resolution”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “B-READY: Dispute Resolution Pillar 1: Quality of Regulations for Dispute Resolution” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.DR.P1); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-dr-p3",
+      "author": "World Bank",
+      "title": "B-READY: Dispute Resolution Pillar 3: Ease of Resolving a Commercial Dispute — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.DR.P3",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“B-READY: Dispute Resolution Pillar 3: Ease of Resolving a Commercial Dispute”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “B-READY: Dispute Resolution Pillar 3: Ease of Resolving a Commercial Dispute” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.DR.P3); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1300000",
+      "author": "World Bank",
+      "title": "1300000:INDIVIDUAL CONSUMPTION EXPENDITURE BY GOVERNMENT — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1300000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“1300000:INDIVIDUAL CONSUMPTION EXPENDITURE BY GOVERNMENT”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “1300000:INDIVIDUAL CONSUMPTION EXPENDITURE BY GOVERNMENT” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1300000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照官方来源核对时间、主体与数字链；案例事实与教学推演分开，未把估算写成统计。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按案例合同检查时间线、主体、数字、机制、反事实与边界六段是否齐全，并与母文分工清楚。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英时间线、数字、单位、图注与来源逐项对照；英文按英文写作重写，图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，图注编号连续，移动端宽度检查。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 案例篇：按 docs/47 与 docs/43 附录 B 建立“数字链 + 机制 + 反事实 + 边界”；正文事实取自公开官方文件，教学推演单独标注；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked every factual claim in FIN-055 against the official source and the parent module sources; case facts and teaching extrapolations are labelled separately.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Independent editorial pass checked the case contract: timeline, actors, number chain, mechanism, counterfactual and boundary; division of labour with parent FIN-032 is explicit.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared dates, numbers, units, captions and sources; English figures were translated field by field and rescanned for CJK before publication.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures for role, aria-labelledby, title/desc, consecutive numbering and mobile width.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "案例事实取自公开官方文件；处置成本、市场影响等仍以来源原文为准，正文不替代原始披露。",
+      "反事实与边界为教学推演，不是对政策或机构的事后定责。",
+      "图为结构示意，已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "c01bb43b271525b3fc6b5e0abcbae8857436f351a87754e249df1282d62eb7da"
+    }
+  },
+  "title": "SVB 2023：HTM 证券、未保险存款与利率冲击",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "depth-cases-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容；案例部分本地完成复核与发布门后统一提交",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

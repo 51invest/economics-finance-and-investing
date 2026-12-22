@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-011-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Shruthii.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Shruthii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Shruthii.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Shruthi Giridharan",
+  "credit": "Own work",
+  "dateCreated": "2018-02-14 20:59:48",
+  "description": "सेल का निर्माण",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "18bee3cd360cdce20b0e94ba757dca59625c03ee3ee6f50a679787677da230da"
+}

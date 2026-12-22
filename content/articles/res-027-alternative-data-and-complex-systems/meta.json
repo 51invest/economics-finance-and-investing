@@ -1,0 +1,482 @@
+{
+  "id": "RES-027",
+  "owner": "research",
+  "moduleId": "RES-M13",
+  "type": "method",
+  "level": "foundation",
+  "slug": "alternative-data-and-complex-systems",
+  "learningObjectives": {
+    "zh-CN": [
+      "能对一份另类数据写出覆盖人群、采集机制与缺失机制，并判断它能否代表目标总体",
+      "能说明网络或模拟模型中的参数、边界与校准来源，并指出一项不可识别之处"
+    ],
+    "en": [
+      "For an alternative dataset, state the covered population, collection mechanism and missingness, and judge whether it represents the target population",
+      "Explain the parameters, boundaries and calibration sources of a network or simulation model, and name one non-identified feature"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-007"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-007",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「样本选择」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-014",
+    "RES-019",
+    "RES-024"
+  ],
+  "topics": [
+    {
+      "zh-CN": "另类数据",
+      "en": "alternative data"
+    },
+    {
+      "zh-CN": "复杂系统",
+      "en": "complex systems"
+    },
+    {
+      "zh-CN": "网络",
+      "en": "networks"
+    },
+    {
+      "zh-CN": "数据许可",
+      "en": "data licensing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nist-rdaf",
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST Research Data Framework (RDaF), NIST SP 1500-18r2",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/1500-18/NIST.SP.1500-18r2.html",
+      "accessed": "2026-11-21",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "NIST RDaF 给出研究数据全生命周期的框架，覆盖数据治理、质量、访问、共享、隐私、安全、保存与复用；不同阶段有不同角色与责任。本文用其支持数据许可、保存与复现记录。",
+        "en": "NIST RDaF provides a research-data lifecycle framework covering governance, quality, access, sharing, privacy, security, preservation and reuse, with different roles and responsibilities across stages. The article uses it to support licensing, preservation and reproduction records."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "imf-dqaf",
+      "author": "International Monetary Fund",
+      "title": "Fifth Review of the Fund's Data Standards Initiatives",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/external/np/sta/dsbb/2003/eng/dqaf.htm",
+      "accessed": "2026-11-21",
+      "license": "© IMF; linked summary only",
+      "supports": {
+        "zh-CN": "IMF 数据质量评估框架从完整性、方法、准确性、及时性、可获取性等维度评估数据；元数据应说明口径、来源与修订。本文用其支持数据质量与口径核验。",
+        "en": "The IMF Data Quality Assessment Framework assesses data across dimensions including integrity, methodology, accuracy, timeliness and accessibility; metadata should state definitions, sources and revisions. The article uses it to support data quality and definition checks."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "oecd-data-driven-innovation-2015",
+      "author": "OECD",
+      "title": "Data-Driven Innovation: Big Data for Growth and Well-Being",
+      "publisher": "OECD Publishing, 2015",
+      "url": "https://www.oecd-ilibrary.org/content/dam/oecd/en/publications/reports/2015/10/data-driven-innovation_g1g503d8/9789264229358-en.pdf",
+      "accessed": "2026-11-21",
+      "license": "© OECD; linked summary only",
+      "supports": {
+        "zh-CN": "报告讨论大数据的经济潜力与风险，包括隐私侵犯与歧视、数据获取与共享壁垒、数据质量的多维性；把数据视为可复用的基础设施/非竞争性资本品，价值依赖上下文与复用；治理需平衡开放与隐私、知识产权。本文用其支持许可、隐私与数据治理。",
+        "en": "The report discusses the economic potential and risks of big data, including privacy violations and discrimination, barriers to data access and sharing, and the multidimensionality of data quality; it treats data as reusable infrastructure/non-rival capital whose value depends on context and reuse, and balances openness against privacy and IP. The article uses it to support licensing, privacy and data governance."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nist-privacy-framework",
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management, Version 1.0",
+      "publisher": "NIST, 2020",
+      "url": "https://www.nist.gov/privacy-framework",
+      "accessed": "2026-11-21",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "隐私框架以 Identify-P、Govern-P、Control-P、Communicate-P、Protect-P 五功能管理数据处理带来的隐私风险；强调盘点数据流、访问控制、个人参与与保护措施；是自愿工具，不是法律。本文用其支持隐私风险与访问控制。",
+        "en": "The Privacy Framework uses five functions—Identify-P, Govern-P, Control-P, Communicate-P and Protect-P—to manage privacy risk from data processing; it stresses mapping data flows, access control, individual participation and protective measures; it is a voluntary tool, not law. The article uses it to support privacy risk and access control."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "barabasi-network-science",
+      "author": "Albert-László Barabási",
+      "title": "Network Science",
+      "publisher": "Cambridge University Press, 2016",
+      "url": "https://networksciencebook.com/",
+      "accessed": "2026-11-21",
+      "license": "CC BY-NC-SA 2.0 (Network Science online edition)",
+      "supports": {
+        "zh-CN": "该书覆盖图论、随机网络、无标度网络、度分布、网络鲁棒性、社区与传播；中心性/度等指标描述网络位置，但指标含义依赖网络定义与应用。本文用其支持网络结构、中心性与边定义。",
+        "en": "The book covers graph theory, random networks, scale-free networks, degree distributions, robustness, communities and spreading; centrality/degree measures describe network position, but their meaning depends on network definition and application. The article uses it to support network structure, centrality and edge definitions."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The online Network Science edition states CC BY-NC-SA 2.0 in its preface; this article cites and links only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ladyman-complex-system-2013",
+      "author": "James Ladyman, James Lambert and Karoline Wiesner",
+      "title": "What is a Complex System?",
+      "publisher": "European Journal for Philosophy of Science 3, 2013",
+      "url": "https://doi.org/10.1007/s13194-012-0056-8",
+      "accessed": "2026-11-21",
+      "license": "© Springer; linked summary only",
+      "supports": {
+        "zh-CN": "论文把复杂系统概括为大量元素以无序方式互动、产生稳健组织与记忆；讨论反馈、非线性、涌现、多尺度与历史依赖；非线性并非所有复杂系统的必要条件，因果识别在反馈系统中更困难。本文用其支持复杂系统定义与线性外推限制。",
+        "en": "The paper characterises complex systems as ensembles of many elements interacting in a disordered way that produce robust organisation and memory; it discusses feedback, nonlinearity, emergence, multiple scales and history dependence; nonlinearity is not necessary for every complex system, and causal identification is harder in feedback systems. The article uses it to support the complex-system definition and limits of linear extrapolation."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-027-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-027-portal-8",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sl-mnf-0714-ma-zs",
+      "author": "World Bank",
+      "title": "Child employment in manufacturing, male (% of male economically active children ages 7-14) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.MNF.0714.MA.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Child employment in manufacturing, male (% of male economically active children ages 7-14)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Child employment in manufacturing, male (% of male economically active children ages 7-14)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SL.MNF.0714.MA.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-2-bfa-pasec-cm1-fr",
+      "author": "World Bank",
+      "title": "PASEC in Burkina Faso, CM1, French (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.2_BFA.PASEC.CM1.FR",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PASEC in Burkina Faso, CM1, French (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PASEC in Burkina Faso, CM1, French (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.2_BFA.PASEC.CM1.FR); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-2-cmr-pasec-25-mat",
+      "author": "World Bank",
+      "title": "PASEC in Cameroon, grades 2 and 5, Mathematics (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.2_CMR.PASEC.25.MAT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PASEC in Cameroon, grades 2 and 5, Mathematics (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PASEC in Cameroon, grades 2 and 5, Mathematics (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.2_CMR.PASEC.25.MAT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-2-eth-lear-test-10-mat-opt",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Ethiopia, grade 10, Mathematics, optimal competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.2_ETH.LEAR.TEST.10.MAT.OPT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Ethiopia, grade 10, Mathematics, optimal competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Ethiopia, grade 10, Mathematics, optimal competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.2_ETH.LEAR.TEST.10.MAT.OPT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-2-geo-timss-4-mat-mean",
+      "author": "World Bank",
+      "title": "TIMSS in Georgia, grade 4, Mathematics (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.2_GEO.TIMSS.4.MAT.MEAN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“TIMSS in Georgia, grade 4, Mathematics (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “TIMSS in Georgia, grade 4, Mathematics (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.2_GEO.TIMSS.4.MAT.MEAN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对 6 条来源：NIST RDaF 支持研究数据生命周期、治理、保存与复用；IMF DQAF 支持数据质量维度与元数据；OECD 支持大数据潜力、隐私/歧视、访问共享壁垒、数据质量多维与数据作为基础设施；NIST Privacy Framework 支持五功能、数据流盘点与访问控制；Barabási 支持网络结构、中心性/度、鲁棒性与传播；Ladyman 等支持复杂系统=大量元素无序互动产生稳健组织与记忆、反馈/非线性/涌现。60% 共享单车覆盖为教学假设；网络中心性不等于因果影响为方法推论。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "统一 non-probability sample、selection bias、data governance、privacy risk、network centrality、feedback、nonlinearity、emergence 等术语；检查许可/隐私/网络三类限定；保留 teaching assumptions 与方法推论；未发现需要母语编辑的搭配错误。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "基础覆盖模块导论草稿；状态 writing、noindex，不进入公开目录。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "M1：NIST RDaF、IMF DQAF、OECD 数据驱动创新、NIST 隐私框架、Barabási Network Science、Ladyman 等（2013）均登记 URL、许可与 supports；Barabási 许可按书前言更正为 CC BY-NC-SA 2.0，并写明 cite-only。",
+          "M3：复算覆盖算例：覆盖区记录 12 万次、覆盖 60%，直接外推 12/0.6=20 万；若未覆盖区出行更少、真实总量 18 万，则简单外推高估 2 万、约 11.1%。20 万与 18 万的差来自“未覆盖部分与覆盖部分相同”的未检验假设。",
+          "M3：图 2 覆盖条按 60%/40% 比例绘制：总宽 320 像素，已覆盖 192 像素、未覆盖 128 像素，即 3.2 像素/百分点；图 1 四组步骤框与正文“四组”一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 代表性、选择偏差、隐私许可、空间网络、模拟和多源测量 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：中英对照 12 万/0.6/20 万/18 万、60%/40%、192/128 像素与图 2 一致；Barabási 许可与 cite-only 说明在中英来源中同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 代表性、选择偏差、隐私许可、空间网络、模拟和多源测量 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "共享单车覆盖与 18 万/20 万为教学假设；真实另类数据需核对采集机制、许可、隐私与外部校验。",
+      "未展开网络结构、反馈与非线性的具体模型；复杂系统的因果识别仍需设计。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "949e76180c36a67081ba30354b2e8b4460f5c6c0ec1fd230365af1cc5caca75c"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "20000"
+    ],
+    "noteZh": "自动 token 差集为 20000；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

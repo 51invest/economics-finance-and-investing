@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-RES-039-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Student_using_desktop_computer_at_CIJEF_in_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Student using desktop computer at CIJEF in 2004.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Syced",
+  "credit": "Own work",
+  "dateCreated": "2022-01-12",
+  "description": "Student using desktop computer at CIJEF in 2004",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1080px thumbnail",
+  "downloadedSha256": "78a7124b0b0a456da51c384ef91510ebf798832a7e584cb3709fb16db09d022d",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "78a7124b0b0a456da51c384ef91510ebf798832a7e584cb3709fb16db09d022d",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

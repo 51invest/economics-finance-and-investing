@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-MKT-011-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Mhanguramine.JPG",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Mhanguramine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Mhanguramine.JPG",
+  "institution": "Wikimedia Commons",
+  "author": "Gregory Dowo",
+  "credit": "Own work",
+  "dateCreated": "2011-03-05",
+  "description": "The Miriam plant of Mhangura Copper Mine. (closed)",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "59f1bbf9c083b3799e10be7ddb5cdcd0d6048caf8b497f458ae40abd03f24b99",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "59f1bbf9c083b3799e10be7ddb5cdcd0d6048caf8b497f458ae40abd03f24b99",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

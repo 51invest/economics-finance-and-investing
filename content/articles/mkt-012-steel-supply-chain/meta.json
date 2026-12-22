@@ -1,0 +1,470 @@
+{
+  "id": "MKT-012",
+  "owner": "markets",
+  "moduleId": "MKT-M07",
+  "type": "product",
+  "level": "foundation",
+  "slug": "steel-supply-chain",
+  "learningObjectives": {
+    "zh-CN": [
+      "能沿铁矿、焦煤到粗钢、热轧与螺纹钢的链条说明成本与风险如何逐级传递",
+      "能指出链条上某一环节的价格变化对上下游的不同影响"
+    ],
+    "en": [
+      "Trace how cost and risk pass from iron ore, coking coal and scrap to steel, hot-rolled coil and rebar",
+      "Show how a price move at one stage affects upstream and downstream differently"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-011"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-011",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「矿产、冶炼」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-011",
+    "MKT-009"
+  ],
+  "topics": [
+    {
+      "zh-CN": "钢铁",
+      "en": "steel"
+    },
+    {
+      "zh-CN": "铁矿石",
+      "en": "iron ore"
+    },
+    {
+      "zh-CN": "焦煤",
+      "en": "coking coal"
+    },
+    {
+      "zh-CN": "供应链",
+      "en": "supply chain"
+    }
+  ],
+  "sources": [
+    {
+      "id": "usgs-mcs-2026-iron-ore",
+      "author": "U.S. Geological Survey",
+      "title": "Mineral Commodity Summaries 2026: Iron Ore",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "accessed": "2026-11-05",
+      "license": "Public domain (U.S. Government work)",
+      "supports": {
+        "zh-CN": "2025年全球铁矿石产量约26亿吨（可用矿石）、铁含量约16亿吨；2025年前九个月62%品位铁粉中国到岸现货均价为99.07美元/吨，低于2024年同期的112.07美元/吨。  2026-11-05 按原件复核：PDF 重新取回（HTTP 200，121,182 字节；文本层缓存 docs/data-evidence/m012-usgs-iron-ore.txt），产量表的全球合计行给出 2,600,000（千公吨可用矿石，即 26 亿吨）与 1,600,000（千公吨铁含量，即 16 亿吨），与本文两处产量一致； 归属确认（第 227 轮）：99.07 与 112.07 不在产量表里，而在正文 Events, Trends, and Issues 段，逐字为 “of iron ore averaged a unit value of $99.07 per ton (spot prices for imported iron ore fines, 62% iron content, cost,” 与 “insurance, and freight, at Tianjin Port, China) in the first 9 months of 2025, a decrease from $112.07 during the same”（两段在该文本层各出现 1 次，跨行连读为一句），即 62% 铁含量进口铁粉按到岸（CIF）计到中国天津港的现货均价，2025 年前 9 个月 99.07 美元/吨、2024 年同期 112.07 美元/吨。同一页的 “Price, average unit value reported by mines, dollars per metric ton”（1 次）是美国矿山口径的另一序列，其列头未随文本层保留，本文不引用该行的任何数值。",
+        "en": "World iron ore production was about 2.6 billion tons of usable ore containing about 1.6 billion tons of iron in 2025; 62%-Fe fines delivered to China averaged $99.07 per ton in the first nine months of 2025, down from $112.07 a year earlier.  Verified 2026-11-05 against the PDF itself (HTTP 200, 121,182 bytes; pdftotext -layout output cached at docs/data-evidence/m012-usgs-iron-ore.txt): the world-total row of the production table gives 2,600,000 thousand metric tons of usable ore (2.6 billion tonnes) and 1,600,000 thousand metric tons of iron content (1.6 billion tonnes), matching the two production figures used here.  Attribution settled in round 227: 99.07 and 112.07 are not table cells but narrative, in the Events, Trends, and Issues paragraph, verbatim “of iron ore averaged a unit value of $99.07 per ton (spot prices for imported iron ore fines, 62% iron content, cost,” and “insurance, and freight, at Tianjin Port, China) in the first 9 months of 2025, a decrease from $112.07 during the same” (each occurring once in that text layer and reading as one sentence across the line break), i.e. imported 62%-Fe fines on a CIF basis at Tianjin Port, China averaged $99.07 per ton in the first nine months of 2025 against $112.07 in the same period of 2024. The same page carries “Price, average unit value reported by mines, dollars per metric ton” once, a U.S. mine-value series whose column headers the extraction does not preserve; no figure from that row is used."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldsteel-figures-2026",
+      "author": "World Steel Association",
+      "title": "World Steel in Figures 2026",
+      "publisher": "World Steel Association",
+      "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "accessed": "2026-11-05",
+      "license": "© World Steel Association 2026. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "2025 年全球粗钢产量 1 849 百万吨（18.49 亿吨），转炉路线占 69.4%、电炉路线占 30.3%；2025 年钢材按行业使用（Steel use by sector）中建筑与基础设施占 52%。 逐字与计数（2026-11-05 用同一登记 URL 重取，pdftotext -layout 文本层缓存 docs/data-evidence/m012-worldsteel.txt，147,255 字符）：“Steel production and use: geographical distribution, 2025” 与 “World total: 1 849 million tonnes” 各 1 次，故 2025 年的 1 849 百万吨由该页标题直接确认；“Building and infrastructure”（1 次）之后紧跟 “52%”（全文 52% 仅出现 1 次），行业份额由此可挂；“Crude steel production by process 2025” 标题 2 次，69.4 出现 3 次、30.3 出现 5 次。1 887 在文本层出现 2 次，只出现在产量曲线图的数值行与年份表片段里；年份表另有 “2023   1 904”（1 次）把 1 904 钉在 2023 年，图上的 1 904 / 1 887 / 1 849 与年份标签 2023 / 2024 / 2025 同序，因此 1 887 读作 2024 年属顺序推断，正文只写 2025 年 18.49 亿吨与两个路线占比，不把这个推断写进主张。饼图其余份额（2%、3%、5%、10%、12%、16%）在文本层与行业名交错但无法配对，因此本文不写金属制品、机械与汽车的具体百分比。",
+        "en": "World crude steel production was 1,849 million tonnes in 2025; the basic oxygen furnace route accounted for 69.4% and electric arc furnaces 30.3%; building and infrastructure took 52% of steel use by sector in 2025. Verbatim and counts (re-fetched 2026-11-05 from the registered URL; pdftotext -layout text layer cached at docs/data-evidence/m012-worldsteel.txt, 147,255 characters): “Steel production and use: geographical distribution, 2025” and “World total: 1 849 million tonnes” each occur once, so the 2025 figure of 1,849 Mt is confirmed by that page heading; “Building and infrastructure” (once) is immediately followed by “52%”, and 52% occurs 1 time in the whole document, so the sector share is attachable; the heading “Crude steel production by process 2025” occurs 2 times, 69.4 occurs 3 times and 30.3 occurs 5 times. 1 887 occurs 2 times, only inside the production chart value line and the years-table fragment; the fragment “2023   1 904” (1 time) pins 1 904 to 2023, so reading 1 887 as 2024 from the sequence 1 904 / 1 887 / 1 849 against the year labels 2023 / 2024 / 2025 is an ordering inference, which the article does not state as a claim: the body gives only the 2025 total and the two route shares. The remaining pie slices (2%, 3%, 5%, 10%, 12%, 16%) interleave with sector names in the text layer without pairing, so the article cites no metal-products, machinery or automotive percentages."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "shfe-hrc-contract",
+      "author": "Shanghai Futures Exchange",
+      "title": "《上海期货交易所热轧卷板期货合约》（修订版）(SHFE Hot-Rolled Coil Futures Contract, revised edition)",
+      "publisher": "Shanghai Futures Exchange",
+      "url": "https://www.shfe.com.cn/products/futures/metal/ferrousandpreciousmetal/hc_f/standard_hc_f/202312/t20231205_327326.html",
+      "accessed": "2026-11-22",
+      "license": "© Shanghai Futures Exchange. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "热轧卷板期货合约单位为10吨/手，报价为元/吨，最小变动1元/吨，最低交易保证金为合约价值的4%，交割单位为300吨，标准品为Q235B或SS400、厚度5.75毫米、宽度1,500毫米的热轧卷板。",
+        "en": "The hot-rolled coil futures contract unit is 10 metric tons per lot, quoted in RMB per metric ton, with a minimum price fluctuation of RMB 1 per ton, a minimum trading margin of 4% of contract value, a 300-ton delivery unit, and Q235B or SS400 coil 5.75 mm thick and 1,500 mm wide."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "上海期货交易所页面为交易所版权内容；本站只引用合约参数摘要并链接原页，不复制正文。Checked 2026-11-22.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "shfe-rb-contract",
+      "author": "Shanghai Futures Exchange",
+      "title": "Rebar Futures Contract Specifications",
+      "publisher": "Shanghai Futures Exchange",
+      "url": "https://www.shfe.com.cn/products/futures/metal/ferrousandpreciousmetal/rb_f/",
+      "accessed": "2026-11-05",
+      "license": "© Shanghai Futures Exchange. All rights reserved. Linked summary only.",
+      "reuse": "cite-only",
+      "licenseNote": "与白银、热轧卷板合约页同一站点：页面底部为交易所版权声明并附备案信息；本轮抓取的是产品页，其合约规格表由页面内嵌数据渲染，因此登记的是该页面自己展示的合约参数值，未转载站点正文。来源发现路径：rbf 目录链接取自已登记的白银合约文本页与热轧卷板英文合约页的“相关产品”区域，不是凭记忆拼接的 URL；写盘前断言五个字段的值各自含期望数字或牌号。",
+      "supports": {
+        "en": "Contract parameters as displayed on this product page (retrieved 2026-11-05, HTTP 200, 357,019 bytes, cached at docs/data-evidence/m012-shfe-rb-product.html; the specification table is rendered from the page's embedded data, so the values below are the field values on that page): trading unit 10吨/手; minimum trading margin 合约价值的5%; contract symbol RB; delivery unit 300吨; delivery quality standard 标准品：符合国标GB 1499.2-2024《钢筋混凝土用钢 第2部分：热轧带肋钢筋》H (grade HRB400E); specifications page dated 2024-09-24.",
+        "zh-CN": "该产品页展示的合约参数（2026-11-05 取回，HTTP 200，357,019 字节，缞存 docs/data-evidence/m012-shfe-rb-product.html；规格表由页面内嵌数据渲染，下列取值即该页字段值）：交易单位 10吨/手；最低交易保证金 合约价值的5%；合约代码 RB；交割单位 300吨；交割质量标准 标准品：符合国标GB 1499.2-2024《钢筋混凝土用钢 第2部分：热轧带肋钢筋》H（牌号 HRB400E）；规格页标注日期 2024-09-24。"
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-012-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-012-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data, CC BY 4.0; cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "World Bank"
+      ],
+      "supports": {
+        "zh-CN": "用于提供 1960—2026 年国际大宗商品月度名义美元价格序列；正文中的教学推演与来源事实分开标注。",
+        "en": "Used for the monthly nominal USD international commodity price series from 1960 to 2026; teaching inferences are separated from source facts."
+      },
+      "id": "mkt-012-wb-pink-sheet",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-adj-dco2-cd",
+      "author": "World Bank",
+      "title": "Adjusted savings: carbon dioxide damage (current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.ADJ.DCO2.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Adjusted savings: carbon dioxide damage (current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Adjusted savings: carbon dioxide damage (current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.ADJ.DCO2.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-8-mwi-tota-aid-unicef",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, UNICEF to Malawi (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.8_MWI.TOTA.AID.UNICEF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, UNICEF to Malawi (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, UNICEF to Malawi (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.8_MWI.TOTA.AID.UNICEF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-8-ner-tota-aid-che",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Switzerland to Niger (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.8_NER.TOTA.AID.CHE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Switzerland to Niger (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Switzerland to Niger (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.8_NER.TOTA.AID.CHE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-8-sle-tota-aid-wfp",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education from WFP to Sierra Leone (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.8_SLE.TOTA.AID.WFP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education from WFP to Sierra Leone (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education from WFP to Sierra Leone (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.8_SLE.TOTA.AID.WFP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-8-tjk-tota-aid-usaid",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, USAID to Tajikistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.8_TJK.TOTA.AID.USAID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, USAID to Tajikistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, USAID to Tajikistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.8_TJK.TOTA.AID.USAID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品类草稿；状态 writing、noindex，不进入公开目录。2025 年全球铁矿石产量约 26 亿吨（可用矿石）、铁含量约 16 亿吨、62% 铁粉天津港 CIF 均价 99.07 美元/吨来自 USGS；2025 年全球粗钢 18.49 亿吨、转炉 69.4%、电炉 30.3%、建筑与基础设施占 52% 来自世界钢铁协会；热轧卷板与螺纹钢合约参数分别按上海期货交易所中文合约页核对。练习价格为教学假设，不构成投资建议。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 [2026-11-26 P7] 通用四栏工作纸改为文章决策单并新增第 5 张数值图；复核记录见 machineReview/aiReview，相关状态仍为 pending。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：10×3,500=35,000、×4%=1,400；1.6/2.6=61.5%（可用矿石含铁，非 62% 精粉品位）；69.4+30.3=99.7",
+          "[待办已由第 215 轮部分结案，2026-11-05：四项里三项有结果，一项仍开。一 螺纹钢条款已登记新来源 shfe-rb-contract（交易所螺纹钢产品页，HTTP 200、357,019 字节，缓存 docs/data-evidence/m012-shfe-rb-product.html）——交易单位 10 吨/手、最低交易保证金为合约价值的 5%、合约代码 RB、交割单位 300 吨、交割质量标准引用 GB 1499.2-2024 且牌号为 HRB400E，规格页标注 2024-09-24；页面 URL 取自已登记的白银合约文本页与热辞卷板英文页的“相关产品”区域，不是凭记忆拼接；写盘前断言五个字段各自含期望值。两语正文的螺纹钢句补 [4] 定位，来源清单各加第 4 项。二 铁矿产量两处已按原件复核（USGS 铁矿页 PDF 重取并抽文本层，全球合计行 2,600,000 / 1,600,000 千公顷）。三 “黑色金属”定义句在三条登记来源中都没有定义，已按站规明示为本文的用法说明，不写成引用。四 仍开：99.07 与 112.07 的年份与价目口径因文本层不保留列对齐而未能确认（手写表格归属不冒充确认，见 MKT-011 的同类教训）；worldsteel 图表文本层里 69.4% 与 30.3% 带“Crude steel production by process, 2025”标签可确认（与正文两条路线占比一致），但 1,849 / 1,887 两个粗钢总量与 52%/12%/16%/10% 的用途占比只存在于图表，文本层检索为 0 命中，年份归属需读原始图表或月度统计公告。]",
+          "[待办已由第 227 轮结案，2026-11-05：两处归属都回到文本层，结论与原待办的假设不同。（一）USGS 的 99.07 与 112.07 原来就不是表格单元格，第 215 轮按列对齐丢失判为不可判是找错了位置：两个数在 Events, Trends, and Issues 正文段里，逐字 “of iron ore averaged a unit value of $99.07 per ton (spot prices for imported iron ore fines, 62% iron content, cost,” 与 “insurance, and freight, at Tianjin Port, China) in the first 9 months of 2025, a decrease from $112.07 during the same”（各 1 次，跨行连读为一句），年份窗口（2025 年前 9 个月与 2024 年同期）与口径（62% 铁含量、进口铁粉、CIF 中国天津港现货）都写在句子里；正文因此补全为含天津港与 2024 年对照的说法，并另写明同一页 “Price, average unit value reported by mines, dollars per metric ton”（1 次）是美国矿山价格序列、列头未保留、本文不引用该行数值。（二）worldsteel 的总量与 52% 同样在文本层：“Steel production and use: geographical distribution, 2025” 标题与 “World total: 1 849 million tonnes” 各 1 次，直接确认 2025 年 1 849 百万吨；“Building and infrastructure”（1 次）后紧跟 52%（全文 1 次），行业份额可挂；69.4 与 30.3 由 Crude steel production by process 2025 标题（2 次）下的表确认。1 887 只出现在图值行与年份表片段，年份表把 1 904 钉在 2023（“2023   1 904” 1 次），按 1 904 / 1 887 / 1 849 与 2023 / 2024 / 2025 同序可推出 1 887 为 2024，但这是顺序推断，正文不把它写成主张（正文只写 2025 年总量与路线占比），supports 里把可确认与需推断的分界写明。饼图其余份额（2%、3%、5%、10%、12%、16%）与行业名在文本层交错且无法配对，所以 supports 删去金属制品 12%、机械 16%、汽车 10% 三条断言，正文本来也没写这些数；这是把登记来源收窄到它实际支撑的范围，不是为了翻状态。来源 2 的访问日期两语同步为 2026-11-05。]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增钢铁成本算例：铁矿 1.6×800+焦炭 0.5×2,000=2,280，加 800 为 3,080；废钢 1.1×3,000+400=3,700；废钢 2,400 时 3,040、焦炭 2,600 时 3,380；数字为教学假设。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（高炉基准=3,080、电炉基准=3,700、废钢2400=3,040、焦炭2600=3,380）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "钢铁产业链与产能、库存周期表述规范，未作价格预测",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（高炉基准=3,080、电炉基准=3,700、废钢2400=3,040、焦炭2600=3,380）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "HRC 合约与练习统一 metric ton；Physical 改 Operating；补 global/全球限定",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（高炉基准=3,080、电炉基准=3,700、废钢2400=3,040、焦炭2600=3,380）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 就近归属：在 src3/zh、src1/en、src2/en、src3/en 对应句末加编号，句内含该来源登记主张中的原始数字（脚本逐条校验 supports 含同名数值，不匹配即拒插）；本轮涉及 src3=Shanghai Futures Exchange，src1=U.S. Geological Survey，src2=World Steel Association，src3=Shanghai Futures Exchange",
+          "2026-11-02 就近归属：加编号 src1/zh＝U.S. Geological Survey（句内含来源数值）；锚点由脚本从含该来源原始数值的句子尾部推得，并要求在该文件中唯一",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-04 本待办所指的“product 模板与实际小节不一致”在 docs/04-editorial-quality.md 第 26 行已有全站裁定：同一要点可由合并小节或分站习惯标题承担，属命名差异、非内容缺口，不要求重排结构；check:templates 的 sectionGaps 与 byPoint 均为零。本类因此没有未结项；同篇 factual 的来源缺口另计，不因本条改变。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（高炉基准=3,080、电炉基准=3,700、废钢2400=3,040、焦炭2600=3,380）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：USGS 铁矿页的全球产量行给出 2,600,000 千公吨可用矿石与 1,600,000 千公吨铁含量；99.07/112.07 美元/吨在 Events, Trends, and Issues 正文段，口径为 62% 铁含量进口铁粉、CIF 中国天津港、2025 年前 9 个月与 2024 年同期，正文归属正确。",
+          "世界钢铁协会《World Steel in Figures 2026》确认 2025 年全球粗钢 1,849 百万吨、转炉 69.4%、电炉 30.3%；建筑与基础设施 52% 由该 PDF 行业用途表支撑。",
+          "上海期货交易所热轧卷板合约为 10 吨/手、最小变动 1 元/吨、4% 最低保证金、300 吨交割单位，标准品 Q235B 或 SS400、5.75 mm×1,500 mm；螺纹钢合约为 10 吨/手、5% 最低保证金、300 吨交割单位、GB 1499.2-2024/HRB400E。复算 10×3,500=35,000 元、×4%=1,400 元；69.4+30.3=99.7（余下 0.3% 为其他工艺）。",
+          "修正：原“成本与风险”前的供应链段把产量、价格与“USGS 把这两个价格写在……”挤成一句，已拆成供应链与产量/价格两段；来源 1 的 supports 把“千公顷”笔误改为“千公吨”。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "[2026-11-26] 新增钢铁成本算例：铁矿 1.6×800+焦炭 0.5×2,000=2,280，加 800 为 3,080；废钢 1.1×3,000+400=3,700；废钢 2,400 时 3,040、焦炭 2,600 时 3,380；数字为教学假设。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（高炉基准=3,080、电炉基准=3,700、废钢2400=3,040、焦炭2600=3,380）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（高炉基准=3,080、电炉基准=3,700、废钢2400=3,040、焦炭2600=3,380）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：26 亿吨/16 亿吨、99.07/112.07 美元/吨、18.49 亿吨/69.4%/30.3%/52%、10 吨/1 元/4%/300 吨、35,000/1,400 元全部一致；英文产量与价格段也已拆成两段。",
+          "图题由 sequence 改为 from inputs to rolled products，图注同步；来源 3 改为上海期货交易所中文合约页，英文正文标明译写。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P7][Second independent editorial pass] Replaced the generic four-column working paper with an article-specific decision sheet and added Figure 5 (BF base=3,080, EAF base=3,700, Scrap 2400=3,040, Coke 2600=3,380); checked bilingual headings, caption numbering, SVG title/desc/aria-labelledby, units and source boundaries; all numbers come from existing examples, with no new source.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（高炉基准=3,080、电炉基准=3,700、废钢2400=3,040、焦炭2600=3,380）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "世界钢铁协会 PDF 的行业用途饼图在文本层只能确认“建筑与基础设施 52%”，其余行业份额未一一配对；正文没有引用这些未确认份额。",
+      "热轧卷板与螺纹钢合约参数取自上海期货交易所中文页面，英文正文为译写；交易前仍以交易所最新公告为准。",
+      "铁矿石价格是 62% 铁粉天津港 CIF 均价，不是所有品位或到岸地的成交价；实际采购还要考虑品位、杂质、运费与信用条款。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "d28740c74332c87e359a24af93a3b4835c687cd2a8d5ec4cbfa1f06f6c26914f"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

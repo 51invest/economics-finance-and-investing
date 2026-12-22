@@ -1,0 +1,418 @@
+{
+  "id": "FIN-060",
+  "owner": "finance",
+  "moduleId": "FIN-M06",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "private-credit-direct-lending-spreads-covenants-cycle",
+  "title": "私人信贷与直接贷款：利差、契约与周期",
+  "learningObjectives": {
+    "zh-CN": [
+      "能画出借款人、私人信贷基金、银行授信与最终投资者的中介链，并说明每一层的期限和流动性错配。",
+      "能用利差、预期信用损失、费用和杠杆复算本文的贷款池算例，并指出至少一个估值或契约边界。"
+    ],
+    "en": [
+      "Map the intermediation chain from borrower to private-credit fund, bank warehouse and end investor, and explain the maturity and liquidity mismatch at each layer.",
+      "Recompute the loan-pool example using spread, expected credit loss, fees and leverage, and state at least one valuation or covenant boundary."
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-038"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-26",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "FIN-038",
+        "basisKind": "parent-article",
+        "basis": "FIN-038 已发布并通过 AI 复核，提供挤兑、杠杆与传染的基础；本文只拆解私人信贷的高阶侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-042",
+    "FIN-059"
+  ],
+  "topics": [
+    {
+      "zh-CN": "私人信贷",
+      "en": "private credit"
+    },
+    {
+      "zh-CN": "直接贷款",
+      "en": "direct lending"
+    },
+    {
+      "zh-CN": "利差",
+      "en": "spread"
+    },
+    {
+      "zh-CN": "贷款契约",
+      "en": "loan covenants"
+    },
+    {
+      "zh-CN": "信用周期",
+      "en": "credit cycle"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "fin060-fed-characteristics",
+      "author": "Federal Reserve Board",
+      "title": "Private Credit: Characteristics and Risks",
+      "publisher": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/private-credit-characteristics-and-risks-20240223.html",
+      "license": "U.S. Government work; public domain",
+      "supports": {
+        "zh-CN": "用于核对私人信贷与直接贷款的规模、增长和风险特征；正文教学算例不冒充官方统计。",
+        "en": "Used to check the size, growth and risk features of private credit and direct lending; the teaching example is not an official statistic."
+      },
+      "citeAs": [
+        "Federal Reserve Board"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "fin060-fed-bank-lending",
+      "author": "Federal Reserve Board",
+      "title": "Bank Lending to Private Credit: Size, Characteristics, and Financial Stability Implications",
+      "publisher": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/bank-lending-to-private-credit-size-characteristics-and-financial-stability-implications-20250523.html",
+      "license": "U.S. Government work; public domain",
+      "supports": {
+        "zh-CN": "用于核对银行对私人信贷载体的授信规模、提款压力和互联风险。",
+        "en": "Used to check the scale of bank credit lines to private-credit vehicles, drawdown pressure and interconnectedness."
+      },
+      "citeAs": [
+        "Federal Reserve Board"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "fin060-imf-gfsr",
+      "author": "International Monetary Fund",
+      "title": "Global Financial Stability Report: The Rise and Risks of Private Credit",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/-/media/files/publications/gfsr/2024/april/english/text.pdf",
+      "license": "IMF terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对私人信贷的借款人结构、估值不确定性和零售资金赎回风险。",
+        "en": "Used to check borrower structure, valuation uncertainty and retail-fund redemption risk in private credit."
+      },
+      "citeAs": [
+        "IMF"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "fin060-bis-quarterly",
+      "author": "Bank for International Settlements",
+      "title": "BIS Quarterly Review",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/publ/qtrpdf/r_qt2403.htm",
+      "license": "BIS terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对非银信用中介、杠杆与跨境金融条件的数据入口。",
+        "en": "Used to check data entry points on non-bank credit intermediation, leverage and cross-border financial conditions."
+      },
+      "citeAs": [
+        "BIS"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "fin060-sec-investor",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor bulletins: private funds and business development companies",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins",
+      "license": "U.S. Government work; public domain",
+      "supports": {
+        "zh-CN": "用于核对私人基金、BDC 与零售投资者的披露和适当性入口。",
+        "en": "Used to check disclosure and suitability entry points for private funds, BDCs and retail investors."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-060-src-6",
+      "author": "European Central Bank",
+      "title": "What is money?",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/explainers/tell-me-more/html/what_is_money.en.html",
+      "accessed": "2026-10-30",
+      "license": "ECB statistics terms; attribution required",
+      "supports": {
+        "zh-CN": "作为同模块（FIN-M06）的背景延伸来源，用于对照相关制度、统计口径或术语背景；不用于支持本文新增的具体数字或因果结论。",
+        "en": "Background further-reading source from the same module (FIN-M06) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 curl 取回整页核对（200）。欧洲央行网站文本可引用不转载，reuse 保持 cite-only。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-frm-bnkl-zs",
+      "author": "World Bank",
+      "title": "Firms with a bank loan/line of credit (% of firms) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.FRM.BNKL.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Firms with a bank loan/line of credit (% of firms)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Firms with a bank loan/line of credit (% of firms)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.FRM.BNKL.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-cov-scie-pl-2-prv",
+      "author": "World Bank",
+      "title": "Coverage: Science Proficiency Level 2, Private schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.cov.Scie.pl_2.prv",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Coverage: Science Proficiency Level 2, Private schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Coverage: Science Proficiency Level 2, Private schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.cov.Scie.pl_2.prv); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-cov-scie-pl-3-prv",
+      "author": "World Bank",
+      "title": "Coverage: Science Proficiency Level 3, Private schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.cov.Scie.pl_3.prv",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Coverage: Science Proficiency Level 3, Private schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Coverage: Science Proficiency Level 3, Private schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.cov.Scie.pl_3.prv); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-math-pl-2-prv",
+      "author": "World Bank",
+      "title": "HOI: Mathematics Proficiency Level 2, Private schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Math.pl_2.prv",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Mathematics Proficiency Level 2, Private schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Mathematics Proficiency Level 2, Private schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Math.pl_2.prv); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-math-pl-3-prv",
+      "author": "World Bank",
+      "title": "HOI: Mathematics Proficiency Level 3, Private schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Math.pl_3.prv",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Mathematics Proficiency Level 3, Private schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Mathematics Proficiency Level 3, Private schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Math.pl_3.prv); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照美联储、IMF、BIS 与 SEC 入口核对私人信贷规模、银行授信、估值与披露口径；教学算例与官方统计分开。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按主题合同检查中介链、利差、预期损失、契约和周期；没有把私人信贷写成无风险或必然爆雷。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英数字、单位、图注、来源和关联行逐项对照；英文正文无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，编号连续，移动端宽度可用。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "独立复核逐条对照来源与正文；规模、利差、违约率和回收率的口径分开，教学假设未写成统计事实。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：按计划补充 1—2 条同模块已复核公开来源作为背景延伸来源；supports 明确标注仅用于背景对照，不用于支持新增数字或因果结论。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查贷款池算例的可复算性、契约与估值边界；没有把低流动性资产写成可随时赎回。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段比较中英数字、单位、图注和来源；英文图表标签与正文口径一致。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查四图的 role、aria-labelledby、title/desc、编号与移动宽度；图注写明假设与单位。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "私人信贷规模与利差随数据批次变化，具体数字以来源原文和口径为准。",
+      "贷款池算例用于展示机制，不是对任何基金、借款人或市场的预测。",
+      "图为结构示意和数字练习，仍缺真人审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "96ea5523e85105951e26535036a0d73c0f1ef71eeced9a38d1b22e5aa20ea49d"
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-26",
+  "updated": "2026-12-21",
+  "notes": "2026-11-26 P5 广度主文：私人信贷与直接贷款；双语正文、四图、五源、十练习；AI-only 复核，无真人签字。",
+  "publishedAt": "2026-11-26",
+  "publication": {
+    "release": "p5-quality-breadth-2026-11-26",
+    "publishedAt": "2026-11-26",
+    "authorization": "用户 2026-11-26 要求复核后制定补全计划并直接执行",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

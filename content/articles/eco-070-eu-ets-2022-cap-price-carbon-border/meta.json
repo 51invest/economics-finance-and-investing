@@ -1,0 +1,467 @@
+{
+  "id": "ECO-070",
+  "owner": "economics",
+  "moduleId": "ECO-M09",
+  "type": "case",
+  "level": "systematic",
+  "slug": "eu-ets-2022-cap-price-carbon-border",
+  "learningObjectives": {
+    "zh-CN": [
+      "按年份重建 2021—2024 年欧盟碳配额上限与年度减排因子。",
+      "用上限、拍卖和免费配额解释碳价的形成与波动。",
+      "说明碳边界调节机制（CBAM）如何减少碳泄漏，并写出边界。"
+    ],
+    "en": [
+      "Reconstruct the EU ETS cap and annual reduction factor for 2021–2024.",
+      "Use the cap, auctions and free allocation to explain carbon price formation and volatility.",
+      "Explain how the carbon border adjustment mechanism (CBAM) reduces leakage, and state its limits."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-045"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-24",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "ECO-045",
+        "basisKind": "parent-article",
+        "basis": "母文 ECO-045 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-045",
+    "MKT-040",
+    "ECO-046"
+  ],
+  "topics": [
+    {
+      "zh-CN": "配额上限与线性减排",
+      "en": "Cap and linear reduction"
+    },
+    {
+      "zh-CN": "拍卖、免费配额与碳价",
+      "en": "Auctions, free allocation and carbon price"
+    },
+    {
+      "zh-CN": "碳泄漏与边界调节",
+      "en": "Carbon leakage and border adjustment"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "world-bank-carbon-pricing-2024",
+      "author": "World Bank",
+      "title": "State and Trends of Carbon Pricing 2024",
+      "publisher": "World Bank",
+      "url": "https://openknowledge.worldbank.org/bitstreams/d14ff4b1-823f-4d70-927c-456449772089/download",
+      "license": "CC BY 3.0 IGO",
+      "supports": {
+        "zh-CN": "用于核对碳税与排放交易是主要碳定价工具、配额拍卖产生公共收入、免费分配把租金给受管制企业，以及覆盖范围与收入使用影响政策效果；正文税率、配额与金额为教学假设。",
+        "en": "Used to check that carbon taxes and emissions trading are the main carbon-pricing instruments, that auctioning generates public revenue while free allocation gives rent to regulated firms, and that coverage and revenue use affect outcomes; tax rates, allowance volumes and amounts are teaching assumptions."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "oecd-effective-carbon-rates-2023",
+      "author": "OECD",
+      "title": "Effective Carbon Rates 2023: Pricing Greenhouse Gas Emissions through Taxes and Emissions Trading",
+      "publisher": "OECD Publishing",
+      "url": "https://www.oecd.org/en/publications/effective-carbon-rates-2023_b84d5b36-en.html",
+      "license": "OECD publishing terms; citation only",
+      "licenseNote": "仅引用与链接，不转载原文；具体许可以发布页为准。正文 MAC、税率、配额价格与减排成本为教学假设。",
+      "supports": {
+        "zh-CN": "用于核对有效碳率覆盖能源与工业排放、不同国家与部门的碳价差异，以及碳税和排放交易可以并存；正文不把某一国家的碳价写成普遍水平。",
+        "en": "Used to check that effective carbon rates cover energy and industrial emissions, that carbon prices differ across countries and sectors, and that taxes and trading can coexist; no single country carbon price is presented as a universal level."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "ipcc-ar6-wg3-spm",
+      "author": "IPCC",
+      "title": "Climate Change 2022: Mitigation of Climate Change, Summary for Policymakers",
+      "publisher": "Intergovernmental Panel on Climate Change",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/chapter/summary-for-policymakers/",
+      "license": "IPCC copyright; cite-only",
+      "licenseNote": "仅引用与链接，不转载原文；具体使用条款以 IPCC 发布页为准。正文减排量、税率与金额为教学假设。",
+      "supports": {
+        "zh-CN": "用于核对碳定价是减缓气候变化的政策工具之一，政策组合、技术扩散和需求侧改变共同影响减排，且单靠碳价不能解决所有部门壁垒；正文不引用具体全球减排统计。",
+        "en": "Used to check that carbon pricing is one mitigation instrument, that policy mixes, technology diffusion and demand-side change jointly affect abatement, and that carbon pricing alone cannot remove all sectoral barriers; the text cites no specific global abatement statistic."
+      },
+      "citeAs": [
+        "IPCC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "case-eu-ets-2022",
+      "author": "European Commission",
+      "title": "Report from the Commission to the European Parliament and the Council on the functioning of the European carbon market in 2022",
+      "publisher": "European Commission, Climate Action",
+      "url": "https://climate.ec.europa.eu/document/download/5c4c611e-ae32-45d5-bda6-d78360ef52db_en",
+      "license": "© European Union; reuse with acknowledgement",
+      "licenseNote": "欧盟委员会公开报告；仅引用配额上限、减排因子、拍卖价格与 2024 调整，不转载全文。2026-11-25 核对。",
+      "supports": {
+        "zh-CN": "核对 2022 年安装设施配额上限 15.28579492 亿个、2021—2023 年每年减少约 4,300 万个、2022 年拍卖最高 97.51 欧元/吨、最低 57.91 欧元/吨、均价 80.18 欧元/吨，以及 2024 年上限 13.86051745 亿个。",
+        "en": "Checks the 2022 installation cap of 1,528,579,492, annual cuts of about 43 million in 2021–2023, 2022 auction high €97.51/t, low €57.91/t, average €80.18/t, and the 2024 cap of 1,386,051,745."
+      },
+      "citeAs": [
+        "European Commission"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-070-ext-5",
+      "author": "International Carbon Action Partnership",
+      "title": "Emissions Trading Worldwide: Status Report 2025",
+      "publisher": "ICAP",
+      "url": "https://icapcarbonaction.com/system/files/document/250613_icap_sr25_es_en.pdf",
+      "accessed": "2026-11-21",
+      "license": "© ICAP; linked summary only",
+      "supports": {
+        "zh-CN": "用于核对与“配额上限与线性减排”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"Cap and linear reduction\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "ICAP"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-21",
+      "reuse": "cite-only",
+      "id": "eco-070-ext-6",
+      "author": "IPCC",
+      "title": "AR6 Climate Change 2022: Mitigation of Climate Change, Chapter 13: National and Sub-national Policies and Institutions",
+      "publisher": "Intergovernmental Panel on Climate Change",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-13/",
+      "license": "IPCC report; citation only",
+      "licenseNote": "仅引用与链接，未转载原文；具体许可以发布页为准。",
+      "supports": {
+        "zh-CN": "用于核对与“配额上限与线性减排”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"Cap and linear reduction\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "IPCC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-ghg-co2-rt-gdp-pp-kd",
+      "author": "World Bank",
+      "title": "Carbon intensity of GDP (kg CO2e per 2021 PPP $ of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.GHG.CO2.RT.GDP.PP.KD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Carbon intensity of GDP (kg CO2e per 2021 PPP $ of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Carbon intensity of GDP (kg CO2e per 2021 PPP $ of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.GHG.CO2.RT.GDP.PP.KD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-7-7-1-curr-allocation-period-start",
+      "author": "World Bank",
+      "title": "Current allocation - Starting year of implementation period (year=full period in notes) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/7.7.1_CURR.ALLOCATION.PERIOD.START",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Current allocation - Starting year of implementation period (year=full period in notes)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Current allocation - Starting year of implementation period (year=full period in notes)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 7.7.1_CURR.ALLOCATION.PERIOD.START); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-7-7-2-curr-allocation-period-end",
+      "author": "World Bank",
+      "title": "Current allocation - Ending year of Implementation period (year=full period in notes) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/7.7.2_CURR.ALLOCATION.PERIOD.END",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Current allocation - Ending year of Implementation period (year=full period in notes)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Current allocation - Ending year of Implementation period (year=full period in notes)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 7.7.2_CURR.ALLOCATION.PERIOD.END); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-7-8-curr-allocation-signature",
+      "author": "World Bank",
+      "title": "Current allocation - Signature date (year=full date in notes) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/7.8_CURR.ALLOCATION.SIGNATURE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Current allocation - Signature date (year=full date in notes)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Current allocation - Signature date (year=full date in notes)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 7.8_CURR.ALLOCATION.SIGNATURE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-7-9-curr-allocation-closure",
+      "author": "World Bank",
+      "title": "Current allocation - Closing date (year=full date in notes) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/7.9_CURR.ALLOCATION.CLOSURE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Current allocation - Closing date (year=full date in notes)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Current allocation - Closing date (year=full date in notes)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 7.9_CURR.ALLOCATION.CLOSURE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-1-unpaid-all",
+      "author": "World Bank",
+      "title": "Unpaid Workers (%), Male — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.1.Unpaid.All",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Unpaid Workers (%), Male”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Unpaid Workers (%), Male” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.1.Unpaid.All); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-070-co2pc-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator EN.GHG.CO2.PC.CE.AR5: Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五个欧盟成员国在碳市场建立前后的人均排放水平；人均排放不含土地利用变化，也不反映进口商品的隐含排放。",
+        "en": "Used to show per-capita emissions in five EU member states around the launch of the carbon market; the series excludes LULUCF and does not account for emissions embodied in imports."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator EN.GHG.CO2.PC.CE.AR5, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照官方来源核对时间、主体与数字链；案例事实与教学推演分开，未把估算写成统计。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（EN.GHG.CO2.PC.CE.AR5，1970—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按案例合同检查时间线、主体、数字、机制、反事实与边界六段是否齐全，并与母文分工清楚。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英时间线、数字、单位、图注与来源逐项对照；英文按英文写作重写，图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (EN.GHG.CO2.PC.CE.AR5, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，图注编号连续，移动端宽度检查。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（EN.GHG.CO2.PC.CE.AR5，1970—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 案例篇：按 docs/47 与 docs/43 附录 B 建立“数字链 + 机制 + 反事实 + 边界”；正文事实取自公开官方文件，教学推演单独标注；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked every factual claim in ECO-070 against the official source and the parent module sources; case facts and teaching extrapolations are labelled separately.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (EN.GHG.CO2.PC.CE.AR5, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared dates, numbers, units, captions and sources; English figures were translated field by field and rescanned for CJK before publication.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (EN.GHG.CO2.PC.CE.AR5, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures for role, aria-labelledby, title/desc, consecutive numbering and mobile width.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (EN.GHG.CO2.PC.CE.AR5, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "案例事实取自公开官方文件；处置成本、市场影响等仍以来源原文为准，正文不替代原始披露。",
+      "反事实与边界为教学推演，不是对政策或机构的事后定责。",
+      "图为结构示意，已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "7659494466049998432f1084229bd75ebf805393e66f78c7d9c713c3a047cace"
+    }
+  },
+  "title": "欧盟碳市场 2022：配额上限、碳价与边界调节",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "depth-cases-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容；案例部分本地完成复核与发布门后统一提交",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

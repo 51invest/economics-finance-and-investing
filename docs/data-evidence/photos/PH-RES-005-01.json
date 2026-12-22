@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-RES-005-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:PG_growth.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/PG_growth.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:PG growth.png",
+  "institution": "Wikimedia Commons",
+  "author": "Wikimedia Commons contributor",
+  "credit": "",
+  "dateCreated": "",
+  "description": "",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "9af481b498a134cd92973b9a72a44d924a41460495a18091f07118a7f2f9627b"
+}

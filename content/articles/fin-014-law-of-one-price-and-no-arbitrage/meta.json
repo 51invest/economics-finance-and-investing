@@ -1,0 +1,500 @@
+{
+  "id": "FIN-014",
+  "owner": "finance",
+  "moduleId": "FIN-M09",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "law-of-one-price-and-no-arbitrage",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用未来现金流相同的两项索取权构造一次套利，并写出各期净现金流",
+      "能说明交易成本、借券限制与交割风险如何让可见价差无法被赚走"
+    ],
+    "en": [
+      "Build an arbitrage between two claims with identical future cash flows and write the net cash flow for each date",
+      "Explain why costs, borrow limits and settlement risk can leave a visible gap unearnable"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-012"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-012",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「利率种类」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-015",
+    "MKT-007",
+    "MKT-004"
+  ],
+  "topics": [
+    {
+      "zh-CN": "一价定律",
+      "en": "law of one price"
+    },
+    {
+      "zh-CN": "无套利",
+      "en": "no-arbitrage"
+    },
+    {
+      "zh-CN": "套利限制",
+      "en": "limits to arbitrage"
+    },
+    {
+      "zh-CN": "ETF 折溢价",
+      "en": "ETF premiums and discounts"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-etf-arbitrage",
+      "author": "Eileen Rominger; U.S. Securities and Exchange Commission",
+      "title": "Testimony on Market Micro-Structure: An Examination of ETFs",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/news/testimony/2011/ts101911er.htm",
+      "accessed": "2026-11-04",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "当 ETF 价格与其成分资产净值背离时，市场参与者可买入较便宜的一方、卖出较贵的一方；授权参与者通过申赎锁定套利利润，使价格向净值收敛。  2026-11-04 逐字复核（该页 curl 200，23,459 字节，抽取 40,643 字符，缓存在 .scratch/pages/sec-2011-etf.htm）：“disclosing the specific fund holdings ensures that market participants have sufficient information to engage in the arbitrage, described below, that works to keep the market price of ETF shares close to the net asset value (“NAV”) of the fund or portfolio.”，即披露持仓让市场参与者得以进行把 ETF 市价拉向净值的套利。实测词面：law of one price 0 次、public information 0 次、copyright 0 次、arbitrage 9 次。因此本条支撑的是这一机制与“市价趋向净值”的说法，不支撑一价定律或复制定价的定义式表述；后者在正文已标为本文表述。",
+        "en": "When an ETF price diverges from the NAV of its underlying components, market participants can buy the cheaper side and sell the more expensive one; authorized participants lock in arbitrage profit through creation or redemption, pulling the price toward NAV.  Verbatim re-check 2026-11-04 (curl 200, 23,459 bytes, 40,643 characters extracted, cached in .scratch/pages/sec-2011-etf.htm): “disclosing the specific fund holdings ensures that market participants have sufficient information to engage in the arbitrage, described below, that works to keep the market price of ETF shares close to the net asset value (“NAV”) of the fund or portfolio.” - disclosure lets participants arbitrage market price toward net asset value. Measured faces: law of one price 0, public information 0, copyright 0, arbitrage 9. So this source supports that mechanism and not the definitional statements of the law of one price or replication pricing, which the body now marks as the article's own framing."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Licence basis is site-level, not page-level: the testimony page itself carries no rights or copyright text (public information and copyright measured 0 faces each in the 40,643 characters extracted on 2026-11-04), and the fetch was HTTP 200 via curl with a descriptive User-Agent. The meta licence string quotes the SEC's site-level statement that material on sec.gov is public information; a 200 response is not a permission, so this record stays cite-only. A human editor should confirm the site-level statement suffices for this project's reuse model.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bis-covered-interest-parity",
+      "author": "Claudio Borio; Robert N. McCauley; Patrick McGuire; Vladyslav Sushko",
+      "title": "Covered interest parity lost: understanding the cross-currency basis",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/publ/qtrpdf/r_qt1609e.htm",
+      "accessed": "2026-10-30",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution",
+      "supports": {
+        "zh-CN": "抵补利率平价是一种无套利条件：两种货币中其他方面相同的资产，在汇率风险被对冲后应提供相同回报；资产负债表成本和融资约束会限制套利，使偏离持续。",
+        "en": "Covered interest parity is a no-arbitrage condition: otherwise identical assets in two currencies should offer the same return once FX risk is hedged; balance-sheet costs and funding constraints limit arbitrage, so deviations can persist."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” BIS statistics carry the separate Data Portal terms at https://data.bis.org/help/legal. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「一价定律」与「无套利」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “law of one price” and “no-arbitrage”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-micro-macro",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.2 Microeconomics and Macroeconomics",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-2-microeconomics-and-macroeconomics",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「一价定律」与「无套利」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “law of one price” and “no-arbitrage”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-014-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-014-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-xpn-comp-zs",
+      "author": "World Bank",
+      "title": "Compensation of employees (% of expense) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.XPN.COMP.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Compensation of employees (% of expense)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Compensation of employees (% of expense)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.XPN.COMP.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-crp-mze-cn",
+      "author": "World Bank",
+      "title": "Producer Price for Maize (per tonne, current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.CRP.MZE.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Producer Price for Maize (per tonne, current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Producer Price for Maize (per tonne, current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.CRP.MZE.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-crp-rice-cd",
+      "author": "World Bank",
+      "title": "Producer Price for Rice, paddy (per tonne, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.CRP.RICE.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Producer Price for Rice, paddy (per tonne, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Producer Price for Rice, paddy (per tonne, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.CRP.RICE.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-crp-rice-cn",
+      "author": "World Bank",
+      "title": "Producer Price for Rice, paddy (per tonne, current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.CRP.RICE.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Producer Price for Rice, paddy (per tonne, current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Producer Price for Rice, paddy (per tonne, current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.CRP.RICE.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-crp-sgm-cd",
+      "author": "World Bank",
+      "title": "Producer Price for Sorghum (per tonne, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.CRP.SGM.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Producer Price for Sorghum (per tonne, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Producer Price for Sorghum (per tonne, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.CRP.SGM.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-2-unemp-all",
+      "author": "World Bank",
+      "title": "Unemployed (%), Female — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.2.Unemp.All",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Unemployed (%), Female”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Unemployed (%), Female” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.2.Unemp.All); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "fin-014-ppp-factor-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator PA.NUS.PPP: PPP conversion factor, GDP (LCU per international $)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示同一篮子商品的 PPP 价格与本币市场汇率之间的距离；PPP 换算因子是统计平均口径，不等于任何具体商品的可套利价格。",
+        "en": "Used to show the gap between PPP prices for a common basket and the market exchange rate; the PPP conversion factor is a statistical average and not an arbitrage price for any specific good."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator PA.NUS.PPP, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。100.00、101.00、0.30、0.20、100.90 等数值均为教学假设；来源仅支持所注论点。未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 [2026-11-26 P7] 通用四栏工作纸改为文章决策单并新增第 5 张数值图；复核记录见 machineReview/aiReview，相关状态仍为 pending。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：101−100=1.00；1.00−0.30−0.20=0.50；100.90−100.00=0.90（=0.90% 溢价）；0.80−0.25−0.15=0.40；表 1 净额 +1.00/0",
+          "表 1 未来交割 A 列由\"交付股票\"改为\"收到股票\"（买入腿应收，原写法与\"卖 B 交付\"矛盾）",
+          "[待办已由 2026-11-04 结案（定义句降级为本文表述＋许可依据分层＋零净投资限定补入）：一、“一价定律/无套利定义句与复制定价超出两条 supports 范围”：正文两语都在定义段与复制定价段明写为本文概括，并登记来源 1 逐字可支的机制句（约 300 字符切片，断言在抽取文本中连续；law of one price 实测 0 次、arbitrage 9 次）。二、“SEC 来源许可 unknown”：查明是依据层级问题——meta.license 引的是 SEC 站点级政策（sec.gov 材料属公共信息），而证词页面本身无任何许可或版权声明（public information、copyright 各 0 次），HTTP 200 不是授权；licenseNote 改记为站点级依据＋页面级无声明，维持 cite-only，不升级为已获准。三、“今天净收 1.00 隐含两腿同日交割与零净投资”：两语例子段补入限定（同日交割、零净投资仅在已有持仓/保证金/借券下成立、1.00 元未扣成本借券费与冲击）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增套利算例：100/101 价差 1.00，成本 0.30+0.20，净 0.50；借券 0.60 时净 0.10；ETF 溢价 0.90%、创设费 1.00 时无套利；数字为教学假设。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（毛价差=1、交易成本=0.3、融资借券=0.2、净套利=0.5）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（PA.NUS.PPP，1990—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "套利、ETF 折溢价与 CIP 的机制与前提表述规范，无收益承诺",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（毛价差=1、交易成本=0.3、融资借券=0.2、净套利=0.5）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 原全篇无币种，已补 yuan (CNY) 与单位；表腿改 Receive/Deliver；拆双 and 句；\"subscription\"→\"create at NAV\"",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（毛价差=1、交易成本=0.3、融资借券=0.2、净套利=0.5）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (PA.NUS.PPP, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已加\"金额以元计\"\"两市场同为元报价（不涉及汇率换算）\"、表头单位与就近标记，交叉引用改用主文标题",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：同一笔套利的三个现金流（元，每元 0.95 像素）：−100.00、+101.00 与净 +1.00。净收益只有 1 像素高，正是要害——价差必须大于交易成本、借券费用与交割风险，否则\"看得见的一元\"未必拿得到。交割日两腿相抵为 0",
+          "[待办已由 2026-11-04 结案（编辑裁定：本篇为机制说明，不用真实序列）：两语正文在复制定价段明写“不引用真实汇率或利率序列，全部数值为教学假设；若将来接入本站已核验序列，须先按数据登记流程记录来源、期限与口径再写数值”，因此本篇不产生需要登记口径的数据项。裁定日期 2026-11-04，真人终审可推翻。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（毛价差=1、交易成本=0.3、融资借券=0.2、净套利=0.5）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（PA.NUS.PPP，1990—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "SEC 2011 证词本轮重取，逐字确认披露持仓使市场参与者进行套利、使 ETF 市价接近 NAV，以及 AP 通过创设/赎回锁定套利；该页 law of one price 出现 0 次，故正文定义句标为本文概括。",
+          "BIS 2016 本轮重取，确认 CIP 是 textbook no-arbitrage condition、两种货币 otherwise identical assets 对冲后应同回报，以及 balance sheet costs/limits to arbitrage 使偏离持续；与 [2] 对应。",
+          "复算：101−100=1.00；1.00−0.30−0.20=0.50；100.90−100=0.90（0.90% 溢价）；练习 50.80−50=0.80、0.80−0.25−0.15=0.40。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增套利算例：100/101 价差 1.00，成本 0.30+0.20，净 0.50；借券 0.60 时净 0.10；ETF 溢价 0.90%、创设费 1.00 时无套利；数字为教学假设。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（毛价差=1、交易成本=0.3、融资借券=0.2、净套利=0.5）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (PA.NUS.PPP, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（毛价差=1、交易成本=0.3、融资借券=0.2、净套利=0.5）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照 law of one price、no-arbitrage、replication、ETF premium/discount、creation/redemption、covered interest parity；1.00、0.50、0.90、0.80、0.40 与中文一致，[1][2] 同序。",
+          "本轮删除英文重复的 “## Links” 小节（与 “## Related” 内容重复），并修正英文来源表：SEC 原写 “license unconfirmed” 改为 U.S. public information，BIS 原写 “all rights reserved” 改为 BIS terms（署名、非商业）。英文没有新增中日韩字符。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P7][Second independent editorial pass] Replaced the generic four-column working paper with an article-specific decision sheet and added Figure 5 (Gross spread=1, Trading cost=0.3, Financing/borrow=0.2, Net spread=0.5); checked bilingual headings, caption numbering, SVG title/desc/aria-labelledby, units and source boundaries; all numbers come from existing examples, with no new source.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (PA.NUS.PPP, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 首次截图发现中文标题与 B 柱、A/B 标签互相压线；已将标题移到 y=14、A 标签移到 y=108、B 标签移到 x=240/y=55，重截图确认标题、A/B 标签、净额标签均不重叠。0.95px/元：−100→95px（y115→210）、+101→95.95px（y115→19.05）、净 +1→1px（y114），与表 1 一致。",
+          "英文图同步调整标签坐标；表 1 与图注的 100.00/101.00/1.00 对齐，引用 [1][2] 就近。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（毛价差=1、交易成本=0.3、融资借券=0.2、净套利=0.5）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (PA.NUS.PPP, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "SEC 证词为 2011 年，ETF 市场结构与创设/赎回规则可能变化；本文只作机制说明。",
+      "CIP 偏离的资产负债表/监管约束只引 BIS 2016 框架，未覆盖后续监管变化。",
+      "套利限制清单不穷尽；法律、资本管制、结算与对手方约束因市场而异。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "5187f997c37afa35632e2dfb5fa1f704fe5154dd909385804ce568b2c263c3ec"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

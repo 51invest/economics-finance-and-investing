@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-10-30",
+  "seriesId": "GOLD_REAL_YIELD",
+  "titleZh": "黄金与实际利率",
+  "titleEn": "Gold and the 10-year real yield",
+  "sources": [
+    {
+      "name": "World Bank Commodity Markets",
+      "dataset": "World Bank Commodity Price Data (The Pink Sheet), Monthly Prices, Gold",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "file": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "lastUpdated": "2026-10-02",
+      "definition": "Gold, monthly price, nominal U.S. dollars per troy ounce.",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "attribution": "World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0."
+    },
+    {
+      "name": "U.S. Department of the Treasury",
+      "dataset": "Daily Treasury Real Yield Curve Rates, 10-year constant maturity",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
+      "definition": "10-year real par yield, percent per annum; monthly average of daily business-day observations for this snapshot.",
+      "license": "U.S. Government work (public domain)"
+    }
+  ],
+  "definition": "Monthly gold price in nominal U.S. dollars per troy ounce paired with the monthly average of the daily 10-year Treasury real yield.",
+  "units": {
+    "GOLD_MONTHLY": "USD per troy ounce",
+    "US_REAL_YIELD_10Y": "percent per annum"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "not applicable",
+  "derived": {
+    "US_REAL_YIELD_10Y": "Arithmetic mean of available daily 10-year real yield observations in the month; months with fewer than 10 daily observations are excluded.",
+    "GOLD_MONTHLY": "Source monthly observation, no interpolation."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2026-09"
+  },
+  "retrievedAt": "2026-10-30",
+  "license": {
+    "name": "Combined: CC BY 4.0 (World Bank) and U.S. Government work (public domain)",
+    "attribution": "World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0; U.S. Department of the Treasury.",
+    "note": "The snapshot records both source licenses. No endorsement is implied. This record is not a legal opinion."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/worldbank/CMO-Historical-Data-Monthly.xlsx",
+      "bytes": 586099,
+      "sha256": "ea1c350827878ea3bbe30e3cda16a13fd3bd5b409b8458940dc94a36b5a33154"
+    },
+    {
+      "file": "data/raw/treasury-real-yield/2024.csv",
+      "bytes": 9042,
+      "sha256": "d3ff00a9287ebf68fdc80e72fb2d1895a73c84b3ff2a6ca8c6d64648cb470f16"
+    },
+    {
+      "file": "data/raw/treasury-real-yield/2025.csv",
+      "bytes": 9006,
+      "sha256": "d3d3131c41e1f93f4661d227ce7079049d51888b395aaff863b6ad8e08838b64"
+    },
+    {
+      "file": "data/raw/treasury-real-yield/2026.csv",
+      "bytes": 7530,
+      "sha256": "ac6af3dca479014f92237828668fd43da226be7896421d6e41e80f61bb0ec931"
+    }
+  ],
+  "quality": {
+    "observations": 33,
+    "missingValues": 0,
+    "minDate": "2024-01",
+    "maxDate": "2026-09",
+    "goldMinimum": 2023.0,
+    "goldMaximum": 5020.0,
+    "yieldMinimum": 1.616,
+    "yieldMaximum": 2.6381
+  },
+  "observations": [
+    {
+      "month": "2024-01",
+      "GOLD_MONTHLY": 2034.0,
+      "US_REAL_YIELD_10Y": 1.7919
+    },
+    {
+      "month": "2024-02",
+      "GOLD_MONTHLY": 2023.0,
+      "US_REAL_YIELD_10Y": 1.925
+    },
+    {
+      "month": "2024-03",
+      "GOLD_MONTHLY": 2158.0,
+      "US_REAL_YIELD_10Y": 1.897
+    },
+    {
+      "month": "2024-04",
+      "GOLD_MONTHLY": 2331.0,
+      "US_REAL_YIELD_10Y": 2.145
+    },
+    {
+      "month": "2024-05",
+      "GOLD_MONTHLY": 2351.0,
+      "US_REAL_YIELD_10Y": 2.1482
+    },
+    {
+      "month": "2024-06",
+      "GOLD_MONTHLY": 2326.0,
+      "US_REAL_YIELD_10Y": 2.05
+    },
+    {
+      "month": "2024-07",
+      "GOLD_MONTHLY": 2398.0,
+      "US_REAL_YIELD_10Y": 1.9741
+    },
+    {
+      "month": "2024-08",
+      "GOLD_MONTHLY": 2470.0,
+      "US_REAL_YIELD_10Y": 1.7609
+    },
+    {
+      "month": "2024-09",
+      "GOLD_MONTHLY": 2571.0,
+      "US_REAL_YIELD_10Y": 1.616
+    },
+    {
+      "month": "2024-10",
+      "GOLD_MONTHLY": 2690.0,
+      "US_REAL_YIELD_10Y": 1.8095
+    },
+    {
+      "month": "2024-11",
+      "GOLD_MONTHLY": 2651.0,
+      "US_REAL_YIELD_10Y": 2.0347
+    },
+    {
+      "month": "2024-12",
+      "GOLD_MONTHLY": 2648.0,
+      "US_REAL_YIELD_10Y": 2.0881
+    },
+    {
+      "month": "2025-01",
+      "GOLD_MONTHLY": 2710.0,
+      "US_REAL_YIELD_10Y": 2.2286
+    },
+    {
+      "month": "2025-02",
+      "GOLD_MONTHLY": 2895.0,
+      "US_REAL_YIELD_10Y": 2.0268
+    },
+    {
+      "month": "2025-03",
+      "GOLD_MONTHLY": 2983.0,
+      "US_REAL_YIELD_10Y": 1.9462
+    },
+    {
+      "month": "2025-04",
+      "GOLD_MONTHLY": 3218.0,
+      "US_REAL_YIELD_10Y": 2.0381
+    },
+    {
+      "month": "2025-05",
+      "GOLD_MONTHLY": 3309.0,
+      "US_REAL_YIELD_10Y": 2.1105
+    },
+    {
+      "month": "2025-06",
+      "GOLD_MONTHLY": 3353.0,
+      "US_REAL_YIELD_10Y": 2.0865
+    },
+    {
+      "month": "2025-07",
+      "GOLD_MONTHLY": 3340.0,
+      "US_REAL_YIELD_10Y": 2.0082
+    },
+    {
+      "month": "2025-08",
+      "GOLD_MONTHLY": 3368.0,
+      "US_REAL_YIELD_10Y": 1.8829
+    },
+    {
+      "month": "2025-09",
+      "GOLD_MONTHLY": 3668.0,
+      "US_REAL_YIELD_10Y": 1.749
+    },
+    {
+      "month": "2025-10",
+      "GOLD_MONTHLY": 4058.0,
+      "US_REAL_YIELD_10Y": 1.7568
+    },
+    {
+      "month": "2025-11",
+      "GOLD_MONTHLY": 4087.0,
+      "US_REAL_YIELD_10Y": 1.8278
+    },
+    {
+      "month": "2025-12",
+      "GOLD_MONTHLY": 4309.0,
+      "US_REAL_YIELD_10Y": 1.8991
+    },
+    {
+      "month": "2026-01",
+      "GOLD_MONTHLY": 4753.0,
+      "US_REAL_YIELD_10Y": 1.907
+    },
+    {
+      "month": "2026-02",
+      "GOLD_MONTHLY": 5020.0,
+      "US_REAL_YIELD_10Y": 1.8247
+    },
+    {
+      "month": "2026-03",
+      "GOLD_MONTHLY": 4856.0,
+      "US_REAL_YIELD_10Y": 1.9091
+    },
+    {
+      "month": "2026-04",
+      "GOLD_MONTHLY": 4721.0,
+      "US_REAL_YIELD_10Y": 1.9368
+    },
+    {
+      "month": "2026-05",
+      "GOLD_MONTHLY": 4587.0,
+      "US_REAL_YIELD_10Y": 2.039
+    },
+    {
+      "month": "2026-06",
+      "GOLD_MONTHLY": 4228.0,
+      "US_REAL_YIELD_10Y": 2.179
+    },
+    {
+      "month": "2026-07",
+      "GOLD_MONTHLY": 4073.0,
+      "US_REAL_YIELD_10Y": 2.3532
+    },
+    {
+      "month": "2026-08",
+      "GOLD_MONTHLY": 4411.0,
+      "US_REAL_YIELD_10Y": 2.3971
+    },
+    {
+      "month": "2026-09",
+      "GOLD_MONTHLY": 4319.0,
+      "US_REAL_YIELD_10Y": 2.6381
+    }
+  ]
+}

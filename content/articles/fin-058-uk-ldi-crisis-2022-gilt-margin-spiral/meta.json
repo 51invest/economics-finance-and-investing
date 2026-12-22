@@ -1,0 +1,417 @@
+{
+  "id": "FIN-058",
+  "owner": "finance",
+  "moduleId": "FIN-M17",
+  "type": "case",
+  "level": "systematic",
+  "slug": "uk-ldi-crisis-2022-gilt-margin-spiral",
+  "learningObjectives": {
+    "zh-CN": [
+      "按日期重建迷你预算、收益率上升和英国央行干预。",
+      "用杠杆、抵押品和保证金解释 LDI 的强制卖债。",
+      "写出两个使危机不发生的反事实条件，并说明边界。"
+    ],
+    "en": [
+      "Reconstruct the mini-budget, yield rise and Bank of England intervention by date.",
+      "Use leverage, collateral and margin to explain forced LDI selling.",
+      "State two counterfactuals under which the crisis would not occur, and the boundaries."
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-031"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-24",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "FIN-031",
+        "basisKind": "parent-article",
+        "basis": "母文 FIN-031 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-031",
+    "FIN-030",
+    "HIS-034"
+  ],
+  "topics": [
+    {
+      "zh-CN": "LDI 杠杆与抵押品",
+      "en": "LDI leverage and collateral"
+    },
+    {
+      "zh-CN": "国债收益率与保证金",
+      "en": "Gilt yields and margin"
+    },
+    {
+      "zh-CN": "央行干预与道德风险",
+      "en": "Central-bank intervention and moral hazard"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "bis-basel3-framework",
+      "author": "Basel Committee on Banking Supervision, Bank for International Settlements",
+      "title": "Basel III: international regulatory framework for banks",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/bcbs/basel3.htm",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution",
+      "licenseNote": "BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” BIS statistics carry the separate Data Portal terms at https://data.bis.org/help/legal. Checked 2026-11-01.",
+      "supports": {
+        "zh-CN": "Basel III 对银行提出最低资本标准，并要求银行相对于表内与表外活动维持稳定的资金来源。",
+        "en": "Basel III sets minimum capital standards for banks and requires them to maintain a stable funding profile in relation to their on- and off-balance sheet activities."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "sec-custody-staff-faq",
+      "author": "U.S. Securities and Exchange Commission, Division of Investment Management",
+      "title": "Staff Responses to Questions About the Custody Rule",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/divisions/investment/custody_faq_030510.htm",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02. 2026-11-03 取证方式更新：sec.gov 对 curl 直连返回 403，本轮改由渲染浏览器取回全文并完成上述词面计量；本页为美国政府作品（17 U.S.C. §105），SEC 站点声明见 https://www.sec.gov/privacy.htm（\"Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC's permission.\"，但不得使用 SEC 徽标与图形）。",
+      "supports": {
+        "zh-CN": "工作人员常见问题《Staff Responses to Questions About the Custody Rule》（2026-11-03 渲染浏览器取回，正文 66,093 字符；登记 URL 经 301 跳到规范页面 https://www.sec.gov/rules-regulations/staff-guidance/division-investment-management-frequently-asked-questions/staff-responses-questions-about-custody-rule）就规则适用与例外给出问答式解释，例如顾问可\"keeping the originally signed subscription agreement (instead of the security itself) with a qualified custodian or having the custodian act as nominee for the limited partnership\"来满足 206(4)-2(a)(1)。该页不讨论街名与名义持有的一般结构：street name、repledg、securities lending、corporate action、cut-off/cutoff、guarantee、title 词面命中均为 0（nominee 2 次、existence 1 次，都出现在私募证券问答的语境里）。",
+        "en": "The staff FAQ \"Staff Responses to Questions About the Custody Rule\" (rendered browser, 2026-11-03; 66,093 characters of text; the registered URL 301-redirects to the canonical page https://www.sec.gov/rules-regulations/staff-guidance/division-investment-management-frequently-asked-questions/staff-responses-questions-about-custody-rule) answers questions about the rule's application and exceptions, for example that an adviser may satisfy rule 206(4)-2(a)(1) by \"keeping the originally signed subscription agreement (instead of the security itself) with a qualified custodian or having the custodian act as nominee for the limited partnership\". The page does not discuss street-name or nominee holding as such: the word faces street name, repledg, securities lending, corporate action, cut-off/cutoff, guarantee and title all return 0 hits (nominee 2 and existence 1, both inside the privately-offered-securities answers)."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "iosco-principles",
+      "author": "International Organization of Securities Commissions",
+      "title": "Objectives and Principles of Securities Regulation",
+      "publisher": "IOSCO",
+      "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD561.pdf",
+      "license": "© IOSCO; linked summary only",
+      "supports": {
+        "zh-CN": "证券监管有三项目标：保护投资者；确保市场公平、高效与透明；降低系统性风险。原则要求监管职责清晰、监管者独立并问责、拥有足够权力与资源；应避免、消除、披露或以其他方式管理利益冲突与激励错配；应发现并遏制操纵等不公平交易。",
+        "en": "Securities regulation has three objectives: protecting investors; ensuring markets are fair, efficient and transparent; and reducing systemic risk. Principles require clear responsibilities, an independent and accountable regulator with adequate powers and resources; conflicts of interest and misaligned incentives should be avoided, eliminated, disclosed or otherwise managed; manipulation and unfair trading should be detected and deterred."
+      },
+      "citeAs": [
+        "IOSCO 证券监管原则"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "cfa-code-ethics",
+      "author": "CFA Institute",
+      "title": "Code of Ethics and Standards of Professional Conduct",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/-/media/documents/ethics-in-practice/code_of_ethics_and_standards_of_professional_conduct_2024.pdf",
+      "license": "© CFA Institute; linked summary only",
+      "supports": {
+        "zh-CN": "会员与考生须以诚信、胜任、勤勉与尊重对待公众、客户、雇主、同事与市场参与者；把投资专业诚信与客户利益置于个人利益之上；保持独立客观判断；不得利用重大非公开信息交易，不得操纵市场。",
+        "en": "Members and candidates must act with integrity, competence, diligence and respect toward the public, clients, employers, colleagues and market participants; place the integrity of the profession and clients’ interests above their own; exercise independent professional judgment; not trade on material nonpublic information or manipulate markets."
+      },
+      "citeAs": [
+        "CFA 道德准则"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "case-ldi-boe-2022",
+      "author": "Bank of England",
+      "title": "Financial Stability Report, December 2022",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2022/december-2022",
+      "license": "© Bank of England; cite-only",
+      "licenseNote": "英格兰银行公开报告；仅引用 30 年期国债收益率变化、LDI 保证金螺旋与干预规模，不转载全文。2026-11-25 核对。",
+      "supports": {
+        "zh-CN": "核对 2022 年 8 月 1 日至 10 月 14 日 30 年期英国国债收益率上升逾 270 个基点、一度超过 5%，以及 LDI 基金保证金与强制卖债机制。",
+        "en": "Checks that 30-year gilt yields rose more than 270bp from 1 August to 14 October 2022, briefly above 5%, and the LDI margin and forced-selling mechanism."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-058-ext-6",
+      "author": "OECD",
+      "title": "Pensions at a Glance 2025: Architecture of national pension systems",
+      "publisher": "OECD Publishing",
+      "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/architecture-of-national-pension-systems_2850d0fe.html",
+      "accessed": "2026-11-21",
+      "license": "© OECD; linked summary only",
+      "supports": {
+        "zh-CN": "用于核对与“LDI 杠杆与抵押品”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"LDI leverage and collateral\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OECD 养老金体系"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-nfl-mlat-cd",
+      "author": "World Bank",
+      "title": "Net financial flows, multilateral (NFL, current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.NFL.MLAT.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Net financial flows, multilateral (NFL, current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Net financial flows, multilateral (NFL, current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.NFL.MLAT.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-7-sle-bas-aid-wb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, World Bank (including the Global Partnership for Education) to Sierra Leone (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.7_SLE.BAS.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, World Bank (including the Global Partnership for Education) to Sierra Leone (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, World Bank (including the Global Partnership for Education) to Sierra Leone (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.7_SLE.BAS.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-7-vnm-bas-aid-wb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, World Bank to Vietnam (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.7_VNM.BAS.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, World Bank to Vietnam (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, World Bank to Vietnam (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.7_VNM.BAS.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-9-tjk-bas-aid-wb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, World Bank to Tajikistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.9_TJK.BAS.AID.WB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, World Bank to Tajikistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, World Bank to Tajikistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.9_TJK.BAS.AID.WB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-caf-brevet-succ",
+      "author": "World Bank",
+      "title": "Brevet des colleges in Central African Republic, success rate (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_CAF.BREVET.SUCC",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Brevet des colleges in Central African Republic, success rate (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Brevet des colleges in Central African Republic, success rate (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_CAF.BREVET.SUCC); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照官方来源核对时间、主体与数字链；案例事实与教学推演分开，未把估算写成统计。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按案例合同检查时间线、主体、数字、机制、反事实与边界六段是否齐全，并与母文分工清楚。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英时间线、数字、单位、图注与来源逐项对照；英文按英文写作重写，图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，图注编号连续，移动端宽度检查。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 案例篇：按 docs/47 与 docs/43 附录 B 建立“数字链 + 机制 + 反事实 + 边界”；正文事实取自公开官方文件，教学推演单独标注；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked every factual claim in FIN-058 against the official source and the parent module sources; case facts and teaching extrapolations are labelled separately.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared dates, numbers, units, captions and sources; English figures were translated field by field and rescanned for CJK before publication.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures for role, aria-labelledby, title/desc, consecutive numbering and mobile width.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "案例事实取自公开官方文件；处置成本、市场影响等仍以来源原文为准，正文不替代原始披露。",
+      "反事实与边界为教学推演，不是对政策或机构的事后定责。",
+      "图为结构示意，已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "f9b539bf4faa684e7554ed4fee0952f6cd47f970c01ef0080e7c42bab1e0ee9c"
+    }
+  },
+  "title": "2022 英国 LDI 危机：保证金螺旋与养老金",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "depth-cases-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容；案例部分本地完成复核与发布门后统一提交",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

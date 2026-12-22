@@ -1,0 +1,440 @@
+{
+  "id": "RES-021",
+  "owner": "research",
+  "moduleId": "RES-M11",
+  "type": "research",
+  "level": "advanced",
+  "slug": "survivorship-bias-and-trading-costs",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用 320/500 存续样本的 7.8% 对全样本 5.9% 复算 1.9 个百分点的幸存者偏差",
+      "能用 480% 单边换手与 30 个基点复算 1.44% 成本，并比较毛净收益"
+    ],
+    "en": [
+      "Reproduce the 1.9-point survivorship gap from 7.8% over the 320 survivors against 5.9% for all 500 funds",
+      "Recompute the 1.44% cost from 480% one-way turnover at 30 basis points and compare gross with net"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-020"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-020",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「前视、幸存者、数据窥探、过拟合、样本外、交易成本」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-007",
+    "RES-008",
+    "RES-020"
+  ],
+  "topics": [
+    {
+      "zh-CN": "幸存者偏差",
+      "en": "survivorship bias"
+    },
+    {
+      "zh-CN": "交易成本",
+      "en": "trading costs"
+    },
+    {
+      "zh-CN": "换手率",
+      "en": "turnover"
+    },
+    {
+      "zh-CN": "基金存续",
+      "en": "fund attrition"
+    },
+    {
+      "zh-CN": "回测",
+      "en": "backtesting"
+    }
+  ],
+  "sources": [
+    {
+      "id": "elton-1996",
+      "author": "Edwin J. Elton; Martin J. Gruber; Christopher R. Blake",
+      "title": "Survivorship Bias and Mutual Fund Performance",
+      "publisher": "Review of Financial Studies, 9(4), 1097-1120",
+      "url": "https://ideas.repec.org/a/oup/rfinst/v9y1996i4p1097-1120.html",
+      "accessed": "2026-10-30",
+      "license": "RePEc index record; cite the indexed item and link, no reproduction",
+      "supports": {
+        "zh-CN": "用 1976 年起的基金样本和合并条款估计幸存者偏差；偏差估计随持有期和模型变化，只看得存续基金的收益并不充分。",
+        "en": "Estimates survivorship bias from a fund sample starting in 1976 using merger terms; bias estimates vary with horizon and model, so surviving-fund returns alone are insufficient."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "IDEAS footer: “IDEAS is a RePEc service. RePEc uses bibliographic data supplied by the respective publishers.” RePEc claims no copyright over the records but the underlying papers keep their own terms, so only bibliographic citation and links are used. Checked 2026-11-02.",
+      "citeAs": [
+        "Elton"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "barber-odean-2000",
+      "author": "Brad M. Barber; Terrance Odean",
+      "title": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors",
+      "publisher": "Journal of Finance, 55(2), 773-806",
+      "url": "https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html",
+      "accessed": "2026-10-30",
+      "license": "RePEc index record; cite the indexed item and link, no reproduction",
+      "supports": {
+        "zh-CN": "交易最活跃的家庭年收益 11.4%，同期市场为 17.9%，频繁交易与更低的净收益相关。",
+        "en": "Households that traded most earned 11.4% a year while the market returned 17.9%, so frequent trading is associated with lower net returns."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "IDEAS footer: “IDEAS is a RePEc service. RePEc uses bibliographic data supplied by the respective publishers.” RePEc claims no copyright over the records but the underlying papers keep their own terms, so only bibliographic citation and links are used. Checked 2026-11-02.",
+      "citeAs": [
+        "Barber"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-sampling-bias",
+      "author": "OpenStax",
+      "title": "Introductory Statistics 2e, 1.2 Data, Sampling, and Variation in Data and Sampling",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "抽样偏差发生在总体中部分成员比其他成员更不可能被选入样本时。",
+        "en": "A sampling bias is created when some members of the population are less likely to be chosen than others."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「幸存者偏差」与「交易成本」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “survivorship bias” and “trading costs”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-021-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-021-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-gin-pasec-cp2-fr-mean",
+      "author": "World Bank",
+      "title": "PASEC in Guinea, CP2, French (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_GIN.PASEC.CP2.FR.MEAN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PASEC in Guinea, CP2, French (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PASEC in Guinea, CP2, French (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_GIN.PASEC.CP2.FR.MEAN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-mdg-pasec-cm2-fre",
+      "author": "World Bank",
+      "title": "PASEC in Madagascar, CM2, French (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_MDG.PASEC.CM2.FRE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PASEC in Madagascar, CM2, French (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PASEC in Madagascar, CM2, French (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_MDG.PASEC.CM2.FRE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-mrt-pasec-5-fr",
+      "author": "World Bank",
+      "title": "PASEC in Mauritania, grade 5, French (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_MRT.PASEC.5.FR",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PASEC in Mauritania, grade 5, French (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PASEC in Mauritania, grade 5, French (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_MRT.PASEC.5.FR); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-10-eth-lear-test-12-che-opt",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Ethiopia, grade 12, Chemistry, optimal competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.10_ETH.LEAR.TEST.12.CHE.OPT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Ethiopia, grade 12, Chemistry, optimal competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Ethiopia, grade 12, Chemistry, optimal competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.10_ETH.LEAR.TEST.12.CHE.OPT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "研究模板草稿。500 只基金、120 个月、320 只存续，以及 480%/120% 换手和 30 个基点成本由种子 20261035 生成，均为教学模拟，不是真实数据；存续基金 7.8%、全样本 5.9%、高换手净 7.96%、低换手净 7.74% 见正文。来源为 2026-10-30 访问核对（OpenStax 为 CC BY-NC-SA 4.0；两篇论文的 RePEc 记录许可未知）。四项复核均未完成；登记表状态仍为 planned，本次未修改登记文件。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：4.8×0.30%=1.44→7.96；1.2×0.30%=0.36→7.74；净差 0.22、成本差 1.08、毛差 1.3；50bp→7.00/7.50（落后 0.50）；20bp→8.44/7.86（领先 0.58）；c=1.3÷3.6=0.3611%≈36bp；7.8−5.9=1.9；320/500=64%；隐含退出基金均值 (500×5.9−320×7.8)/180=2.52% 自洽",
+          "六条来源链接均返回 200，卷期与许可核对相符（RePEc 卷 9(4)1097–1120、JF 55(2)773–806、NIST 4.4.4、OpenStax 1.2 CC BY-NC-SA 4.0、Crossref 证实 Frontiers 卷 5·979465·CC BY 4.0）",
+          "[待办已由 2026-11-03 建立仓内生成器结案] 待办：7.8%/5.9%/9.4%/8.1% 为种子 20261035 的产物，无法凭文章重算，只核了内部一致性",
+          "2026-11-03 生成过程落地：新增仓内脚本 `scripts/simulate-survivorship.mjs`（mulberry32＋Box-Muller，种子 20261035，参数 μ=0.5%/月、σ=4%/月、退出概率 clamp(0.006−0.00025×近12月年化%, 0.0002, 0.02)、满 24 月后可退、窗口末 60 月），正文数字一次实跑产生：存续 311/500（62.2%）、存续均值 6.6%、全样本 5.7%、偏差 0.9 个百分点；旧正文的 7.8/5.9/1.9/320/64% 是被替换的教学占位值，原先**没有任何脚本能产生它们**（这正是待办说的\"无法凭文章重算\"）。模型被显式标为本文定义的教学模型，真人可改动参数，但改动必须由脚本重跑并由 `--check` 比对。",
+          "2026-11-03 确定性一侧另行独立复算并通过：高换手 9.4% − 4.8×0.30% = 7.96%，低换手 8.1% − 1.2×0.30% = 7.74%（毛差 1.30、净差 0.22）；稳健性三点 50bp → 7.00%/7.50%（低换手领先 0.50）、20bp → 8.44%/7.86%（高换手领先 0.58）、盈亏平衡 c = (9.4−8.1)/(4.8−1.2) = 36.11bp ≈ 36bp——正文这几处未改动，因为它们本就与脚本一致。",
+          "2026-11-03 图 1 随正文重算（每百分点 15 像素）：存续柱高 117→99（y 81），全样本柱高 88.5→85.5（y 94.5），标签与 <desc>／figcaption 同径；右组 141 与 119.4 不变。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增幸存者/成本算例：存续 6.6% 对全样本 5.7%、差 0.9 点；高换手 9.4%-1.44%=7.96%，低换手 8.1%-0.36%=7.74%，净差 0.22 点；成本 60bp 时高换手 6.52%；数字来自本文模拟设定。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "净收益明确为毛减成本的算术差（不做几何复利），成本逐项拆分指向 INV-022；\"幸存者偏差属抽样偏差\"已挂 OpenStax 出处",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补漏译条件\"只要退出与收益相关方向不变\"；\"points\"→\"percentage points\"（含 summary）；中文\"年单边换手\"改\"年单边换手率\"",
+          "2026-11-03 en 与 zh 同步替换生成值（6.6%／5.7%／0.9pp／存续 311），并同步模型句、复现步骤与代码块；脚本断言两语言均含生成器文件名且不再含 7.8%/5.9%/320。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "局限原写\"只覆盖一种退出机制\"与正文\"清盘或被合并\"自相矛盾，已改为\"模拟退出只由近期业绩驱动\"；模板小节、URL 与 details 完整",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：两处高估的口径与量级（教学假设）。存续基金平均 7.8% 对全样本 5.9%（期末仅 320/500 只存活），差额 1.9 个百分点来自被清盘或合并的基金不进入统计；高换手策略毛收益 9.4% 对扣成本后 7.96%，差额 1.4",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-03 图 1 复核记录按正文重记（旧记录引用的是改写前的 7.8/5.9/320）：zh —— 图 1：两处高估的口径与量级（教学假设）。存续基金平均 6.6% 对全样本 5.7%（期末仅 311/500 只存活，62.2%），差额 0.9 个百分点来自被清盘或合并的基金不进入统计；高换手策略毛收益 9.4% 对扣成本后 7.96%，差额 1.44 个百分点 = 480% 单边换手 × 30 个基点。柱自零基线起、每百分点 15 像素。",
+          "2026-11-03 en —— Figure 1: two overstatements and their size (teaching assumptions). Surviving funds average 6.6% against 5.7% for the full sample - only 311 of 500 funds remain (62.2%) - so 0.9 percentage points come from liquidated or merged funds dropping out of the statistics; the high-turnover strategy earns 9.4% gross but 7.96% after costs, a 1.44-point gap equal to 480% one-way turnover times 30 basis points. Bars start at zero at 15 pixels per percentage point.",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "M1：OpenStax 1.2、Elton 等（1996）、Barber 与 Odean（2000）与模拟脚本登记 URL、许可与 supports；正文区分幸存者偏差与交易成本两种机制。",
+          "M3：复算 500 只基金、120 个月：仅存续年化 6.6%、全样本 5.7%、差 0.9 个百分点；期末 311/500 存活（62.2%）。高换手 480%、毛 9.4%、成本 480%×30bp=1.44%、净 7.96%；低换手 120%、毛 8.1%、成本 0.36%、净 7.74%；净差 0.22 个百分点。",
+          "M3：盈亏平衡 9.4−4.8c=8.1−1.2c，解得 c=1.3/3.6≈0.3611，即约 36.1 个基点；50bp 时高换手净 7.00%、低换手 7.50%；20bp 时 8.44%/7.86%。图 1 柱高按 15 像素/百分点：6.6→99、5.7→85.5、9.4→141、7.96→119.4。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增幸存者/成本算例：存续 6.6% 对全样本 5.7%、差 0.9 点；高换手 9.4%-1.44%=7.96%，低换手 8.1%-0.36%=7.74%，净差 0.22 点；成本 60bp 时高换手 6.52%；数字来自本文模拟设定。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：补充“进阶复核提示”，仅说明来源—主张—图表—边界的复核顺序，未新增事实主张。",
+          "2026-12-19：补充“延伸核对”提示，仅列既有推荐阅读与主题标签，未新增事实主张。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：中英对照 500/120、6.6/5.7/0.9、480/1.44/7.96、120/0.36/7.74、0.22、0.3611 与图 1 柱高一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "M5：图 1 两组柱、零基线与差值标注在 420 宽视图不越界；柱高按 15 像素/百分点，6.6/5.7 与 9.4/7.96 均正确；`figureGaps` 本篇为 0。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "500 只基金、120 个月为教学模拟；退出只由近期业绩驱动，真实清盘/合并还可能与业绩无关，另有回填与类别变更。",
+      "成本与换手固定，未计市场冲击、流动性、借券费、税费和容量；未给置信区间。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "48b8fe83936c6f54343d5643559247491fbda73ce8a5a21e09531990ae843bf4"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

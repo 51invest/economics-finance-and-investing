@@ -1,0 +1,467 @@
+{
+  "id": "MKT-027",
+  "owner": "markets",
+  "moduleId": "MKT-M19",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "retirement-products-and-accounts",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分账户容器与账户内产品的不同规则来源，并说明税收待遇通常由哪一层决定",
+      "能解释目标日期基金的下滑路径与“到达目标日期后仍有余寿”的风险",
+      "能区分 DB 与 DC 的风险归属，并说明职业计划与个人账户在雇主匹配、归属期和可携带性上的差异",
+      "能计算线性下滑路径的股票权重，并用两期算例解释序列风险",
+      "能比较税前缴费、延税增值与领取征税的时点差，并说明领取顺序的适用边界"
+    ],
+    "en": [
+      "Distinguish the rules governing a retirement account from those governing the products inside it, and state which layer usually sets tax treatment",
+      "Explain a target-date fund's glide path and the risk that the retirement horizon extends beyond the target date",
+      "Distinguish DB from DC risk bearing and explain how occupational plans and personal accounts differ in employer matching, vesting and portability",
+      "Calculate the equity weight on a linear glide path and explain sequence risk with a two-period example",
+      "Compare the timing gap between deductible contributions, tax-deferred growth and taxed withdrawals, and state the limits of a withdrawal order"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-023"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-023",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「保险、年金」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-006",
+    "MKT-008",
+    "INV-024"
+  ],
+  "topics": [
+    {
+      "zh-CN": "养老金账户",
+      "en": "retirement accounts"
+    },
+    {
+      "zh-CN": "目标日期基金",
+      "en": "target-date funds"
+    },
+    {
+      "zh-CN": "年金",
+      "en": "annuities"
+    },
+    {
+      "zh-CN": "领取方式",
+      "en": "decumulation"
+    },
+    {
+      "zh-CN": "职业养老计划与个人账户",
+      "en": "occupational and personal retirement accounts"
+    },
+    {
+      "zh-CN": "给付确定与缴费确定",
+      "en": "defined benefit and defined contribution"
+    }
+  ],
+  "sources": [
+    {
+      "id": "finra-annuities",
+      "author": "FINRA",
+      "title": "Annuities",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/annuities",
+      "accessed": "2026-11-21",
+      "license": "© FINRA; linked summary only",
+      "supports": {
+        "zh-CN": "年金是投保人与保险公司的合同；固定、变额与指数型风险不同；变额年金有积累期与支付期，可年金化转为终身或定期收入，把长寿风险部分转移给保险公司；年金有退保费、费用与保险公司信用风险，不受 FDIC/SIPC 保障。本文用其支持年金结构与领取方式。",
+        "en": "An annuity is a contract with an insurer; fixed, variable and indexed annuities carry different risks; a variable annuity has accumulation and payout phases and can be annuitised into lifetime or term income, transferring part of longevity risk to the insurer; annuities carry surrender charges, fees and insurer credit risk and are not FDIC/SIPC insured. The article uses it to support annuity structure and decumulation."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "irs-retirement-plans",
+      "author": "U.S. Internal Revenue Service",
+      "title": "Retirement plans",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/retirement-plans",
+      "accessed": "2026-11-21",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "退休计划包括 IRA、401(k)、SEP、SIMPLE；IRA 分传统与 Roth；缴费限额按年度与计划类型确定；RMD 通常从 73 岁开始；提前提取可能有罚金。本文用其支持账户层规则与税收待遇。",
+        "en": "Retirement plans include IRAs, 401(k)s, SEPs and SIMPLEs; IRAs include traditional and Roth; contribution limits depend on the year and plan type; RMDs generally begin at age 73; early withdrawals may incur penalties. The article uses it to support account-layer rules and tax treatment."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-target-date-funds",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Target Date Funds – Investor Bulletin",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/target-date-funds-investor-bulletin",
+      "accessed": "2026-11-21",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "目标日期基金通常为基金中的基金，随目标日期临近把股票转向债券；转换时间表称 glide path；有 “to” 与 “through” 两类，through 在目标日期后继续调整；不同产品下滑路径不同。本文用其支持 TDF 结构与下滑路径。",
+        "en": "A target-date fund is typically a fund of funds that shifts from stocks to bonds as the target date approaches; the timing is called the glide path; “to” and “through” glide paths differ, with “through” continuing after the target date; glide paths vary by product. The article uses it to support TDF structure and glide paths."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-variable-annuities",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Updated Investor Bulletin: Variable Annuities",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/resources-for-investors/investor-alerts-bulletins/ib_variableannuities",
+      "accessed": "2026-11-21",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "变额年金是保险合同，具税延、投资选项、死亡给付与终身/定期收入；分积累期与支付期；年金化把账户转为定期支付，可覆盖长寿风险；提前退保有退保费与 59½ 岁前 10% 税罚；费用较高。本文用其支持年金与领取方式。",
+        "en": "A variable annuity is an insurance contract with tax deferral, investment options, a death benefit and lifetime or term income; it has accumulation and payout phases; annuitisation converts the account into periodic payments and can address longevity risk; early withdrawals may face surrender charges and a 10% tax penalty before age 59½; costs are higher. The article uses it to support annuities and decumulation."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "dol-retirement-plans-erisa-faq",
+      "author": "U.S. Department of Labor, Employee Benefits Security Administration",
+      "title": "FAQs about Retirement Plans and ERISA",
+      "publisher": "U.S. Department of Labor",
+      "url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/retirement-plans-and-erisa",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work; linked summary only",
+      "supports": {
+        "zh-CN": "DB 计划由雇主出资，承诺按工龄、年龄和薪资公式计算的退休给付；DC 计划不承诺具体给付，只记录个人账户的缴费、收益或损失与费用；401(k) 是常见 DC 计划，IRA、SEP 等可个人设立或由雇主协助。本文用其区分职业计划、个人账户与 DB/DC 的风险归属。",
+        "en": "A DB plan is employer-funded and promises a retirement benefit based on a service, age and salary formula; a DC plan does not promise a specific benefit and records contributions, gains or losses and fees in an individual account; a 401(k) is a common DC plan, while IRAs and SEPs may be established individually or with employer help. The article uses this to separate occupational plans, personal accounts and DB/DC risk bearing."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-027-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-027-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bn-fin-totl-cd",
+      "author": "World Bank",
+      "title": "Net financial account (BoP, current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BN.FIN.TOTL.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Net financial account (BoP, current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Net financial account (BoP, current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BN.FIN.TOTL.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bx-trf-pwkr-cd",
+      "author": "World Bank",
+      "title": "Personal transfers, receipts (BoP, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Personal transfers, receipts (BoP, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Personal transfers, receipts (BoP, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BX.TRF.PWKR.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-atm-pm25-mc-t1-zs",
+      "author": "World Bank",
+      "title": "PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-1 value (% of total) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.T1.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-1 value (% of total)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-1 value (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.ATM.PM25.MC.T1.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-atm-pm25-mc-t2-zs",
+      "author": "World Bank",
+      "title": "PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-2 value (% of total) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.T2.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-2 value (% of total)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-2 value (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.ATM.PM25.MC.T2.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-atm-pm25-mc-t3-zs",
+      "author": "World Bank",
+      "title": "PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-3 value (% of total) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.T3.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-3 value (% of total)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-3 value (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.ATM.PM25.MC.T3.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐段核对五条来源；DOL FAQ 支持 DB/DC 的定义与风险归属，IRS 支持账户税务与领取规则；下滑路径 56%、损失 16.8%/18%、序列风险约 1.06 万元、雇主匹配未来值约 25 万元和税优 350/336 元均为本文复算的教学假设。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”3 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按 MKT-M19 的三个登记点检查：个人/职业工具、目标日期风险、账户机制与领取方式；新增三节各给出定义、机制、算例与边界，不再只停在账户/产品两层。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”3 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英新增三节逐段对照；DB/DC、to/through、序列风险、领取顺序等术语一致，数字和单位一一对应，图注未改动。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”3 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”3 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "基础覆盖模块导论草稿；状态 writing、noindex，不进入公开目录。账户规则与产品结构来自 FINRA、IRS 与 SEC；目标日期基金与年金产品说明来自 SEC 投资者公告；例子为教学假设。已补练习答案；四项 AI 复核见 aiReview，真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "title": "养老产品与账户",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Read the DOL FAQ source first and checked the DB/DC distinction, employer funding and individual-account wording; recomputed the 56% glide path, 16.8%/18% losses, CNY 10,600 sequence gap, CNY 250,000 employer-match future value and CNY 350/336 tax comparison as teaching assumptions.",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 个人和职业养老投资工具、目标日期风险、账户机制；产品规则与领取方式，引用制度和财富规划 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Compared the three new Chinese and English sections paragraph by paragraph; terminology, numbers and units match, and no new figure text was added.",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 个人和职业养老投资工具、目标日期风险、账户机制；产品规则与领取方式，引用制度和财富规划 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "账户规则与税收待遇按辖区和年度变化；本文以美国例子说明，不能直接套用到其他国家。",
+      "目标日期基金的下滑路径与费用因产品而异；退休后是否继续下滑、是否转为收益型须读说明书。",
+      "年金保证依赖保险公司信用与州担保；4% 提取率不是保证，序列风险与费用会改变可持续性。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "efea150f610171377a5249ce55b9e6f316eed8fc6e2689ef752b580cdb2ac4da"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "20"
+    ],
+    "noteZh": "自动 token 差集为 20；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

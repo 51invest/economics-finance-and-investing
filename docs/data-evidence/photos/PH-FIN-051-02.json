@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-FIN-051-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Eduard_von_der_Heydt_im_Tresor_der_Von_der_Heydt%E2%80%98s_Bank_AG,_Berlin.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Eduard_von_der_Heydt_im_Tresor_der_Von_der_Heydt%E2%80%98s_Bank_AG%2C_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Eduard von der Heydt im Tresor der Von der Heydt‘s Bank AG, Berlin.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Sasha Stone (1895-1940)",
+  "credit": "[1]",
+  "dateCreated": "1928-08",
+  "description": "Eduard von der Heydt im Tresor der Von der Heydt‘s Bank AG, Berlin, Schwarz-Weiss-Fotografie",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "b4956b4382f6589e19ed6b2361cc22f9d447e076ed6d5199ae21b13dc3bb2df9",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "b4956b4382f6589e19ed6b2361cc22f9d447e076ed6d5199ae21b13dc3bb2df9",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

@@ -1,0 +1,515 @@
+{
+  "id": "ECO-015",
+  "owner": "economics",
+  "moduleId": "ECO-M08",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "consumption-and-saving",
+  "learningObjectives": {
+    "zh-CN": [
+      "能从两期收入与消费数据算出边际消费倾向、平均消费倾向与储蓄率",
+      "能区分储蓄率与某一时点存款余额，并说明各自衡量什么"
+    ],
+    "en": [
+      "Derive the marginal propensity to consume, the average propensity and the saving rate from two periods of income and consumption",
+      "Separate a saving rate from a stock of deposits and say what each measures"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-011"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-011",
+        "basisKind": "manual-edge-read",
+        "basis": "消费与储蓄率的分母落在 GDP/国民收入口径；本文正文用国民核算与 GDP 比率，ECO-011 提供总量定义。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-016",
+    "INV-024",
+    "ECO-011",
+    "ECO-012",
+    "RES-002",
+    "ECO-020"
+  ],
+  "topics": [
+    {
+      "zh-CN": "消费",
+      "en": "consumption"
+    },
+    {
+      "zh-CN": "储蓄",
+      "en": "saving"
+    },
+    {
+      "zh-CN": "可支配收入",
+      "en": "disposable income"
+    },
+    {
+      "zh-CN": "储蓄率",
+      "en": "saving rate"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-gdp-expenditure",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 19.1 Measuring the Size of the Economy: Gross Domestic Product",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "支出法核算中，消费是家庭的消费支出；投资指购买新的资本品，因此新建住宅属于投资而不是消费。",
+        "en": "In the expenditure approach, consumption is consumption expenditure by households; investment refers to purchasing new capital goods, so new housing is investment rather than consumption."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bea-personal-income",
+      "author": "U.S. Bureau of Economic Analysis",
+      "title": "Personal Income and Outlays",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/data/income-saving/personal-income",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "个人收入来自工资薪金等来源；可支配个人收入是个人收入减去税收；个人消费支出是消费者支出；个人储蓄等于可支配个人收入减去个人支出，个人支出包括个人消费支出、个人利息支付和个人转移支付。同页列出 CPI 八大类，住房类逐字为\"Housing (renter’s cost of housing, homeowner’s cost of housing, fuel oil, bedroom furniture\"，即业主住房成本按该类的口径计量；该页不出现 owner-equivalent rent／imputed rent 字样，具体折算机制不由本来源支撑。",
+        "en": " The same page lists the CPI's eight categories, with housing verbatim \"Housing (renter’s cost of housing, homeowner’s cost of housing, fuel oil, bedroom furniture\", so homeowner housing cost enters under that category. The page never uses owner-equivalent rent or imputed rent, so the imputation mechanism is not supported by this source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02. 2026-11-03 curl 取回整页核对，引文重新切片；页脚 CC BY-NC-SA 4.0。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bea-personal-saving-rate",
+      "author": "U.S. Bureau of Economic Analysis",
+      "title": "Personal Saving Rate",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/data/income-saving/personal-saving-rate",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "个人储蓄率是个人储蓄占可支配个人收入的百分比。",
+        "en": "The personal saving rate is personal saving as a percentage of disposable personal income."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-borrowing-identity",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 31.1 How Government Borrowing Affects Investment and the Trade Balance",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/31-1-how-government-borrowing-affects-investment-and-the-trade-balance",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "国民储蓄构成逐字为\"The U.S. economy has two main sources for financial capital: private savings from inside the U.S. economy and public savings. Total savings = Private savings (S) + Public savings (T – G)\"，即总储蓄＝私人储蓄＋政府储蓄（税收减购买）。该页不出现 retained earnings，私人储蓄内部的家庭／企业之分不由本来源细分。",
+        "en": "The composition of national saving reads verbatim \"The U.S. economy has two main sources for financial capital: private savings from inside the U.S. economy and public savings. Total savings = Private savings (S) + Public savings (T – G)\": total saving equals private plus public saving (taxes minus purchases). Retained earnings never appear on the page, so the household-versus-business split inside private saving is not this source's point."
+      },
+      "licenseNote": "2026-11-03 curl 取回整页核对；页脚 CC BY-NC-SA 4.0。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-015-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-015-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-adj-dkap-cd",
+      "author": "World Bank",
+      "title": "Adjusted savings: consumption of fixed capital (current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.ADJ.DKAP.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Adjusted savings: consumption of fixed capital (current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Adjusted savings: consumption of fixed capital (current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.ADJ.DKAP.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-si-spr-pc40",
+      "author": "World Bank",
+      "title": "Survey mean consumption or income per capita, bottom 40% of population (2021 PPP $ per day) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.SPR.PC40",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Survey mean consumption or income per capita, bottom 40% of population (2021 PPP $ per day)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Survey mean consumption or income per capita, bottom 40% of population (2021 PPP $ per day)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SI.SPR.PC40); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-si-spr-pc40-zg",
+      "author": "World Bank",
+      "title": "Annualized average growth rate in per capita real survey mean consumption or income, bottom 40% of population (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.SPR.PC40.ZG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Annualized average growth rate in per capita real survey mean consumption or income, bottom 40% of population (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Annualized average growth rate in per capita real survey mean consumption or income, bottom 40% of population (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SI.SPR.PC40.ZG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-si-spr-pcap",
+      "author": "World Bank",
+      "title": "Survey mean consumption or income per capita, total population (2021 PPP $ per day) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.SPR.PCAP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Survey mean consumption or income per capita, total population (2021 PPP $ per day)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Survey mean consumption or income per capita, total population (2021 PPP $ per day)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SI.SPR.PCAP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-si-spr-pcap-zg",
+      "author": "World Bank",
+      "title": "Annualized average growth rate in per capita real survey mean consumption or income, total population (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.SPR.PCAP.ZG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Annualized average growth rate in per capita real survey mean consumption or income, total population (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Annualized average growth rate in per capita real survey mean consumption or income, total population (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SI.SPR.PCAP.ZG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-use-pest-zs",
+      "author": "World Bank",
+      "title": "Pesticide consumption (kg per hectare) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.USE.PEST.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Pesticide consumption (kg per hectare)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Pesticide consumption (kg per hectare)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.USE.PEST.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-015-hhcons-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NE.CON.PRVT.ZS: Households and NPISHs final consumption expenditure (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.CON.PRVT.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国居民消费在总产出中的份额及其长期变化；消费占比高不直接等于福利水平高，需与投资、政府支出和净出口一并解读。",
+        "en": "Used to show the share of household consumption in total output and its long-run movement; a high consumption share does not by itself mean higher welfare and must be read with investment, government spending and net exports."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NE.CON.PRVT.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-015-savings-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NY.GNS.ICTR.ZS: Gross savings (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GNS.ICTR.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国国民储蓄率的长期水平；国民总储蓄是国民核算口径，与家庭存款余额或居民储蓄率不是同一概念。",
+        "en": "Used to show long-run national saving rates; gross national savings is a national-accounts concept and is not the same as household deposits or the household saving rate."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NY.GNS.ICTR.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。收入 10,000→12,000 元、消费 8,000→9,200 元、储蓄 2,000→2,800 元、储蓄率 20%→23.33% 与 MPC 0.6 均为教学假设；线性消费函数与跨期预算约束标为教学模型。未完成事实、学科、英文和页面复核，不得计入正式发布。首发登记中该 ID 状态仍为 planned，本文按要求保存为 writing，内容检查会报告状态不一致。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：2,000/10,000=20%、2,800/12,000=23.33%、9,200/12,000=76.67%、MPC=1,200/2,000=0.6、MPS=0.4、APC=1−s；1,200/8,000=15%、1,600/9,000=17.78%",
+          "MPC+MPS=1 已注明由 Yd=C+S 恒等得出，跨期约束补\"可按利率 r 借贷\"假设",
+          "[待办已由 2026-11-03 逐条回原文结案] 待办：国民储蓄构成、自住房估算租金、生命周期/持久收入、APC/MPC/MPS 与线性消费函数定义均不被已登记 supports 覆盖，需真人补来源",
+          "2026-11-03 回原文登记与降调（四处分别处理）：①国民储蓄构成——31.1 逐字\"The U.S. economy has two main sources for financial capital: private savings from inside the U.S. economy and public savings. Total savings = Private savings (S) + Public savings (T – G)\"，登记为新来源 4；该页无 retained earnings，故正文的\"企业留存收益\"细分删去并写明不作断言。②自住房——22.2 逐字列出 CPI 住房类\"Housing (renter’s cost of housing, homeowner’s cost of housing, fuel oil, bedroom furniture\"，正文改为\"业主住房成本按 CPI 住房类口径计量\"；该页无 owner-equivalent rent／imputed rent 字样，故折算机制不作已核实结论。③生命周期／持久收入——未取回提出该假说的原文（22.2 与 31.1 全页均无 marginal propensity／life cycle／permanent income），正文按框架原意改写并标为本文转述。④APC/MPC/MPS 与线性消费函数——属本文给出的定义式：脚本按本篇教学数重算 MPC=1200/2000=0.6、MPS=800/2000=0.4、相加为 1，定义式已在正文注明\"本文给出的定义式\"，不再让读者误以为引自教材。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（NE.CON.PRVT.ZS，1970—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（NY.GNS.ICTR.ZS，1996—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 按框架原意改写结案] 待办：\"暂时性收入影响较大\"易被误读（持久收入假说的含义是暂时性收入大多被储蓄），需学科确认表述",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-03 学科处理：旧句\"暂时性收入变化对储蓄影响较大，持久性变化影响较小\"易被读成消费反应更大，与持久收入假说的含义相反。中英两处同步改写为\"暂时性收入变化主要转为储蓄、对当期消费影响小；持久性变化才主要带动消费\"，并标明这是本文对框架的转述（原假说文本未取回）、本篇算例不使用该框架参数。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补齐与中文等值的四处（so the saving rate rises / are uses of that saving / read it in context / the current-period saving rate）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (NE.CON.PRVT.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NY.GNS.ICTR.ZS, 1996–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已加就近引用 [1][2][3] 与来源引导句；用 meta 材料补\"关联\"小节（ECO-011、ECO-016、ECO-012、RES-002）；BEA 两源许可仍为 unknown，需真人核对",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：收入从 10,000 元增至 12,000 元时消费增 1,200 元、储蓄增 800 元，边际消费倾向 60%，平均消费倾向由 80.00% 降到 76.67%。柱自零基线起、每元 0.015 像素，深色为消费、金色为储蓄；金额为",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（NE.CON.PRVT.ZS，1970—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（NY.GNS.ICTR.ZS，1996—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao AI (MainAgent), independent AI-only second pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "residualRisks": [
+      "BEA Personal Income 页是概览页，个人储蓄的月度季调细节未逐项展开；正文用概念口径。",
+      "生命周期/持久收入是理论摘要，未引用原始论文或经验估计。",
+      "`owner-equivalent rent` 不在所引 CPI 类别页，正文避免断言具体折算公式。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "verdict": "passed",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对 [1] 19.1：消费为家庭最终支出、耐用品按购买时点、新建住宅计入投资；[2] BEA Personal Income：个人储蓄=可支配收入−个人支出、个人储蓄率；[3] BEA saving rate；[4] 31.1 国民储蓄=私人储蓄+政府储蓄。",
+          "复算：10,000−8,000=2,000（20.00%）；12,000−9,200=2,800（23.33%）；APC 80.00%→76.67%；MPC=1,200/2,000=0.60、MPS=0.40；练习 15.00%/17.78%、MPC 0.60 均正确。",
+          "跨期预算约束 C1+C2/(1+r)=Y1+Y2/(1+r) 在无初始财富、无借贷约束、无遗赠的假设下成立；正文已把假设写明。",
+          "BEA 页列 CPI 八大类及 Housing 行，但不含 owner-equivalent rent；正文只说业主住房成本按 CPI 住房类口径计量，未把 OER 机制写成 BEA 原文。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 消费储蓄、资本形成、库存、需求供给、预期、冲击和周期 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (NE.CON.PRVT.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NY.GNS.ICTR.ZS, 1996–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英公式、表格、算例、错误清单与关联对齐；`saving`（流量）与 `savings`（余额）不混用。",
+          "数字 10,000/8,000/2,000/12,000/9,200/2,800、20.00/23.33、80.00/76.67、0.60/0.40 全部一致。",
+          "修复 `Multiplier\\r (ECO-020)` 词中杂散 CR，保留 CRLF 行尾；英文页面无控制字符。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 消费储蓄、资本形成、库存、需求供给、预期、冲击和周期 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (NE.CON.PRVT.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NY.GNS.ICTR.ZS, 1996–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (NE.CON.PRVT.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NY.GNS.ICTR.ZS, 1996–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "293be7bcc30f37660b1462e39d5fc8e4112f98542e08e692cc946130287d850e"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

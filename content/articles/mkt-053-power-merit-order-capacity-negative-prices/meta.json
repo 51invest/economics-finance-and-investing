@@ -1,0 +1,560 @@
+{
+  "id": "MKT-053",
+  "owner": "markets",
+  "moduleId": "MKT-M08",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "power-merit-order-capacity-negative-prices",
+  "learningObjectives": {
+    "zh-CN": [
+      "解释边际定价的定义、单位与分母。",
+      "把容量市场放进制度边界。",
+      "用负电价判断结论何时失效。"
+    ],
+    "en": [
+      "Explain the definition, unit and denominator of marginal pricing.",
+      "Place capacity market inside its institutional boundary.",
+      "Use Negative electricity price to decide when the conclusion fails."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-013"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-25",
+    "report": ".preview/prerequisite-review.json",
+    "method": "module parent availability + passed aiReview",
+    "prerequisites": [
+      {
+        "id": "MKT-013",
+        "basisKind": "parent-article",
+        "basis": "母文 MKT-013 已发布并通过 AI 复核"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-013",
+    "MKT-014"
+  ],
+  "topics": [
+    {
+      "zh-CN": "边际定价",
+      "en": "marginal pricing"
+    },
+    {
+      "zh-CN": "容量市场",
+      "en": "capacity market"
+    },
+    {
+      "zh-CN": "负电价",
+      "en": "Negative electricity price"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mkt-053-src-1",
+      "author": "FINRA",
+      "title": "Asset Allocation and Diversification",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investing-basics/asset-allocation-diversification",
+      "accessed": "2026-11-25",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "用于核对“边际定价”涉及的定义、制度或统计口径；正文不把来源未写的内容当作事实。",
+        "en": "Used to check the definition, institution or measurement convention behind \"marginal pricing\"; the article does not treat material absent from the source as fact."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA Terms of Use（https://www.finra.org/terms-of-use，访问 2026-11-02）逐字：“FINRA reserves all intellectual property and proprietary rights in and to the FINRA Website.” 与 “...may not be copied, reproduced, transmitted, displayed, performed, distributed, rented, sublicensed, uploaded, posted, framed, altered, stored for subsequent use, or otherwise used in whole...” 以及 “You may link to the FINRA Website, provided that (i) the appearance, position, and other aspects of the link do not damage or dilute the goodwill associated with...”。本站只链接并注明出处，未转载其文本。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-053-src-2",
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Basics of Futures Trading",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "用于核对“边际定价”涉及的定义、制度或统计口径；正文不把来源未写的内容当作事实。",
+        "en": "Used to check the definition, institution or measurement convention behind \"marginal pricing\"; the article does not treat material absent from the source as fact."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-053-src-3",
+      "author": "IFRS Foundation",
+      "title": "IAS 32 Financial Instruments: Presentation",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/",
+      "accessed": "2026-11-25",
+      "license": "IFRS 基金会标准摘要页（页面自述：“The IFRS Foundation is a not-for-profit, public interest organisation”）；本次抓取的页面去标签文本中未出现转载许可条款，页尾版权声明由脚本渲染、未在纯文本中取到，故按 cite-only 处理并留待条款页复核。",
+      "reuse": "cite-only",
+      "supports": {
+        "zh-CN": "用于核对“边际定价”涉及的定义、制度或统计口径；正文不把来源未写的内容当作事实。",
+        "en": "Used to check the definition, institution or measurement convention behind \"marginal pricing\"; the article does not treat material absent from the source as fact."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-053-src-4",
+      "supports": {
+        "zh-CN": "用于核对“边际定价”涉及的定义、制度或统计口径；正文不把来源未写的内容当作事实。",
+        "en": "Used to check the definition, institution or measurement convention behind \"marginal pricing\"; the article does not treat material absent from the source as fact."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-053-src-5",
+      "author": "U.S. Energy Information Administration",
+      "title": "Refining crude oil",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil.php",
+      "accessed": "2026-11-05",
+      "license": "Public domain (U.S. Government work)",
+      "supports": {
+        "zh-CN": "作为同模块（MKT-M08）的背景延伸来源，用于对照相关制度、统计口径或术语背景；不用于支持本文新增的具体数字或因果结论。",
+        "en": "Background further-reading source from the same module (MKT-M08) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-053-src-6",
+      "author": "Intercontinental Exchange",
+      "title": "Brent Crude Futures",
+      "publisher": "Intercontinental Exchange",
+      "url": "https://www.ice.com/products/219/Brent-Crude-Futures",
+      "accessed": "2026-11-05",
+      "license": "Copyrighted; all rights reserved, no ownership granted to users (cite-only)",
+      "supports": {
+        "zh-CN": "作为同模块（MKT-M08）的背景延伸来源，用于对照相关制度、统计口径或术语背景；不用于支持本文新增的具体数字或因果结论。",
+        "en": "Background further-reading source from the same module (MKT-M08) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "ICE Terms of Use “Proprietary Rights” 节（https://www.ice.com/privacy-security-center/terms-of-use，访问 2026-11-02）逐字：“All right, title and interest in this Website, including all of the software and code comprising or used to operate this Website, including but not limited to ... all of the text, content, all compilations of real time or other information, including all pricing and market da[ta] ... any rights not expressly granted herein are reserved to ICE or its Third Party Providers, as applicable.” 与 “You do not acquire ownership rights to any such content viewed through this Website.” 本站仅引用合约条款要点并给出链接。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-use-elec-kh-pc",
+      "author": "World Bank",
+      "title": "Electric power consumption (kWh per capita) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Electric power consumption (kWh per capita)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Electric power consumption (kWh per capita)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.USE.ELEC.KH.PC); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-elc-petr-zs",
+      "author": "World Bank",
+      "title": "Electricity production from oil sources (% of total) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.PETR.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Electricity production from oil sources (% of total)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Electricity production from oil sources (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.ELC.PETR.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-elc-rnew-zs",
+      "author": "World Bank",
+      "title": "Renewable electricity output (% of total electricity output) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Renewable electricity output (% of total electricity output)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Renewable electricity output (% of total electricity output)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.ELC.RNEW.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-elc-rnwx-kh",
+      "author": "World Bank",
+      "title": "Electricity production from renewable sources, excluding hydroelectric (kWh) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.RNWX.KH",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Electricity production from renewable sources, excluding hydroelectric (kWh)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Electricity production from renewable sources, excluding hydroelectric (kWh)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.ELC.RNWX.KH); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-elc-rnwx-zs",
+      "author": "World Bank",
+      "title": "Electricity production from renewable sources, excluding hydroelectric (% of total) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Electricity production from renewable sources, excluding hydroelectric (% of total)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Electricity production from renewable sources, excluding hydroelectric (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.ELC.RNWX.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "mkt-053-wb-pinksheet-window",
+      "author": "World Bank",
+      "title": "World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data); cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于核对澳大利亚与南非动力煤的月度名义美元价格；煤价只是电力边际成本的燃料投入背景，不是电价估计。",
+        "en": "Used to check monthly nominal USD prices for Australian and South African thermal coal; coal prices provide fuel-input context for marginal electricity costing, not electricity price estimates."
+      },
+      "licenseNote": "World Bank Commodity Price Data are available under CC BY 4.0 with attribution; monthly series in docs/data-verification/wb-commodity-prices-2000-2026.csv.",
+      "labelZh": "World Bank Commodity Price Data（The Pink Sheet）",
+      "labelEn": "World Bank Commodity Price Data (The Pink Sheet)"
+    },
+    {
+      "id": "mkt-053-coal-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator EG.ELC.COAL.ZS: Electricity production from coal sources (% of total)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.COAL.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国煤电占发电量的长期结构，作为机组排序与边际成本讨论的燃料结构背景；发电结构不等于边际电价估计。",
+        "en": "Used to show the long-run structure of coal-fired electricity generation in five countries as fuel-mix context for merit-order and marginal-cost discussion; generation mix is not a marginal-price estimate."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator EG.ELC.COAL.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "mkt-053-gas-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator EG.ELC.NGAS.ZS: Electricity production from natural gas sources (% of total)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.NGAS.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国燃气发电占比，说明天然气在调峰与边际定价中的角色；不含价格或容量市场出清估计。",
+        "en": "Used to show the natural-gas share of electricity generation and the role of gas in peaking and marginal pricing; contains no price or capacity-market clearing estimates."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator EG.ELC.NGAS.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "mkt-053-nuclear-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator EG.ELC.NUCL.ZS: Electricity production from nuclear sources (% of total)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.NUCL.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国核电占比；核电通常作为基荷，图注不将其写成边际机组，序列止于完整窗口 2023 年。",
+        "en": "Used to show the nuclear share of electricity generation; nuclear power typically runs as baseload and is not described as the marginal unit; the complete series ends in 2023."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator EG.ELC.NUCL.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "mkt-053-hydro-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator EG.ELC.HYRO.ZS: Electricity production from hydroelectric sources (% of total)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.ELC.HYRO.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国水电占比；水电受来水与季节影响，图注只呈现年度发电结构，不解释年度波动原因。",
+        "en": "Used to show the hydropower share of electricity generation; hydropower depends on water inflows and seasonality, so the caption presents annual generation structure without attributing yearly swings."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator EG.ELC.HYRO.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对来源定义、单位与制度；教学推演单独标注。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：澳大利亚动力煤（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：南非动力煤（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EG.ELC.COAL.ZS，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EG.ELC.NGAS.ZS，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EG.ELC.NUCL.ZS，1990—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EG.ELC.HYRO.ZS，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EG.ELC.RNWX.ZS，1990—2021，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按第三主文合同检查定义、机制、数据、误判、应用五段。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英单位、分母、图注与来源逐项对照。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: Australian thermal coal (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: South African thermal coal (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.COAL.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.NGAS.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.NUCL.ZS, 1990–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.HYRO.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.RNWX.ZS, 1990–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，编号连续，320px 宽度检查。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：澳大利亚动力煤（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（世界银行大宗商品价格：南非动力煤（2000—2026），2000-01 至 2026-09，321 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EG.ELC.COAL.ZS，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EG.ELC.NGAS.ZS，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EG.ELC.NUCL.ZS，1990—2023，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EG.ELC.HYRO.ZS，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（EG.ELC.RNWX.ZS，1990—2021，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 第三主文：docs/43 附录 A；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked MKT-053 definitions, units and institutional claims against the cited sources.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：补充“进阶复核提示”，仅说明来源—主张—图表—边界的复核顺序，未新增事实主张。",
+          "2026-12-19：补充“延伸核对”提示，仅列既有推荐阅读与主题标签，未新增事实主张。",
+          "2026-12-19：按计划补充 1—2 条同模块已复核公开来源作为背景延伸来源；supports 明确标注仅用于背景对照，不用于支持新增数字或因果结论。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: Australian thermal coal (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: South African thermal coal (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.COAL.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.NGAS.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.NUCL.ZS, 1990–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.HYRO.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.RNWX.ZS, 1990–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Independent editorial pass checked the third-main contract: definition, mechanism, data conventions, misreadings and application.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。",
+          "2026-12-19：将“一页工作纸”改写为文章专属“决策核对单”，对象/条件/失败点/复算均取自本文既有 learningObjectives、topics 与 sources，不新增来源或数字主张。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared units, denominators, captions and source numbering.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-19: rewrote the one-page worksheet into an article-specific decision checklist aligned with the Chinese version; no new sources or numerical claims.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: Australian thermal coal (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: South African thermal coal (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.COAL.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.NGAS.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.NUCL.ZS, 1990–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.HYRO.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.RNWX.ZS, 1990–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures and mobile width.",
+          "[2026-11-26] 图注复核：补齐被审计器标记的单位/样本；template-like 图位增加数字边界行（示意），中英图数仍一致，正文事实未改。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: Australian thermal coal (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (World Bank commodity prices: South African thermal coal (2000–2026), 2000-01 to 2026-09, 321 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.COAL.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.NGAS.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.NUCL.ZS, 1990–2023, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.HYRO.ZS, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (EG.ELC.RNWX.ZS, 1990–2021, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "统计口径与制度细节仍以来源原文为准。",
+      "教学数字与情景为假设，不是实测。",
+      "图为结构示意，缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "b5dcdf322a0e89f79c679b990f69d5f01c61bbfee0e787458cc018e9363f3559"
+    }
+  },
+  "title": "电力边际定价：机组排序、容量市场与负电价",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "third-main-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

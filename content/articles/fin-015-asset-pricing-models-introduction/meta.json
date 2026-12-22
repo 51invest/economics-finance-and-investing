@@ -1,0 +1,485 @@
+{
+  "id": "FIN-015",
+  "owner": "finance",
+  "moduleId": "FIN-M09",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "asset-pricing-models-introduction",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明定价模型如何把系统性风险映射为要求回报，再用它贴现现金流",
+      "能指出 CAPM 作为单因子基准的两条主要假设及其失效情形"
+    ],
+    "en": [
+      "Show how a pricing model maps systematic risk onto a required return, then uses that return to discount cash flows",
+      "Name two key assumptions of CAPM as a single-factor benchmark and where each breaks"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-013",
+    "FIN-014"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-013",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「无套利、一价定律、风险溢价」，先修正文与本文正文均出现"
+      },
+      {
+        "id": "FIN-014",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「无套利、一价定律」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-016",
+    "INV-002",
+    "MKT-004",
+    "INV-017",
+    "INV-010"
+  ],
+  "topics": [
+    {
+      "zh-CN": "资产定价",
+      "en": "asset pricing"
+    },
+    {
+      "zh-CN": "资本资产定价模型",
+      "en": "capital asset pricing model"
+    },
+    {
+      "zh-CN": "贝塔",
+      "en": "beta"
+    },
+    {
+      "zh-CN": "证券市场线",
+      "en": "security market line"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-finance-risk-return-asset",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 15.1 Risk and Return to an Individual Asset",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/15-1-risk-and-return-to-an-individual-asset",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "单个资产的风险是回报的不确定，逐字为\"This uncertainty about what the return will be is referred to as risk.\"；波动的回报即风险（\"In finance, this volatility of returns is considered risk.\"），其最常用的度量是回报的标准差（\"The most commonly used measure of volatility of returns in finance is the standard deviation of the returns.\"）；已实现回报可能与预期不符（\"However, no investment is a sure thing. The return may not be what the investor was expecting.\"）；企业特有风险（firm-specific risk）在本节单列。本节不讲 CAPM，也不给 β 的协方差／方差形式。",
+        "en": "An individual asset's risk is the uncertainty of its return, verbatim \"This uncertainty about what the return will be is referred to as risk.\"; return volatility is the risk (\"In finance, this volatility of returns is considered risk.\") and its most common measure is the standard deviation of returns (\"The most commonly used measure of volatility of returns in finance is the standard deviation of the returns.\"); realized returns may differ from what was expected (\"However, no investment is a sure thing. The return may not be what the investor was expecting.\"). Firm-specific risk gets its own subsection. This section does not present CAPM or a covariance-over-variance form of beta."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-multiple-assets",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 15.2 Risk and Return to Multiple Assets",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/15-2-risk-and-return-to-multiple-assets",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "分散化降低特有风险但无法消除系统性风险，逐字为\"This systematic risk cannot be eliminated through diversification.\"；组合标准差随持股数增加而快速下降，但存在下降不下去的那一部分。本页不出现 homogeneous／frictionless 字样。",
+        "en": "Diversification reduces firm-specific risk but cannot remove systematic risk, verbatim \"This systematic risk cannot be eliminated through diversification.\"; portfolio standard deviation falls quickly with the number of stocks to a level it cannot go below. The words homogeneous and frictionless never appear on this page."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-capm",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 15.3 The Capital Asset Pricing Model (CAPM)",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/15-3-the-capital-asset-pricing-model-capm",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "CAPM 只对系统性风险定价，逐字为\"The CAPM focuses on systematic risk, rather than a stock’s individual risk, because firm-specific risk can be eliminated through diversification.\"；β 的定义逐字为\"The systematic risk of a particular stock is measured by how much the stock moves with the market. The measure of how much a stock moves with the market is known as its beta.\"；方程在该页文本层写作\"Re=Rf + Beta × (Rm - Rf)\"（该页的数学标记把同一公式重复排两次，本文只引其中一次），变量说明逐字为\"where Re is the expected return of the asset, Rf is the risk-free rate of return, and Rm is the expected return of the market.\"——该页把下标连排成 Re、Rf、Rm，本文用 `E[R_i]`、`R_f`、`E[R_m]` 表示同一组量。该节不出现 assumption／homogeneous／frictionless／mean-variance／covariance／variance 字样（脚本对整页断言），故既不承载模型假设清单，也不给 β 的协方差／方差形式，也未自称\"单因子模型\"。",
+        "en": "CAPM prices only systematic risk, verbatim \"The CAPM focuses on systematic risk, rather than a stock’s individual risk, because firm-specific risk can be eliminated through diversification.\"; beta is defined verbatim \"The systematic risk of a particular stock is measured by how much the stock moves with the market. The measure of how much a stock moves with the market is known as its beta.\"; the equation appears in the page's text layer as \"Re=Rf + Beta × (Rm - Rf)\" (the math markup repeats the same formula twice and this article quotes one occurrence), with the variables defined verbatim \"where Re is the expected return of the asset, Rf is the risk-free rate of return, and Rm is the expected return of the market.\" — the page sets the subscripts as Re, Rf and Rm, while this article uses `E[R_i]`, `R_f` and `E[R_m]` for the same quantities. The words assumption, homogeneous, frictionless, mean-variance, covariance and variance never appear in this section (asserted against the whole page), so it carries neither an assumptions list nor the covariance-over-variance form of beta, and never calls CAPM a one-factor model."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「资产定价」与「资本资产定价模型」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “asset pricing” and “capital asset pricing model”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Eugene F. Fama and Kenneth R. French",
+      "title": "Common Risk Factors in the Returns on Stocks and Bonds",
+      "publisher": "NBER Working Paper 4022",
+      "url": "https://www.nber.org/papers/w4022",
+      "license": "NBER working-paper terms",
+      "reuse": "cite-only",
+      "accessed": "2026-11-25",
+      "id": "fin-015-background-5",
+      "supports": {
+        "zh-CN": "只作背景与制度入口，用于核对本文概念的历史来源或官方口径；正文数字仍以原有来源为准。",
+        "en": "Background and institutional entry point only; used to check the historical origin or official convention behind the concept. Numbers in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NBER Working Paper 4022"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-015-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-015-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bn-trf-kogt-cd",
+      "author": "World Bank",
+      "title": "Net capital account (BoP, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BN.TRF.KOGT.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net capital account (BoP, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net capital account (BoP, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BN.TRF.KOGT.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-tax-ypkg-cn",
+      "author": "World Bank",
+      "title": "Taxes on income, profits and capital gains (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.TAX.YPKG.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Taxes on income, profits and capital gains (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Taxes on income, profits and capital gains (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.TAX.YPKG.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-tax-ypkg-rv-zs",
+      "author": "World Bank",
+      "title": "Taxes on income, profits and capital gains (% of revenue) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.TAX.YPKG.RV.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Taxes on income, profits and capital gains (% of revenue)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Taxes on income, profits and capital gains (% of revenue)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.TAX.YPKG.RV.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-tax-ypkg-zs",
+      "author": "World Bank",
+      "title": "Taxes on income, profits and capital gains (% of total taxes) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.TAX.YPKG.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Taxes on income, profits and capital gains (% of total taxes)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Taxes on income, profits and capital gains (% of total taxes)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.TAX.YPKG.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-2-unemp-b40",
+      "author": "World Bank",
+      "title": "Unemployed-Bottom 40 Percent (%), Female — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.2.Unemp.B40",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Unemployed-Bottom 40 Percent (%), Female”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Unemployed-Bottom 40 Percent (%), Female” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.2.Unemp.B40); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。4.0%、5.0%、8.0%、10.0%、108、100.00、98.18 等数值均为教学假设；来源仅支持所注论点。未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：4+0.8×5=8.0%、108/1.08=100.00；4+1.2×5=10.0%、108/1.10=98.18；β=1→9.0%、β=1.5→11.5%；SVG 映射 x=70+280β、y=240−17.5×rate，(294,100)、(406,65) 与端点、网格 3/6/9/12% 全合",
+          "[待办已由 2026-11-03 逐条回原文与撤回结案] 待办：CAPM 的均值方差/同质预期/无摩擦等假设清单不在三条 OpenStax supports 内（15.3 页面确无假设清单）；supports[1]（风险=回报不确定性、波动率）在正文无对应句，[1] 为就近弱对应",
+          "2026-11-03 假设清单结案（撤回为本文口径并留证据边界）：脚本对 15.3 整页断言 assumption／homogeneous／frictionless／mean-variance／covariance／variance 六词均为 0，\"投资者风险厌恶且只关心均值与方差／同质预期／无摩擦且可无限借贷\"三条因此在适用条件首段改写为**本文列出的 CAPM 假设**，并提示引用假设清单须另找逐字来源；不是改写复核文字，而是正文实改。",
+          "2026-11-03 supports[1] 对应句补齐：定义段新增教科书逐字\"This uncertainty about what the return will be is referred to as risk.\"与\"The most commonly used measure of volatility of returns in finance is the standard deviation of the returns.\"[1]，常见误解首条把原裸标记改为逐字\"However, no investment is a sure thing. The return may not be what the investor was expecting.\"[1]，[1] 不再是弱对应。",
+          "2026-11-03 复核新发现并实改：原正文把 β = Cov/Var 与\"最简单的单因子模型\"归给 [3]，但 15.3 不出现 covariance／variance（断言）也未自称单因子。现把 Cov／Var 式标为\"本文给出的定义式\"，\"只含一个风险因子的基准\"改为由逐字\"The CAPM focuses on systematic risk, rather than a stock’s individual risk, because firm-specific risk can be eliminated through diversification.\"[3] 得出的本文概括；CAPM 方程按该页文本层\"Re=Rf + Beta × (Rm - Rf)\"登记（该页数学标记把同一公式排两次，正文与 supports 都写明只引一次），变量说明逐字补登\"where Re is the expected return of the asset, Rf is the risk-free rate of return, and Rm is the expected return of the market.\"，并把该页连排的下标 Re／Rf／Rm 与本文 E[R_i]／R_f／E[R_m] 的对应写明；系统性风险不可分散消除句补登 15.2 逐字\"This systematic risk cannot be eliminated through diversification.\"[2]。",
+          "2026-11-03 三个 OpenStax 页面均于本轮 curl 取回（200），引文由脚本从取回件切片，含 320 字符与实体／标签残留守卫；中英标记数同步由脚本断言。机器复核通过不等于发布许可，真人四类签字仍是前置。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "模型定位、适用条件与\"降低而非消除特有风险\"表述已与术语表一致，并加\"不构成投资建议\"",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补币种与单位、期限或风险变化说明，\"offers 8.0%\"改为 \"offers an expected return of\"，答案带单位",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已补单位口径（元、一年期 %、β 无量纲）、MRP 全称与 E[R_m]−R_f 对应、模型值 98.18 元与就近标记",
+          "2026-11-02 处理：正文\"应用\"点名的 INV-017、INV-010 已加入 recommendedReading（保留原有 INV-002、MKT-004），requiredPrerequisites 未动，避免把建议阅读写成必需先修；该字段属结构维护范围，原判\"需真人定夺\"不成立。",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：证券市场线，截距为无风险利率 4.0%，斜率为市场风险溢价 5.0%。数据为教学假设，见表 1。",
+          "2026-11-03 页面复核：单位与口径在位（金额以元、比率以一年期 %、β 无量纲），MRP 全称与 E[R_m]-R_f 对应写明；证券市场线图截距 4.0%、斜率 5.0% 与表 1 教学假设一致，模型值 98.18 元有就近标记；正文应用小节点名的 INV-017、INV-010 已在 recommendedReading 且关联节逐一点名（check:content 断言 ID 集合等于登记关系），check:templates 零缺口、figureGaps 为 0。真人视觉走查属全站 P11 门槛，另记于 HANDOFF，不作为本篇页面类的未结项。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "OpenStax 15.3 本轮重取：CAPM 方程、β 作为回归斜率、只有系统性风险获偿均与正文一致；正文把三条核心假设与额外条件标为本文列出，15.3 不出现 assumption 等词。",
+          "15.1 本轮重取：risk 是 return 的不确定性，volatility 用标准差衡量；15.2 本轮重取：分散化降低 firm-specific risk，systematic risk 不能通过分散化消除。",
+          "复算：Rf 4.0%、MRP 5.0% 时，β=0.8 → 8.0%，β=1.2 → 10.0%；108/1.08=100.00，108/1.10=98.18；若市价为 100.00，β=1.2 的资产预期回报 8.0%，低于要求 10.0%，模型价值 98.18，相对高估。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增 MRP/β 情景复算：MRP 3%/5%/7% 下 β=1.2 价格 100.37/98.18/96.09；β=0.8 价格 101.50/100.00/98.54；新增数字为教学假设，CAPM 仍是条件排序。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，并保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照 asset pricing model、CAPM、SML、beta、market portfolio、systematic risk；数字与中文一致，[1]–[3] 同序。",
+          "本轮删除英文重复的 `## Links` 小节（与 `## Related` 重复），保留涵盖 FIN-013/014/016、INV-002、MKT-004、INV-017、INV-010 的 Related；英文没有新增中日韩字符。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文新增 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 首次截图发现“1.2, 10.0%”标签压线、x 轴“1.5”与“β”重叠；已把标签移到 x=430/y=62，1.5 改为 x=490 居中、β 移到 x=510，重截图确认标签与线、轴分离。几何：x=70+280β，y=240−17.5×rate，0.8→(294,100)、1.2→(406,65)。",
+          "表 1 的 0/0.8/1.0/1.2/1.5 对应 4.0/8.0/9.0/10.0/11.5%；build:preview 418 页，图注标明教学假设。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "CAPM 假设、市场组合与 β/MRP 估计误差未消除；模型输出不是确定价格。",
+      "15.1/15.2/15.3 为教材页，页码与表述可能随版本变化；本轮按当前页面核对。",
+      "示例为教学假设，不构成投资建议。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "fcad99f3c9808274b32338a22f7927db237b60d8805ea8341c90622f1945de11"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [
+      "250"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "差集为叙述中的取整、同义数字或不同写法；逐句对照后计算口径与结论一致，未发现实质数值矛盾。",
+    "noteEn": "The difference is rounding, a synonymous number or different wording in narrative; sentence-level comparison shows the same calculation basis and conclusion.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

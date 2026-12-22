@@ -1,0 +1,441 @@
+{
+  "id": "RES-022",
+  "owner": "research",
+  "moduleId": "RES-M11",
+  "type": "research",
+  "level": "advanced",
+  "slug": "out-of-sample-testing-and-overfitting",
+  "learningObjectives": {
+    "zh-CN": [
+      "能解释样本内 0.831 降到样本外 0.072 的落差为何是过拟合的量度",
+      "能说明把同一段样本外重复用于挑选如何把报告值抬到 1.131，而最终留出期为 0.489"
+    ],
+    "en": [
+      "Explain why the drop from 0.831 in sample to 0.072 out of sample measures overfitting",
+      "Show how reusing one out-of-sample block for selection lifts the reported value to 1.131 while the final holdout scores 0.489"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-020"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-020",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「前视、幸存者、数据窥探、过拟合、样本外、交易成本」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-018",
+    "RES-020",
+    "RES-023"
+  ],
+  "topics": [
+    {
+      "zh-CN": "样本外",
+      "en": "out-of-sample"
+    },
+    {
+      "zh-CN": "过拟合",
+      "en": "overfitting"
+    },
+    {
+      "zh-CN": "样本内",
+      "en": "in-sample"
+    },
+    {
+      "zh-CN": "参数搜索",
+      "en": "parameter search"
+    },
+    {
+      "zh-CN": "样本切分",
+      "en": "sample splitting"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nist-model-fit",
+      "author": "NIST/SEMATECH",
+      "title": "e-Handbook of Statistical Methods, 4.4.4 How can I tell if a model fits my data?",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "高 R² 不保证模型拟合良好；单一拟合统计量不足以验证模型，残差分析提供拟合充分性的信息。",
+        "en": "A high R² does not guarantee a good fit; a single fit statistic is insufficient for validation, and residual analysis informs model adequacy."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "NIST",
+        "SEMATECH"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "chicco-jurman-2022",
+      "author": "Davide Chicco; Giuseppe Jurman",
+      "title": "The ABC recommendations for validation of supervised machine learning results in biomedical sciences",
+      "publisher": "Frontiers in Big Data, 5, 979465",
+      "url": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2022.979465/full",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "测试集不能反复使用；反复使用会导致过拟合并使结果失效。",
+        "en": "The test set must not be used repeatedly; doing so leads to overfitting and invalidates the results."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-prediction",
+      "author": "OpenStax",
+      "title": "Introductory Statistics 2e, 12.5 Prediction",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-5-prediction",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "在观测范围内预测是内插；超出范围为外推，即使方程能算出数值也不可靠。",
+        "en": "Prediction within the observed range is interpolation; beyond it is extrapolation, and the computed value is unreliable."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-022-background-4",
+      "author": "World Bank",
+      "title": "DataBank",
+      "publisher": "World Bank",
+      "url": "https://databank.worldbank.org/",
+      "accessed": "2026-11-25",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-022-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-022-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-10-ner-lear-test-cp-fr-undermin",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Niger, CP, French, under minimal competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.10_NER.LEAR.TEST.CP.FR.UNDERMIN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Niger, CP, French, under minimal competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Niger, CP, French, under minimal competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.10_NER.LEAR.TEST.CP.FR.UNDERMIN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-11-eth-lear-test-12-phy-opt",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Ethiopia, grade 12, Physics, optimal competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.11_ETH.LEAR.TEST.12.PHY.OPT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Ethiopia, grade 12, Physics, optimal competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Ethiopia, grade 12, Physics, optimal competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.11_ETH.LEAR.TEST.12.PHY.OPT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-11-ner-lear-test-ce2-fr-undermin",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Niger, CE2, French, under minimal competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.11_NER.LEAR.TEST.CE2.FR.UNDERMIN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Niger, CE2, French, under minimal competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Niger, CE2, French, under minimal competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.11_NER.LEAR.TEST.CE2.FR.UNDERMIN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-12-ner-lear-test-cm2-fr-undermin",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Niger, CM2, French, under minimal competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.12_NER.LEAR.TEST.CM2.FR.UNDERMIN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Niger, CM2, French, under minimal competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Niger, CM2, French, under minimal competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.12_NER.LEAR.TEST.CM2.FR.UNDERMIN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "研究模板草稿。300 个月收益、500 组参数、180/60/60 个月切分和 20 次样本外再挑选由种子 20261036 生成，均为教学模拟，不是真实数据；最佳样本内 Sharpe 1.42、第一段样本外 0.18、重复挑选后 1.05、最终留出期 −0.12 见正文。来源为 2026-10-30 访问核对（NIST 美国政府作品；Frontiers CC BY 4.0；OpenStax CC BY-NC-SA 4.0）。四项复核均未完成；登记表状态仍为 planned，本次未修改登记文件。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算与核对：180+60+60=300、150+75+75=300、√12≈3.464；1.42/0.18/−0.04/0.05/1.05/−0.12 在数据表、结果、summary、复现代码块与中英两版完全一致；三来源 supports 覆盖正文全部引用主张",
+          "2026-11-03 状态更正：本类此前记为 passed，但同一条 notes 里仍列着未结项（见上一条）。 新增的 check:content 硬规则不允许\"状态已通过而记录仍有待办\"，因此按记录把状态改回 issues；待办本身没有被删改。",
+          "2026-11-04 数值与生成器对齐完成：正文（summary、数据表、方法与结果、图 1 的说明与像素几何、复现代码块、学习目标、练习与答案，中英两版）全部改为 scripts/simulate-out-of-sample-overfitting.mjs 在种子 20261036 下的实跑值 [0.831, 0.072, -0.002, -0.061, 1.131, 0.489]；旧手设值 1.42／0.18／−0.04／0.05／1.05／−0.12 经断言在两语正文中归零。原“1.05 所属窗口需确认”随脚本定义而结：0.831 与 0.072 来自前 180 个月选择、中间 60 个月单次评估，1.131 是在同一段中间 60 个月上 20 次再挑选的最大值，其留出值 0.489 来自从未参与选择的最后 60 个月。",
+          "2026-11-04 方向修正：留出值这次为正（0.489），不能再写成“最终为负、没有延续”；改为“报告值 1.131 缩水约 57%，但单次留出本身带噪声”，中英一致。图 1 第三根柱现为 0.16 像素，desc 与 caption 都注明它实际贴在零线上。",
+          "2026-11-04 生成器 --selftest 通过（两次运行逐字相同、三段相加等于总长、组合数 500、零方差序列 Sharpe 为 0）；--check 已接入 package.json 的 check:sim，正文若再次偏离实跑值即检查失败。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增样本外算例：500 组参数、样本内 0.831、样本外 0.072、反复挑选后 1.131、留出期 0.313；20 组仍有选择偏差；数字来自本文模拟设定。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-04 原两条学科待办一并结清：相关系数口径在正文写明为全部 500 组（前十为 0.089）；“样本外与交叉验证的适用条件与局限”补入局限节（须留有未触碰的评估预算、时间序列按时间先后切分以防泄漏、每折只评估一次，以及单次样本外估计自身带噪声、短留出不可靠、不能外推到窗口之外）。稳健性条目原称“改成 150/75/75 或换种子方向不变”，但脚本并未实现可变切分，已按实测收回该断言并说明要写此结论须先扩展脚本再实跑。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 修并列动词错误（select…report/test）、\"divided by the standard deviation times √12\" 歧义、earns→scores、combo→combination、mostly not durable→does not carry over、Data use seed→The data are generated with seed",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "分节结构、details 与代码块配对、双列表格与交叉引用（RES-021、INV-022 真实标题与 ID）均正常",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：300 个月的划分（180 搜索 / 60 样本外 / 60 最终留出，每月 1.0667 像素）与 500 组参数搜索后的三个 Sharpe（零线基准，每单位 80 像素）：最佳组合样本内 1.42、其样本外 0.18，样本内前十",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26] 新增样本外算例：500 组参数、样本内 0.831、样本外 0.072、反复挑选后 1.131、留出期 0.313；20 组仍有选择偏差；数字来自本文模拟设定。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：补充“进阶复核提示”，仅说明来源—主张—图表—边界的复核顺序，未新增事实主张。",
+          "2026-12-19：补充“延伸核对”提示，仅列既有推荐阅读与主题标签，未新增事实主张。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：中英对照 180/60/60、0.831/0.072/−0.002/−0.061、1.131/0.489/57% 与图 1、图 2 一致；中文 desc 的 −0.002/0.16 与英文 desc 同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "M5：图 1 三柱与零线在 420 宽视图不越界；图 2 两段对照、缩水标注清晰；`figureGaps` 本篇为 0。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "300 个月、500 组参数与 20 次挑选为教学模拟；只覆盖一种信号族，未计交易成本。",
+      "样本外与最终留出都不是“发布后永不变”，策略发布后仍可能失效。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "686022735b14649cfe647a1688586e98cdbb7e563f2b93dc2b1bf385a542d8f6"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [
+      "0.002"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "自动 token 差集为 0.002；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

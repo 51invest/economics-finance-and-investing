@@ -1,0 +1,1071 @@
+{
+  "version": "topics-2026-12-18",
+  "updatedAt": "2026-12-19",
+  "note": "Bilingual topic hubs edited for 51invest. Each topic is an original overview linking to published main articles; it does not replace the articles or their source lists.",
+  "topics": [
+    {
+      "id": "TOPIC-INFLATION-RATES",
+      "slug": "inflation-rates",
+      "owner": "economics",
+      "titleZh": "通胀与利率",
+      "titleEn": "Inflation and interest rates",
+      "summaryZh": "把价格指数、货币政策传导、债券定价与实际收益放在同一张图上理解。",
+      "summaryEn": "Read price indices, monetary transmission, bond pricing and real returns as one connected system.",
+      "overviewZh": [
+        "通胀与利率不是两条互不相干的新闻线，而是同一套跨期价格体系的两面。通胀衡量价格总水平的持续变化，利率衡量把今天的购买力让渡到明天所要求的补偿。把二者放在一起读，首先要分清名义与实际、政策利率与市场利率、存量与流量；否则很容易把一次相对价格变化说成通胀，或把某一天的市场利率当成整条期限曲线。",
+        "第一层是概念与衡量。消费物价指数、生产者物价指数与 GDP 平减指数覆盖的对象不同，同比与环比、基期选择、篮子权重、房租与自有住房处理都会改变读数。能源和食品的短期波动常常放大 headline 指标，而核心通胀未必同步。数据还会修订，初值、终值与季度噪声之间的差别足以改变一个季度叙事。阅读价格数据时，先问“衡量的是谁、在哪个基期、是否季调”，再谈趋势。",
+        "第二层是传导机制。政策利率先影响短端利率和银行资金成本，再通过期限溢价、信用条件与资产负债表传到长端；汇率和大宗商品价格又通过进口成本与需求反馈回物价。预期在这里至关重要：如果家庭与企业相信央行会维持目标，工资与定价行为可能更快稳定；如果预期失去锚定，同样的加息幅度也需要更长时间才见效。菲利普斯曲线之所以有不同版本，正是因为工资粘性、预期形成与供给冲击的权重不同。",
+        "第三层是债券与资产定价。债券价格与到期收益率反向变动，久期越长对利率变化越敏感；信用利差、违约回收与再融资安排又让“无风险利率”之外的补偿进入价格。实际收益率把通胀预期从名义利率中剥离出来，但它依赖的盈亏平衡通胀只是市场交易结果，不等于官方预测。股票估值同时受盈利、风险溢价和折现率影响，不能写成“利率一升、股市必跌”的单变量结论。",
+        "历史证据提醒我们，同样的通胀冲击在不同汇率制度、能源结构与债务水平下会走出不同路径。1970 年代的经历强调供给冲击与预期失锚的风险，近年来的通胀则更多与疫情后的供需错配、财政扩张和能源价格联系在一起。把不同时期并排比较时，要核对统计口径、政策工具和全球环境，不能只挑一条曲线来证明某个立场。",
+        "读这个主题时，可以把每篇文章的核心变量、单位、基期和样本期记在一张表里，再标出结论成立所依赖的关键条件：是封闭经济还是开放经济，是短期还是长期，是政策利率还是市场利率。若条件改变，原来的方向性判断可能需要重算。尤其要把“来源直接支持的事实”和“作者用模型推演的结论”分开，回到文末原始资料核对数字与制度条款。",
+        "这条主题链还会把货币银行、财政政策、黄金与贵金属、房地产以及行为预期连接起来：货币创造影响信用可得性，财政与货币的组合决定总需求，实际利率影响无收益资产的相对吸引力，按揭与租金又把利率传到家庭资产负债表。主题页的作用是给出先后顺序，不是用一篇文章替代另一篇的细节。",
+        "因此，面对“通胀会怎样影响利率和资产”的问题，更可靠的做法不是先给结论，而是依次核对衡量口径、政策反应函数、传导渠道、市场定价与历史边界，再说明哪些判断只是条件性推演。主题页只负责串联已发布主文；每篇的事实、数字、来源与修订仍以各自页面为准，新的数据发布后也应回到原文更新图表与结论。",
+        "预期与可信度是另一条容易被忽略的线索。家庭对物价的感受、企业对未来成本的判断、金融市场用指数债券交易出的盈亏平衡通胀，并不是同一个指标；它们分别受消费篮子、调查方法和风险溢价影响。当工资谈判、定价频率和通胀预期一起变化时，单次加息的效果可能被抵消或延迟。因此分析货币政策，既要看政策声明，也要看预期是否真的锚定，以及央行愿意为重新锚定付出多大的产出代价。",
+        "开放经济会让这条链更复杂。汇率贬值、进口能源与中间品涨价会先把成本推高，再通过企业定价传到核心通胀；如果本国居民以本币计价负债、企业持有外币债务，汇率变化还会通过资产负债表影响投资与消费。反过来，全球需求、供应链瓶颈与运输成本也会让国内政策面对“供给冲击型通胀”和“需求拉动型通胀”的混合体。把封闭模型直接套到开放经济，往往高估利率的作用、低估汇率与外部价格的短期影响。",
+        "阅读文章时可以保留一张核对清单：统计的是 CPI、核心 CPI、PCE 还是 GDP 平减指数？比较的是同比、环比还是季调折年？说的是政策利率、国债收益率还是按揭利率？结论依赖多长的时滞与怎样的预期假设？如果作者引用某段历史来支持当前判断，还要检查当时的汇率制度、能源结构与央行工具是否可比。主题页把这套检查放在具体文章之前，是因为数字口径一旦混淆，后面再精细的模型都只是把误差放大。"
+      ],
+      "overviewEn": [
+        "Inflation and interest rates are not two unrelated news streams. They are two sides of the same intertemporal price system: inflation measures a sustained change in the general price level, while an interest rate measures the compensation required to move purchasing power from today into the future. Reading them together begins with separating nominal from real values, policy rates from market rates, and stocks from flows. Without those distinctions, a change in a single relative price can be mistaken for inflation, and one market rate can be mistaken for the whole yield curve.",
+        "The first layer is measurement. Consumer, producer and GDP price indices cover different baskets, and year-on-year versus month-on-month changes, base periods, housing treatment and seasonal adjustment all move the reported number. Energy and food swings can dominate headline inflation while core measures move more slowly. Official figures are also revised: the gap between advance, second and final estimates, and ordinary quarterly noise, can change a narrative that was built too quickly on one release. Before asking what inflation is doing, ask who is being measured, from which base period and with which seasonal convention.",
+        "The second layer is transmission. A policy rate first affects short-term funding costs and bank balance sheets, then travels through term premia, credit conditions and asset prices to longer maturities. Exchange rates and commodity prices feed back into import costs and demand. Expectations are central: when households and firms believe the central bank will keep inflation near its target, wage and pricing behaviour may stabilise faster; when expectations become unanchored, the same rate increase takes longer to work. The several versions of the Phillips curve differ mainly in how much weight they place on wage stickiness, expectations and supply shocks.",
+        "The third layer is bond and asset pricing. Bond prices move inversely with yields, and longer duration makes a bond more sensitive to rate changes; credit spreads, recovery values and refinancing terms add compensation beyond the risk-free rate. Real yields subtract inflation expectations from nominal yields, but the breakeven inflation implied by indexed bonds is a market price, not an official forecast. Equity valuations depend on earnings, risk premia and discount rates at the same time, so \"rates up, stocks down\" is not a one-variable law.",
+        "Historical evidence shows that similar inflation shocks produce different paths under different exchange-rate regimes, energy systems and debt structures. The 1970s highlighted supply shocks and the risk of de-anchored expectations, whereas the inflation episode after 2020 was tied more to post-pandemic mismatches, fiscal support and energy prices. Comparing periods requires checking statistical definitions, policy tools and the global environment rather than selecting one curve to prove a point.",
+        "A useful reading routine is to record each article’s core variables, units, base periods and sample windows in one table, then mark the conditions on which its conclusion depends: closed versus open economy, short versus long horizon, policy rate versus market rate. If a condition changes, a directional claim may need to be recomputed. Keep facts directly supported by a listed source separate from the author’s model-based inference, and return to the original documents to check figures and institutional rules.",
+        "This topic also connects to money and banking, fiscal policy, gold and precious metals, housing and expectations. Credit creation affects the availability of finance; the fiscal-monetary mix shapes aggregate demand; real rates change the relative appeal of assets that pay no cash flow; mortgage and rent contracts carry policy rates into household balance sheets. The topic page supplies an order for reading, not a substitute for the detail in any one article.",
+        "For that reason, a reliable answer to \"how will inflation affect rates and assets?\" starts not with a forecast but with a sequence of checks: measurement, the policy reaction function, transmission channels, market pricing and historical limits. Only then can a claim be stated as a conditional inference. This page only connects published articles; facts, figures, sources and revisions remain with each article, and new data releases should be reflected in the original article and its figures rather than in the overview alone.",
+        "Expectations and credibility form another clue that is easy to miss. Household perceptions of prices, firms’ assessments of future costs and the breakeven inflation traded in indexed-bond markets are not the same measure: each reflects a different consumption basket, survey method and risk premium. When wage bargaining, price-setting frequency and inflation expectations move together, the effect of a single rate increase can be delayed or partly offset. Monetary policy therefore has to be read through both policy statements and whether expectations remain anchored, together with the output cost a central bank is willing to pay to re-anchor them.",
+        "An open economy complicates the chain further. Exchange-rate depreciation and dearer imported energy or intermediates push costs up before reaching core inflation; when households hold domestic-currency debt while firms borrow in foreign currency, currency moves also work through balance sheets and investment. Global demand, supply bottlenecks and shipping costs can leave domestic policy facing a mixture of supply-shock and demand-pull inflation. Applying a closed-economy model directly to an open economy tends to overstate the role of the policy rate and understate the short-run effect of exchange rates and external prices.",
+        "A practical checklist for any article asks: is the measure CPI, core CPI, PCE or the GDP deflator? Is the comparison year-on-year, month-on-month or seasonally adjusted annualised? Is the quoted rate a policy rate, a government bond yield or a mortgage rate? What lags and expectation assumptions does the conclusion require? If past history is used to support a current judgment, check whether the exchange-rate regime, energy system and central-bank toolkit were comparable. This topic places those checks before the individual articles because a confused definition amplifies rather than reduces error."
+      ],
+      "sections": [
+        {
+          "titleZh": "概念、价格指数与口径",
+          "titleEn": "Concepts, price indices and definitions",
+          "bodyZh": "先弄清 GDP、价格指数、名义值与实际值的差别，以及就业与通胀的统计口径。口径不一致时，任何比较都会失真。",
+          "bodyEn": "Start with the difference between GDP, price indices, nominal and real values, and the measurement of employment and inflation. Inconsistent definitions distort every comparison that follows.",
+          "articleIds": [
+            "ECO-013",
+            "ECO-012",
+            "ECO-011",
+            "ECO-014",
+            "ECO-063"
+          ]
+        },
+        {
+          "titleZh": "传导机制与政策框架",
+          "titleEn": "Transmission and the policy framework",
+          "bodyZh": "货币政策通过利率、信用与资产负债表渠道传导；菲利普斯曲线、财政政策与央行资产负债表决定政策空间与通胀持续性。",
+          "bodyEn": "Monetary policy travels through interest-rate, credit and balance-sheet channels; the Phillips curve, fiscal policy and central-bank balance sheets shape policy space and inflation persistence.",
+          "articleIds": [
+            "ECO-019",
+            "ECO-039",
+            "ECO-050",
+            "ECO-051",
+            "ECO-020",
+            "ECO-040"
+          ]
+        },
+        {
+          "titleZh": "利率、债券与资产定价",
+          "titleEn": "Interest rates, bonds and asset pricing",
+          "bodyZh": "从利率口径和收益率曲线出发，理解债券价格、信用利差、久期与实际收益；再把通胀放到家庭与组合决策里。",
+          "bodyEn": "From rate conventions and the yield curve to bond prices, credit spreads, duration and real returns, then connect inflation to household and portfolio decisions.",
+          "articleIds": [
+            "FIN-012",
+            "FIN-043",
+            "MKT-004",
+            "MKT-038",
+            "INV-003",
+            "FIN-013"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-ECO-011-01",
+        "PH-ECO-011-02",
+        "PH-ECO-012-01",
+        "PH-ECO-013-01",
+        "PH-ECO-013-02",
+        "PH-ECO-014-01",
+        "PH-ECO-019-01",
+        "PH-ECO-019-02",
+        "PH-ECO-020-01"
+      ]
+    },
+    {
+      "id": "TOPIC-MONEY-BANKING-CENTRAL-BANK",
+      "slug": "money-banking-central-bank",
+      "owner": "finance",
+      "titleZh": "货币、银行与央行",
+      "titleEn": "Money, banking and the central bank",
+      "summaryZh": "从货币职能与信用关系出发，沿银行资产负债表、准备金与支付清算，一直读到金融稳定与数字支付。",
+      "summaryEn": "From the functions of money and credit to bank balance sheets, reserves, settlement, financial stability and digital payments.",
+      "overviewZh": [
+        "货币、银行与央行这条线要回答一个看似简单却常被跳过的问题：我们平时说的“钱”究竟是什么，谁在什么时候创造了它，又由谁承担最后的兑付与清算责任。货币的职能包括计价、交易媒介与价值储藏，但不同资产在这些职能上的强弱不同：现金具有最终清偿力却会损失利息，银行存款使用方便但依赖机构信用，短期国库券与货币市场工具则在流动性、期限和信用之间做交换。先区分这些层次，后面的银行与央行分析才不会混在一起。",
+        "第一层是货币与信用创造。现代银行不是把已有的存款转借出去那么简单：贷款投放同时创造资产与存款，银行资产负债表的两端一起扩张。准备金、资本充足率、流动性与监管约束决定这种创造能走多远，影子银行与货币市场基金又绕开部分传统边界，把信用链条拉长。理解 M2 之外的货币分层，需要同时看谁发行、谁担保、在压力时能否迅速变现，而不能只数一个总量指标。",
+        "第二层是银行、央行与支付清算。央行通过准备金账户连接商业银行，支付系统在日内不断产生流动性需求；结算延迟、抵押品折扣与日内透支安排都会影响银行愿不愿意放款。最后贷款人职能与存款保险降低了挤兑激励，却也带来道德风险与监管必要。近年 T+1 结算迁移、稳定币和代币化存款又把“清算最终性”推到前台：同样的债权记录在不同的账本与法律框架下，破产隔离和结算风险并不相同。",
+        "第三层是金融稳定、监管与危机案例。硅谷银行 2023 年的案例把持有至到期证券、未保险存款与利率冲击放在同一张资产负债表上；商业票据市场在 2008 与 2020 年的经历说明，抵押品折扣率和货币基金赎回可以瞬间冻结短期融资；Wirecard 则提醒托管、审计确认与监管边界之间存在缝隙。把这些事件串起来读，重点不是记住结论，而是追踪冲击如何沿着资产负债表、抵押品和信心传导。",
+        "制度与历史背景同样不可省略。从铸币、银号到现代央行，货币形态的变化总伴随着财政需求、贸易网络与支付技术的改变；中国的银行体系、影子银行与数字支付又有自己的制度路径。比较不同国家时，要核对央行独立性、存款保险覆盖、宏观审慎工具和资本账户安排，不能把一个经济体在特定时期的经验直接外推给另一个经济体。",
+        "读这个主题可以带着一张“资产负债表地图”：先画交易双方和中介，再标出谁欠谁、什么资产被质押、期限与币种是否匹配，最后追问压力情景下哪一环最先断裂。遇到“银行创造货币”或“央行印钞”这类表述时，进一步问它指的是基础货币、广义货币、准备金还是信贷扩张；同一句话在不同口径下可能完全不是一回事。",
+        "这条路线还会通向金融监管、数字资产、房地产与主权债务：银行持有国债和按揭资产，家庭与企业持有存款和养老资产，央行利率又影响财政利息成本。把这些联系放在一起，才能理解为什么一次看似局部的流动性事件可能扩散到整个金融体系。主题页按概念、机构、清算、稳定与案例的顺序组织文章，是希望读者在进入具体事件前先掌握账本语言。",
+        "最后，主题页本身不提供任何机构的资产负债数据，也不把单家银行或单个国家的案例当成普遍规律。每篇主文的具体数字、时间线、监管条款与来源引用，都应以原文和登记来源为准；监管规则或市场结构变化后，需要回到原文更新分析。读者如果只记住“央行降准会宽松”这类口号，反而会错过准备金、信贷需求与风险偏好之间更关键的传导环节。",
+        "央行工具需要与银行行为分开理解。调整准备金要求、政策利率、公开市场操作、再贷款与宏观审慎工具，影响的是不同价格和数量：有的改变短期流动性，有的改变抵押品条件，有的改变银行放贷的资本成本。量化宽松购买资产会扩张央行资产负债表，却不必然等比例转化为广义货币或实体信贷，因为资金可能停留在准备金、投向安全资产或偿还旧债。把“流动性宽裕”直接等同于“信贷扩张”或“通胀将至”，会漏掉风险偏好与信贷需求这两个中间环节。",
+        "风险往往藏在表外与跨境环节。理财资金、信托计划、货币市场基金、资产支持证券与回购市场改变了期限和信用转换的方式；跨境美元融资、外汇互换与全球银行的中介作用，则让一个国家的流动性收缩通过汇率和抵押品传到另一个国家。监管因此不只是提高资本充足率，还要处理非银机构、支付系统、场外衍生品与数据缺口。稳定币和代币化资产即使宣称一比一储备，也仍需回答储备质量、赎回速度和破产时债权顺序的问题。",
+        "阅读案例时，最好把“谁受到冲击、哪一项资产被重新定价、哪一条融资链需要展期”写在纸上，再对照文章结论。硅谷银行事件里，持有至到期证券的浮亏、存款集中度和社交网络时代的提款速度共同作用；商业票据市场的冻结则涉及投资者赎回、基金估值与折价出售的循环；Wirecard 的问题跨越审计、托管和牌照边界。把这些案例并排，不是为了寻找同一种原因，而是训练读者沿着资产负债表追踪风险的专业直觉。"
+      ],
+      "overviewEn": [
+        "Money, banks and central banks start from a question that is often skipped: what exactly is \"money\", who creates it, and who bears the final obligation to settle and clear it? Money serves as a unit of account, a medium of exchange and a store of value, but different assets perform those functions to different degrees. Cash settles with finality yet pays no interest; bank deposits are convenient but rely on the institution’s credit; Treasury bills and money-market instruments trade liquidity against maturity and credit risk. Separating these layers is necessary before analysing banks and central banks.",
+        "The first layer is money and credit creation. A modern bank does not simply lend out deposits that already exist: a loan creates an asset and a deposit at the same time, expanding both sides of the balance sheet. Reserves, capital requirements, liquidity rules and supervision determine how far that process can go, while shadow banking and money-market funds stretch part of the credit chain outside traditional boundaries. Reading money layers beyond M2 means asking who issues each claim, who guarantees it and how quickly it can be converted under stress, rather than looking at one aggregate alone.",
+        "The second layer is banking, central banking and payment clearing. Central-bank reserve accounts connect commercial banks, and payment systems generate intraday liquidity needs as payments circulate. Settlement delays, collateral haircuts and intraday overdraft arrangements shape whether banks are willing to lend. Lender-of-last-resort facilities and deposit insurance reduce run incentives but create moral hazard and a need for supervision. The shift to T+1 settlement, stablecoins and tokenised deposits bring \"settlement finality\" to the foreground: the same claim recorded on different ledgers and under different legal rules can carry very different bankruptcy and settlement risks.",
+        "The third layer is financial stability, regulation and crisis cases. Silicon Valley Bank in 2023 placed held-to-maturity securities, uninsured deposits and an interest-rate shock on one balance sheet. Commercial paper markets in 2008 and 2020 showed how collateral haircuts and money-fund redemptions can freeze short-term funding within days. Wirecard exposed gaps among custody, audit confirmation and the supervisory perimeter. Reading these episodes together is less about memorising verdicts than tracing how a shock travels through balance sheets, collateral and confidence.",
+        "Institutional and historical context cannot be omitted. From coins and private banks to modern central banks, changes in the form of money have gone together with fiscal needs, trade networks and payment technology. China’s banking system, shadow banking and digital payments follow their own institutional path. Cross-country comparison therefore has to check central-bank independence, deposit-insurance coverage, macroprudential tools and capital-account arrangements instead of extrapolating one economy’s experience directly to another.",
+        "A useful way to read this topic is to draw a balance-sheet map: identify the parties and intermediaries, mark who owes what to whom, which assets are pledged, and whether maturities and currencies match; then ask which link breaks first in a stress scenario. When a headline says \"banks create money\" or \"the central bank prints money\", ask whether it means base money, broad money, reserves or credit expansion. The same phrase can describe quite different things under different definitions.",
+        "The route also connects to regulation, digital assets, housing and sovereign debt. Banks hold government bonds and mortgage assets; households and firms hold deposits and pension claims; policy rates change the government’s interest bill. Seeing these links together explains why a local liquidity event can spread through the financial system. The topic page orders the articles from concepts and institutions to clearing, stability and cases so that readers learn the language of balance sheets before entering specific events.",
+        "Finally, this page does not supply balance-sheet figures for any institution and does not turn one bank or one country into a universal rule. Specific numbers, timelines, regulatory clauses and source references belong to each article and its registered sources. When rules or market structure change, the analysis should be updated in the original article. Remembering only slogans such as \"a reserve-requirement cut means easing\" would miss the more important transmission through credit demand, collateral and risk appetite.",
+        "Central-bank tools have to be distinguished from bank behaviour. Changes in reserve requirements, policy rates, open-market operations, refinancing facilities and macroprudential tools affect different prices and quantities: some change short-term liquidity, some alter collateral terms and others change the capital cost of lending. Asset purchases expand the central bank’s balance sheet but do not automatically become an equal increase in broad money or real-economy credit, because reserves may sit idle, flow into safe assets or repay old debt. Treating ample liquidity as identical to credit expansion or imminent inflation skips the intermediate links of risk appetite and demand for loans.",
+        "Risk also hides off balance sheet and across borders. Wealth-management funds, trusts, money-market funds, securitisation and repo markets change how maturity and credit are transformed; cross-border dollar funding, FX swaps and global bank intermediation transmit a domestic liquidity squeeze abroad through exchange rates and collateral. Supervision therefore goes beyond higher capital ratios to cover non-bank institutions, payment systems, over-the-counter derivatives and data gaps. Even a stablecoin that promises one-to-one reserves still has to answer questions about reserve quality, redemption speed and creditor priority in bankruptcy.",
+        "When reading a case, write down who is hit, which asset is repriced and which funding line needs rolling over before matching it to the article’s conclusion. In the Silicon Valley Bank episode, unrealised losses on held-to-maturity securities, concentrated deposits and faster withdrawals combined. A frozen commercial-paper market involves redemptions, fund valuation and the feedback from selling assets at a discount. Wirecard crossed audit, custody and licensing boundaries. Placing these cases side by side does not search for one cause; it trains the habit of tracing risk along a balance sheet."
+      ],
+      "sections": [
+        {
+          "titleZh": "货币、信用与货币创造",
+          "titleEn": "Money, credit and money creation",
+          "bodyZh": "从货币职能、信用关系与存款贷款开始，区分基础货币、货币分层与影子银行，再看数字形态的存款与稳定币。",
+          "bodyEn": "Begin with the functions of money, credit relationships, deposits and loans; distinguish base money, money layers and shadow banking, then examine digital deposits and stablecoins.",
+          "articleIds": [
+            "FIN-001",
+            "FIN-002",
+            "FIN-004",
+            "FIN-052",
+            "FIN-037",
+            "FIN-028"
+          ]
+        },
+        {
+          "titleZh": "银行、央行与支付清算",
+          "titleEn": "Banks, the central bank and settlement",
+          "bodyZh": "通过银行与央行的资产负债表、准备金框架、利率走廊和支付清算周期，理解货币如何在机构之间流动。",
+          "bodyEn": "Use bank and central-bank balance sheets, reserve frameworks, interest-rate corridors and settlement cycles to trace how money moves between institutions.",
+          "articleIds": [
+            "FIN-003",
+            "FIN-005",
+            "FIN-006",
+            "FIN-042",
+            "FIN-053",
+            "FIN-055",
+            "FIN-007"
+          ]
+        },
+        {
+          "titleZh": "金融稳定、监管与危机案例",
+          "titleEn": "Stability, regulation and crisis cases",
+          "bodyZh": "把期限转换、批发融资、资本与流动性约束放在压力情景下检验，再比较 SVB、商业票据与客户资产托管等案例。",
+          "bodyEn": "Stress-test maturity transformation, wholesale funding and capital and liquidity constraints, then compare cases such as SVB, commercial paper and client-asset custody.",
+          "articleIds": [
+            "FIN-030",
+            "FIN-038",
+            "FIN-041",
+            "FIN-050",
+            "FIN-051",
+            "FIN-057"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-FIN-001-01",
+        "PH-FIN-001-02",
+        "PH-FIN-002-01",
+        "PH-FIN-003-01",
+        "PH-FIN-003-02",
+        "PH-FIN-004-01",
+        "PH-FIN-004-02",
+        "PH-FIN-005-01",
+        "PH-FIN-005-02"
+      ]
+    },
+    {
+      "id": "TOPIC-GOLD-PRECIOUS-METALS",
+      "slug": "gold-precious-metals",
+      "owner": "markets",
+      "titleZh": "黄金与贵金属",
+      "titleEn": "Gold and precious metals",
+      "summaryZh": "把实物、账户、ETF、期货期权与矿业放到同一框架，理解持有成本、基差、汇率与货币制度历史。",
+      "summaryEn": "Put bullion, accounts, ETFs, futures, options and mining into one framework, connecting carry, basis, exchange rates and monetary history.",
+      "overviewZh": [
+        "黄金与贵金属常被当成一句“避险资产”就带过，但真正影响价格和风险的是持有方式、现金流权利与市场结构。实物金条、银行账户黄金、ETF、期货与期权、矿业股并不是同一种东西：它们对保管费、展期成本、信用风险、杠杆与税负的敏感度完全不同。理解这个主题，第一步不是猜涨跌，而是分清你持有的是现货、债权、衍生品还是生产企业的股权。",
+        "第一层是持有方式、成本与权利。实物持有涉及仓储、保险、成色与流动性折扣；账户黄金和 ETF 把保管外包给机构，却引入发行人信用与赎回机制；期货允许用保证金建立敞口，但需要面对展期、交割与保证金追缴；矿业股的现金流受成本、品位、资本开支和治理影响，并不等于金价的线性杠杆。把租赁利率、仓储费和融资成本放在一起看，才能解释为什么不同工具的价格会偏离现货。",
+        "第二层是期货曲线、基差与波动率。黄金的期货价格包含利率、租赁与便利收益，远期曲线可能处于升水或贴水；展期收益因此成为长期持有期货敞口的重要来源或拖累。白银兼具货币与工业属性，库存、工业需求与逼仓风险会让基差和波动更剧烈。期权则把方向、时间与波动率拆开：隐含波动率、偏斜和期限结构记录的是市场为尾部事件支付的价格，而不是对未来的确定预测。",
+        "第三层是货币史、汇率与资产配置。金本位与布雷顿森林体系的历史说明，黄金的角色与货币制度、央行储备和国际收支安排紧密相连；1971 年之后，黄金不再直接兑换美元，但它仍受实际利率、美元、地缘风险与央行购买影响。对长期投资者而言，黄金没有现金流，其配置价值取决于与其他资产的低相关性、尾部和通胀环境下的表现，而不是某一年的涨幅排名；把黄金与白银、铂金或其他商品放在同一组合里比较时，要留意风险贡献与流动性差异。",
+        "读这个主题很容易被“乱世买黄金”“银比金更便宜所以弹性更大”之类的口号带偏。更可靠的提问是：当前价格里已经包含哪些预期？如果实际利率上升、美元走强或租赁利率变化，持有成本如何重估？如果交易所库存下降、交割月临近，期货与现货的价差为什么会扩大？这些问题能把宏观叙事拉回到可观察的价差、库存和合约条款上。",
+        "在方法上，可以做一张工具对照表：列出持有方式、有无现金流、杠杆、保管与对手方风险、流动性和税务处理，再把每篇文章的结论放回对应格子里。若一篇文章讨论的是金矿股，不要把结论直接套到金条；若讨论的是期货基差，不要用它证明长期实物回报。跨市场比较还要统一计价货币、时间和合约规格，否则名义价格的差异可能只是单位不同。",
+        "这条主题也会与通胀利率、能源转型、金融稳定和资产配置相连：实际利率改变黄金的机会成本，白银和铜等工业金属受制造业与能源转型影响，危机时期的流动性与保证金安排又会改变所有资产的短期价格。主题页把持有方式、期货结构与货币史三条线分开，再让它们在具体文章里相遇，是为了避免把所有贵金属都压成同一条行情曲线。",
+        "最后需要提醒，黄金与贵金属的价格受全球市场、政策与情绪共同影响，本主题不提供买卖建议，也不预测具体价位。每篇文章涉及的历史数据、合约条款、库存与价格数字，都应回到其登记来源核对；当交易所规则、税率或统计口径发生变化时，原来的基差与持有成本分析需要重新计算。主题页只负责串联阅读路径。",
+        "实际利率与美元是连接宏观与金价的常用桥梁，但它们并不构成单一的定价公式。黄金不产生现金流，持有它的机会成本与通胀预期、税收、汇率和融资条件有关；当实际利率上升时，无息资产的吸引力往往下降，但若市场同时担心金融稳定、货币贬值或地缘冲突，资金仍可能流入黄金。央行储备管理、官方购买与回收金供应也会改变边际供需。把“实际利率上升所以金价必跌”当成恒等式，忽略了避险需求、官方部门和市场结构的独立变化。",
+        "供给与区域市场同样重要。矿山产量受勘探周期、品位下降、资本开支、环保许可和社区关系影响，回收金对价格变化较敏感；首饰需求在部分市场具有价格弹性，工业需求则与电子、光伏和医疗等技术用途相关。伦敦、纽约、上海等市场的交易时段、合约单位、交割规则和增值税不同，区域价差与库存流动可以反映真实供需与准入限制。读到某一市场的报价或库存时，必须确认计价货币、成色、交割地和时间戳。",
+        "对于普通读者，最有用的练习是为每一种贵金属工具写出一张风险卡：价格风险、对手方风险、流动性风险、融资或追保风险、税务与合规风险分别有多大？如果持有的是期货，展期成本是否已经吃掉现货涨幅？如果持有的是矿业股，成本上升或矿山事故会怎样改变利润？如果持有的是实物，买卖点差和保管费用如何影响实际回报？这些问题的答案比一句“避险”口号更能决定投资体验，也提醒读者主题页只是概念地图，不是交易建议。"
+      ],
+      "overviewEn": [
+        "Gold and precious metals are often dismissed with the phrase \"safe-haven asset\", yet what really determines price and risk is the form of holding, the cash-flow rights and the market structure. Physical bars, allocated or unallocated accounts, ETFs, futures, options and mining shares are not the same asset. They respond differently to storage costs, roll costs, counterparty risk, leverage and taxes. The first step in this topic is not to predict a price but to identify whether you hold spot metal, a claim on an institution, a derivative or equity in a producer.",
+        "The first layer is the holding route, costs and rights. Physical metal involves storage, insurance, assay and liquidity discounts. Accounts and ETFs outsource custody to institutions but add issuer credit and redemption mechanics. Futures create exposure through margin but bring roll risk, delivery rules and margin calls. Mining equities depend on costs, ore grades, capital spending and governance and do not behave as linear leverage on bullion. Looking at lease rates, storage fees and financing costs together explains why different instruments can trade away from spot.",
+        "The second layer is the futures curve, basis and volatility. Gold futures embed interest rates, lease rates and convenience yield, so the forward curve can be in contango or backwardation; roll return becomes an important source of return or drag for a long futures position. Silver combines monetary and industrial uses, and inventories, industrial demand and squeeze risk can make its basis and volatility more violent. Options separate direction, time and volatility: implied volatility, skew and term structure record what markets pay for tail events rather than a certain forecast.",
+        "The third layer is monetary history, exchange rates and allocation. The gold standard and Bretton Woods show how the metal’s role was tied to monetary regimes, official reserves and balance-of-payments arrangements. After 1971 gold no longer converted directly into dollars, but it still responds to real rates, the dollar, geopolitical risk and central-bank purchases. For long-term investors gold pays no cash flow; its portfolio role rests on low correlation, tail behaviour and performance in inflation regimes, not on one year’s leaderboard. Comparing gold with silver, platinum or other commodities also requires looking at risk contribution and liquidity.",
+        "This topic is easily distorted by slogans such as \"buy gold in a crisis\" or \"silver is cheaper so it must outperform\". Better questions are: what expectations are already embedded in the price? If real rates rise, the dollar strengthens or lease rates change, how does the cost of holding change? If exchange inventories fall and a delivery month approaches, why does the futures-spot spread widen? These questions bring macroeconomic stories back to observable spreads, inventories and contract terms.",
+        "A practical method is to build a tool comparison table: holding route, cash flow, leverage, storage and counterparty risk, liquidity and tax treatment. Then place each article’s conclusion in the relevant cell. A conclusion about mining shares should not be applied directly to bars, and evidence about futures basis should not be used to prove long-run physical returns. Cross-market comparison also needs a common currency, time stamp and contract specification; otherwise a price difference may simply reflect different units.",
+        "The topic also connects to inflation and rates, energy transition, financial stability and portfolio allocation. Real rates change gold’s opportunity cost; silver and copper are tied to manufacturing and the energy transition; crisis liquidity and margin arrangements can move every asset in the short run. Separating holding routes, futures structure and monetary history before bringing them together in specific articles avoids flattening all precious metals into one price chart.",
+        "Finally, precious-metal prices reflect global markets, policy and sentiment. This topic offers no trading recommendation and no target price. Historical data, contract terms, inventories and prices discussed in each article should be checked against its registered sources; when exchange rules, taxes or statistical conventions change, earlier basis and carrying-cost calculations need to be redone. The topic page only provides a reading route.",
+        "Real rates and the dollar are familiar bridges between macroeconomics and gold, but they do not form a single pricing formula. Gold pays no cash flow, so the opportunity cost of holding it depends on inflation expectations, taxes, currency and financing conditions. Higher real rates usually reduce the appeal of a non-yielding asset, yet flows may still enter gold when markets simultaneously worry about financial stability, debasement or geopolitics. Official reserve management, central-bank purchases and recycled supply also shift marginal demand. Treating \"real rates up, gold down\" as an identity ignores independent moves in safe-haven demand, official holdings and market structure.",
+        "Supply and regional markets matter as well. Mine output depends on exploration cycles, falling ore grades, capital spending, environmental permits and community relations; recycled gold responds faster to price. Jewellery demand is price-sensitive in some markets, while industrial demand is tied to electronics, solar and medical uses. London, New York, Shanghai and other centres differ in trading hours, contract sizes, delivery rules and value-added tax, so regional spreads and inventory flows can reveal physical conditions and access limits. Any quoted price or stock figure should come with its currency, fineness, delivery location and time stamp.",
+        "A useful exercise for general readers is to write a risk card for each instrument: how large are price risk, counterparty risk, liquidity risk, financing and margin-call risk, tax and compliance risk? For futures, has roll cost already consumed the spot gain? For mining equities, how would higher costs or an accident change profit? For physical metal, how do bid-ask spreads and storage fees affect the realised return? These answers shape the actual investment experience more than a safe-haven slogan, and they remind readers that a topic page is a conceptual map, not trading advice."
+      ],
+      "sections": [
+        {
+          "titleZh": "持有方式、成本与权利",
+          "titleEn": "Holding forms, costs and claims",
+          "bodyZh": "比较实物、账户、ETF 与衍生品的权利结构、保管成本与流动性，并看交割物流怎样影响价格。",
+          "bodyEn": "Compare the claim structure, custody costs and liquidity of bullion, accounts, ETFs and derivatives, and how delivery logistics affect prices.",
+          "articleIds": [
+            "MKT-009",
+            "MKT-010",
+            "MKT-051",
+            "MKT-057",
+            "MKT-007"
+          ]
+        },
+        {
+          "titleZh": "期货曲线、基差与波动率",
+          "titleEn": "Futures curves, basis and volatility",
+          "bodyZh": "用基差、展期收益、保证金与期权波动率理解贵金属衍生品的定价与风险。",
+          "bodyEn": "Use basis, roll yield, margin and option volatility to understand precious-metal derivatives pricing and risk.",
+          "articleIds": [
+            "MKT-031",
+            "MKT-018",
+            "MKT-034",
+            "MKT-058",
+            "MKT-069"
+          ]
+        },
+        {
+          "titleZh": "货币史、汇率与资产配置",
+          "titleEn": "Monetary history, exchange rates and allocation",
+          "bodyZh": "从金本位、布雷顿森林到浮动汇率，比较贵金属在货币制度与投资组合中的角色。",
+          "bodyEn": "From the gold standard and Bretton Woods to floating rates, compare the role of precious metals in monetary regimes and portfolios.",
+          "articleIds": [
+            "HIS-020",
+            "HIS-017",
+            "INV-020",
+            "ECO-022",
+            "MKT-070"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-ECO-022-01",
+        "PH-HIS-017-01",
+        "PH-HIS-017-02",
+        "PH-HIS-017-03",
+        "PH-HIS-020-01",
+        "PH-HIS-020-02",
+        "PH-INV-020-01",
+        "PH-MKT-007-01",
+        "PH-MKT-007-02"
+      ]
+    },
+    {
+      "id": "TOPIC-ENERGY-POWER-TRANSITION",
+      "slug": "energy-power-transition",
+      "owner": "markets",
+      "titleZh": "能源、电力与转型",
+      "titleEn": "Energy, power and transition",
+      "summaryZh": "从原油、天然气与电力市场到碳定价、储能与关键矿产，理解实物交割、边际定价与转型成本。",
+      "summaryEn": "From oil, gas and power markets to carbon pricing, storage and critical minerals: physical delivery, marginal pricing and transition costs.",
+      "overviewZh": [
+        "能源、电力与转型是实物约束最硬的金融与经济议题之一。原油、天然气、煤炭、电力、碳配额和关键矿产并不是可以彼此替代的行情代码：它们各有交割地点、品质规格、运输网络与储存条件。一次看似统一的“能源价格上涨”，在现货、期货、终端电价和居民账单里可能完全不是同一条曲线。先分清商品、合约与基础设施，才谈得上供需、价格和转型。",
+        "第一层是原油、天然气与交割约束。原油有不同品质和产地，期货合约对应特定交割地与时间窗口；天然气更依赖管道、液化设施与储气库，区域价差可能极大。2020 年 4 月 WTI 期货跌入负值，不等于石油免费，而是特定合约在临近交割时遇到库容与移仓压力；2022 年欧洲天然气则把 TTF 价格、储气目标、替代气源与天气风险连在一起。交割物流、仓单和运费并非附属细节，而是定价机制的一部分。",
+        "第二层是电力市场、储能与碳定价。电力难以大规模经济储存，价格由边际机组的报价决定，机组排序、容量市场、备用与负电价共同影响投资信号。风电与光伏的波动性提高了对储能、灵活需求与电网的需求；碳市场通过配额上限与碳价把排放成本传给发电与工业用户，但免费配额、碳泄漏保护与边境调节又会改变不同地区的相对成本。理解转型，不能只看装机容量，还要看可调度性、电网阻塞与系统成本。",
+        "第三层是工业金属、关键矿产与产业链。锂、钴、铜、稀土等并不只是“新能源概念”，它们的供给受矿山建设周期、冶炼加工集中度、环保审批和地缘因素制约；库存、规格与运输瓶颈会把上游扰动传导到电池和制造业成本。转型不是线性替换，而是一条充满互补性、瓶颈和回撤的资本开支周期。把关键矿产与油气、电力放在一起看，读者才能理解为什么能源转型既创造新需求，也保留旧体系在调峰和原材料上的作用。",
+        "这个主题特别适合用“链条图”阅读：从资源端、加工端、发电或交割端，到终端需求与政策约束，逐段标出价格形成机制和瓶颈。看到一篇文章说“碳价上涨会推高电价”，要追问它假设的是哪种边际机组、配额是否免费、跨区输电是否畅通；看到“电动车需求会拉动铜价”，要追问库存位置、冶炼能力和替代材料。把结论放回具体机制，才能判断它是一般规律还是特定条件的结果。",
+        "历史与国际比较也提醒我们，能源体系的变化通常慢于口号、快于预期。基础设施寿命长、投资不可逆，政策与价格信号必须持续一段时间才会改变项目选择；而天气、地缘冲突和运输中断可以在数天内造成价格尖峰。理性分析应区分短期市场失衡与长期资本配置，既不要把一次价格尖峰当成趋势终点，也不要用长期愿景掩盖短期供应安全与可负担性问题。",
+        "这条主题连接着通胀利率、金融稳定、贸易与供应链以及公共政策：能源价格进入通胀和货币政策讨论，电价与碳成本影响制造业竞争力，气候风险又通过保险与资产负债表影响金融体系。主题页把油气、电力、碳市场和关键矿产放进同一条路线，不是为了预测某种商品的价格，而是帮助读者理解实物约束如何经过合约与制度转化为经济信号。",
+        "最后，能源与转型涉及大量工程、气象与政策细节，单篇文章的数字和情景都有特定时间与来源。主题页只提供结构，不替代原文的数据核对；当合约规则、补贴、碳市场政策或供给格局变化时，原有的价格与投资结论需要重算。读者应回到每篇主文的来源与边界说明，检查哪些是公开统计、哪些是模型假设，避免把教学算例误读成市场预测。",
+        "电力市场的定价细节值得单独放慢阅读。发电机组通常按边际成本排序接受调度，需求高峰时由成本更高、更灵活的机组决定边际价格；容量市场或稀缺定价则尝试给“随时可用”的能力付费。风电和光伏的边际成本很低，在天气好、需求低时容易压出负电价，但负电价只说明该时段局部供需失衡，并不等于终端用户获得免费电力，因为电网费用、容量补偿与零售合同仍需分摊。储能通过低价充电、高价放电获利，却受循环效率、容量衰减和并网许可约束。",
+        "转型政策不是单一碳价格能完成的。配额总量、免费分配、抵消机制、碳泄漏保护、边境调节、可再生能源补贴、能效标准和电网规划共同决定谁承担成本、谁获得租金。若只看碳价而忽略免费配额和电价管制，可能高估减排激励；只看新增装机而忽略电网阻塞和调峰能力，又可能低估系统总成本。关键矿产同样如此：锂、钴、铜和稀土的开采、冶炼集中度与长周期投资意味着供给难以在短期内同步扩张，回收与替代技术只能逐步缓解缺口。",
+        "阅读能源文章时，量纲与合约条款是第一道关口。原油习惯用桶，天然气用百万英热或立方米，煤炭用吨标煤或热值，电力用兆瓦时；不同单位换算错误会直接改变结论。期货还有交割地、品质规格、最后交易日和保证金规则，现货价格则可能因区域与运输条件差异巨大。把价格尖峰与长期趋势分开，把天气、地缘事件和结构性投资分开，才能判断一条新闻究竟改变的是短期波动还是长期资本配置。"
+      ],
+      "overviewEn": [
+        "Energy, electricity and transition are among the most physical topics in economics and finance. Crude oil, natural gas, coal, power, carbon allowances and critical minerals are not interchangeable tickers: each has its own delivery point, specification, transport network and storage constraints. A single headline about \"rising energy prices\" can mean very different things for spot crude, a futures contract, wholesale electricity and a household bill. Separating commodities, contracts and infrastructure comes before discussing supply, demand and transition.",
+        "The first layer is oil, gas and delivery constraints. Crude grades differ by quality and location, and a futures contract refers to a specific delivery point and window. Natural gas depends more heavily on pipelines, liquefaction and storage, so regional spreads can be enormous. In April 2020 WTI futures went negative, which did not mean oil was free: a specific contract faced storage limits and roll pressure near expiry. In 2022 European gas linked TTF prices, storage targets, alternative supplies and weather risk. Logistic constraints, warehouse receipts and freight are part of price formation, not footnotes.",
+        "The second layer is power markets, storage and carbon pricing. Electricity is hard to store economically at scale, and its wholesale price is set by the marginal unit; merit order, capacity markets, reserves and negative prices shape investment signals. Wind and solar variability raise demand for storage, flexible load and transmission. Carbon markets transmit emission costs through allowance caps and carbon prices, while free allocation, leakage protection and border adjustment change relative costs across regions. Measuring transition only by installed capacity misses dispatchability, grid congestion and system cost.",
+        "The third layer is industrial metals, critical minerals and supply chains. Lithium, cobalt, copper and rare earths are not just \"green themes\": mining lead times, processing concentration, permitting and geopolitics constrain supply. Inventories, specifications and transport bottlenecks carry upstream shocks into battery and manufacturing costs. Transition is not a linear substitution but a capital-spending cycle full of complementarities, bottlenecks and setbacks. Reading minerals alongside oil, gas and power explains why the transition creates new demand while the old system still matters for balancing and feedstock.",
+        "This topic is best read with a chain diagram: from resource extraction and processing to generation or delivery, then to end uses and policy constraints, marking the pricing mechanism and bottleneck at each link. When an article says a higher carbon price will raise electricity prices, ask which marginal unit is assumed, whether permits are free and whether transmission is constrained. When another says electric vehicles will lift copper demand, ask where inventories sit, how much smelting capacity exists and what substitution is possible. Putting a claim back into its mechanism reveals whether it is a general rule or a conditional result.",
+        "History and cross-country comparison also show that energy systems change more slowly than slogans but faster than forecasts. Infrastructure lives for decades and investment is irreversible, so policy and price signals must persist to change project choices; weather, conflict and shipping disruptions can spike prices within days. A careful account separates short-run market dislocation from long-run capital allocation, avoiding both the mistake of treating a spike as the end of a trend and the opposite mistake of letting a long-term vision hide supply security and affordability.",
+        "The topic connects to inflation and rates, financial stability, trade and supply chains, and public policy. Energy prices enter inflation and monetary-policy debates; power and carbon costs affect manufacturing competitiveness; climate risk reaches the financial system through insurance and balance sheets. Grouping oil, gas, power, carbon and minerals in one route is not an attempt to forecast any commodity price; it is a way to see how physical constraints become economic signals through contracts and institutions.",
+        "Finally, energy and transition involve detailed engineering, weather and policy assumptions, and each article’s numbers and scenarios are tied to a date and source. This page supplies structure, not a substitute for checking the original data. When contract rules, subsidies, carbon-market design or supply patterns change, earlier price and investment conclusions need to be recomputed. Readers should return to each article’s sources and limits to distinguish public statistics from model assumptions, and avoid reading a teaching example as a market forecast.",
+        "Electricity-market design deserves a slower reading. Generators are usually dispatched in merit order by marginal cost, so a flexible, higher-cost unit can set the price at peak demand; capacity markets or scarcity pricing try to pay separately for availability. Wind and solar have very low marginal costs and can push prices negative when weather is favourable and demand is weak. A negative wholesale price reflects a local, time-specific imbalance, not free power for consumers, because network charges, capacity payments and retail contracts still allocate costs. Storage earns the spread between cheap charging and expensive discharge, but faces round-trip efficiency losses, degradation and grid-connection limits.",
+        "Transition policy cannot be reduced to one carbon price. Cap levels, free allocation, offsets, leakage protection, border adjustment, renewables support, efficiency standards and transmission planning together decide who pays and who captures rents. Looking only at the carbon price while ignoring free permits or regulated retail tariffs can overstate the incentive to cut emissions; counting new installed capacity while ignoring grid congestion and balancing capacity can understate total system cost. Critical minerals follow the same logic: concentrated mining and processing, long project lead times and permitting mean supply cannot scale overnight, while recycling and substitution only ease the gap gradually.",
+        "For any energy article, units and contract terms are the first checkpoint. Crude is quoted in barrels, gas in million British thermal units or cubic metres, coal in tonnes or heating value, and electricity in megawatt-hours; a unit conversion error can reverse a conclusion. Futures also specify delivery location, quality, last trading day and margin rules, while spot prices can differ sharply across regions and transport routes. Separating a price spike from a long-run trend, and weather or geopolitical events from structural investment, shows whether a headline changes short-run volatility or long-run capital allocation."
+      ],
+      "sections": [
+        {
+          "titleZh": "原油、天然气与交割约束",
+          "titleEn": "Oil, gas and delivery constraints",
+          "bodyZh": "看见库容、管道、航运与期货交割如何把供需冲击放大成价格极端值。",
+          "bodyEn": "See how storage, pipelines, shipping and futures delivery turn supply-demand shocks into extreme prices.",
+          "articleIds": [
+            "MKT-013",
+            "MKT-014",
+            "MKT-066",
+            "MKT-065",
+            "MKT-031"
+          ]
+        },
+        {
+          "titleZh": "电力市场、储能与碳定价",
+          "titleEn": "Power markets, storage and carbon pricing",
+          "bodyZh": "比较边际定价、容量市场、碳配额履约周期与能源转型的系统成本。",
+          "bodyEn": "Compare marginal pricing, capacity markets, carbon compliance cycles and the system costs of the transition.",
+          "articleIds": [
+            "MKT-053",
+            "ECO-056",
+            "ECO-045",
+            "MKT-044",
+            "ECO-029",
+            "ECO-070"
+          ]
+        },
+        {
+          "titleZh": "工业金属、关键矿产与产业链",
+          "titleEn": "Industrial metals, critical minerals and supply chains",
+          "bodyZh": "把铜、黑色金属与锂钴等关键矿产的库存、期限结构与供给瓶颈放在一起看。",
+          "bodyEn": "Examine inventories, term structure and supply bottlenecks across copper, ferrous metals and critical minerals such as lithium and cobalt.",
+          "articleIds": [
+            "MKT-011",
+            "MKT-052",
+            "MKT-012",
+            "MKT-071",
+            "MKT-054"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-ECO-029-01",
+        "PH-ECO-029-02",
+        "PH-ECO-045-01",
+        "PH-ECO-056-01",
+        "PH-ECO-070-01",
+        "PH-MKT-011-01",
+        "PH-MKT-011-02",
+        "PH-MKT-012-01",
+        "PH-MKT-012-02"
+      ]
+    },
+    {
+      "id": "TOPIC-FINANCIAL-CRISES",
+      "slug": "financial-crises",
+      "owner": "history",
+      "titleZh": "全球金融危机复盘",
+      "titleEn": "Financial crises in historical perspective",
+      "summaryZh": "把泡沫、银行挤兑、主权债务与货币制度的跨时代证据放在同一张比较表里。",
+      "summaryEn": "Place bubbles, bank runs, sovereign debt and monetary regimes into one cross-era comparative framework.",
+      "overviewZh": [
+        "金融危机史最容易陷入两种叙事：一种把每次危机都说成“人性贪婪”的重复，另一种把它归结为某一个政策失误。两者都省事，却无法解释为什么相似的冲击在不同制度下后果差别巨大。把泡沫、银行挤兑、主权债务与货币制度放进同一张比较表，关键是先确定史料是否可靠、价格与叙事是否可验证，再讨论激励、资产负债表和政策反应。",
+        "第一层是泡沫、史料与比较方法。1637 年郁金香、1720 年南海与密西西比、1929 年股市崩盘和 2008 年危机留下的数据质量并不相同：早期价格可能来自零散印刷品，样本选择性极强，媒体叙事又会放大极端交易。郁金香价格史料批判提醒我们，不能把几个拍卖报价当成连续市场指数；泡沫比较研究则强调，不同事件的信用结构、参与范围和清算机制必须逐项对照。先问“我们怎么知道”，再问“为什么会发生”。",
+        "第二层是货币、银行与公共债务的长期结构。银行通过短借长贷创造信用，准备金与抵押品在压力时变得关键；当资产价格下跌、抵押品折扣提高，去杠杆会自我强化。主权债务把财政能力、战争融资、税收制度与货币主权连在一起：一国能否用本币融资、债务期限多长、央行是否愿意买入国债，都会改变危机的路径。把历史制度放回当时的技术与政治条件，才能理解金本位、布雷顿森林与浮动汇率下的政策空间差异。",
+        "第三层是现代危机案例与政策边界。2022 年英国 LDI 危机显示，养老金为了对冲负债而持有的衍生品与保证金安排，会在国债收益率急升时形成被迫卖出；2023 年硅谷银行则把利率冲击、持有至到期证券与未保险存款集中在一家银行的资产负债表上；商业票据与货币市场基金在 2008 和 2020 年的压力，则说明短期融资市场也会成为传染渠道。不同案例共享“杠杆—抵押品—流动性”的机制，但触发条件与政策工具并不相同。",
+        "跨时代比较最忌把机制相似当成因果相同。1929 年、2008 年与 2020 年代都有银行与市场压力，但监管框架、央行工具、存款保险、全球供应链与信息传播速度都不同。比较时至少列出五项：冲击来源、资产负债表结构、政策反应、国际制度与数据质量。只有把差异说清楚，相似机制才具有解释力；否则历史类比很容易变成事后叙事。",
+        "读这个主题还应警惕“幸存者偏差”和“后见之明”。留下完整记录的公司和危机往往是被讨论最多的，平静时期与非事件样本则容易被忽略；事后看来显而易见的错误，在当时的信息条件下未必如此。文章如果提出“如果当时如何就会避免危机”，要检查它是否忽略了政治约束、监管信息与时滞；对于史料，则要区分原始记录、当时评论与后世研究。",
+        "这条主题与货币银行、主权债务、房地产、能源冲击和金融监管相互连接：银行体系是危机的放大器，财政与货币政策决定缓冲空间，抵押品与支付清算决定冲击传播速度，而监管边界则决定风险藏在表内还是表外。主题页按史料方法、长期结构和现代案例三个层次排列，是希望读者先学会评估证据，再进入具体事件。",
+        "最后，金融危机研究不能提供一套万能预测公式，本主题也不把任何单次危机当作下一次危机的模板。每篇文章的历史数据、引用与时间线以原文登记来源为准；当新的档案或统计修订出现时，原有结论应跟着更新。主题页的职责只是把可比较的问题放到一起，让读者看清哪些教训具有跨情境的稳健性，哪些只适用于特定制度与时刻。",
+        "危机的传导往往从抵押品与融资期限开始。银行或非银机构用短期负债支持长期资产，一旦资产价格下跌，抵押品估值下降、折扣率上升，追加保证金和赎回会迫使机构卖出更多资产，价格进一步下跌。2008 年货币市场基金与商业票据、2020 年国债与货币基金、2022 年英国养老金 LDI 都体现了这种反馈；但流动性危机与清偿力危机并不相同：前者可能靠央行提供合格抵押品下的流动性缓解，后者需要资本重组或有序处置。把两者混称，政策建议就会失准。",
+        "历史制度决定政策空间。金本位时期，汇率与黄金兑换约束限制了央行扩大货币供应；布雷顿森林体系下美元与黄金挂钩，其他国家维持平价，资本流动与国内政策之间因此存在冲突；1971 年之后浮动汇率与信用货币给央行更大空间，但通胀预期和财政可持续性成为新的约束。2008 年之后，量化宽松、宏观审慎监管与银行资本规则重塑了危机应对，同时也带来道德风险和退出难题。读危机史，要把制度约束当成分析的一部分，而不能只比较跌幅。",
+        "面对危机研究，读者应练习区分三种证据：原始档案与价格记录、同时代人的叙述、以及后来研究者的统计重建。原始记录可能有缺页、口径变化和幸存者偏差；同时代叙事可能受政治立场与媒体市场影响；统计重建虽然干净，却常依赖模型假设。好的文章会说明数据来自哪里、如何处理缺失值、哪些结论对假设敏感。主题页把方法论文章放在案例之前，就是希望读者带着证据意识进入历史，而不是寻找一个能套用到下一次危机的简单剧本。"
+      ],
+      "overviewEn": [
+        "Financial-crisis history tends to fall into two narratives: every crisis is the same story of human greed, or every crisis is the result of one policy mistake. Both are convenient and neither explains why similar shocks produce very different outcomes under different institutions. Placing bubbles, bank runs, sovereign debt and monetary regimes into one comparative table begins with the reliability of historical evidence and the testability of prices and narratives, before turning to incentives, balance sheets and policy responses.",
+        "The first layer is bubbles, sources and comparative method. The evidence from 1637 tulips, the 1720 South Sea and Mississippi schemes, the 1929 crash and 2008 differs greatly in quality. Early prices may come from scattered pamphlets, sample selection is severe and contemporary narratives magnify extreme trades. Criticism of the tulip price record warns against treating a handful of auction quotes as a continuous market index, while comparative work on bubbles insists on matching credit structures, investor bases and clearing arrangements event by event. Ask how we know before asking why it happened.",
+        "The second layer is the long-run structure of money, banking and public debt. Banks create credit by funding long assets with short liabilities; reserves and collateral become decisive under stress. When asset prices fall and haircuts rise, deleveraging feeds on itself. Sovereign debt links fiscal capacity, war finance, tax systems and monetary sovereignty: whether a state borrows in its own currency, how long its debt maturity is and whether the central bank buys its bonds all change the path of a crisis. Putting institutions back into their technological and political context clarifies why policy space differed under the gold standard, Bretton Woods and floating rates.",
+        "The third layer is modern cases and the policy boundary. The 2022 UK LDI episode showed how pension funds hedging liabilities with derivatives faced forced selling when gilt yields jumped and margin calls arrived. Silicon Valley Bank in 2023 concentrated an interest-rate shock, held-to-maturity securities and uninsured deposits on one balance sheet. Commercial paper and money-market funds in 2008 and 2020 showed that short-term funding markets can also transmit contagion. These cases share a leverage-collateral-liquidity mechanism, but triggers and policy tools differ.",
+        "Cross-era comparison must not confuse a similar mechanism with an identical cause. The 1929, 2008 and recent episodes all involved banks or markets under stress, yet regulation, central-bank tools, deposit insurance, global supply chains and information speed were different. A comparison should list at least five dimensions: source of shock, balance-sheet structure, policy reaction, international regime and data quality. Only after those differences are stated can a shared mechanism carry explanatory weight; otherwise historical analogy becomes hindsight storytelling.",
+        "Readers should also watch for survivorship bias and hindsight. Firms and crises with complete records attract the most attention, while calm periods and non-events are easily dropped; mistakes that look obvious afterwards may not have been visible with the information and constraints of the time. When an article claims that a different decision would have prevented a crisis, check whether it ignores political limits, supervisory information and lags. For primary sources, separate contemporaneous records from later commentary and modern research.",
+        "The topic connects to money and banking, sovereign debt, housing, energy shocks and financial regulation. The banking system amplifies crises, fiscal and monetary policy determine the buffer, collateral and payment clearing shape transmission speed, and the supervisory perimeter decides whether risk sits on or off the balance sheet. Ordering the page from source methods to long-run structure and modern cases asks readers to learn how to weigh evidence before entering any single event.",
+        "Finally, crisis research does not produce a universal forecasting formula, and this topic does not treat one crisis as a template for the next. Historical figures, citations and timelines in each article follow its registered sources; new archives or statistical revisions should update the original analysis. The topic page only brings comparable questions together so that readers can distinguish lessons that survive changes in context from those tied to a particular institution and moment.",
+        "Contagion often starts with collateral and funding maturity. Banks or non-banks fund long assets with short liabilities; when asset prices fall, collateral values drop and haircuts rise, margin calls and redemptions force more selling and prices fall further. Money-market funds and commercial paper in 2008, Treasury and money funds in 2020, and the UK pension LDI episode in 2022 all showed this feedback. But a liquidity crisis is not the same as an insolvency crisis: the first may ease when a central bank lends against eligible collateral, while the second requires recapitalisation or orderly resolution. Treating them as identical produces the wrong policy prescription.",
+        "Historical institutions determine policy space. Under the classical gold standard, convertibility constrained monetary expansion; under Bretton Woods the dollar was tied to gold and other currencies kept parities, creating tension between capital mobility and domestic policy. After 1971, floating rates and fiat money gave central banks more room, but inflation expectations and fiscal sustainability became constraints. After 2008, quantitative easing, macroprudential regulation and bank-capital rules reshaped crisis response while raising moral hazard and exit questions. Crisis history should include institutional constraints rather than compare drawdowns alone.",
+        "Crisis research calls for separating three kinds of evidence: primary archives and price records, contemporary narrative and later statistical reconstruction. Archives have gaps, changing definitions and survivorship bias; contemporary accounts reflect political and commercial incentives; reconstructions are tidy but rely on model assumptions. A good article says where the data come from, how missing values were handled and which conclusions depend on assumptions. Ordering the topic with methodology before cases asks readers to enter history with an evidence mindset, not to look for a simple script for the next crisis."
+      ],
+      "sections": [
+        {
+          "titleZh": "泡沫、史料与比较方法",
+          "titleEn": "Bubbles, sources and comparative method",
+          "bodyZh": "先看史料怎样被记录与幸存，再做郁金香、1720、1929、2008 等事件的比较。",
+          "bodyEn": "First see how records are created and survive, then compare episodes such as tulips, 1720, 1929 and 2008.",
+          "articleIds": [
+            "HIS-024",
+            "HIS-027",
+            "HIS-049",
+            "HIS-052",
+            "HIS-054"
+          ]
+        },
+        {
+          "titleZh": "货币、银行与公共债务的长期结构",
+          "titleEn": "Long-run structures: money, banks and public debt",
+          "bodyZh": "从金本位、央行、战争融资与主权债务重组理解危机的制度背景。",
+          "bodyEn": "Understand the institutional background through the gold standard, central banks, war finance and sovereign debt restructuring.",
+          "articleIds": [
+            "HIS-020",
+            "HIS-018",
+            "HIS-033",
+            "HIS-034",
+            "HIS-043",
+            "HIS-055"
+          ]
+        },
+        {
+          "titleZh": "现代危机案例与政策边界",
+          "titleEn": "Modern crisis cases and policy limits",
+          "bodyZh": "比较银行挤兑、批发融资、保证金螺旋与闭环救助的边界。",
+          "bodyEn": "Compare bank runs, wholesale funding, margin spirals and the limits of bailouts and backstops.",
+          "articleIds": [
+            "FIN-038",
+            "FIN-055",
+            "FIN-058",
+            "FIN-057",
+            "MKT-065",
+            "ECO-053"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-ECO-053-01",
+        "PH-FIN-038-01",
+        "PH-FIN-055-01",
+        "PH-FIN-057-01",
+        "PH-FIN-058-01",
+        "PH-HIS-018-01",
+        "PH-HIS-018-02",
+        "PH-HIS-018-03",
+        "PH-HIS-020-01"
+      ]
+    },
+    {
+      "id": "TOPIC-CHINA-FINANCIAL-SYSTEM",
+      "slug": "china-financial-system",
+      "owner": "finance",
+      "titleZh": "中国金融体系",
+      "titleEn": "China’s financial system",
+      "summaryZh": "从央行与银行体系、汇率与国际收支、历史制度转型到制造业升级，系统阅读中国经济金融结构。",
+      "summaryEn": "A structured reading path through China’s central bank and banking system, exchange rate and external balances, institutional history and manufacturing upgrading.",
+      "overviewZh": [
+        "理解中国金融体系，最容易犯的错误是只拿一个总量指标或一条政策口号来概括一个多层级的系统。中国的银行体系、债券与股票市场、影子银行、地方政府融资、外汇储备与跨境资本流动，各自有不同的参与者和约束条件；同一项政策在银行信贷、信托融资和资本市场上的传导也不同。先把机构、市场与政策工具分开，再讨论增长、风险与改革，才不会把复杂结构压成单一叙事。",
+        "第一层是宏观、外部账户与汇率。国际收支既记录货物贸易，也记录服务、投资收益与跨境资本流动；储备资产的变化、汇率制度与外债结构互相影响。中国既是大型贸易体，也是全球产业链的重要节点，出口、进口中间品与外商直接投资共同塑造外部账户。阅读汇率与外部平衡时，要区分在岸与离岸市场、名义与实际汇率、经常账户与金融账户，不能只看单月贸易顺差或储备数字就下结论。",
+        "第二层是货币、银行与支付基础设施。大型商业银行在信贷配置中占重要地位，央行通过准备金、政策利率、公开市场操作与宏观审慎工具调节流动性；影子银行、理财与信托则在不同时期承担了绕开监管或补充融资的功能。支付体系从银行卡与清算网络发展到移动支付和数字人民币试点，改变了交易成本与数据分布，也带来新的监管问题。理解这些机构，需要同时看资产负债表、监管规则与地方政府的融资需求。",
+        "第三层是历史转型与市场制度。从帝国时期的货币与信用，到计划经济下的财政拨款与银行体系，再到改革开放后的商业银行改革、资本市场建立、汇率并轨与加入世界贸易组织，中国金融制度一直在回应财政、产业与开放的需要。制造业升级、基础设施投资与出口导向并不只是产业政策的结果，也依赖银行信贷、土地财政与地方竞争等金融安排。历史视角能帮助区分长期制度特征与阶段性政策选择。",
+        "同时，要警惕把“中国模式”当成一个不需要拆分的整体。中央与地方、国有与民营、正规金融与非正规金融之间的差异很大；不同地区、行业和企业规模获得的信贷条件也不同。讨论房地产、地方债务、影子银行或人民币国际化时，应该先说明讨论的是哪个部门、哪种工具、哪段时期，再给出判断。单一案例可以提供机制线索，但不能自动代表全国或整个体系。",
+        "比较研究也有价值，但需要控制条件。把中国与其他高增长或转型经济体并排时，要比较初始金融深度、国家能力、开放程度、外部环境和危机应对，而不是只比较某个时点的 GDP 增速或汇率水平。对于国际机构与国内官方来源的统计，也要留意定义口径、修订频率和部门分类差异；同一指标在两边看起来不同，可能来自统计方法而不是事实本身发生了变化。",
+        "这条主题与货币银行、贸易供应链、发展经济学、房地产和养老金融相互连接：银行体系影响制造业融资，外部账户影响汇率与资本流动，土地财政与按揭连接家庭资产负债表，养老金与保险则决定长期储蓄的配置。主题页把这些文章按宏观外部账户、货币银行支付和历史制度转型组织，是希望读者先掌握各个子系统的语言，再讨论整体。",
+        "最后，涉及中国经济与金融的判断往往更新很快，政策工具、监管规则与统计口径都可能调整。本主题不给出投资建议，也不把任何历史经验写成必然规律；每篇主文的具体数据、制度描述与来源引用，应以原文登记来源和更新日期为准。读者若发现不同文章对同一政策有不同评价，应先检查它们讨论的时间窗口、对象与衡量标准，再判断分歧究竟来自事实还是解释。",
+        "房地产与地方财政是观察银行、土地与家庭资产负债表联动的重要窗口。地方政府通过土地出让、融资平台与基础设施投资推动城市化，银行提供项目贷款与按揭，居民把储蓄和未来收入转化为住房资产；当房地产销售放缓或地价调整时，土地收入、平台偿债、银行资产质量与居民财富效应会同时受到影响。分析这类问题，需要区分短期流动性压力、长期偿债能力与结构性需求变化，不能把单个开发商的困难直接等同于整个金融体系的偿付能力。",
+        "资本市场与对外开放是另一条主线。股票与债券市场承担直接融资和资源配置功能，发行注册、信息披露、退市与投资者结构决定市场质量；合格境外投资者、互联互通、债券通与人民币国际化进程，则把跨境资本流动、汇率预期和境内外价差连在一起。资本账户管理并非简单的“开放或封闭”，而是与宏观审慎、外汇风险管理、离岸人民币流动性和金融机构合规能力配套；只看外资流入规模，容易忽略期限、币种与对冲安排。",
+        "阅读中国金融材料时，来源与口径尤其重要。官方统计、国际组织报告、学术论文与市场机构估计可能采用不同部门分类、影子银行定义和政府债务口径；一次政策操作的实际效果还要看执行细则、地方激励与银行风险偏好。把同一政策在不同时间点的文件放在一起，追踪其目标与工具的变化，比依赖一句概括更能接近事实。主题页提供的是阅读路线和概念框架，不构成投资建议，也不替代对原始政策文件与统计表核验。"
+      ],
+      "overviewEn": [
+        "The common mistake in reading China’s financial system is to summarise a multi-layered structure with one aggregate or one policy slogan. Banks, bond and equity markets, shadow banking, local-government finance, foreign reserves and cross-border capital flows each have different participants and constraints. The same policy travels differently through bank credit, trust financing and capital markets. Separating institutions, markets and policy tools before discussing growth, risk and reform keeps a complex system from being flattened into a single story.",
+        "The first layer is the macro economy, external accounts and the exchange rate. The balance of payments records goods trade but also services, investment income and cross-border capital flows; changes in reserve assets, the exchange-rate regime and external debt interact. China is both a large trading economy and a central node in global supply chains, with exports, imported intermediates and foreign direct investment shaping its external account. Reading external balance requires distinguishing onshore from offshore markets, nominal from real exchange rates and the current from the financial account, rather than looking at one monthly trade surplus or reserve number.",
+        "The second layer is money, banking and payment infrastructure. Large commercial banks play a central role in credit allocation, while the central bank manages liquidity through reserve requirements, policy rates, open-market operations and macroprudential tools. Shadow banking, wealth-management products and trusts have at different times supplemented financing or moved around regulatory constraints. The payment system has moved from bank cards and clearing networks to mobile payment and digital-yuan pilots, changing transaction costs and data distribution while creating new supervisory questions. Understanding these institutions requires reading balance sheets, regulation and local-government financing needs together.",
+        "The third layer is historical transition and market institutions. From imperial-era money and credit, through planned-economy fiscal allocation and a mono-bank system, to commercial-bank reform, capital-market creation, exchange-rate unification and WTO accession, China’s financial arrangements have repeatedly responded to fiscal, industrial and opening needs. Manufacturing upgrading, infrastructure investment and export orientation were not only industrial policies; they also relied on bank credit, land finance and local competition. A historical view helps separate durable institutional features from choices specific to a period.",
+        "At the same time, \"the China model\" should not be treated as an undifferentiated whole. Central and local governments, state and private firms, formal and informal finance differ greatly, and credit conditions vary by region, industry and firm size. A discussion of real estate, local debt, shadow banking or renminbi internationalisation should first state which sector, instrument and period it addresses. A single case can reveal a mechanism, but it does not automatically represent the whole country or system.",
+        "Comparative research is useful when conditions are controlled. Placing China beside other high-growth or transition economies requires comparing initial financial depth, state capacity, openness, the external environment and crisis response, not just GDP growth or an exchange rate at one date. For statistics from international and domestic official sources, watch differences in definitions, revision schedules and sector classifications. The same indicator may look different because of methodology rather than a change in facts.",
+        "The topic connects to money and banking, trade and supply chains, development economics, housing and pension finance. The banking system shapes manufacturing finance, the external account influences exchange rates and capital flows, land finance and mortgages link to household balance sheets, and pensions and insurance allocate long-term savings. Ordering the page through the external account, money and banking, and historical transition asks readers to learn each subsystem’s language before talking about the whole.",
+        "Finally, judgments about China’s economy and finance can change quickly as policy tools, regulation and statistics evolve. This topic offers no investment advice and does not turn historical experience into a law. Specific figures, institutional descriptions and citations belong to each article and its registered sources and updated dates. When two articles evaluate the same policy differently, first compare their time window, object and metric; only then judge whether the disagreement is about facts or interpretation.",
+        "Real estate and local public finance offer a window into how banks, land and household balance sheets interact. Local governments use land sales, financing vehicles and infrastructure investment to support urbanisation; banks provide project loans and mortgages, and households convert savings and future income into housing assets. When property sales slow or land prices adjust, land revenue, vehicle debt service, bank asset quality and household wealth effects can all move together. Analysis needs to separate short-term liquidity pressure from long-term solvency and structural demand, rather than equating one developer’s distress with the solvency of the entire financial system.",
+        "Capital markets and opening form another main line. Equity and bond markets allocate savings and enforce disclosure, listing, delisting and investor-structure rules; qualified foreign investors, market-connect schemes and renminbi internationalisation tie cross-border flows to exchange-rate expectations and onshore-offshore spreads. Capital-account management is not a simple choice between open and closed: it sits alongside macroprudential policy, FX risk management, offshore renminbi liquidity and financial-institution compliance. Looking only at the size of foreign inflows misses maturity, currency and hedging arrangements.",
+        "Sources and definitions matter especially when reading Chinese financial material. Official statistics, international-organisation reports, academic papers and market estimates may use different sector classifications, shadow-banking definitions and government-debt boundaries. The effect of a policy also depends on implementation rules, local incentives and bank risk appetite. Comparing successive documents on the same policy and tracing how objectives and tools changed gets closer to the facts than a single summary slogan. This topic supplies a reading route and conceptual framework; it is not investment advice and does not replace checking the original policy documents and statistical tables."
+      ],
+      "sections": [
+        {
+          "titleZh": "宏观、外部账户与汇率",
+          "titleEn": "Macro, external accounts and exchange rates",
+          "bodyZh": "先把中国放到全球经济、国际收支、汇率制度与全球产业链中定位。",
+          "bodyEn": "Position China within the global economy, the balance of payments, exchange-rate regimes and global value chains.",
+          "articleIds": [
+            "ECO-032",
+            "ECO-048",
+            "ECO-053",
+            "ECO-022",
+            "ECO-059"
+          ]
+        },
+        {
+          "titleZh": "货币、银行与支付基础设施",
+          "titleEn": "Money, banks and payment infrastructure",
+          "bodyZh": "从央行资产负债表、准备金与利率走廊读到影子银行、跨境支付与稳定币。",
+          "bodyEn": "From the central-bank balance sheet, reserves and the rate corridor to shadow banking, cross-border payments and stablecoins.",
+          "articleIds": [
+            "FIN-005",
+            "FIN-006",
+            "FIN-042",
+            "FIN-052",
+            "FIN-036",
+            "FIN-037"
+          ]
+        },
+        {
+          "titleZh": "历史转型与市场制度",
+          "titleEn": "Historical transformation and market institutions",
+          "bodyZh": "通过近代转型、工业化、改革开放与外汇工具理解制度的连续性。",
+          "bodyEn": "Use modern transformation, industrialisation, reform and FX instruments to understand institutional continuity.",
+          "articleIds": [
+            "HIS-014",
+            "HIS-015",
+            "HIS-016",
+            "HIS-033",
+            "MKT-033",
+            "MKT-070"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-ECO-022-01",
+        "PH-ECO-032-01",
+        "PH-ECO-032-02",
+        "PH-ECO-048-01",
+        "PH-ECO-053-01",
+        "PH-ECO-059-01",
+        "PH-FIN-005-01",
+        "PH-FIN-005-02",
+        "PH-FIN-006-01"
+      ]
+    },
+    {
+      "id": "TOPIC-AGING-PENSIONS",
+      "slug": "aging-pensions",
+      "owner": "economics",
+      "titleZh": "人口老龄化与养老",
+      "titleEn": "Ageing and pensions",
+      "summaryZh": "把人口结构、劳动参与、养老金制度、长寿风险与家庭资产配置串成一条完整阅读路径。",
+      "summaryEn": "Connect demography, labour participation, pension institutions, longevity risk and household asset allocation in one reading path.",
+      "overviewZh": [
+        "人口老龄化不是单一的人口现象，而是人口结构、劳动市场、养老金制度与家庭资产负债表共同作用的结果。预期寿命延长与生育率变化改变了工作年龄人口与老年人口的比例，但真正的经济压力取决于劳动参与率、生产率、退休年龄、健康状况与制度安排。把“老龄化必然导致危机”当作结论，会忽略技术、移民、资本积累与政策调整的空间；反之，认为制度可以自动适应，也会低估长期承诺的财政与政治约束。",
+        "第一层是人口结构、劳动与退休激励。教育回报、人力资本折旧、健康与残疾、照护责任、非正规就业都会影响不同年龄段的劳动参与；养老金领取规则、提前退休惩罚与继续工作的税收处理，往往比法定退休年龄更能解释实际退出劳动市场的时间。延迟退休、灵活工作与技能再培训可以缓解劳动力缺口，但需要与工作条件、健康状况和照护支持配套。否则只是把成本从养老金转到家庭照护者身上。",
+        "第二层是养老金制度、年金与长寿风险。现收现付制依靠当期缴费支付当期待遇，受益于人口结构稳定与财政承诺；基金积累制依靠投资收益，能分散人口风险却暴露于市场、利率与长寿风险；待遇确定型与缴费确定型、公共与职业年金的组合决定了风险由谁承担。年金把长寿风险集中到保险公司，其定价又受利率、死亡率改善与逆向选择影响。保险公司资产久期与负债久期不匹配时，恰如 2022 年英国 LDI 案例所示，利率急升可以通过保证金与抵押品安排产生流动性压力。",
+        "第三层是家庭资产负债表与长期照护。家庭的养老准备不仅是金融账户，还包括住房、人力资本、社会保障权益与可能继承的资产；按揭、医疗支出、子女教育支出与养老储蓄之间存在挤出。长寿风险最难覆盖的部分是尾部：高龄失能、长期护理与认知障碍可能耗尽储蓄，家庭照护也常由女性承担。提前规划、长期护理保险与公共后备机制各有局限，不能只依赖“家庭承担”或“政府兜底”的单一答案。",
+        "行为与市场因素同样关键。许多劳动者低估未来支出、偏好眼前消费，面对复杂的年金与投资选择时容易拖延或选择默认；自动加入、合理默认与简化披露能提高参与率，但也必须防止操纵与不当销售。退休后的提取顺序、股票与债券配置、通胀调整与再平衡，会显著影响同样的储蓄能维持多久。金融机构与顾问的利益冲突、产品费用和流动性限制，也需要在比较不同养老方案时一并核对。",
+        "养老金体系还连接着财政可持续、代际公平与国家竞争力。公共养老金支出会挤压教育、基础设施或其他公共服务；提高缴费或降低待遇在政治上很敏感；税优激励往往偏向正规部门和高收入者。不同国家的家庭结构、移民政策、金融市场深度和劳动市场差异很大，因此把某一国的退休年龄、替代率或基金投资规则直接移植到另一国，往往会忽略执行能力与制度互补性。",
+        "在阅读具体文章时，最好区分存量与流量、名义与实际、缴费与待遇、承诺与可动用资产。比如“养老金缺口”要问是按什么折现率、多长预测期、是否计入未来缴费和财政补贴计算；“替代率”要问是毛收入还是可支配收入、是否含税和住房资产。不同口径的数字可能相差很大。只有先对齐定义，再讨论提高退休年龄、调整缴费或改变投资组合等方案，判断才不会建立在错误比较之上。",
+        "这个主题还把人口经济、金融保险、家庭资产配置与公共政策连接起来：人口结构影响长期利率与资产需求，保险与年金市场影响长寿风险管理，住房与按揭改变家庭财富，代际转移又反过来影响青年人的储蓄与生育决策。主题页按劳动与人口、养老金与年金、家庭与长期照护的顺序组织文章，是希望读者先看制度如何分摊风险，再看个人如何配置资源。",
+        "对于中国和发展中经济体，老龄化还叠加了快速城市化、非正规就业、代际储蓄差异与基本养老保险扩面的任务。城乡居民养老收入、企业年金与个人养老金的覆盖并不均衡，农村与流动人口的照护需求也不同于高收入城市家庭。讨论改革方案时，需要说明受益群体、资金来源与执行能力，避免把局部城市样本或少数高收入群体的情况当成全国现实。",
+        "风险还来自通胀与投资损失。年轻时看似足够的养老金，若长期通胀高于名义待遇调整，实际购买力会被侵蚀；若把钱过度集中在单一资产或单一市场，退休前后的市场崩跌又可能造成不可逆的损失。通胀挂钩债券、年金化与分散配置各有成本，包括较低预期收益、流动性限制和保险机构信用风险。没有一种组合能消除全部风险，关键是让家庭理解自己承担的是哪一类风险，并与可承受能力匹配。",
+        "最后，本主题不提供个性化投资或退休建议，也不把人口预测当成命运。人口数据、养老金规则与精算假设会更新，每篇文章的数字与制度描述都应回到原文登记来源核对。真正可迁移的分析习惯是：明确时间尺度，分清承诺与实际资源，追问风险由谁承担，再评估政策或个人安排的边界；主题页只负责把相关文章按问题顺序连接起来。"
+      ],
+      "overviewEn": [
+        "Population ageing is not a single demographic fact. It is the joint outcome of demography, labour markets, pension institutions and household balance sheets. Longer life expectancy and lower fertility change the ratio of working-age to older people, but the economic pressure depends on labour-force participation, productivity, retirement ages, health and institutional rules. Treating ageing as an automatic crisis overlooks technology, migration, capital accumulation and policy adjustment; assuming institutions will adapt on their own understates the fiscal and political commitments behind long-term promises.",
+        "The first layer is demography, work and retirement incentives. Returns to education, skills depreciation, health and disability, caregiving and informal employment all shape participation at different ages. Pension eligibility rules, early-retirement penalties and the tax treatment of continued work often explain actual exit from the labour force better than the statutory retirement age. Delaying retirement, flexible work and retraining can ease labour shortages, but they need to be paired with working conditions, health support and care provision; otherwise the cost is merely shifted to family caregivers.",
+        "The second layer is pension institutions, annuities and longevity risk. Pay-as-you-go schemes pay current benefits from current contributions and rely on a stable age structure and fiscal backing. Funded schemes rely on investment returns and diversify demographic risk but expose members to market, interest-rate and longevity risk. The mix of defined-benefit and defined-contribution plans, public and occupational schemes, decides who bears which risk. Annuities pool longevity risk in insurers, whose pricing depends on rates, mortality improvement and adverse selection. When asset and liability durations diverge, a sharp rise in yields can create liquidity pressure through margin and collateral arrangements, as the 2022 UK LDI episode showed.",
+        "The third layer is the household balance sheet and long-term care. Retirement resources are not only financial accounts but also housing, human capital, social-security entitlements and possible inheritances; mortgages, health costs, children’s education and saving compete for the same income. The hardest part of longevity risk is the tail: frailty at advanced ages, long-term care and cognitive impairment can exhaust savings, while care at home often falls on women. Early planning, long-term-care insurance and public backstops each have limits; neither “the family will cope” nor “the state will pay” is a complete answer.",
+        "Behaviour and markets matter as well. Many workers underestimate future spending, prefer present consumption and postpone complex annuity or investment choices; automatic enrolment, sensible defaults and simpler disclosure can raise participation but must guard against manipulation and mis-selling. Decumulation order, equity-bond allocation, inflation adjustment and rebalancing significantly affect how long the same pot lasts. Conflicts of interest, fees and liquidity restrictions of financial institutions and advisers should be checked when comparing pension products.",
+        "Pension systems also connect to fiscal sustainability, generational fairness and national competitiveness. Public pension spending can crowd out education, infrastructure or other services; raising contributions or cutting benefits is politically sensitive; tax incentives often favour formal-sector and higher-income workers. Countries differ in family structure, migration policy, financial depth and labour markets, so transplanting one country’s retirement age, replacement rate or investment rule into another often ignores implementation capacity and institutional complementarity.",
+        "When reading an article, separate stocks from flows, nominal from real values, contributions from benefits, and promises from available assets. A “pension gap” depends on the discount rate, projection horizon and whether future contributions and fiscal transfers are counted; a “replacement rate” depends on gross versus disposable income and whether taxes and housing wealth are included. Those definitions can move a number substantially. Only after aligning them does a debate about raising the retirement age, changing contributions or altering the portfolio become meaningful.",
+        "The topic links demographic economics, insurance and finance, household asset allocation and public policy. Demography affects long-term interest rates and asset demand; annuity and insurance markets shape longevity-risk management; housing and mortgages change household wealth; intergenerational transfers feed back into saving and fertility decisions. Ordering the page from labour and population to pensions and annuities, then households and long-term care, asks readers to see who bears risk before judging how individuals should allocate resources.",
+        "For China and developing economies, ageing overlaps with rapid urbanisation, informal employment, generational differences in saving and the expansion of basic old-age insurance. Urban and rural pension incomes and coverage under enterprise and individual accounts are uneven, and care needs among rural and migrant populations differ from those of high-income urban households. Reform proposals should identify beneficiaries, funding sources and delivery capacity rather than generalising from a few wealthy cities or a small formal-sector group.",
+        "Inflation and investment losses are additional risks. A pot that looks sufficient at age thirty may lose purchasing power if prices rise faster than nominal benefits are indexed; concentrating savings in one asset or market can make a crash near retirement irreversible. Inflation-linked bonds, annuitisation and diversification each carry costs such as lower expected returns, reduced liquidity and insurer credit risk. No portfolio removes every risk; the point is to help households understand which risk they retain and whether they can bear it.",
+        "Finally, this topic provides no individual investment or retirement advice and treats population projections as conditional forecasts rather than destiny. Demographic data, pension rules and actuarial assumptions change, and figures or institutional descriptions in each article belong to its registered sources. The transferable habit is to state the time horizon, distinguish promises from resources, ask who bears each risk and then evaluate the boundary of a policy or personal arrangement. The topic page only connects the articles in that order."
+      ],
+      "sections": [
+        {
+          "titleZh": "人口结构、劳动与退休激励",
+          "titleEn": "Demography, labour and retirement incentives",
+          "bodyZh": "理解人口结构与劳动参与如何影响增长和养老负担，以及提前退休激励的边际影响。",
+          "bodyEn": "Understand how demography and participation affect growth and pension burdens, and how early-retirement incentives work at the margin.",
+          "articleIds": [
+            "ECO-033",
+            "ECO-066",
+            "ECO-014",
+            "ECO-015",
+            "ECO-017"
+          ]
+        },
+        {
+          "titleZh": "养老金制度、年金与长寿风险",
+          "titleEn": "Pension institutions, annuities and longevity risk",
+          "bodyZh": "比较保险与养老金负债、年金产品、领取顺序与利率变化的久期影响。",
+          "bodyEn": "Compare insurance and pension liabilities, annuity products, withdrawal order and the duration effect of interest-rate changes.",
+          "articleIds": [
+            "FIN-027",
+            "FIN-035",
+            "FIN-047",
+            "MKT-043",
+            "MKT-045",
+            "MKT-062"
+          ]
+        },
+        {
+          "titleZh": "家庭资产负债表与长期照护",
+          "titleEn": "Household balance sheets and long-term care",
+          "bodyZh": "把住房、人力资本、退休储蓄与长期护理尾部风险放进家庭整体规划。",
+          "bodyEn": "Put housing, human capital, retirement savings and long-term-care tail risk into a whole-household plan.",
+          "articleIds": [
+            "INV-024",
+            "INV-035",
+            "INV-049",
+            "FIN-061",
+            "INV-018"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-ECO-014-01",
+        "PH-ECO-015-01",
+        "PH-ECO-015-02",
+        "PH-ECO-017-01",
+        "PH-ECO-033-01",
+        "PH-ECO-066-01",
+        "PH-FIN-027-01",
+        "PH-FIN-027-02",
+        "PH-FIN-035-01"
+      ]
+    },
+    {
+      "id": "TOPIC-HOUSING-CITIES",
+      "slug": "housing-cities",
+      "owner": "economics",
+      "titleZh": "房地产与城市",
+      "titleEn": "Housing and cities",
+      "summaryZh": "从土地、通勤与分区，到 REITs、估值与利率冲击，理解城市空间与房地产金融的相互作用。",
+      "summaryEn": "From land, commuting and zoning to REITs, valuation and rate shocks: how urban space and real-estate finance interact.",
+      "overviewZh": [
+        "房地产与城市不是同一个问题，却在家庭的账本和城市的空间里紧紧缠在一起。住房同时是服务（遮风避雨的居住空间）、资产（可抵押、可交易、可传承的财产）和城市形态（决定通勤、学校与就业可达性的位置选择）。土地供给、分区管制、交通基础设施与融资条件共同塑造房价和租金；而家庭的收入、年龄、信贷约束与迁移选择又反过来影响城市增长。把住房只看成投资品或只看成社会福利，都会漏掉另一半机制。",
+        "第一层是土地、通勤与城市空间。城市的经济优势来自劳动力、企业与服务在空间上的集聚，但集聚也带来拥堵、地价上涨与住房拥挤。通勤成本把就业中心、住宅区与土地价格连在一起：交通改善可以扩大可达范围，也可能提高核心区地价；分区限制住宅密度虽然保护了社区环境，却可能减少供给弹性并推高房价。理解城市，需要同时看人口流入、土地供应、基础设施容量与规划制度，而不是只用一个“供需失衡”概括。",
+        "第二层是 REITs、估值与利率冲击。商业地产的现金流以净营运收入（NOI）为核心，估值常用资本化率（cap rate）把未来收入折现；资本化率受无风险利率、风险溢价、租金增长预期与资产流动性影响。利率上升时，折现率上升会压低估值，若同时遇到再融资到期，杠杆较高的持有者可能被迫出售资产。REITs 把不动产现金流证券化，提供了流动性，却也有市场波动、杠杆和估值时滞；2022 年的利率冲击就是一个让 NOI、cap rate 与再融资墙同时出现在账面上的案例。",
+        "第三层是家庭、信贷与宏观联系。按揭贷款让家庭用未来收入换取当下住房，首付比例、贷款价值比、还款收入比与利率类型决定了信贷周期如何放大或缓冲房价波动。房价上涨会通过财富效应与抵押品价值影响消费和投资，也可能推高家庭杠杆、挤压年轻人和新移民；房价下跌则可能通过银行抵押品、地方财政与建筑业就业传导到宏观。不同国家的按揭市场、税收处理与租赁保护差异很大，不能把一国经验直接套到另一国。",
+        "供给端常被忽略。建筑成本、劳动力短缺、建材价格、审批时间、土地整理与基础设施配套都会延迟新增供给；当需求上升时，如果供给在数年内无法跟上，价格与租金就会持续承压。住房还具有耐久性、位置固定和不完全可替代性，因此局部供需失衡不会像可贸易商品那样被跨地区运输迅速抹平。把建筑产能、规划流程和基础设施融资放在分析里，才能理解为什么一些城市的住房短缺持续多年。",
+        "城市政策充满取舍。租金管制可以短期保护现有租户，却可能降低出租供给与维护激励；公租房与住房补贴可以改善可负担性，却需要财政持续投入与精准资格审核；房产税、土地出让收入与地方财政相互关联；包容性分区与基础设施扩容又涉及开发商、居民与地方政府的谈判。评价政策不能只看口号，要看覆盖范围、执行成本、对供给的长期影响以及是否把成本转嫁给最弱势群体。",
+        "在宏观与金融层面，住房抵押贷款是银行资产的重要部分，房价与地价又常被用作贷款抵押品，因此房地产周期与信贷周期容易相互强化。监管者会使用贷款价值比上限、偿债收入比、压力测试与宏观审慎工具防止杠杆过度累积；这些工具也会影响首次购房者与换房需求。把住房金融与银行体系、地方财政和家庭资产负债表一起读，才能解释为什么房地产市场调整往往比单一商品市场更慢、更复杂。",
+        "阅读本主题时，先分清名义与实际、房价与租金、存量与流量、可负担性与购买力。房价收入比、租金回报率、月供收入比与自有住房成本各有定义和适用对象；“住房短缺”是指绝对数量不足、结构性错配还是可负担性不足，会指向完全不同的政策。REITs 的估值指标与住宅市场也不同，不能拿住宅按揭逻辑直接判断商业地产。单位、税制与融资假设不同，结论可能相反。",
+        "气候风险正在成为城市与房地产的新变量。洪水、风暴、野火与极端高温会影响建筑保险、抵押贷款风险与地方基础设施；保险公司退出高风险地区会让房价与信贷条件重新定价。能源效率标准、建筑改造补贴与交通碳成本也会改变老旧建筑和新开发的相对价值。分析气候风险时，要区分物理风险、转型风险与保险可保性，不能只看一次灾害对短期价格的冲击。",
+        "比较不同城市和国家时，要留意土地所有权、规划权力、税收结构、租赁市场与人口迁移阶段。中国的地方土地财政与快速城市化、许多欧洲城市的严格分区与租赁保护、美国大都市区的交通与住房供给差异，都形成了不同的房价与租金结果。把一个国家的“成功经验”直接移植到另一个国家，可能忽略地方政府激励、金融体系与法律执行能力。比较研究应说明制度背景，再谈政策效果。",
+        "最后，本主题不预测任何城市或小区的房价，也不提供买卖或租赁建议。每篇文章涉及的估值模型、数据与政策条款应以原文及登记来源为准；利率、税收、规划和人口数据变化后，原有判断需要重新计算。读者若能坚持把住房放回空间、信贷与家庭资产负债表三重视角，就不容易被单一叙事——“土地永远稀缺”“房价只涨不跌”或“调控必然有效”——牵着走。"
+      ],
+      "overviewEn": [
+        "Housing and cities are not the same problem, yet they are tightly entangled in household balance sheets and urban space. A home is simultaneously a service (shelter), an asset (collateral, savings and inheritance) and a location choice that determines access to jobs, schools and amenities. Land supply, zoning, transport infrastructure and financing conditions shape prices and rents, while household income, age, credit constraints and migration shape city growth. Treating housing only as an investment or only as social welfare misses half of the mechanism.",
+        "The first layer is land, commuting and urban space. Cities create value by bringing workers, firms and services together, but agglomeration also brings congestion, higher land values and crowded housing. Commuting costs link job centres, residential areas and land prices: better transport expands the reachable area and can raise land values near the core; zoning that limits residential density protects neighbourhood character but may reduce supply elasticity and raise prices. Understanding a city requires population inflows, land supply, infrastructure capacity and planning rules together, not a single slogan about supply and demand.",
+        "The second layer is REITs, valuation and interest-rate shocks. Commercial property cash flow centres on net operating income (NOI), and valuations often use a capitalisation rate to translate future income into value. Cap rates depend on risk-free rates, risk premia, expected rent growth and liquidity. When rates rise, higher discount rates lower valuations; if refinancing also comes due, highly leveraged owners may be forced to sell. REITs securitise property cash flows and add liquidity, but also bring market volatility, leverage and appraisal lags. The 2022 rate shock showed NOI, cap rates and a refinancing wall appearing on the same ledger.",
+        "The third layer is households, credit and the macro economy. Mortgages exchange future income for housing today; loan-to-value limits, debt-service ratios and fixed versus floating rates determine whether credit amplifies or cushions price swings. Rising house prices affect consumption and investment through wealth effects and collateral values, and can raise household leverage while pricing out younger and newer residents. Falling prices transmit through bank collateral, local public finance and construction employment. Mortgage markets, tax treatment and tenant protection differ across countries, so one country’s experience cannot simply be copied to another.",
+        "Supply is often neglected. Construction costs, labour shortages, materials prices, permitting time, land assembly and infrastructure connections all delay new housing. Because housing is durable, fixed in place and imperfectly substitutable, a local shortage cannot be erased quickly by moving homes from another region. Including construction capacity, planning timelines and infrastructure finance helps explain why housing shortages persist for years in some cities even when prices are high.",
+        "Urban policy involves real trade-offs. Rent control can protect existing tenants in the short run but may reduce rental supply and maintenance incentives. Public housing and vouchers can improve affordability but require sustained budgets and careful eligibility checks. Property taxes, land sales and local government finance are linked; inclusionary zoning and infrastructure expansion require negotiation among developers, residents and local authorities. Policy evaluation should look at coverage, delivery cost, long-run supply effects and whether costs fall on the most vulnerable households.",
+        "At the macro-financial level, mortgages are a large part of bank assets and house or land values serve as loan collateral, so property and credit cycles can reinforce each other. Supervisors use loan-to-value caps, debt-service limits, stress tests and macroprudential tools to contain leverage; those tools also affect first-time buyers and households trading up. Reading housing finance alongside banking, local public finance and household balance sheets explains why property adjustments tend to be slower and more complex than price moves in a simple goods market.",
+        "For this topic, separate nominal from real values, prices from rents, stocks from flows, and affordability from purchasing power. The price-to-income ratio, rental yield, mortgage-payment-to-income ratio and user cost of owner occupation have different definitions and audiences. “Housing shortage” may mean too few units, a mismatch of locations and types, or simply prices that many households cannot afford, each pointing to different policies. REIT valuation metrics are not residential mortgage logic; units, taxes and financing assumptions can reverse a conclusion.",
+        "Climate risk is becoming a new variable for cities and real estate. Floods, storms, wildfires and extreme heat affect building insurance, mortgage risk and local infrastructure; as insurers withdraw from high-risk areas, property prices and credit terms can reprice. Energy-efficiency standards, retrofit subsidies and transport carbon costs also change the relative value of old and new buildings. Climate analysis should distinguish physical risk, transition risk and insurability rather than looking only at a disaster’s short-run price effect.",
+        "When comparing cities or countries, note land ownership, planning powers, tax structures, rental markets and stages of urbanisation. China’s land-finance model and rapid urbanisation, tight zoning and tenant protection in many European cities, and transport and housing-supply differences across US metropolitan areas have produced different price and rent outcomes. Transplanting a “successful” policy without local government incentives, financial systems and legal enforcement may fail. Comparative work should describe institutions before claiming policy effects.",
+        "Finally, this topic forecasts no city or neighbourhood price and gives no buying or renting advice. Valuation models, data and policy clauses in each article follow the original text and registered sources; when interest rates, taxes, planning rules or population data change, earlier judgments need to be recomputed. Keeping housing within the triple frame of space, credit and household balance sheets is the best defence against single-story claims such as “land is always scarce”, “house prices only rise” or “regulation always works”."
+      ],
+      "sections": [
+        {
+          "titleZh": "土地、通勤与城市空间",
+          "titleEn": "Land, commuting and urban space",
+          "bodyZh": "用空间均衡、通勤成本、分区与集聚效应理解城市土地价格和住房可负担性。",
+          "bodyEn": "Use spatial equilibrium, commuting costs, zoning and agglomeration to understand urban land prices and housing affordability.",
+          "articleIds": [
+            "ECO-028",
+            "ECO-044",
+            "ECO-055",
+            "ECO-035",
+            "ECO-018"
+          ]
+        },
+        {
+          "titleZh": "REITs、估值与利率冲击",
+          "titleEn": "REITs, valuation and rate shocks",
+          "bodyZh": "从 NOI、资本化率、杠杆与再融资墙理解房地产金融资产的现金流与估值。",
+          "bodyEn": "Understand cash flows and valuation of listed real-estate assets through NOI, cap rates, leverage and refinancing walls.",
+          "articleIds": [
+            "MKT-021",
+            "MKT-041",
+            "MKT-060",
+            "MKT-068",
+            "FIN-054"
+          ]
+        },
+        {
+          "titleZh": "家庭、信贷与宏观联系",
+          "titleEn": "Households, credit and macro links",
+          "bodyZh": "把住房放进家庭资产负债表，观察信贷、利率与财富效应怎样传导到消费和金融稳定。",
+          "bodyEn": "Place housing in household balance sheets and trace credit, interest rates and wealth effects into consumption and stability.",
+          "articleIds": [
+            "INV-035",
+            "INV-024",
+            "FIN-032",
+            "FIN-038",
+            "ECO-016"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-ECO-016-01",
+        "PH-ECO-018-01",
+        "PH-ECO-028-01",
+        "PH-ECO-028-02",
+        "PH-ECO-035-01",
+        "PH-ECO-044-01",
+        "PH-ECO-055-01",
+        "PH-FIN-032-01",
+        "PH-FIN-038-01"
+      ]
+    },
+    {
+      "id": "TOPIC-TRADE-SUPPLY-CHAINS",
+      "slug": "trade-supply-chains",
+      "owner": "economics",
+      "titleZh": "贸易与供应链",
+      "titleEn": "Trade and supply chains",
+      "summaryZh": "从比较优势与关税归宿到全球价值链、关键矿产与历史贸易网络，理解贸易政策与供应链的真实传导。",
+      "summaryEn": "From comparative advantage and tariff incidence to global value chains, critical minerals and historical trade networks.",
+      "overviewZh": [
+        "贸易与供应链既有宏观账，也有车间、港口和合约里的微观细节。贸易理论从比较优势、规模经济、要素禀赋与企业异质性解释为什么国家之间会交换商品与服务；但现实中的贸易由具体企业、合同、融资、运输和规则推动，关税或运费的一次变化会沿投入产出与库存链条层层传导。把贸易看成零和博弈，或把供应链只看成“成本最低”，都会忽略风险、分配与制度因素。",
+        "第一层是比较优势、关税与贸易政策。比较优势说明即使一方在所有产品上都更高效，分工与交换仍可能提高整体产出，但效率收益并不自动保证每个人都受益，国内劳动与产业会经历调整。关税会改变进口价格与国内生产激励，其成本由谁承担取决于需求弹性、市场结构与转口能力；中间品关税还会提高下游成本，形成有效保护率问题。配额、原产地规则、技术标准与非关税壁垒同样会改变贸易路径，而不只是海关表上的税率。",
+        "第二层是产业链、关键矿产与制造业。全球价值链把研发、零部件、组装、物流与售后分散到不同国家，企业根据成本、质量、交期与风险配置生产环节；集装箱运输、信息通信与库存管理降低了协调成本，也带来对港口、航线、关键零部件与少数供应商的依赖。锂、钴、铜、稀土等关键矿产受资源禀赋、冶炼集中度、环保许可与长周期投资约束，供给弹性有限。疫情、地缘冲突或极端天气可以暴露单点故障，使企业重新权衡效率与韧性，但“回流”或“近岸外包”也会带来成本上升和新的集中。",
+        "第三层是贸易史、危机与国际收支。从丝绸之路、汉萨同盟到大宗商品与殖民贸易，运输技术、金融工具、商法与政治权力共同塑造了贸易网络；历史数据能帮助我们理解制度与市场如何形成，但也受记录偏差与样本幸存影响。现代国际收支把货物、服务、投资收益与资本流动放在一起，经常账户顺差或逆差是储蓄与投资在跨期上的结果；汇率制度、储备持有与外债结构决定外部冲击如何调整。把单月贸易逆差当成竞争力下降，往往忽略了汇率、库存与跨国公司内部交易。",
+        "贸易政策常常具有政治经济逻辑。关税保护可能帮助特定产业，也会提高下游与消费者成本；出口补贴、产业政策与本地含量要求可能吸引投资，却引发贸易伙伴反制与资源错配；自由贸易协定降低壁垒，又通过原产地规则与标准协调影响第三国。环境与气候政策开始进入贸易议程，碳边境调节与供应链尽职调查要求企业追踪排放和来源，但也可能成为新的非关税壁垒。评价政策要看整体福利、分配与执行成本，而不是只看某一行业的得失。",
+        "数据与口径是理解贸易的基础。海关统计按商品与关境记录，国际收支按所有权变更记录，两者可能因转口贸易、保税区与跨国公司调拨而不同；总值贸易把中间品重复计算，增加值贸易则试图衡量各国实际贡献。HS 编码、关税税率（简单平均与加权平均）与单位价值也不是同一个东西。看到“某国出口增长”或“关税由谁支付”时，需要确认统计口径、计价货币和价格是否含运费保险，否则很容易得出相反结论。",
+        "供应链分析还要区分短期冲击与长期结构调整。港口拥堵、红海绕行或一次极端天气可能造成数月延迟，但企业通常会通过库存、替代供应商与航线调整来应对；而矿山建设、芯片厂或电网投资需要数年乃至十年，长期供给弹性远小于短期。把库存周期与资本开支周期分开，才能解释为什么一些商品价格先暴涨后回落，而另一些短缺却持续更久。企业层面的合同条款、库存策略与融资约束，往往决定了宏观新闻如何落到具体生产上。",
+        "阅读贸易与供应链文章时，建议从五个问题出发：交易的是哪一国、哪家企业与哪一环节？讨论的是短期价格变化还是长期配置？用的是总值还是增加值口径？政策成本最终落在消费者、工人还是生产者？有哪些非关税壁垒、物流瓶颈或汇率因素没有出现在标题里？主题页把比较优势、产业链与贸易史安排在同一条路线，是为了让读者在宏观叙事之外，看见企业、港口与规则的真实约束。",
+        "全球供应链的韧性还取决于库存与信息。准时制生产降低了库存成本，却让企业更容易受到运输中断影响；提高安全库存能吸收波动，却占用资金并增加成本。数字化追踪、供应商多元化与库存可视化可以改善应对，但也要求中小企业承担合规与系统成本。政府层面，战略储备、港口与电网投资、贸易便利化与标准互认都能降低系统性风险，但需要与财政、环境和产业政策协调，不能只靠口号。",
+        "汇率、美元计价与贸易融资也会影响贸易流向。出口商与进口商使用何种货币结算，决定了汇率波动由谁承担；当美元融资条件收紧，贸易信贷与信用证成本上升，短期贸易量可能收缩。对小国开放经济体而言，汇率传递、进口投入与出口竞争力相互影响，单一货币升值可能压低进口通胀，却挤压出口企业利润。把金融条件与实物贸易放在一起看，才能理解危机时期贸易为何比理论模型下降得更快。",
+        "最后，本主题不预测关税、汇率或任何商品价格，也不提供投资建议。贸易与供应链的数据量大、修订频繁，每篇文章引用的统计、政策文件与时间线应以原文登记来源为准；政策与运输条件变化后，原有结论需要重新检查。主题页只负责把贸易理论、产业现实与历史制度连起来，帮助读者区分效率收益、分配冲突与安全考量，并在复杂新闻里辨别口径与因果。"
+      ],
+      "overviewEn": [
+        "Trade and supply chains combine macro ledgers with workshop, port and contract detail. Trade theory explains exchange through comparative advantage, scale economies, factor endowments and firm heterogeneity, yet actual trade is carried out by specific firms, contracts, financing, shipping and rules. A change in a tariff or freight rate travels through input-output links and inventories. Treating trade as a zero-sum game or judging a supply chain only by lowest cost misses risk, distribution and institutions.",
+        "The first layer is comparative advantage, tariffs and trade policy. Comparative advantage shows that specialisation and exchange can raise total output even when one side is more efficient in everything, but efficiency gains do not guarantee that every worker or region benefits; domestic adjustment is real. Tariffs change import prices and domestic incentives, and who bears the cost depends on demand elasticity, market structure and re-routing. Tariffs on intermediates raise downstream costs, creating effective-protection effects. Quotas, rules of origin, technical standards and non-tariff barriers reshape trade flows as well as headline rates.",
+        "The second layer is value chains, critical minerals and manufacturing. Global value chains spread research, components, assembly, logistics and services across countries as firms trade off cost, quality, lead time and risk. Container shipping, information technology and inventory management lower coordination costs while creating dependence on ports, routes, key components and a few suppliers. Lithium, cobalt, copper and rare earths face geological limits, processing concentration, environmental permitting and long investment cycles. Epidemics, conflict or extreme weather expose single points of failure and push firms to rebalance efficiency with resilience, though reshoring and near-shoring also raise costs and create new concentration.",
+        "The third layer is trade history, crises and the balance of payments. From Silk Road networks and merchant leagues to commodity and colonial trade, transport, finance, commercial law and political power shaped trade routes; historical records reveal how markets and institutions formed but carry recording and survivorship bias. The modern balance of payments combines goods, services, investment income and capital flows. A current-account surplus or deficit reflects saving and investment over time; exchange-rate regimes, reserves and external debt shape adjustment. Reading one monthly trade deficit as a loss of competitiveness ignores currency, inventories and intra-firm trade.",
+        "Trade policy follows political economy. Tariffs may shelter a targeted industry while raising costs for downstream users and consumers; export subsidies, industrial policy and local-content rules can attract investment yet trigger retaliation and misallocation. Free-trade agreements lower barriers while rules of origin and regulatory harmonisation affect third countries. Climate policy increasingly enters trade through border adjustment and due-diligence rules that require firms to trace emissions and sources, creating potential non-tariff barriers. Evaluation should look at aggregate welfare, distribution and implementation cost, not one industry’s gain.",
+        "Data and definitions are foundational. Customs records goods by product and border while the balance of payments records ownership changes; re-exports, bonded zones and intra-firm transfers make them differ. Gross trade counts intermediates repeatedly, whereas value-added trade tries to measure each country’s contribution. HS codes, simple versus weighted tariffs and unit values are different measures. When a headline says “exports rose” or asks who pays a tariff, check the statistical basis, currency and whether prices include freight and insurance; otherwise the conclusion may reverse.",
+        "Supply-chain analysis also separates short shocks from long investment cycles. Port congestion, route diversions or a storm can delay goods for months, yet firms usually adapt through inventories, alternative suppliers and shipping routes; building a mine, chip plant or grid link takes years, so long-run supply elasticity is much smaller. Separating inventory cycles from capital-spending cycles explains why some commodity prices spike and fall while other shortages persist. Contract terms, inventory policy and financing constraints determine how a macro headline reaches a factory.",
+        "When reading trade and supply-chain articles, start from five questions: which country, firm and stage of the chain? Is this a short-run price move or long-run allocation? Is the metric gross trade or value added? Who ultimately bears the policy cost: consumers, workers or producers? What non-tariff barriers, logistics bottlenecks or exchange-rate effects are missing from the headline? Ordering the page from comparative advantage to value chains and history helps readers see the firms, ports and rules behind macro narratives.",
+        "Resilience also depends on inventories and information. Just-in-time production lowers inventory cost but exposes firms to shipping disruption; extra safety stock absorbs volatility but ties up capital. Digital tracking, supplier diversification and inventory visibility improve response while imposing compliance and system costs on smaller firms. Governments can lower systemic risk through strategic reserves, port and grid investment, trade facilitation and standards mutual recognition, but these need coordination with fiscal, environmental and industrial policy rather than slogans alone.",
+        "Exchange rates, dollar invoicing and trade finance also shape trade flows. The currency used for invoicing determines who bears exchange-rate risk; when dollar funding tightens, trade credit and letter-of-credit costs rise and trade volumes can contract quickly. In small open economies, exchange-rate pass-through links import prices, intermediate inputs and export competitiveness. A stronger currency may lower imported inflation while squeezing exporters’ margins. Reading finance and physical trade together explains why trade can fall faster than standard models predict in a crisis.",
+        "Finally, this topic forecasts no tariff, exchange rate or commodity price and offers no investment advice. Trade and supply-chain data are large and revised often; statistics, policy documents and timelines in each article follow its registered sources, and conclusions should be revisited when policy or shipping conditions change. The page only connects trade theory, industrial reality and historical institutions so readers can distinguish efficiency gains, distributional conflict and security concerns while spotting definitions and causal claims in the news."
+      ],
+      "sections": [
+        {
+          "titleZh": "比较优势、关税与贸易政策",
+          "titleEn": "Comparative advantage, tariffs and trade policy",
+          "bodyZh": "先掌握比较优势与福利账，再分析关税归宿、原产地规则与贸易协定的分配效应。",
+          "bodyEn": "Start with comparative advantage and the welfare ledger, then analyse tariff incidence, rules of origin and distributional effects of trade agreements.",
+          "articleIds": [
+            "ECO-023",
+            "ECO-041",
+            "ECO-052",
+            "ECO-021",
+            "ECO-022"
+          ]
+        },
+        {
+          "titleZh": "产业链、关键矿产与制造业",
+          "titleEn": "Value chains, critical minerals and manufacturing",
+          "bodyZh": "从中国制造业升级到铜与关键矿产、能源运输，理解供应链上的议价能力与瓶颈。",
+          "bodyEn": "From China’s manufacturing upgrading to copper, critical minerals and energy transport, understand bargaining power and bottlenecks along supply chains.",
+          "articleIds": [
+            "ECO-048",
+            "ECO-059",
+            "MKT-071",
+            "MKT-011",
+            "MKT-013",
+            "MKT-058"
+          ]
+        },
+        {
+          "titleZh": "贸易史、危机与国际收支",
+          "titleEn": "Trade history, crises and the balance of payments",
+          "bodyZh": "用丝绸白银贸易、谷物法辩论、全球化分化与国际收支危机检验理论。",
+          "bodyEn": "Test the theory against silk-and-silver trade, the Corn Laws debate, global divergence and balance-of-payments crises.",
+          "articleIds": [
+            "HIS-012",
+            "HIS-036",
+            "HIS-037",
+            "HIS-010",
+            "ECO-053"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-ECO-021-01",
+        "PH-ECO-021-02",
+        "PH-ECO-022-01",
+        "PH-ECO-023-01",
+        "PH-ECO-023-02",
+        "PH-ECO-041-01",
+        "PH-ECO-048-01",
+        "PH-ECO-052-01",
+        "PH-ECO-053-01"
+      ]
+    },
+    {
+      "id": "TOPIC-DIGITAL-MONEY",
+      "slug": "digital-money",
+      "owner": "markets",
+      "titleZh": "数字资产与支付",
+      "titleEn": "Digital assets and payments",
+      "summaryZh": "从货币与清算基础出发，理解稳定币、代币化存款、链上结算最终性与数字资产的监管边界。",
+      "summaryEn": "From money and clearing foundations to stablecoins, tokenised deposits, on-chain settlement finality and the regulatory boundary of digital assets.",
+      "overviewZh": [
+        "数字资产与支付的主题，不能从代币价格开始，而要从“什么是货币、什么是清算、什么构成最终结算”开始。现金、银行存款、央行准备金和第三方支付余额都是不同主体发行的负债，使用场景、信用背书与结算时点各不相同。数字技术可以改变账本的维护方式、转账速度与可编程性，却不会自动消除对手方风险、流动性风险和法律权利问题；分清技术变化与货币本质，是阅读本主题最重要的一步。",
+        "第一层是货币、支付与清算基础。日常移动支付多半只是银行存款在不同账户之间的转移，背后仍依赖银行、清算机构和央行准备金。跨境支付则经过代理行、信息网络和外汇兑换，到账慢、成本高并不只因为技术旧，还因为时区、合规审查、流动性安排与运营时间不匹配。T+1 结算迁移、日内流动性和支付系统运营规则说明，提高速度会改变银行的资金调度和结算风险，不能把“更快”简单等同于“更安全”。",
+        "第二层是稳定币、托管与链上风险。稳定币试图用储备资产维持与法币的平价，但储备构成、期限错配、赎回条款和审计透明度决定了它在压力下能否守住锚。链上转账的“最终性”与法律上的最终结算并不等价：私钥丢失、智能合约漏洞、跨链桥、预言机和交易所托管都可能造成损失；当平台破产时，客户资产是否隔离、是否属于信托财产，取决于法律与托管结构而不是界面显示。代币化存款则尝试把商业银行负债搬到可编程账本上，同样需要回答流动性与监管问题。",
+        "第三层是历史回声与监管伦理。从早期纸币、票号到现代银行卡，新的支付工具总伴随发行纪律、兑付承诺与监管适应；数字货币也不例外。监管通常同时关注三件事：信息披露是否真实、销售是否适当、利益冲突是否被管理；此外还有反洗钱、消费者保护、审慎监管与跨境协调。若只看技术创新而无视这些制度安排，就容易低估挤兑、诈骗、市场操纵和监管套利，也容易忽略隐私、数据集中和金融排斥之间的取舍。",
+        "区块链的性能与治理同样是金融问题。公开链依靠手续费与区块空间分配资源，拥堵时交易成本上升；许可链把信任部分交回机构，却要回答节点准入和治理透明度。权益证明、二层网络、跨链协议改变了安全假设与费用结构，也带来新的集中化风险。讨论“去中心化”时，应具体问：谁可以修改规则、谁控制升级密钥、谁持有抵押品、出现争议时谁负责救济，而不是只数节点数量。",
+        "稳定币与加密资产的典型案例反复说明，锚定承诺只有在赎回压力下才真正受检验。市场平静时，套利机制让价格贴近面值；当储备质量受到怀疑、赎回激增或抵押品被迫抛售时，折价可能迅速扩大，并沿着借贷协议和交易平台传染。把稳定币当成“没有信用风险的现金”，或把某个代币的短期价格当成货币采用率，都会混淆支付工具与投机资产。文章中的案例与时间线应回到来源核对，而不是靠社交媒体记忆。",
+        "阅读这个主题还有一个实用方法：为每一种“数字钱”画出资产负债表和清算路径。它是谁的负债？由什么资产支撑？在什么条件下可以按面值赎回？转账依赖哪些中介和基础设施？出现争议时适用哪国法律、由谁承担损失？把这些问题的答案列清楚，就能看出央行数字货币、稳定币、代币化存款和加密资产之间的区别，也能理解为什么同一种技术可以被设计成完全不同的金融产品。",
+        "从宏观与监管视角看，数字货币还会影响货币政策传导、银行脱媒和国际货币体系。若大量存款转向稳定币或央行数字货币，银行负债结构与信贷能力可能变化；跨境稳定币流通则可能绕开资本流动管理和本地消费者保护。与此同时，隐私、可编程限制、离线支付与普惠金融之间存在真实权衡：更强的可追溯性有助于反洗钱，却可能降低部分用户使用意愿。政策设计要明确目标与副作用，而不是只追逐技术标签。",
+        "我们也要区分“支付基础设施升级”和“资产价格故事”。央行数字货币、实时支付系统与代币化债券可以提高结算效率、缩短结算周期并降低对账成本；加密代币的价格波动、杠杆交易和叙事周期则属于另一类现象。把二者混在一起，会让读者误以为所有数字资产创新都具有同样的货币属性。主题页按基础、风险案例、历史与监管三层排列文章，正是希望先建立账本语言，再评估具体产品或市场。",
+        "数据与会计细节往往决定风险大小。对法币储备型稳定币而言，储备是现金、短期国债、回购还是银行存款，久期和信用质量如何，审计或鉴证频率多高，赎回是否收费或设限，都会影响挤兑时的表现；对交易平台而言，客户资产是否隔离存放、是否被挪用、托管人是谁、破产隔离是否有效，比宣传页面上的“安全”更重要。媒体报道与项目白皮书都需要与监管文件、审计报告和法院记录交叉核对。",
+        "最后，本主题不给出任何代币、平台或支付公司的推荐，也不预测价格。数字资产与支付领域规则变化快，新的技术方案、监管条例和跨境协调会不断出现；每篇文章涉及的产品机制、数据与引用应以原文及其登记来源为准。读者若发现自己被“技术必然”“监管会消失”或“某币必然替代法币”等绝对叙事带着走，最好回到货币的基本问题：它解决了谁的什么协调问题，又引入了哪些新的信用与治理风险。"
+      ],
+      "overviewEn": [
+        "A topic on digital assets and payments should begin not with token prices but with three questions: what is money, what is clearing, and what counts as final settlement? Cash, bank deposits, central-bank reserves and third-party payment balances are liabilities of different issuers, with different uses, credit backing and settlement timing. Digital technology can change how ledgers are maintained, how fast value moves and what can be programmed, but it does not automatically remove counterparty risk, liquidity risk or legal claims. Separating technological change from monetary substance is the first task for a reader.",
+        "The first layer is money, payments and clearing infrastructure. Most everyday mobile payments merely move a bank deposit between accounts, still relying on banks, clearing houses and central-bank reserves. Cross-border payments pass through correspondent banks, messaging networks and foreign-exchange conversion; slow and costly transfers are not only an old-technology problem but also a result of time zones, compliance checks, liquidity arrangements and mismatched operating hours. The move to T+1 settlement, intraday liquidity and payment-system access rules shows that faster settlement changes banks’ funding schedules and settlement risk rather than simply making the system safer.",
+        "The second layer is stablecoins, custody and on-chain risk. A stablecoin tries to hold a peg to a fiat currency with reserve assets, but reserve composition, maturity mismatch, redemption terms and audit transparency determine whether it can defend that peg under stress. On-chain transaction finality is not the same as legal final settlement: lost private keys, smart-contract bugs, bridges, oracles and exchange custody can all cause losses. If a platform fails, whether customer assets are segregated and held in trust depends on law and custody structure, not on what a screen displays. Tokenised deposits move commercial-bank liabilities onto programmable ledgers and face similar questions about liquidity and regulation.",
+        "The third layer is historical resonance and the ethics of regulation. From early paper money and private banks to modern cards, new payment instruments have always brought issuance discipline, redemption promises and supervisory adaptation; digital money is no exception. Regulators typically track three books at once: whether disclosure is truthful, whether sales are suitable and whether conflicts of interest are managed. Anti-money-laundering rules, consumer protection, prudential supervision and cross-border coordination sit alongside them. Ignoring those institutions makes it easy to underestimate runs, fraud, manipulation and regulatory arbitrage, and to overlook trade-offs among privacy, data concentration and financial inclusion.",
+        "Blockchain performance and governance are economic questions too. Public chains allocate block space through fees, so congestion raises transaction costs; permissioned ledgers return part of the trust to institutions but must explain node access and governance transparency. Proof of stake, layer-two networks and bridging protocols change security assumptions and fee structures while introducing new centralisation risks. \"Decentralisation\" should be unpacked by asking who can change the rules, who controls upgrade keys, who holds collateral and who provides remedies in a dispute, not by counting nodes alone.",
+        "Case studies of stablecoins and crypto assets repeatedly show that a peg is truly tested only under redemption pressure. In calm markets arbitrage keeps the price near par; when reserve quality is doubted or redemptions surge, discounts can widen quickly and spread through lending protocols and trading venues. Treating a stablecoin as cash free of credit risk, or reading a token’s short-run price as a measure of adoption for payments, confuses payment instruments with speculative assets. Dates and events in these cases should be checked against registered sources rather than social-media memory.",
+        "A practical way to read the topic is to draw a balance sheet and clearing path for each form of digital money. Whose liability is it? Which assets back it? Under what conditions can it be redeemed at par? Which intermediaries and infrastructures move it? Which law governs disputes and who bears losses? Answering these questions reveals the differences among central-bank digital currency, stablecoins, tokenised deposits and crypto assets, and explains why one technology can be wrapped in very different financial products.",
+        "From a macro and regulatory perspective, digital money also affects monetary transmission, bank disintermediation and the international monetary system. If deposits shift in large volumes into stablecoins or central-bank digital currency, bank funding and lending capacity may change; cross-border stablecoin circulation may bypass capital-flow management and local consumer protection. Meanwhile privacy, programmable restrictions, offline payments and financial inclusion involve genuine trade-offs: stronger traceability helps anti-money-laundering efforts but may reduce willingness to use a payment system. Policy design should state its objectives and side effects rather than chase a technology label.",
+        "It also helps to separate upgrades to payment infrastructure from asset-price stories. Central-bank digital currency, instant payment systems and tokenised bonds can shorten settlement and lower reconciliation costs; the price cycles, leveraged trading and narrative swings of crypto tokens are a different phenomenon. Mixing them together leads readers to assume that every digital-asset innovation has the same monetary character. Ordering the page from foundations to risk cases, history and regulation is meant to build the language of ledgers before judging specific products or markets.",
+        "Accounting and data details often determine how large a risk really is. For a fiat-backed stablecoin, whether reserves are cash, Treasury bills, repos or bank deposits, how long their duration is, how often they are attested, and whether redemptions carry fees or limits all shape stress behaviour. For a trading platform, whether customer assets are segregated, whether they were lent out, who the custodian is and whether bankruptcy remoteness holds matter more than a \"secure\" label on a website. Media reports and white papers should be checked against regulatory filings, audit reports and court records.",
+        "Finally, this topic recommends no token, platform or payment firm and forecasts no price. Rules in digital assets and payments change quickly as technologies, regulations and cross-border coordination evolve. Product mechanics, figures and citations in each article follow the original text and its registered sources. When a reader notices an absolute story such as \"technology makes trust unnecessary\", \"regulation will disappear\" or \"a token must replace fiat money\", it is worth returning to the basic monetary questions: whose coordination problem does it solve, and what new credit and governance risks does it create?"
+      ],
+      "sections": [
+        {
+          "titleZh": "货币、支付与清算基础",
+          "titleEn": "Money, payments and settlement foundations",
+          "bodyZh": "从货币职能、支付系统与 T+1 结算周期出发，理解跨境支付与储备货币的管道。",
+          "bodyEn": "Start from the functions of money, payment systems and T+1 settlement cycles, then trace cross-border payment and reserve-currency plumbing.",
+          "articleIds": [
+            "FIN-001",
+            "FIN-007",
+            "FIN-053",
+            "FIN-036",
+            "FIN-037"
+          ]
+        },
+        {
+          "titleZh": "稳定币、托管与链上风险",
+          "titleEn": "Stablecoins, custody and on-chain risk",
+          "bodyZh": "比较稳定币储备与挤兑、代币化存款、链上结算最终性以及客户资产托管。",
+          "bodyEn": "Compare stablecoin reserves and runs, tokenised deposits, on-chain settlement finality and client-asset custody.",
+          "articleIds": [
+            "MKT-024",
+            "MKT-039",
+            "MKT-063",
+            "FIN-049",
+            "FIN-029",
+            "FIN-051"
+          ]
+        },
+        {
+          "titleZh": "历史回声与监管伦理",
+          "titleEn": "Historical echoes, regulation and ethics",
+          "bodyZh": "把数字货币放进从铸币到央行的历史，并对照披露、适当性与利益冲突的监管框架。",
+          "bodyEn": "Put digital money into the history from coinage to central banks and compare disclosure, suitability and conflict-of-interest regulation.",
+          "articleIds": [
+            "HIS-041",
+            "HIS-033",
+            "FIN-039",
+            "FIN-031",
+            "HIS-017"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-FIN-001-01",
+        "PH-FIN-001-02",
+        "PH-FIN-007-01",
+        "PH-FIN-007-02",
+        "PH-FIN-029-01",
+        "PH-FIN-029-02",
+        "PH-FIN-031-01",
+        "PH-FIN-031-02",
+        "PH-FIN-036-01"
+      ]
+    },
+    {
+      "id": "TOPIC-DATA-CAUSAL-REPRODUCIBLE",
+      "slug": "data-causal-reproducible",
+      "owner": "research",
+      "titleZh": "数据、因果与可复现",
+      "titleEn": "Data, causality and reproducibility",
+      "summaryZh": "从数据口径与数据血统，到因果识别、回测偏差与论文复现，建立可检验的研究流程。",
+      "summaryEn": "From data definitions and provenance to causal identification, backtest biases and paper replication: building a checkable research workflow.",
+      "overviewZh": [
+        "数据、因果与可复现研究这条线，训练的不是记住几个计量名词，而是建立一套可检查的证据流程：从问题与数据口径开始，经过识别策略与稳健性检验，最后让另一名研究者能够沿着代码、文档与来源重走一遍。描述性问题问“发生了什么”，因果问题问“如果改变一个条件会怎样”，预测问题问“在未知数据上表现如何”，三者需要的假设和验证方式并不相同。把相关关系直接写成因果、把样本内拟合当成预测能力，是最常见的起点错误。",
+        "第一层是数据口径、修订与数据血统。一个变量是名义还是实际、总量还是人均、季度还是年度、季调还是原始，会改变所有后续结果；调查数据与行政数据、官方统计与市场数据在覆盖、频率和误差上也各不相同。宏观数据还会修订，初值、二审值与终值之间的差异足以改变结论，因此“当时能知道什么”需要 vintage 数据，而不是只用最新版本回溯。数据合并、缺失值处理、异常值规则与代码版本构成数据血统，任何一步没有记录，复现就会变成猜谜。",
+        "第二层是因果识别与验证。随机实验利用随机分配切断混淆因素，是理解因果的基准，但现实中存在不依从、样本有限、外部效度与伦理约束；俄勒冈医保抽签之类的自然实验则把政策规则当成分配机制，仍需检查合规率与样本代表性。观察性研究常借助双重差分、工具变量、断点回归、匹配或合成控制，每一种方法都依赖可检验或至少可讨论的假设：平行趋势、排除约束、断点连续性、条件独立等。做出漂亮图形不等于识别成立，安慰剂检验、预期效应检验和替代规格同样重要。",
+        "第三层是复现、证据等级与研究写作。计算复现关注同一数据、代码与环境能否得到同样表格；独立复现则用新数据、新样本或新方法检验结论是否稳健。两者都受发表偏差、选择性报告与文件缺失影响。元分析可以汇总效应，却必须处理研究间异质性、质量差异与“不显著结果进不了抽屉”的问题。证据等级不能机械地按研究类型排序，而应围绕问题、偏倚风险、精确性、直接性与一致性评估；等级是帮助读者校准信心，不是替代判断。",
+        "预测与机器学习带来另一些陷阱。时间序列里随机划分训练集和测试集可能造成未来信息泄漏；特征选择若在全样本上看过结果，也会把样本外评估污染。多重检验、反复调参和幸存者偏差会让回测曲线看起来平滑，却在真实数据上失效。机器学习擅长寻找预测关系，却不能自动告诉你哪个变量具有因果作用；因果图、自然实验或结构模型仍不可少。评估预测应说明基准模型、损失函数、滚动窗口和决策成本，而不是只报告一个准确率。",
+        "图表与表格本身也是研究证据的一部分。双坐标轴、任意截断的纵轴、未标注单位的指数化、把不同口径数据画在同一轴上，都会误导读者；时间序列图若不标出修订、断点或缺失区间，也可能把统计变更当成真实变化。好的图表应能让读者核对数据来源、单位、时间范围与不确定性，重要表格最好附带可复算的简单步骤。数据可视化不是装饰，而是把假设与证据关系暴露出来的一种方式。",
+        "研究伦理与数据治理贯穿全程。个人数据、商业数据库和受限档案涉及隐私、许可与访问控制，不能因为“学术使用”就忽略权限；抓取数据要遵守网站条款与版权；代码与数据若不能公开，也应说明原因并提供可核查的复现协议。预分析计划、清晰的变量定义、版本控制和同行代码检查可以减少事后改假设的空间。对于教学文章而言，凡是模拟数据、教学假设或合成样本，都必须明确标注，不能伪装成真实统计。",
+        "阅读实证文章时，可以做一个“证据追踪表”：研究问题、样本与时期、变量定义、识别假设、主要系数与经济含义、稳健性检验、局限与数据来源。看到显著性星号时，要问效应大小是否重要、置信区间有多宽；看到“控制变量”时，要问控制是否可能是坏控制或中介变量；看到“工具变量”时，要问排除约束是否可信；看到机器学习预测时，要问训练与测试是否按时间、地区或个体正确分开。公式与回归不是黑箱，逐步核对能发现多数问题。",
+        "这条主题链连接经济学、金融、市场与行为研究：宏观数据修订影响政策判断，金融回测偏差影响策略评估，因果识别帮助区分机制与相关，调查与实验又补充价格数据看不到的预期与约束。无论研究问题来自哪个学科，可复现流程都要求把数据来源、处理步骤、代码版本和作者判断分开记录。主题页按数据血统、因果识别、复现与证据等级组织文章，是希望读者先学会问“这个结论是怎么得到的”，再讨论它是否可信。",
+        "常见误区值得单独列出：把统计显著当成经济重要；把样本外预测成功当成因果机制；只看点估计不看不确定性；用控制变量“吸收”掉真正的作用渠道；忽略聚类相关、异方差和多重比较；把不同年份或国家的数据混合而不检查口径；以及先有立场再挑模型。避免这些错误不需要复杂数学，需要的是在每一步说明假设、检验替代解释并公开失败结果。研究写作应让读者看得见这些选择，而不是只展示最漂亮的主结果。",
+        "最后，本主题也不把任何单一方法奉为万能。随机实验有外部效度问题，工具变量可能弱且排除约束难证，断点回归可能受操纵，机器学习可能不稳定，元分析也可能受发表偏差影响。可靠做法是让问题、数据、方法与结论强度匹配，并说明局限如何影响可使用范围。每篇主文的具体数据、公式和引用以原文登记来源为准；主题页提供的是研究流程与检查问题，不构成对具体论文或投资决策的终审鉴定。"
+      ],
+      "overviewEn": [
+        "Data, causality and reproducibility train a checkable workflow rather than a list of econometric names: start with the question and measurement, pass through an identification strategy and robustness checks, and leave enough code, documentation and sources for another researcher to repeat the path. Descriptive questions ask what happened, causal questions ask what would happen if a condition changed, and predictive questions ask how a rule performs on unseen data. Each needs different assumptions and validation. Confusing correlation with causation or in-sample fit with predictive ability is the most common starting error.",
+        "The first layer is measurement, revisions and data lineage. Whether a variable is nominal or real, total or per capita, quarterly or annual, seasonally adjusted or raw changes every later result. Surveys, administrative records, official statistics and market data differ in coverage, frequency and error. Macro data are revised, and the gap between advance, second and final estimates can flip a conclusion; asking “what was knowable at the time” requires vintage data rather than the latest revision. Merging, missing-data rules, outlier treatment and code versions form the data lineage; if any step is undocumented, replication becomes guesswork.",
+        "The second layer is causal identification and validation. Randomised experiments break confounding by design and provide a benchmark, but face non-compliance, limited samples, external-validity limits and ethical constraints. Natural experiments such as the Oregon Medicaid lottery use a policy rule as the assignment mechanism, yet still require checking take-up and representativeness. Observational studies rely on difference-in-differences, instrumental variables, regression discontinuity, matching or synthetic control; each carries assumptions such as parallel trends, exclusion, continuity or conditional independence. A clean graph is not identification: placebo tests, anticipation checks and alternative specifications matter.",
+        "The third layer is reproducibility, evidence grading and research writing. Computational reproducibility asks whether the same data, code and environment produce the same tables; independent replication uses new data or methods to test robustness. Both face publication bias, selective reporting and missing files. Meta-analysis can pool effects but must confront heterogeneity, study quality and unpublished null results. Evidence hierarchies cannot simply rank study types mechanically; they should assess the question, risk of bias, precision, directness and consistency. Grades calibrate confidence; they do not replace judgement.",
+        "Forecasting and machine learning add different traps. Random train-test splits in time series can leak future information, and feature selection done after looking at the full sample contaminates out-of-sample evaluation. Multiple testing, repeated tuning and survivorship bias make backtests look smooth while failing in live data. Machine learning is good at finding predictive patterns but does not by itself identify causal effects; causal diagrams, natural experiments or structural models remain necessary. Forecast evaluation should state benchmarks, loss functions, rolling windows and decision costs rather than report one accuracy score.",
+        "Figures and tables are part of the evidence. Dual axes, truncated vertical scales, unlabelled indexing and mixing definitions on one axis mislead; a time-series chart that hides revisions, breaks or missing periods can turn a statistical change into an apparent real shift. A good figure lets readers check source, units, period and uncertainty, and key tables should allow a simple recomputation. Visualisation is not decoration; it exposes the link between assumptions and evidence.",
+        "Research ethics and data governance run through the process. Personal data, commercial databases and restricted archives involve privacy, licensing and access limits; “academic use” does not cancel permission. Web scraping must respect terms and copyright. When data or code cannot be public, the reason and a checkable replication protocol should be stated. Pre-analysis plans, clear variable definitions, version control and code review reduce room for changing hypotheses after seeing results. In teaching articles, simulated data, assumptions and synthetic samples must be labelled rather than passed off as official statistics.",
+        "When reading an empirical paper, keep an evidence trace: question, sample and period, variable definitions, identification assumption, main coefficient and economic meaning, robustness checks, limitations and data sources. When you see significance stars, ask whether the effect size matters and how wide the interval is. For control variables, ask whether a control is a bad control or a mediator. For instruments, ask whether exclusion is credible. For machine-learning forecasts, check whether train and test were separated by time, region or individual. Equations are not black boxes; line-by-line checking catches many errors.",
+        "The topic connects economics, finance, markets and behavioural research: macro revisions shape policy judgments, backtest bias shapes strategy evaluation, causal identification separates mechanism from correlation, and surveys or experiments reveal expectations missing from price data. Whatever the field, a reproducible workflow records sources, processing, code version and author judgement separately. Ordering the page from data lineage to identification and replication asks readers to ask “how was this conclusion produced?” before deciding whether it is credible.",
+        "Common pitfalls deserve a separate list: treating statistical significance as economic importance; presenting out-of-sample prediction as a causal mechanism; reporting point estimates without uncertainty; controlling away the channel of interest; ignoring clustered errors, heteroskedasticity and multiple comparisons; pooling years or countries with different definitions; and choosing models to fit a prior conclusion. Avoiding them needs less advanced mathematics than disciplined assumptions, alternative explanations and honest reporting of failed tests. Research writing should make those choices visible rather than showing only the cleanest result.",
+        "Finally, no single method is universal. Experiments face external-validity limits, instruments can be weak and exclusion hard to defend, discontinuity designs can be manipulated, machine-learning models can be unstable and meta-analyses can inherit publication bias. A sound design matches question, data, method and strength of conclusion, and explains how limitations bound its use. Figures, formulas and citations in each article follow its registered sources; this topic supplies a workflow and checklist, not a final verdict on any paper or investment decision."
+      ],
+      "sections": [
+        {
+          "titleZh": "数据口径、修订与数据血统",
+          "titleEn": "Definitions, revisions and data provenance",
+          "bodyZh": "掌握单位、存量流量、频率对齐、季调修订与数据血统审计，避免口径错配。",
+          "bodyEn": "Master units, stocks and flows, frequency alignment, seasonal adjustment, revisions and provenance audits to avoid mismatched data.",
+          "articleIds": [
+            "RES-001",
+            "RES-002",
+            "RES-003",
+            "RES-004",
+            "RES-043",
+            "RES-048"
+          ]
+        },
+        {
+          "titleZh": "因果识别与验证",
+          "titleEn": "Causal identification and validation",
+          "bodyZh": "比较识别策略，识别回测与机器学习中的偏差，并理解样本外与多重检验。",
+          "bodyEn": "Compare identification strategies, spot bias in backtests and machine learning, and understand out-of-sample tests and multiple testing.",
+          "articleIds": [
+            "RES-015",
+            "RES-040",
+            "RES-020",
+            "RES-021",
+            "RES-022",
+            "RES-023"
+          ]
+        },
+        {
+          "titleZh": "复现、证据等级与研究写作",
+          "titleEn": "Replication, evidence grades and research writing",
+          "bodyZh": "从可复现流程到论文复现、证据综合与多源测量，形成可检查的研究输出。",
+          "bodyEn": "From reproducible workflows to paper replication, evidence synthesis and multi-source measurement, produce checkable research outputs.",
+          "articleIds": [
+            "RES-008",
+            "RES-044",
+            "RES-024",
+            "RES-049",
+            "RES-035",
+            "RES-045"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-RES-001-01",
+        "PH-RES-002-01",
+        "PH-RES-008-01",
+        "PH-RES-015-01",
+        "PH-RES-020-01",
+        "PH-RES-021-01",
+        "PH-RES-024-01"
+      ]
+    },
+    {
+      "id": "TOPIC-BEHAVIOR-INSTITUTIONS",
+      "slug": "behavior-institutions",
+      "owner": "economics",
+      "titleZh": "行为、制度与激励",
+      "titleEn": "Behaviour, institutions and incentives",
+      "summaryZh": "把有限理性、助推、博弈与信息，以及产权、合约和公共资源治理放到同一解释框架里。",
+      "summaryEn": "Put bounded rationality, nudges, games and information alongside property rights, contracts and commons governance in one explanatory framework.",
+      "overviewZh": [
+        "行为、制度与激励这条线要解释的是：为什么同一个人在不同情境下会做出不同选择，为什么仅靠“理性人”假设难以理解现实，以及制度如何通过改变信息、约束与预期来影响行为。把行为偏差说成“人都不理性”是偷懒，把制度说成“文化决定一切”同样如此。更有效的分析是把有限理性、社会规范、产权、合约与博弈放在一起，看它们如何互为条件，并在具体情境中判断哪一种机制占主导。",
+        "第一层是行为偏差、默认选项与助推。锚定、可得性、损失厌恶、现时偏误、过度自信与社会规范会影响判断，但效应大小因任务、人群和语境而异。默认选项、简化表格、提醒短信、储蓄自动加入与承诺装置在实地实验中常能改变行为，却不保证在所有场景都有效；选择架构也可能被用于操纵或不当销售，因此透明度、可退出性与福利评估不可少。看到“助推有效”时，要问它对谁有效、持续多久、是否有替代机制与副作用。",
+        "第二层是产权、合约、法律与治理。产权界定降低交易成本，但界定与执行本身需要信息、法院或社区规则；专用资产与不完全合约会带来套牢、谈判与纵向一体化问题；国家能力、法治与监管质量影响企业投资和合约执行。制度之间往往互补：产权保护若缺乏可执行的法律或稳定的政治环境，纸面权利难以发挥作用。衡量治理时也要小心，跨国指标可能受主观评分、样本选择与定义差异影响。",
+        "第三层是公共资源、博弈、信息与机制设计。公共池塘资源既非纯私有品也非纯公共品，社区可以通过边界、监测、惩罚与冲突解决规则实现自主治理，但也会失败；拍卖、匹配、牌照与契约设计则利用激励相容原则，把分散信息转化为配置决定。信息不对称下的信号、筛选、逆向选择与道德风险，能解释保险、信贷、劳动与平台市场里的许多现象。机制设计不是找到完美制度，而是比较在信息与执行约束下哪种规则更稳健。",
+        "行为与制度并非两条separate轨道。正式规则塑造默认选项和监督，非正式规范又影响规则是否被执行；反之，人们的公平感、信任与互惠也会让同一制度在不同社会产生不同效果。实验室发现的行为偏差在真实市场中可能被学习、竞争或市场纪律削弱，也可能被金融产品与营销放大。把心理学实验直接外推到政策或市场，需要检查样本、激励、重复互动和选择进入等因素。",
+        "历史上制度变迁常常来自危机、战争、技术或政治联盟的变化，而路径依赖让已形成的产权、法律和利益格局难以迅速调整。制度与增长之间的因果关系尤其复杂：富裕社会更可能建立高质量制度，制度质量又促进增长，反向因果与遗漏变量始终存在。历史研究能提供机制与时间顺序，却不能只凭两个国家或一段时期的对照就断言制度是唯一原因；比较时应说明初始条件、外部环境与转型过程。",
+        "阅读行为与制度文献时，先分清证据类型：实验室实验、田野实验、自然实验、跨国回归与案例研究各有优势与限制。再问机制是否被单独识别，是否有竞争性解释，效应量是否具有实际意义，以及结果对样本、时间与实施方式是否敏感。政策建议还要看成本、分配效应与政治可执行性；一个在小样本中有效的助推，扩大后可能因执行质量、信任下降或行为适应而减弱。",
+        "这个主题连接发展经济学、公共政策、金融监管、劳动市场与平台经济。默认缴费与自动加入影响养老金参与，信息披露与适当性规则影响投资选择，产权与合约影响企业边界，拍卖与匹配规则决定频谱、排放配额或公共资源的使用。主题页按行为、制度、公共资源与机制设计排列文章，是希望读者把“人如何想”“规则如何定”“信息如何传”作为同一问题链，而不是互相替代的解释。",
+        "行为公共政策还要面对福利判断与家长主义边界。如果政府或平台替个人设置默认选项，它必须说明这种干预是否提高个人福利、是否可逆、是否对弱势群体更有利；同一助推可能帮助一部分人、同时给另一部分人带来成本。透明披露与公众参与可以缓解一部分争议，但无法消除价值冲突。评估政策时，除了行为改变，还要看长期结果、分配效应和是否损害选择自由。",
+        "在企业与组织内部，激励同样不能只靠奖金。绩效工资可能提高努力，也可能鼓励短期指标、钻空子或挤出内在动机；团队生产、监督成本与信息不对称决定哪种合约更合适。公司治理中的董事会监督、审计、披露与高管薪酬，是委托代理问题的制度回应；平台经济则通过评分、搜索排序与规则执行改变交易双方的激励。理解这些安排，要把经济学模型与真实组织约束放在一起。",
+        "最后，本主题不提供万能的行为修补方案，也不把制度当成可以随意移植的零件。每篇文章涉及的理论、实验与历史案例都有特定边界，具体数据与制度描述应以原文登记来源为准；政策或市场变化后，原有结论可能需要重新检验。主题页只负责把行为、制度、博弈与信息四条线串联起来，帮助读者在复杂现实里识别机制、证据与价值的边界。",
+        "政策试验的可复制性同样需要审视：在一个城市有效的助推，换到另一个法域可能因信任水平、执行能力、人口结构或替代选择不同而失效。承认这种异质性并公开失败结果，比把局部实验包装成普遍规律更接近负责任的制度学习。"
+      ],
+      "overviewEn": [
+        "Behaviour, institutions and incentives explain why the same person makes different choices in different settings, why the rational-actor model alone struggles with reality, and how rules shape behaviour by changing information, constraints and expectations. Saying “people are irrational” is lazy; saying “culture determines everything” is equally so. A better analysis puts bounded rationality, social norms, property rights, contracts and strategic interaction into one frame and asks which mechanism dominates in a given context.",
+        "The first layer is behavioural bias, defaults and nudges. Anchoring, availability, loss aversion, present bias, overconfidence and social norms influence judgement, but effect sizes vary with task, population and context. Defaults, simplified forms, reminders, automatic saving and commitment devices often change behaviour in field trials, yet do not work everywhere; choice architecture can also be used to manipulate or mis-sell. Transparency, easy opt-out and welfare evaluation therefore matter. When told a nudge works, ask for whom, for how long, through what mechanism and with what side effects.",
+        "The second layer is property rights, contracts, law and governance. Clear property rights lower transaction costs, but defining and enforcing them needs information, courts or community rules. Specific assets and incomplete contracts create hold-up, bargaining and vertical integration problems; state capacity, rule of law and regulatory quality shape investment and contract enforcement. Institutions are often complementary: rights on paper do little without courts or political stability. Measuring governance also requires care because cross-country indicators reflect subjective scoring, sample selection and definition choices.",
+        "The third layer is commons, games, information and mechanism design. Common-pool resources are neither pure private goods nor pure public goods; communities can govern them through boundaries, monitoring, sanctions and conflict resolution, though they also fail. Auctions, matching, licences and contract design use incentive compatibility to turn dispersed information into allocations. Asymmetric information generates signalling, screening, adverse selection and moral hazard, explaining much of insurance, credit, labour and platform markets. Mechanism design compares which rule is more robust under information and enforcement limits rather than seeking a perfect institution.",
+        "Behaviour and institutions are not separate tracks. Formal rules shape defaults and monitoring, while informal norms affect whether rules are obeyed; fairness, trust and reciprocity in turn make the same institution work differently across societies. Behavioural biases found in laboratories may be weakened by learning, competition or market discipline and amplified by financial products and marketing. Extrapolating from a psychology experiment to policy or markets requires checking sample, incentives, repeated interaction and selection into the setting.",
+        "Historical change often comes from crises, wars, technology or political coalitions, while path dependence makes established property rights, laws and interests hard to reshape quickly. The causal link between institutions and growth is especially complex: richer societies may build better institutions, and better institutions may promote growth, leaving reverse causality and omitted variables unresolved. History supplies mechanisms and sequence, not proof from two countries or one episode; comparison should state initial conditions, external environment and transition paths.",
+        "When reading behavioural and institutional work, first separate evidence types: lab experiments, field experiments, natural experiments, cross-country regressions and case studies each have strengths and limits. Then ask whether a mechanism is separately identified, what rival explanations exist, whether the effect size matters and how sensitive the result is to sample, timing and implementation. Policy advice also needs costs, distributional effects and political feasibility; a nudge that works in a small trial may fade at scale when delivery quality, trust or adaptation changes.",
+        "The topic connects development economics, public policy, financial regulation, labour markets and platforms. Automatic enrolment affects pension participation, disclosure and suitability rules shape investment choices, property rights and contracts affect firm boundaries, and auction or matching rules allocate spectrum, emissions allowances or public resources. Ordering articles through behaviour, institutions, commons and mechanism design asks readers to treat how people think, how rules are set and how information travels as one chain rather than competing explanations.",
+        "Behavioural public policy also faces welfare judgements and paternalism limits. If a government or platform sets a default for individuals, it should explain whether the intervention improves their welfare, whether it is reversible and how it affects vulnerable groups; one nudge may help some while imposing costs on others. Transparency and public participation ease some disputes but do not remove value conflicts. Evaluation should look beyond immediate behaviour change to long-run outcomes, distribution and freedom of choice.",
+        "Inside firms and organisations, incentives are not only bonuses. Performance pay can raise effort while encouraging short-term metrics, gaming or crowding out intrinsic motivation; team production, monitoring costs and asymmetric information determine which contract fits. Board oversight, audit, disclosure and executive pay are institutional responses to principal-agent problems. Platforms change incentives through ratings, search ranking and rule enforcement. Understanding these arrangements requires economic models alongside real organisational constraints.",
+        "Finally, this topic offers no universal behavioural fix and treats institutions as more than interchangeable parts. Theories, experiments and historical cases in each article have boundaries, and specific data or institutional claims follow the registered sources; when policy or markets change, earlier conclusions may need retesting. The topic page only connects behaviour, institutions, games and information so that readers can identify mechanisms, evidence and value trade-offs in complex settings.",
+        "Replicability of policy experiments also needs scrutiny. A nudge that worked in one city may fail in another jurisdiction because trust, delivery capacity, population composition or outside options differ. Acknowledging such heterogeneity and reporting failed replications is closer to responsible institutional learning than turning one local trial into a universal rule."
+      ],
+      "sections": [
+        {
+          "titleZh": "行为偏差、默认选项与助推",
+          "titleEn": "Bias, defaults and nudges",
+          "bodyZh": "用实验与公共服务的证据理解默认选项、助推规模化及其伦理边界，并对照投资行为偏差。",
+          "bodyEn": "Use evidence from experiments and public services to understand defaults, scaling nudges and their ethical limits, alongside behavioural biases in investing.",
+          "articleIds": [
+            "ECO-030",
+            "ECO-046",
+            "ECO-057",
+            "INV-023",
+            "INV-034",
+            "INV-048"
+          ]
+        },
+        {
+          "titleZh": "产权、合约、法律与治理",
+          "titleEn": "Property rights, contracts, law and governance",
+          "bodyZh": "从产权与国家能力、交易成本与组织边界，到法律执行和公共资源治理。",
+          "bodyEn": "From property rights and state capacity to transaction costs and organisational boundaries, legal enforcement and commons governance.",
+          "articleIds": [
+            "ECO-031",
+            "ECO-042",
+            "ECO-047",
+            "ECO-058",
+            "ECO-067",
+            "HIS-026"
+          ]
+        },
+        {
+          "titleZh": "博弈、信息与机制设计",
+          "titleEn": "Games, information and mechanism design",
+          "bodyZh": "理解博弈均衡、信息不对称、信号与拍卖匹配，以及平台进入壁垒与竞争政策。",
+          "bodyEn": "Understand game equilibrium, asymmetric information, signals, auctions and matching, plus platform entry barriers and competition policy.",
+          "articleIds": [
+            "ECO-025",
+            "ECO-034",
+            "ECO-062",
+            "ECO-036",
+            "ECO-054",
+            "ECO-061"
+          ]
+        }
+      ],
+      "photoIds": [
+        "PH-ECO-025-01",
+        "PH-ECO-025-02",
+        "PH-ECO-030-01",
+        "PH-ECO-031-01",
+        "PH-ECO-031-02",
+        "PH-ECO-034-01",
+        "PH-ECO-036-01",
+        "PH-ECO-042-01",
+        "PH-ECO-046-01"
+      ]
+    }
+  ]
+}

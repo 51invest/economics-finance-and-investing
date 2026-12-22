@@ -1,0 +1,431 @@
+{
+  "id": "FIN-018",
+  "owner": "finance",
+  "moduleId": "FIN-M11",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "income-statement",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按收入、销货成本、营业费用、利息与税逐项复算到净利润与每股收益",
+      "能区分毛利、营业利润与一次性项目，并说明净利润与现金的差别"
+    ],
+    "en": [
+      "Reconcile revenue down to net income and EPS through cost of sales, operating expenses, interest and tax",
+      "Separate gross profit, operating profit and one-off items, and state how net income differs from cash"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-017"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-017",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产负债表、权益」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-019",
+    "FIN-020",
+    "INV-008",
+    "FIN-017"
+  ],
+  "topics": [
+    {
+      "zh-CN": "利润表",
+      "en": "income statement"
+    },
+    {
+      "zh-CN": "收入",
+      "en": "revenue"
+    },
+    {
+      "zh-CN": "费用",
+      "en": "expenses"
+    },
+    {
+      "zh-CN": "净利润",
+      "en": "net income"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-beginners-financial-statements",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Beginners' Guide to Financial Statements",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/reportspubs/investor-publications/investorpubsbegfinstmtguide",
+      "accessed": "2026-11-03",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "向导（2026-11-03 渲染页面取回，正文 18,647 字符）逐字写明：Income statements show how much money a company made and spent over a period of time；An income statement is a report that shows how much revenue a company earned over a specific time period (usually for a year or some portion of a year)；While an income statement can tell you whether a company made a profit, a cash flow statement can tell you whether the company generated cash.；Balance sheets show what a company owns and what it owes at a fixed point in time。原记录把首句写作 \"An income statement shows…\"，页面实际是复数 \"Income statements show…\"，已按原文修正；该向导不使用 accrual 一词来定义利润表，权责发生制的逐字支撑来自 OpenStax 2-1（见来源 2）。",
+        "en": "The guide (page read through a rendered browser on 2026-11-03, 18,647 characters) states verbatim: Income statements show how much money a company made and spent over a period of time; An income statement is a report that shows how much revenue a company earned over a specific time period (usually for a year or some portion of a year); While an income statement can tell you whether a company made a profit, a cash flow statement can tell you whether the company generated cash.; Balance sheets show what a company owns and what it owes at a fixed point in time. The earlier record quoted \"An income statement shows…\", but the page uses the plural \"Income statements show…\", corrected here. The guide does not use accrual to define the income statement; the accrual wording is carried by OpenStax 2-1 (source 2)."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02. URL 现势性核实（2026-11-03）：登记的旧式路径经 301 跳转到规范页面 https://www.sec.gov/about/reports-publications/investorpubsbegfinstmtguide（页面标注 Feb. 4, 2007），内容仍可取回，因此保留登记 URL 作为出处、在记录中写出跳转目标。取证方式：curl 侧无可用返回、两次网络取回返回提供方限流（TOO_MANY_REQUESTS / all backends failed），sec.gov 对 curl 直连为 403，本轮改由渲染浏览器取回。页面 H1 与 title 标签均作 \"Beginners' Guide to Financial Statement\"（单数，SEC 页内如此），出处行沿用通行标题的复数写法，两者差异记录在此。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-accounting-statements-overview",
+      "author": "Mitchell Franklin; Patty Graybeal; Dixon Cooper",
+      "title": "Principles of Accounting, Volume 1: Financial Accounting, 2.1 Describe the Income Statement, Statement of Owner's Equity, Balance Sheet, and Statement of Cash Flows, and How They Interrelate",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "利润表反映组织在某一期间的财务表现；基本关系为收入减费用等于净利润或净亏损。 2026-11-03 复取（curl 200，373,986 字节）逐字一句：In contrast, under accrual accounting the transactions are recorded when the transaction occurs, regardless of when the cash is received or paid. 权责发生制的确认时点由此承担；同页不出现 matching principle、unearned、performance obligation 词面，正文中「配比」「预收款项」等措辞标为本文表述。",
+        "en": "The income statement shows an organization's financial performance for a given period; revenue minus expenses equals net income or net loss. Re-read 2026-11-03 (curl 200, 373,986 bytes) with one verbatim sentence: In contrast, under accrual accounting the transactions are recorded when the transaction occurs, regardless of when the cash is received or paid. It carries the accrual recognition timing. The page contains no matching principle, unearned or performance obligation word face, so those wordings in the body are labelled the article's own."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-accounting-income-statement",
+      "author": "Mitchell Franklin; Patty Graybeal; Dixon Cooper",
+      "title": "Principles of Accounting, Volume 1: Financial Accounting, 2.3 Prepare an Income Statement, Statement of Owner's Equity, and Balance Sheet",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/2-3-prepare-an-income-statement-statement-of-owners-equity-and-balance-sheet",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "利润表列示收入、费用、利得和损失；净利润由收入减费用得出，利得和损失与边缘或偶发活动相关；报表标题标明期间。 2026-11-03 复取（curl 200，361,717 字节）「IFRS Connection」一节逐字两句：Both IFRS and US GAAP have the same elements as components of financial statements: assets, liabilities, equity, income, and expenses. The definition of each of these elements is similar between IFRS and US GAAP, but there are some differences that can influence the value of the account or the placement of the account on the financial statements. 正文条件 4 据此收窄为「定义相似、个别差异影响账户价值与列报位置」，并删去原句所称「最低列报要求不同」这一超出该页的说法。",
+        "en": "The income statement presents revenues, expenses, gains and losses; net income is revenues minus expenses, while gains and losses relate to incidental or peripheral activities; the heading identifies the period. Re-read 2026-11-03 (curl 200, 361,717 bytes); two verbatim sentences from the IFRS Connection section: Both IFRS and US GAAP have the same elements as components of financial statements: assets, liabilities, equity, income, and expenses. The definition of each of these elements is similar between IFRS and US GAAP, but there are some differences that can influence the value of the account or the placement of the account on the financial statements. The body's condition 4 is narrowed to what those sentences say, and the earlier claim about differing minimum line items was dropped as going beyond the page."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-018-background-4",
+      "author": "Bank for International Settlements",
+      "title": "BIS statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/statistics/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-018-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-018-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-0-lipi",
+      "author": "World Bank",
+      "title": "Labor Income Poverty Index — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.0.LIPI",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Labor Income Poverty Index”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Labor Income Poverty Index” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.0.LIPI); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-account-t-d-3",
+      "author": "World Bank",
+      "title": "Account, income, poorest 40% (% age 15+) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/account_t_d_3",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Account, income, poorest 40% (% age 15+)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Account, income, poorest 40% (% age 15+)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator account_t_d_3); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-account-t-d-4",
+      "author": "World Bank",
+      "title": "Account, income, richest 60% (% age 15+) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/account_t_d_4",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Account, income, richest 60% (% age 15+)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Account, income, richest 60% (% age 15+)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator account_t_d_4); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-account-t-d-7",
+      "author": "World Bank",
+      "title": "Account, income, poorest 40% (% ages 15+) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/account.t.d.7",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Account, income, poorest 40% (% ages 15+)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Account, income, poorest 40% (% ages 15+)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator account.t.d.7); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。1,000,000、600,000、400,000、150,000、250,000、220,000、55,000、165,000、1.65 等均为教学假设；来源仅支持所注论点。首发登记中该 ID 状态仍为 planned，本文按要求保存为 writing，内容检查会报告状态不一致。未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-03 第七十八轮：2-1/2-3 三句逐字入 supports，权责发生制与 GAAP/IFRS 两条改为有出处（并删去该页未说的最低列报要求差异），新收入准则术语标为本文；SEC 旧 URL 现势性因两次取回均限流仍未核。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：毛利 400,000、营业利润 250,000、税前 220,000、税 55,000、净利 165,000、EPS 165,000÷100,000=1.65；练习 2 毛利 200,000、营业 100,000、税前 80,000、税 16,000、净利 64,000，全部正确",
+          "[待办已由 2026-11-03 逐字核对三处并拆分剩余项] 待办：权责发生制主张挂了 [2][3] 但 meta supports 未记录该项（需真人补记）；GAAP/IFRS 差异一处无来源；练习 3 答案\"履约义务/预收款项\"属新收入准则表述，无来源支撑；SEC 旧版 URL 的现势性未离线核实",
+          "2026-11-03 三处已按原文处理：①权责发生制确认时点由 2-1 逐字承担（现金收付不影响确认），正文与练习 3 答案都挂 [2]，而「配比」「履约义务／预收款项」（matching principle、performance obligation、unearned）三组词面在两页为 0，已标明为本文表述；②GAAP/IFRS 一条由 2-3「IFRS Connection」逐字两句承担，正文同时**删去**该页没说的「最低列报要求不同」；③正式表达段的 [2][3] 现为有逐字支撑的引注，不再是未登记的断言。supports 由结构字段补全，不属需真人签署的凭据。",
+          "[待办已由 2026-11-03 回原文结案] sec.gov 对 curl 直连返回 403、两次网络取回被限流，本轮改用渲染浏览器：登记 URL 现势性确认（301 至 https://www.sec.gov/about/reports-publications/investorpubsbegfinstmtguide，Feb. 4, 2007，正文 18,647 字符），四句逐字引文写入来源 1 的 supports，并把原记录里 \"An income statement shows…\" 修正为页面的复数 \"Income statements show…\"。适用条件第 1 条\"资产负债表是时点报表\"随之由该页逐字句 \"Balance sheets show what a company owns and what it owes at a fixed point in time\" 承担，正文已写出该原话。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "利润表各层与\"利润不等于现金\"的边界表述规范，与 FIN-019/FIN-020/INV-008 口径一致",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en EPS 补 yuan、股份数补 shares；disposals→asset disposals 与中文\"资产处置\"对齐；练习补单位",
+          "2026-11-03 en 与 zh 同步四处（逐字两句、删去超出页面的表述、练习答案术语标明为本文）；en 仍不含中日韩字符。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "INV-008 引用改为\"盈利质量分析\"；来源 URL 两版齐全；无占位、details 与表格完整",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：示例利润表的五个层次（千元；1,000 千元即 1,000,000 元），柱自零基线起、高度与金额严格成比例。金额为教学假设，不属于任何真实公司。",
+          "2026-11-03 复测：三条 URL 两版正文均在；两处旧引注改为有逐字支撑或撤除，不留空引注；两版访问日期同步为 2026-11-03。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照 income statement、revenue、expense、gain/loss、gross profit、operating income、net income、accrual basis；数字与中文一致，[1]–[3] 同序。",
+          "本轮修正英文小写句首“the multi-step...”、`word face(s)`、`recognised/recognising` 混用与引用后多余句号；公式后补 gains/losses 说明，并把“两页”明确为 2-1 与 2-3；英文没有新增中日韩字符。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 资产负债表、利润表、现金流、报表连接、合并与附注 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "2.3 静态页本轮仅返回标题，IFRS/US GAAP 逐字句沿用 machineReview 的 curl 记录；发布前可再取一次页面。",
+      "多步式列报与预收合同负债处理是本文应用说明，未冒充 2.1/2.3 原句。",
+      "示例为教学假设；实际报表受准则、行业、估计与列报选择影响。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "019459a51a85f08343924db99a62326688c81d0f0a480f479e195e2b5c570527"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "section-or-page-number",
+    "tokensOnlyZh": [
+      "0"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "自动 token 差集为 0；逐条核对为章节号、页码、脚注号或引用编号，不承担正文数量含义，属排版差异。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

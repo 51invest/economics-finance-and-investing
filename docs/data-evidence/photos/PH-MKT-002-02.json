@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-002-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Shreds_US_Dollar_Details.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Shreds_US_Dollar_Details.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Shreds US Dollar Details.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "SchmiAlf",
+  "credit": "Own work",
+  "dateCreated": "2019-07-10 20:52:12",
+  "description": "The shred size is typically smaller than 1.5 mm x 16 mm. A US dollar is cut into approx. 500 shreds and cannot be reconstructed like a puzzle because the shreds from multiple banknotes are commingled.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "db9e309b39db8b082b2baff2364eb4f52b8e757f0027b91917b6403f25bf4e1d"
+}

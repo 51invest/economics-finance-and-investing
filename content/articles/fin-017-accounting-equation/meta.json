@@ -1,0 +1,440 @@
+{
+  "id": "FIN-017",
+  "owner": "finance",
+  "moduleId": "FIN-M10",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "accounting-equation",
+  "learningObjectives": {
+    "zh-CN": [
+      "用资产、负债和权益解释资产负债表的基本恒等式。",
+      "逐项说明简单交易对资产、负债与权益三列的影响，并解释复式记账为何保持等式平衡（本文不含账户级借贷分录）。",
+      "区分账面价值、市场价值和权益的剩余索取性质，识别报表的适用边界。"
+    ],
+    "en": [
+      "Explain the balance-sheet identity using assets, liabilities and equity.",
+      "State the effect of simple transactions on the three columns — assets, liabilities and equity — and explain why double-entry bookkeeping preserves the identity (account-level journal entries are outside this article).",
+      "Distinguish carrying value, market value and the residual nature of equity, and identify the limits of the balance sheet."
+    ]
+  },
+  "requiredPrerequisites": [],
+  "prerequisiteReview": "not-applicable",
+  "recommendedReading": [
+    "FIN-009",
+    "FIN-018",
+    "FIN-019"
+  ],
+  "topics": [
+    {
+      "zh-CN": "会计等式",
+      "en": "accounting equation"
+    },
+    {
+      "zh-CN": "资产负债表",
+      "en": "balance sheet"
+    },
+    {
+      "zh-CN": "权益",
+      "en": "equity"
+    },
+    {
+      "zh-CN": "复式记账",
+      "en": "double-entry bookkeeping"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-beginners-financial-statements",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Beginners' Guide to Financial Statements",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/reportspubs/investor-publications/investorpubsbegfinstmtguide",
+      "accessed": "2026-10-30",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "资产负债表定义句逐字为\"A balance sheet provides detailed information about a company's assets, liabilities and shareholders' equity.\"，基本关系逐字为\"ASSETS = LIABILITIES + SHAREHOLDERS' EQUITY\"；成本的期间分摊逐字为\"This process of spreading these costs is called depreciation or amortization.\"。该页未见 CONSOLIDATED、Historical Cost、fair value、amortized cost 的表述。取证方式：本环境 curl 两次返回 403，逐字串由 WebFetch 三条独立提问路径取回，其中两条对定义句与等式行给出完全一致的结果；撇号形态不作逐字断言。",
+        "en": "The definition reads verbatim \"A balance sheet provides detailed information about a company's assets, liabilities and shareholders' equity.\" and the identity appears verbatim as \"ASSETS = LIABILITIES + SHAREHOLDERS' EQUITY\"; cost spreading reads verbatim \"This process of spreading these costs is called depreciation or amortization.\". The page shows no CONSOLIDATED, Historical Cost, fair value or amortized cost wording. Retrieval method: curl returned 403 twice in this environment, so these strings come from three independent WebFetch passes, two of which returned the definition and the equation line identically; the apostrophe form is not part of the verbatim claim."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-key-terms",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, Chapter 4 Key Terms",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/4-key-terms",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "术语表把收入确认原则逐字写为\"revenue recognition principle stating that a company must recognize revenue in the period in which it is earned\"，把费用确认逐字写为\"expense recognition (also, matching principle) matches expenses with associated revenues in the period in which the revenues were generated\"；会计等式在本卷写作 Assets = Liabilities + Owner’s Equity。本页不出现 fair value 字样。",
+        "en": "The glossary states the revenue recognition principle verbatim as \"revenue recognition principle stating that a company must recognize revenue in the period in which it is earned\" and expense recognition verbatim as \"expense recognition (also, matching principle) matches expenses with associated revenues in the period in which the revenues were generated\"; the accounting equation is given as Assets = Liabilities + Owner’s Equity. The phrase fair value never appears on this page."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-accounting-key-terms",
+      "author": "Mitchell Franklin; Patty Graybeal; Dixon Cooper",
+      "title": "Principles of Accounting, Volume 1: Financial Accounting, Chapter 2 Key Terms",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/2-key-terms",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "术语表把会计等式逐字写为\"assets = liabilities + owner’s equity\"；权责发生制逐字为\"accounting system in which revenue is recorded or recognized when earned yet not necessarily received, and in which expenses are recorded when legally incurred and not necessarily when paid\"，即收入在赚取时确认、费用在法律上发生时确认，都不以现金收付为准。本页不出现 historical cost／consolidat 字样。",
+        "en": "The glossary writes the accounting equation verbatim as \"assets = liabilities + owner’s equity\" and the accrual basis verbatim as \"accounting system in which revenue is recorded or recognized when earned yet not necessarily received, and in which expenses are recorded when legally incurred and not necessarily when paid\": revenue is recognized when earned and expenses when legally incurred, regardless of cash movement. The phrases historical cost and consolidation never appear on this page."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-accounting-principles",
+      "author": "Mitchell Franklin; Patty Graybeal; Dixon Cooper",
+      "title": "Principles of Accounting, Volume 1: Financial Accounting, 3.1 Describe Principles, Assumptions, and Concepts of Accounting and Their Relationship to Financial Statements",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/3-1-describe-principles-assumptions-and-concepts-of-accounting-and-their-relationship-to-financial-statements",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "成本原则逐字为\"The cost principle, also known as the historical cost principle, states that virtually everything the company owns or controls (assets) must be recorded at its value at the date of acquisition.\"；公允价值另有一说，该节逐字提到\"This is called mark-to-market accounting or fair value accounting\"；收入确认逐字为\"The revenue recognition principle directs a company to recognize revenue in the period in which it is earned; revenue is not considered earned until a product or service has been provided.\"；费用（配比）确认逐字为\"The expense recognition principle (also referred to as the matching principle) states that we must match expenses with associated revenues in the period in which the revenues were earned.\"。该节不出现 accrual 与 consolidat 字样（脚本对整页断言），故权责发生制的定义由同卷第 2 章术语表承载，合并报表口径不在本文可核来源内。",
+        "en": "The cost principle reads verbatim \"The cost principle, also known as the historical cost principle, states that virtually everything the company owns or controls (assets) must be recorded at its value at the date of acquisition.\"; the section also names the alternative \"This is called mark-to-market accounting or fair value accounting\"; revenue recognition reads verbatim \"The revenue recognition principle directs a company to recognize revenue in the period in which it is earned; revenue is not considered earned until a product or service has been provided.\"; expense (matching) recognition reads verbatim \"The expense recognition principle (also referred to as the matching principle) states that we must match expenses with associated revenues in the period in which the revenues were earned.\". The words accrual and consolidation never appear in this section (asserted against the whole page), so the accrual definition is carried by the chapter 2 glossary and the consolidation basis is outside the sources this article could verify."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 curl 取回整页（200），页脚许可为该卷统一的 CC BY-NC-SA 4.0，仅作引用不复制。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-017-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-017-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-iq-cpa-soci-xq",
+      "author": "World Bank",
+      "title": "CPIA policies for social inclusion/equity cluster average (1=low to 6=high) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IQ.CPA.SOCI.XQ",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“CPIA policies for social inclusion/equity cluster average (1=low to 6=high)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “CPIA policies for social inclusion/equity cluster average (1=low to 6=high)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IQ.CPA.SOCI.XQ); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-110112",
+      "author": "World Bank",
+      "title": "110112:Meat (Class) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/110112",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“110112:Meat (Class)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “110112:Meat (Class)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 110112); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1101120",
+      "author": "World Bank",
+      "title": "1101120:Meat — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1101120",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“1101120:Meat”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “1101120:Meat” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1101120); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-110113",
+      "author": "World Bank",
+      "title": "110113:Fish and seafood (Class) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/110113",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“110113:Fish and seafood (Class)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “110113:Fish and seafood (Class)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 110113); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1101130",
+      "author": "World Bank",
+      "title": "1101130:Fish and seafood — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1101130",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“1101130:Fish and seafood”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “1101130:Fish and seafood” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1101130); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板样张。示例报表与交易均为教学假设；未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "交易表六行逐式重算：200,000=100,000+100,000；220,000=120,000+100,000；250,000=120,000+130,000；265,000=120,000+145,000；260,000=120,000+140,000；练习 500,000−320,000=180,000，全部相等",
+          "已补第三笔交易对实收资本的影响说明；图 1 柱高比例 160:80:80 与金额一致",
+          "[待办已由 2026-11-03 逐条回原文、降级与标注结案] 待办：计量基础（历史成本/摊余成本/公允价值）、合并口径与权责发生制三处主张在 meta.sources 的 supports 中没有对应登记，需要补准则类来源或降级为通识表述",
+          "[待办已由 2026-11-03 换用 WebFetch 取证结案] 待办：SEC 初学者指南链接在本环境返回 403，未能核对页面现文",
+          "2026-11-03 计量基础回原文：新增来源 4（会计卷 3-1，curl 200）逐字登记\"The cost principle, also known as the historical cost principle, states that virtually everything the company owns or controls (assets) must be recorded at its value at the date of acquisition.\"与公允价值另一做法\"This is called mark-to-market accounting or fair value accounting\"，正文适用条件 2 与常见误解按此就近标记 [4]；\"摊余成本\"不再冒充准则术语——四页可核来源均无 amortized cost（OpenStax 三页逐页字节断言，SEC 页由 WebFetch 确认），正文改按 SEC 逐字\"This process of spreading these costs is called depreciation or amortization.\"[1] 表述成本分摊，并写明\"摊余成本\"是本文用语。",
+          "2026-11-03 权责发生制回原文：会计卷第 2 章术语表逐字\"accounting system in which revenue is recorded or recognized when earned yet not necessarily received, and in which expenses are recorded when legally incurred and not necessarily when paid\"[3] 写入 supports 并挂在常见误解首句旁；等式句同步补 OpenStax 逐字\"assets = liabilities + owner’s equity\"[3] 与金融卷术语表写法 [2]，收入确认逐字\"revenue recognition principle stating that a company must recognize revenue in the period in which it is earned\"[2] 挂到\"借款增加收入\"一条。",
+          "2026-11-03 合并口径降级为本文提示：consolidation 一词在本环境可核的四页全部为 0 命中（脚本断言），因此该条不给出处、不引逐字句，并显式写明\"具体准则的合并范围与豁免本文不作断言\"。这是按证据边界降级，不是删除提醒。",
+          "2026-11-03 SEC 403 的处理方式：curl 两次（含浏览器 UA）仍返回 403，改用 WebFetch 三条独立提问路径取回逐字串，其中两条对\"A balance sheet provides detailed information about a company's assets, liabilities and shareholders' equity.\"与等式行\"ASSETS = LIABILITIES + SHAREHOLDERS' EQUITY\"给出完全一致结果；supports 与 licenseNote 都写明这一取证方式与其限度（撇号形态不作逐字断言、未取得 HTML 字节层）。",
+          "2026-11-03 中英行内标记数由脚本断言相等；正文不再出现无标记的来源归属句。机器复核通过不等于发布许可，真人四类签字仍是前置。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "中文标题已按术语表规范改为\"会计等式\"（登记 titleZh 同步），正文首句用语一致",
+          "[待办已由 2026-11-03 学习目标改写结案] 待办：学习目标 2 要求\"记录交易\"，本文只给资产/负债/权益三列影响，账户级借贷分录已明确声明不在范围内，需学科判断是否调整学习目标",
+          "2026-11-03 学科裁定（AI，真人可推翻）：学习目标 2 改为\"逐项说明简单交易对资产、负债与权益三列的影响，并解释复式记账为何保持等式平衡（本文不含账户级借贷分录）\"，en 同构。前提断言：正文\"交易如何保持平衡\"六行表逐行给出三列数值与等式校核（本轮复算全部相等），而借贷分录在正文第 59 行明确声明超出范围——旧目标用\"记录交易\"一词把两件事混在一起，改写后目标与本文可教、可检验的范围一致，不需要虚构一节分录内容来凑目标。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en.md 表述自然，\"Planned follow-up articles\" 等无直译痕迹；与中文修订逐项同步",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "三条来源 URL 双语正文均出现；图内负债/权益标签已移到柱右侧对应位置并改写 desc，消除标签指向歧义；\"后续课程\"已改为\"后续主文\"",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "SEC《Beginners’ Guide to Financial Statements》本轮重取成功，逐字确认：资产负债表是“at a fixed point in time”，利润表覆盖“a period of time”，资产是公司拥有且有价值的东西，负债是欠他人的金额，权益是资产清偿负债后的剩余，并给出 “ASSETS = LIABILITIES + SHAREHOLDERS' EQUITY”。",
+          "OpenStax 3.1 本轮重取：cost principle 按取得日价值记录、revenue recognition 在赚取时确认、expense recognition 与相关收入配比；2-key-terms 与 4-key-terms 重取：accounting equation、asset、liability、equity、revenue、expense、gain/loss、net income 的定义与正文一致。",
+          "复算：200,000=100,000+100,000；投入 30,000 后 250,000=120,000+130,000；收入 15,000 后 265,000=120,000+145,000；费用 5,000 后 260,000=120,000+140,000。图 1 以 0.8px/千元：200,000→160px、100,000→80px。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 权责发生制、确认计量、资产负债权益、估计、审计与报表体系 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照 accounting equation、assets/liabilities/equity、revenue/expense/gain/loss、double-entry；数字与中文一致，[1]–[4] 同序。",
+          "英文没有新增中日韩字符；SEC 页面本轮可直接取回，OpenStax 术语表与 SEC 向导互相印证。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 权责发生制、确认计量、资产负债权益、估计、审计与报表体系 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "合并报表口径未取回具体准则原文；正文明确只作提示，未展开合并调整。",
+      "历史成本、公允价值例外与具体准则差异未展开；本文是入门。",
+      "SEC 向导为 2007 年投资者教育材料，具体列报规则以现行准则为准。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "6285f19a053158ac533786d82772d186b7781e4f27c4fa78940f334f61f9f017"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

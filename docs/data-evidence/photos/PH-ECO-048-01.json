@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-ECO-048-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Skyline_2012.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Shanghai_Skyline_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Shanghai Skyline 2012.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Yourusernamewillbepublic2",
+  "credit": "Own work",
+  "dateCreated": "2012-06-14 08:48:08",
+  "description": "Shanghai Skyline 2012",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "5ee6cd57330dba60ea4113892f5ea0d329a2735f8e9dcdc128c784b6017091db"
+}

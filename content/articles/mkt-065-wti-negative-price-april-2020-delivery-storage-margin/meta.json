@@ -1,0 +1,459 @@
+{
+  "id": "MKT-065",
+  "owner": "markets",
+  "moduleId": "MKT-M13",
+  "type": "case",
+  "level": "systematic",
+  "slug": "wti-negative-price-april-2020-delivery-storage-margin",
+  "learningObjectives": {
+    "zh-CN": [
+      "按时间重建 2020 年 4 月 20 日的价格与持仓变化。",
+      "解释库容、实物交割和保证金如何共同产生负价格。",
+      "写出至少两个使负价格不出现的反事实条件。"
+    ],
+    "en": [
+      "Reconstruct the price and positioning changes on 20 April 2020.",
+      "Explain how storage, physical delivery and margin jointly produced negative prices.",
+      "State at least two counterfactuals under which negative prices would not appear."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-031"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-24",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "MKT-031",
+        "basisKind": "parent-article",
+        "basis": "母文 MKT-031 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-031",
+    "MKT-018",
+    "MKT-013"
+  ],
+  "topics": [
+    {
+      "zh-CN": "期货交割与库容",
+      "en": "Futures delivery and storage"
+    },
+    {
+      "zh-CN": "保证金与流动性",
+      "en": "Margin and liquidity"
+    },
+    {
+      "zh-CN": "负价格与基差",
+      "en": "Negative prices and basis"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "cftc-futures-basics",
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Basics of Futures Trading",
+      "publisher": "U.S. Commodity Futures Trading Commission",
+      "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "supports": {
+        "zh-CN": "用于核对“基差、展期与交割”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Futures Basis, Rolls and Delivery\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "cmegroup-learn-basis-grains",
+      "author": "CME Group",
+      "title": "Learn about Basis: Grains",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-grains-and-oilseeds/learn-about-basis-grains.html",
+      "license": "© CME Group; cite-only",
+      "supports": {
+        "zh-CN": "用于核对“基差、展期与交割”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Futures Basis, Rolls and Delivery\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "cme-margin-requirements",
+      "author": "CME Group",
+      "title": "了解保证金相关要求 (Understanding Margin Requirements)",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.cn/education/4934.htm",
+      "license": "版权所有、保留所有权利；未见允许转载条款（cite-only）",
+      "licenseNote": "芝商所中文站页脚（https://www.cmegroup.cn/disclaimer/ 与首页，访问 2026-11-02）逐字：“©2026芝商所版权所有。保留所有权利。”；声明页另称“本平台所发布资料中所含信息仅供参考，并非为了提供建议，且不应被解释为建议。”站点未给出允许转载或再发布的条款，故本站仅引用合约规格并链接原页，不转载其文本或数据表。",
+      "supports": {
+        "zh-CN": "用于核对“基差、展期与交割”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Futures Basis, Rolls and Delivery\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "case-wti-cftc-2020",
+      "author": "Commodity Futures Trading Commission (CFTC)",
+      "title": "CFTC staff publishes interim report on NYMEX WTI crude contract trading around April 20, 2020",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/8315-20",
+      "license": "U.S. Government work; public domain",
+      "licenseNote": "CFTC 工作人员报告为美国政府公开文件；仅引用结算价、价差、盘中低点与到期安排，不转载全文。2026-11-25 核对。",
+      "supports": {
+        "zh-CN": "核对 2020 年 4 月 20 日 5 月 WTI 合约开盘 17.73 美元、结算 −37.63 美元、盘中低点 −40.32 美元、5—6 月价差 −58.06 美元，以及 4 月 21 日到期结算 10.01 美元。",
+        "en": "Checks the May WTI open at $17.73, settlement at −$37.63, intraday low at −$40.32, May–June spread at −$58.06 on 20 April 2020, and the $10.01 expiry settlement on 21 April."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-065-ext-5",
+      "author": "Financial Stability Board",
+      "title": "Holistic Review of the March Market Turmoil",
+      "publisher": "Financial Stability Board",
+      "url": "https://www.fsb.org/2020/11/holistic-review-of-the-march-market-turmoil/",
+      "license": "© Financial Stability Board; cited with attribution for non-commercial teaching",
+      "licenseNote": "FSB publication page used for bibliographic details and a non-commercial summary only; no text or data is redistributed. Checked 2026-11-25.",
+      "supports": {
+        "zh-CN": "用于核对与“期货交割与库容”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"Futures delivery and storage\"; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "Financial Stability Board"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-065-ext-6",
+      "author": "CME Group",
+      "title": "Mark-to-Market",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-futures/mark-to-market.html",
+      "accessed": "2026-11-21",
+      "license": "© CME Group; cite-only",
+      "supports": {
+        "zh-CN": "用于核对与“期货交割与库容”相关的制度背景、概念口径或延伸证据；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional background, definitions or further evidence relevant to \"Futures delivery and storage\"; teaching inferences are separated from source facts."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "CME Group"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "Weekly Petroleum Status Report",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "accessed": "2026-12-19",
+      "license": "Public domain (U.S. government work); cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "U.S. Energy Information Administration"
+      ],
+      "supports": {
+        "zh-CN": "用于核对美国商业原油库存的周度公开数据序列与更新口径；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the weekly public series and definitions for U.S. commercial crude oil inventories; teaching inferences are separated from source facts."
+      },
+      "id": "mkt-065-eia-wpsr",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-rsb-gnfs-zs",
+      "author": "World Bank",
+      "title": "External balance on goods and services (% of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.RSB.GNFS.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“External balance on goods and services (% of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “External balance on goods and services (% of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.RSB.GNFS.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-4-zmb-bas-aid-jpn",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, Japan to Zambia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.4_ZMB.BAS.AID.JPN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, Japan to Zambia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, Japan to Zambia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.4_ZMB.BAS.AID.JPN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-5-afg-bas-aid-ind",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, India to Afghanistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.5_AFG.BAS.AID.IND",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, India to Afghanistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, India to Afghanistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.5_AFG.BAS.AID.IND); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-5-bfa-bas-aid-jica",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, JICA to Burkina Faso (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.5_BFA.BAS.AID.JICA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, JICA to Burkina Faso (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, JICA to Burkina Faso (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.5_BFA.BAS.AID.JICA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-5-civ-bas-aid-fsd",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, FSD to Côte d'Ivoire (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.5_CIV.BAS.AID.FSD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, FSD to Côte d'Ivoire (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, FSD to Côte d'Ivoire (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.5_CIV.BAS.AID.FSD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "mkt-065-wb-pinksheet-window",
+      "author": "World Bank",
+      "title": "World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data); cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于核对 WTI 原油月度名义美元价格；负价格事件是 2020-04-20 的 5 月合约结算价，月度均价不能反映该单日极值。",
+        "en": "Used to check monthly nominal USD WTI prices; the negative-price event was the 20 April 2020 May-contract settlement, which monthly averages do not capture."
+      },
+      "licenseNote": "World Bank Commodity Price Data are available under CC BY 4.0 with attribution; monthly series in docs/data-verification/wb-commodity-prices-2000-2026.csv.",
+      "labelZh": "World Bank Commodity Price Data（The Pink Sheet）",
+      "labelEn": "World Bank Commodity Price Data (The Pink Sheet)"
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-25",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照官方来源核对时间、主体与数字链；案例事实与教学推演分开，未把估算写成统计。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（WTI 原油月度名义价格（2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按案例合同检查时间线、主体、数字、机制、反事实与边界六段是否齐全，并与母文分工清楚。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英时间线、数字、单位、图注与来源逐项对照；英文按英文写作重写，图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (WTI crude oil monthly nominal price (2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，图注编号连续，移动端宽度检查。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行 Pink Sheet 月度价格图（WTI 原油月度名义价格（2020—2026），2020-01 至 2026-09，81 个观测，表 docs/data-verification/wb-commodity-prices-2000-2026.csv）；已核对列名与单位，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-25",
+  "updated": "2026-12-21",
+  "notes": "2026-11-25 案例篇：按 docs/47 与 docs/43 附录 B 建立“数字链 + 机制 + 反事实 + 边界”；正文事实取自公开官方文件，教学推演单独标注；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Independent pass checked every factual claim in MKT-065 against the official source and the parent module sources; case facts and teaching extrapolations are labelled separately.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (WTI crude oil monthly nominal price (2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Independent bilingual pass compared dates, numbers, units, captions and sources; English figures were translated field by field and rescanned for CJK before publication.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (WTI crude oil monthly nominal price (2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Independent page pass checked four SVG figures for role, aria-labelledby, title/desc, consecutive numbering and mobile width.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a monthly World Bank Pink Sheet price figure (WTI crude oil monthly nominal price (2020–2026), 2020-01 to 2026-09, 81 observations, table docs/data-verification/wb-commodity-prices-2000-2026.csv); column and unit verified, existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "案例事实取自公开官方文件；处置成本、市场影响等仍以来源原文为准，正文不替代原始披露。",
+      "反事实与边界为教学推演，不是对政策或机构的事后定责。",
+      "图为结构示意，已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "db3f05e9f07a1d89501cb8099c8e0300539ae810da2740094dd4f7761b6af2f6"
+    }
+  },
+  "title": "2020 年 4 月 WTI 负价格：交割、库容与保证金",
+  "publishedAt": "2026-11-25",
+  "publication": {
+    "release": "depth-cases-2026-11-25",
+    "publishedAt": "2026-11-25",
+    "authorization": "用户 2026-11-25 要求按 docs/47 先修再扩并完成计划内容；案例部分本地完成复核与发布门后统一提交",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

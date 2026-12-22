@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-RES-007-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Boxes_of_documents_on_repository_shelving_at_The_National_Archives.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Boxes_of_documents_on_repository_shelving_at_The_National_Archives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Boxes of documents on repository shelving at The National Archives.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "The National Archives (United Kingdom)",
+  "credit": "The National Archives (United Kingdom)",
+  "dateCreated": "2008-06-03",
+  "description": "Boxes of War Office documents on repository shelving at The National Archives in Kew",
+  "licenseName": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 3.0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "1f91c0f5dd379e3ee8c6abb9d88149e7bcdcf5e12950433395542d3f6c81d149",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 3.0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "1f91c0f5dd379e3ee8c6abb9d88149e7bcdcf5e12950433395542d3f6c81d149",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

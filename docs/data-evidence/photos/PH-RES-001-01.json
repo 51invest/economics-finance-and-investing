@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-RES-001-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Census_Data_Document_in_1922.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Census_Data_Document_in_1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Census Data Document in 1922.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Wikimedia Commons contributor",
+  "credit": "My Community Sg",
+  "dateCreated": "1922 date QS:P571,+1922-00-00T00:00:00Z/9",
+  "description": "Laminated, horizontal piece of paper (front and back)",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 4.0\"; UsageTerms = \"Creative Commons Attribution 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "747f09b39afa1adcf62bd40d0ebe339e767ac2292365eab2f25c2ca05ef7c719"
+}

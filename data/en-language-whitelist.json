@@ -1,0 +1,101 @@
+{
+  "policy": "English article bodies may contain CJK only on hash-pinned lines that are direct Chinese quotations or original source titles with an English gloss. Any edit invalidates the pin; a new line needs explicit review and a new hash.",
+  "generatedAt": "2026-11-25",
+  "articles": [
+    {
+      "id": "HIS-013",
+      "dir": "his-013-economic-institutions-and-commerce-in-imperial-china",
+      "reason": "Direct Chinese quotations from Palace Museum and China Science Communication sources, kept verbatim for source transparency; the surrounding analysis is English.",
+      "lines": [
+        {
+          "line": 23,
+          "cjk": 78,
+          "sha256": "a9ea8dfb260203c8966d84f4e31d791fd15f129a21cc6bc3ac514c09ea159cef",
+          "sample": "The Palace Museum entry calls the single-whip reform \"中国封建社会最重要的赋税制度改革之一。\"[2] and lists its content verbatim, including \"1、统一役法，并部分地“摊丁入地”。\""
+        },
+        {
+          "line": 25,
+          "cjk": 90,
+          "sha256": "580b709bcadbdabfbcc8f0a7b213793b258db2ed3093b72af7ba12873c8cab02",
+          "sample": "In money the China Science Communication page states verbatim \"天圣元年(1023年)开始发行的官交子，作为防伪措施，上面盖有两颗官印：一为“益州交子务”；一为“益州观察使”。\" and \"官办交子世称“官交子”，在四"
+        },
+        {
+          "line": 340,
+          "cjk": 78,
+          "sha256": "b1c45dc10cdbacfc5c55bc398f06f33536599caf04170d9fc4dbc7504cb2ccb1",
+          "sample": "| [2] The Palace Museum (encyclopedia entry) | The Palace Museum lemma was read through a rendered browser (curl returns only the navigation"
+        },
+        {
+          "line": 341,
+          "cjk": 90,
+          "sha256": "f19bcc455f54acf568026f7f5532178be52f58d3270148c1ceeb7e2b06c46d6a",
+          "sample": "| [3] China Science Communication | Three verbatim sentences: \"交子是最早出现的纸币，起于民间，后归官办。\" \"官办交子世称“官交子”，在四川设有“益州交子务”，于天圣二年(1024年)开始分界发行。\" \"天圣元年(1"
+        }
+      ]
+    },
+    {
+      "id": "MKT-008",
+      "dir": "mkt-008-bank-wealth-management-and-trust-products",
+      "reason": "Original Chinese titles of three NFRA regulations, each followed by an English translation.",
+      "lines": [
+        {
+          "line": 272,
+          "cjk": 14,
+          "sha256": "992895a8a308198186038277b9b3d1ba14defadc9d8425128e5bf488af9c8b39",
+          "sample": "1. National Financial Regulatory Administration (formerly China Banking and Insurance Regulatory Commission). \"商业银行理财业务监"
+        },
+        {
+          "line": 273,
+          "cjk": 10,
+          "sha256": "21f81007a8a4536d2b563930a827e19aa274bc0bd056932062742600debce64a",
+          "sample": "2. National Financial Regulatory Administration. \"资产管理信托管理办法\" [Measures for the Administration of Asset-Management Trust"
+        },
+        {
+          "line": 274,
+          "cjk": 8,
+          "sha256": "30cb3e01c0b12becee25501f4a886d75cc20b0b2375c0636f27bbcf047a978ce",
+          "sample": "3. National Financial Regulatory Administration. \"信托公司管理办法\" [Measures for the Administration of Trust Companies]. <https"
+        }
+      ]
+    },
+    {
+      "id": "MKT-010",
+      "dir": "mkt-010-silver-industrial-and-investment-roles",
+      "reason": "Original Chinese title of the SHFE silver futures contract, followed by an English translation.",
+      "lines": [
+        {
+          "line": 211,
+          "cjk": 16,
+          "sha256": "e15fd3c8f7cd3160d9993821b5e01aa1fb48accbc77a66b899ec9bf7797b1a6f",
+          "sample": "2. Shanghai Futures Exchange. “《上海期货交易所白银期货合约》（修订版）(SHFE Silver Futures Contract, revised edition).” <https://www.shfe.c"
+        }
+      ]
+    },
+    {
+      "id": "MKT-018",
+      "dir": "mkt-018-futures-contracts-and-margin",
+      "reason": "Original Chinese title of the CME Chinese-language margin page, followed by an English translation.",
+      "lines": [
+        {
+          "line": 281,
+          "cjk": 9,
+          "sha256": "67986c896b0756138ba2b1b0c0a5516cfa636337175a6b87ddb0c726525c3300",
+          "sample": "2. CME Group. “了解保证金相关要求 (Understanding Margin Requirements).” <https://www.cmegroup.cn/education/4934.htm> (accessed 20"
+        }
+      ]
+    },
+    {
+      "id": "MKT-019",
+      "dir": "mkt-019-options-rights-obligations-and-payoffs",
+      "reason": "Original Chinese title of the CME Chinese-language options page, followed by an English translation.",
+      "lines": [
+        {
+          "line": 390,
+          "cjk": 7,
+          "sha256": "f5554a2c9678fd43d589389a0da4f5a99bfbff23769a8ee6233e87f8327e5b7f",
+          "sample": "2. CME Group. “期权是什么意思 (What Is an Option).” <https://www.cmegroup.cn/knowledge/12439.htm> (accessed 2026-10-30)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-INV-015-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:New_Toronto_Stock_Exchange_trading_floor.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/New_Toronto_Stock_Exchange_trading_floor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:New Toronto Stock Exchange trading floor.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Alexandra Studios",
+  "credit": "This image is available from the City of Toronto Archives , listed under the archival citation Series 1057, Item 460 . This tag does not indicate the copyright ",
+  "dateCreated": "circa 1937 date QS:P,+1937-00-00T00:00:00Z/9,P1480,Q5727902 -9",
+  "description": "The trading floor, in the Toronto Stock Exchange's new building which opened in 1937. Toronto, Canada.",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "d4020e7a1b9c29093ae2383c68e3b48de0795f9a6c29e43af66327d0e2e896c9",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "d4020e7a1b9c29093ae2383c68e3b48de0795f9a6c29e43af66327d0e2e896c9",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

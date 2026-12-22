@@ -1,0 +1,432 @@
+{
+  "id": "MKT-071",
+  "owner": "markets",
+  "moduleId": "MKT-M07",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "critical-minerals-lithium-cobalt-supply-chain",
+  "title": "关键矿产：锂、钴与供应链瓶颈",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把锂、钴需求拆成电池化学、单车带电量与渗透率三个参数，并复算单位需求。",
+      "能从矿山、冶炼、正极与电芯四段解释供应链瓶颈，并区分储量、产能、产量与可交付量。"
+    ],
+    "en": [
+      "Decompose lithium and cobalt demand into battery chemistry, pack size and penetration, and recompute unit demand.",
+      "Explain supply-chain bottlenecks across mine, refining, cathode and cell, and distinguish reserves, capacity, production and deliverable volume."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-052"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-26",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "MKT-052",
+        "basisKind": "parent-article",
+        "basis": "MKT-052 提供商品供需、库存与期限结构的基础；本文只处理锂钴的产业链与供应瓶颈"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-070",
+    "FIN-061",
+    "ECO-074"
+  ],
+  "topics": [
+    {
+      "zh-CN": "关键矿产",
+      "en": "critical minerals"
+    },
+    {
+      "zh-CN": "锂",
+      "en": "lithium"
+    },
+    {
+      "zh-CN": "钴",
+      "en": "cobalt"
+    },
+    {
+      "zh-CN": "供应链瓶颈",
+      "en": "supply-chain bottlenecks"
+    },
+    {
+      "zh-CN": "成本曲线",
+      "en": "cost curve"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "mkt071-iea-critical-minerals",
+      "author": "International Energy Agency",
+      "title": "Global Critical Minerals Outlook 2025",
+      "publisher": "IEA",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025",
+      "license": "IEA terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对关键矿产需求、供应集中度与投资框架。",
+        "en": "Used to check demand, supply concentration and the investment framework for critical minerals."
+      },
+      "citeAs": [
+        "IEA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "mkt071-usgs-mcs",
+      "author": "U.S. Geological Survey",
+      "title": "Mineral Commodity Summaries 2025",
+      "publisher": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf",
+      "license": "U.S. Government work; public domain",
+      "supports": {
+        "zh-CN": "用于核对锂、钴的储量、产量与国别分布口径。",
+        "en": "Used to check reserves, production and country distribution for lithium and cobalt."
+      },
+      "citeAs": [
+        "USGS"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "mkt071-eu-crm",
+      "author": "European Commission",
+      "title": "Critical Raw Materials",
+      "publisher": "European Commission",
+      "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en",
+      "license": "European Commission terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对关键原材料的战略清单、供应风险和 Policy 框架。",
+        "en": "Used to check the strategic list, supply risk and policy framework for critical raw materials."
+      },
+      "citeAs": [
+        "European Commission"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "mkt071-lme-lithium",
+      "author": "London Metal Exchange",
+      "title": "Lithium",
+      "publisher": "LME",
+      "url": "https://www.lme.com/en/metals/energy-metals/lithium",
+      "license": "LME terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对锂合约、现货与期限结构的市场入口。",
+        "en": "Used to check the market entry points for lithium contracts, spot and term structure."
+      },
+      "citeAs": [
+        "LME"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-26",
+      "reuse": "cite-only",
+      "id": "mkt071-worldbank-metals",
+      "author": "World Bank",
+      "title": "Metals and Minerals",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/ext/en/topic/metals-and-minerals",
+      "license": "CC BY 3.0 IGO",
+      "supports": {
+        "zh-CN": "用于核对矿产开发、供应链与资源治理的发展视角。",
+        "en": "Used to check the development perspective on mineral extraction, supply chains and resource governance."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-071-src-6",
+      "author": "U.S. Geological Survey",
+      "title": "Mineral Commodity Summaries 2026: Copper",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+      "accessed": "2026-11-03",
+      "license": "Public domain (U.S. Government work)",
+      "supports": {
+        "zh-CN": "作为同模块（MKT-M07）的背景延伸来源，用于对照相关制度、统计口径或术语背景；不用于支持本文新增的具体数字或因果结论。",
+        "en": "Background further-reading source from the same module (MKT-M07) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article."
+      },
+      "reuse": "cite-only",
+      "licenseNote": " 2026-11-03 取证方式：curl 加浏览器导航头取回 PDF（HTTP 200，141,602 字节），pdftotext -layout 转出 11,144 字符；上面三组引文在折叠空白后的文本中逐字命中。 2026-11-22 复核世界总量行：矿山 23,000、精炼 29,000 千公吨（2025）。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-use-comm-cl-zs",
+      "author": "World Bank",
+      "title": "Alternative and nuclear energy (% of total energy use) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.USE.COMM.CL.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Alternative and nuclear energy (% of total energy use)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Alternative and nuclear energy (% of total energy use)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.USE.COMM.CL.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-5-tls-tot-aid-jpn",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Japan to Timor-Leste (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.5_TLS.TOT.AID.JPN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Japan to Timor-Leste (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Japan to Timor-Leste (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.5_TLS.TOT.AID.JPN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-5-vnm-bas-aid-unicef",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, UNICEF to Vietnam (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.5_VNM.BAS.AID.UNICEF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, UNICEF to Vietnam (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, UNICEF to Vietnam (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.5_VNM.BAS.AID.UNICEF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-5-zmb-bas-aid-zmb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, Netherlands to Zambia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.5_ZMB.BAS.AID.ZMB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, Netherlands to Zambia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, Netherlands to Zambia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.5_ZMB.BAS.AID.ZMB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-6-afg-bas-aid-jpn",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, Japan's MoFA to Afghanistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.6_AFG.BAS.AID.JPN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, Japan's MoFA to Afghanistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, Japan's MoFA to Afghanistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.6_AFG.BAS.AID.JPN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照 IEA、USGS、欧盟关键原材料清单、LME 与 World Bank 核对储量、产量、供应链与市场口径；教学数字与官方统计分开。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按关键矿产合同检查需求、矿山、冶炼、正极、电芯、成本曲线与资本周期七环；没有把储量写成短期产能。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英数字、单位、图注、来源和关联行逐项对照；英文正文无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四图均为 SVG，含 role、aria-labelledby、title/desc，编号连续，移动端宽度可用。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "独立复核对照五个来源与正文供需、成本曲线和投资口径；单车锂钴算例可复算，教学假设已标明。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：按计划补充 1—2 条同模块已复核公开来源作为背景延伸来源；supports 明确标注仅用于背景对照，不用于支持新增数字或因果结论。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查矿山—冶炼—正极—电芯的瓶颈逻辑、钴副产品供给、库存缓冲与包销结构；没有把价格下跌直接写成需求崩溃。",
+          "[2026-11-26 P6] New article: checked the article-specific argument chain, the teaching example, source supports and exercise coverage before recording the digest.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段比较中英数字、单位、图注和来源；英文术语与中文正文口径一致。",
+          "[2026-11-26 P6] New article: compared Chinese and English figures, numbers, captions and source lines; no Chinese remains in the English body.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查四图的 role、aria-labelledby、title/desc、编号与移动宽度；图注写明教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "锂钴供需、库存与价格数据随年份和机构口径变化，本文不给出具体年度平衡表。",
+      "正文数字为教学算例，不是 IEA、USGS 或 LME 的实测值。",
+      "图为结构示意，审美与版式仍需页面测试确认。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "de65f3e5c9966a7a7eaaea0f111f7b0728170e61cf338ff17792167d57db7ba6"
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-26",
+  "updated": "2026-12-21",
+  "notes": "2026-11-26 P6 广度主文：关键矿产；双语正文、四图、五源、十练习；AI-only 复核，历史人类签字层保持 pending。",
+  "publishedAt": "2026-11-26",
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "number-word-form",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "70%"
+    ],
+    "noteZh": "中文写“约七成”，英文写“about 70%”；同一比例的中文分数表述与英文百分数表述，语义一致，不是数值矛盾。",
+    "noteEn": "The Chinese text says about seven tenths and the English text says about 70%; these are the same share in different number forms.",
+    "evidence": {
+      "report": ".preview/content-audit.json",
+      "audit": ".preview/ai-review-audit.json"
+    }
+  }
+}

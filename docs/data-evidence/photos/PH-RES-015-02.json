@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-RES-015-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:LA_Seminarraum.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/LA_Seminarraum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:LA Seminarraum.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Reclus",
+  "credit": "Own work",
+  "dateCreated": "2013-08-10",
+  "description": "Seminar room at cultural center Langer August in Dortmund.",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "808a5f5e024aea591b8ceb6bdd959d18e059acddc7ad7b5c720e34f5fca0a064",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "808a5f5e024aea591b8ceb6bdd959d18e059acddc7ad7b5c720e34f5fca0a064",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

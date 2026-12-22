@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-040-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Container_Ship_at_Conley_Terminal.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Container_Ship_at_Conley_Terminal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Container Ship at Conley Terminal.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Eric Kilby",
+  "credit": "Flickr : Container Ship at Port",
+  "dateCreated": "2012-09-21 11:15:27",
+  "description": "A container ship unloads at Conley Terminal in South Boston",
+  "licenseName": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 2.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 2.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "fd51811d167a11598547f652f473582bf7bf8364a2be285cfd50ca2de5b0ed03"
+}

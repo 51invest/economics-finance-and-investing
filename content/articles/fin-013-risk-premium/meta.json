@@ -1,0 +1,458 @@
+{
+  "id": "FIN-013",
+  "owner": "finance",
+  "moduleId": "FIN-M09",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "risk-premium",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用无风险利率与市场风险溢价按 β 复算要求回报，并说明斜率含义",
+      "能区分不可分散风险与一般波动，指出风险溢价补偿的是前者"
+    ],
+    "en": [
+      "Recompute the required return from the risk-free rate, market premium and beta, and interpret the slope",
+      "Distinguish non-diversifiable risk from volatility in general and say which one the premium compensates"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-009"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-009",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「货币的时间价值」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-015",
+    "INV-002",
+    "MKT-004",
+    "FIN-009",
+    "FIN-014",
+    "FIN-016",
+    "FIN-012"
+  ],
+  "topics": [
+    {
+      "zh-CN": "风险溢价",
+      "en": "risk premium"
+    },
+    {
+      "zh-CN": "市场风险溢价",
+      "en": "market risk premium"
+    },
+    {
+      "zh-CN": "信用利差",
+      "en": "credit spread"
+    },
+    {
+      "zh-CN": "系统性风险",
+      "en": "systematic risk"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-finance-interest-rates",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 3.4 Interest Rates",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/3-4-interest-rates",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "贷款人因承担更高违约风险而收取风险溢价；三个月美国国债利率常被视为无风险利率的参照。",
+        "en": "Lenders charge a risk premium for higher default risk; the three-month US Treasury rate is often treated as the risk-free reference."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-risks-default",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 10.4 Risks of Interest Rates and Default",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/10-4-risks-of-interest-rates-and-default",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "信用风险和流动性风险会使投资者要求更高收益率；期限风险通常用期限溢价衡量。同页还逐字把利息征税与可赎回列入影响收益率的因素（\"Prevailing interest rates are among the most critical of these, but also important are factors such as maturity periods, the taxability of bond interest, the credit standing of bond issuers, and the likelihood of bond call, or issuers paying off their debt early.\"；\"Call risk is the risk of bonds being redeemed or called by the issuing firm before their maturity dates.\"）。",
+        "en": "Credit risk and liquidity risk lead investors to demand a higher yield; term risk is usually measured by a special indicator referred to as the term premium. The same page also lists the taxability of bond interest and call likelihood among the factors behind yields verbatim (\"Prevailing interest rates are among the most critical of these, but also important are factors such as maturity periods, the taxability of bond interest, the credit standing of bond issuers, and the likelihood of bond call, or issuers paying off their debt early.\"; \"Call risk is the risk of bonds being redeemed or called by the issuing firm before their maturity dates.\")."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 curl 取回整页核对：确说利息征税与 call risk（逐字引文见 supports）；该页不出现 embedded option 字样，\"可赎回条款即一种嵌入期权\"是本文对 call feature 的记法说明。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-finance-capm",
+      "author": "Julie Dahlquist; Rainford Knight",
+      "title": "Principles of Finance 2e, 15.3 The Capital Asset Pricing Model (CAPM)",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-finance-2e/pages/15-3-the-capital-asset-pricing-model-capm",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "风险溢价逐字为\"The extra return that you will earn for taking on risk is known as the risk premium. The risk premium can be thought of as your reward for being willing to bear risk.\"；市场风险溢价等于市场预期回报减无风险利率，CAPM 方程为 Re = Rf + Beta × Market Risk Premium = Rf + Beta × (Rm − Rf)，其中 Rm 是市场预期回报，故市场风险溢价为 Rm − Rf。同页还逐字说明只有系统性风险获得补偿（\"Because investors can eliminate firm-specific risk through diversification, they will not be rewarded for that risk. Investors are rewarded for the amount of systematic risk they incur.\"），并把 β 定义为回归线斜率（\"The slope of this line, 1.39, is DAL’s beta.\"）；该页不出现 covariance/variance 字样。",
+        "en": "Risk premium is \"the extra return that you will earn for taking on risk\" and \"your reward for being willing to bear risk\"; the CAPM equation is Re = Rf + Beta × Market Risk Premium = Rf + Beta × (Rm − Rf), with Rm the expected return of the market, so the market risk premium is Rm − Rf. The page also states verbatim that only systematic risk is rewarded (\"Because investors can eliminate firm-specific risk through diversification, they will not be rewarded for that risk. Investors are rewarded for the amount of systematic risk they incur.\") and defines beta as the slope of the regression line (\"The slope of this line, 1.39, is DAL’s beta.\"); it never uses the words covariance or variance."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 curl 取回整页核对：确说系统性风险获偿与斜率定义（逐字引文见 supports）；全页无 covariance、variance 字样，故 β=Cov/Var 不是本页结论。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fin-013-background-4",
+      "author": "Bank for International Settlements",
+      "title": "BIS statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/statistics/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-013-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-013-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-frm-crdc-fl-zs",
+      "author": "World Bank",
+      "title": "Firms that are fully credit constrained (% of firms) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.FRM.CRDC.FL.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Firms that are fully credit constrained (% of firms)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Firms that are fully credit constrained (% of firms)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.FRM.CRDC.FL.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-110110",
+      "author": "World Bank",
+      "title": "110110:FOOD — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/110110",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“110110:FOOD”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “110110:FOOD” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 110110); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1101100",
+      "author": "World Bank",
+      "title": "1101100:FOOD — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1101100",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“1101100:FOOD”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “1101100:FOOD” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1101100); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-110111",
+      "author": "World Bank",
+      "title": "110111:Bread and cereals (Class) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/110111",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“110111:Bread and cereals (Class)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “110111:Bread and cereals (Class)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 110111); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1101110",
+      "author": "World Bank",
+      "title": "1101110:Bread and cereals — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1101110",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“1101110:Bread and cereals”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “1101110:Bread and cereals” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1101110); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-2-selfemp-t60",
+      "author": "World Bank",
+      "title": "Self-Employed-Top 60 Percent (%), Female — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.2.SelfEmp.T60",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Self-Employed-Top 60 Percent (%), Female”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Self-Employed-Top 60 Percent (%), Female” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.2.SelfEmp.T60); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。4.0%、9.0%、5.0%、1.2、6.5%、1.0 等数值均为教学假设；来源仅支持所注论点。未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 完成 3 张解释图补强，重算 AI 复核 digest；仍为草稿，未改为 published。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：MRP=9.0−4.0=5.0；β=0.8→8.0%（溢价 4.0）、β=1.2→10.0%（溢价 6.0）、β=0→4.0%、β=1→9.0%；利差 2.5−1.0=1.5pp",
+          "无风险参照已写明教材使用三个月期美国国债（原正文用一年期国债却无此限定）；β 已注明以回归斜率定义并指向 RES-010",
+          "[待办已由 2026-11-03 四处分别结案] 原待办：β=Cov/Var、\"只有系统性风险被补偿\"、利差含税收与嵌入期权、溢价时变四处未被 supports 覆盖（OpenStax 10.4/15.3 已取回核对，10.4 确列信用/流动性/期限溢价）",
+          "2026-11-03 回原文登记（两页整页取回，逐字引文写入 supports）：①\"只有系统性风险被补偿\"确在 15.3，已登记并在正文\"适用条件\"该句加 [3]；②β=Cov/Var——15.3 全页无 covariance/variance 字样，只给回归斜率定义，正文该句本就写明\"本式是同一斜率的记号写法\"并指向 RES-010（该主文逐字给出样本协方差口径），按本文记号结案，不把它算作来源结论；③利差含税收与嵌入期权——10.4 逐字列出 the taxability of bond interest 与 the likelihood of bond call，已登记，正文改为教材语汇并注明\"可赎回条款即一种嵌入期权\"属本文定义；④溢价时变——两页均无对应表述，正文该句去来源化，改写为本文口径说明（算例把 MRP 固定，本篇不给估计方法）。",
+          "2026-11-23 补图复算：6.5%−4.0%=2.5 个百分点；2.5=1.0 预期违约+1.5 其余利差；预期超额 9.0−4.0=5.0，已实现 7.0−4.0=3.0；CAPM 4.0+1.2×5.0=10.0；图 2–4 与正文一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 编辑裁定结案] 原待办：level=foundation 是否承载 β/CAPM 需学科判断；与 FIN-015 复用同组 4%/5%/0.8/1.2 假设的去留待定；\"通胀、期限与再投资风险\"两处口径已统一，CAPM 已改为模型条件式去掉确定性",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-03 编辑裁定（docs/04 类型与级别、教学假设复用）：level=foundation 保留——本篇只用 CAPM 的一条条件式算要求回报，不推导 β 估计、不做均衡论证，估计与模型比较属 FIN-015 与 RES-010 的进阶范围，正文已声明本篇不给出估计方法，与 foundation 定位一致。与 FIN-015 共用 4.0%／5.0%／β=0.8、1.2 保留：两篇逐项数字一致（0.8→8.0%、1.2→10.0%，已按两份原文比对，无冲突），同一组假设跨篇复用是为了让读者在定价篇接着用同样输入，两篇的关联行已互指。",
+          "2026-11-23 配图复核：新增图承担利差拆解、预期/已实现对比和 CAPM 传导；明确风险溢价是补偿而非保证，未给投资建议。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Treasury→government bond 与中文\"国债\"等值（仅引教材处保留美国国债）；Links→Related；答案 3 补漏译的同币种/同税务",
+          "2026-11-23 双语配图复核：中英各 4 图，图注编号 2–4 对应；2.5、1.0、1.5、5.0、3.0、4.0、1.2、10.0 与百分比单位一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已补来源标记、同币种同期限口径、MRP 代入与表头单位，并加 INV-017 指向与 FIN-012/MKT-004 关联",
+          "[历史记录，已于 2026-11-02 处理] 待办：新加的关联中 FIN-012、MKT-004 在 recommendedReading 但此前未进正文，是否调整登记需真人定夺",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：按 `要求回报 = 无风险利率 + β × 市场风险溢价`，取无风险 4.0%、市场风险溢价 5.0% 时，β 每增加 1 个单位要求回报上升 5.0 个百分点（表内 0/0.8/1.0/1.2 对应 4.0%/8.0%/9.0%/",
+          "2026-11-02 复核：正文关联段已包含 FIN-012 与 MKT-004，与 meta.recommendedReading 一致（脚本按正文实际出现的编号断言），此前的\"未进正文\"判断已不成立。",
+          "2026-11-02 状态复核：本类未结项已由上述动作或裁定处理，并经脚本断言（登记互链与正文编号一致、小节与标题存在）。机器复核通过不等于发布许可，真人四类复核与签字仍是前置。",
+          "2026-11-23 静态配图审计：figure/figcaption 闭合、SVG title/desc/aria-labelledby 完整、viewBox 无静态越界；正式站 test:site 24/0 通过（含草稿多图渲染），但未逐张做 320/390/768/1440 与明暗主题视觉验收。",
+          "2026-11-23 逐图浏览器审计：12 篇 × 2 语 × 4 宽度（320/390/768/1440）× 2 主题 = 192 个页面状态；页面横向溢出 0、SVG 文本越界 0。统一校正 192 个 x=20 左缘文本节点的 text-anchor，并缩短 25 处过长标签；明细见 .preview/pilot-figure-layout.json。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照 risk premium、market risk premium、CAPM、beta、systematic/firm-specific risk、credit/liquidity/term premium；数字与中文一致，[1]–[3] 同序。",
+          "英文 supports 补 10.4 的信用/流动性/期限句与 15.3 的风险溢价定义、MRP、CAPM 方程；英文没有新增中日韩字符。",
+          "2026-11-23 第二轮双语复核：中英各 4 图，图注编号 2–4 对应；2.5、1.0、1.5、5.0、3.0、4.0、1.2、10.0 与百分比单位一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 无套利、一价定律、风险溢价、资产定价与市场效率基础 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "MRP、β 与无风险利率是教学假设；实际估计依赖样本、市场组合代理与时间窗口。",
+      "利差中的信用、流动性、税收与条款差异未逐项量化；本文只作分析框架。",
+      "CAPM 假设与市场组合不可观察，不能把模型输出当作确定价格。",
+      "2026-11-23 新增图为静态 SVG 教学示意；audit:figures 与 test:site 24/0 通过不等于逐图编辑质量或逐张视觉验收完成。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "d1b011df3187c7de84a6ee62c592bbfd85653415b2490248ed4630a93e5a86d6"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

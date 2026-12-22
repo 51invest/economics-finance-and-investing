@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-10-30",
+  "seriesId": "EURUSD_RATE_DIFFERENTIAL",
+  "titleZh": "汇率与美欧利率差",
+  "titleEn": "EUR/USD and the U.S.–euro-area rate differential",
+  "sources": [
+    {
+      "name": "European Central Bank",
+      "dataset": "EUR/USD daily reference rate",
+      "seriesKey": "EXR.D.USD.EUR.SP00.A",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata",
+      "definition": "U.S. dollars per euro, ECB daily reference rate; monthly average for this snapshot.",
+      "license": "ECB statistics terms; attribution required. Source: European Central Bank."
+    },
+    {
+      "name": "Federal Reserve Bank of New York",
+      "dataset": "Effective federal funds rate (EFFR)",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json",
+      "definition": "Effective federal funds rate, percent per annum; monthly average of daily observations.",
+      "license": "Federal Reserve Bank of New York market data; attribution required. Source: Federal Reserve Bank of New York."
+    },
+    {
+      "name": "European Central Bank",
+      "dataset": "Deposit facility rate - level",
+      "seriesKey": "FM.D.U2.EUR.4F.KR.DFR.LEV",
+      "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata",
+      "definition": "ECB deposit facility rate, percent per annum; last available daily observation in each month.",
+      "license": "ECB statistics terms; attribution required. Source: European Central Bank."
+    }
+  ],
+  "definition": "Monthly EUR/USD reference rate paired with the difference between the monthly average EFFR and the month-end ECB deposit facility rate.",
+  "units": {
+    "EUR_USD": "USD per EUR",
+    "US_EFFECTIVE_FED_FUNDS": "percent per annum",
+    "EA_DEPOSIT_RATE": "percent per annum",
+    "RATE_DIFFERENTIAL": "percentage points"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "not applicable",
+  "derived": {
+    "EUR_USD": "Arithmetic mean of ECB daily reference rates in the month.",
+    "US_EFFECTIVE_FED_FUNDS": "Arithmetic mean of NY Fed daily EFFR observations in the month.",
+    "EA_DEPOSIT_RATE": "Last available daily policy-rate observation in the month.",
+    "RATE_DIFFERENTIAL": "US_EFFECTIVE_FED_FUNDS minus EA_DEPOSIT_RATE. EFFR is a market rate and DFR is a policy rate; the difference is not an arbitrage spread."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2026-09"
+  },
+  "retrievedAt": "2026-11-05T00:04:37.164Z",
+  "license": {
+    "name": "ECB statistics terms and Federal Reserve Bank of New York data terms; attribution required",
+    "attribution": "Sources: European Central Bank; Federal Reserve Bank of New York.",
+    "note": "The data are used with attribution. This record is not a legal opinion and does not imply endorsement."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/ecb/eurusd.csv",
+      "bytes": 150848,
+      "sha256": "cc11e99424526cc4692ef00a42c53e1c31496ff18e08d4e77e3ee480bd3116b1"
+    },
+    {
+      "file": "data/raw/ecb/dfr.csv",
+      "bytes": 3020522,
+      "sha256": "79f7d264fad4091a89066881c42889713ee3d6e05e54bab18c6aa38fc9a16dee"
+    },
+    {
+      "file": "data/raw/nyfed/effr.json",
+      "bytes": 201443,
+      "sha256": "9330c6164cb82cbcebfff676d6e64712500cfa4ef811c361f57fc81ddc67fb77"
+    }
+  ],
+  "quality": {
+    "observations": 33,
+    "missingValues": 0,
+    "minDate": "2024-01",
+    "maxDate": "2026-09",
+    "eurusdMinimum": 1.0354,
+    "eurusdMaximum": 1.1824,
+    "differentialMinimum": 1.249,
+    "differentialMaximum": 2.33
+  },
+  "observations": [
+    {
+      "month": "2024-01",
+      "EUR_USD": 1.0905,
+      "US_EFFECTIVE_FED_FUNDS": 5.33,
+      "EA_DEPOSIT_RATE": 4,
+      "RATE_DIFFERENTIAL": 1.33
+    },
+    {
+      "month": "2024-02",
+      "EUR_USD": 1.0795,
+      "US_EFFECTIVE_FED_FUNDS": 5.33,
+      "EA_DEPOSIT_RATE": 4,
+      "RATE_DIFFERENTIAL": 1.33
+    },
+    {
+      "month": "2024-03",
+      "EUR_USD": 1.0872,
+      "US_EFFECTIVE_FED_FUNDS": 5.33,
+      "EA_DEPOSIT_RATE": 4,
+      "RATE_DIFFERENTIAL": 1.33
+    },
+    {
+      "month": "2024-04",
+      "EUR_USD": 1.0728,
+      "US_EFFECTIVE_FED_FUNDS": 5.33,
+      "EA_DEPOSIT_RATE": 4,
+      "RATE_DIFFERENTIAL": 1.33
+    },
+    {
+      "month": "2024-05",
+      "EUR_USD": 1.0812,
+      "US_EFFECTIVE_FED_FUNDS": 5.33,
+      "EA_DEPOSIT_RATE": 4,
+      "RATE_DIFFERENTIAL": 1.33
+    },
+    {
+      "month": "2024-06",
+      "EUR_USD": 1.0759,
+      "US_EFFECTIVE_FED_FUNDS": 5.33,
+      "EA_DEPOSIT_RATE": 3.75,
+      "RATE_DIFFERENTIAL": 1.58
+    },
+    {
+      "month": "2024-07",
+      "EUR_USD": 1.0844,
+      "US_EFFECTIVE_FED_FUNDS": 5.33,
+      "EA_DEPOSIT_RATE": 3.75,
+      "RATE_DIFFERENTIAL": 1.58
+    },
+    {
+      "month": "2024-08",
+      "EUR_USD": 1.1012,
+      "US_EFFECTIVE_FED_FUNDS": 5.33,
+      "EA_DEPOSIT_RATE": 3.75,
+      "RATE_DIFFERENTIAL": 1.58
+    },
+    {
+      "month": "2024-09",
+      "EUR_USD": 1.1106,
+      "US_EFFECTIVE_FED_FUNDS": 5.13,
+      "EA_DEPOSIT_RATE": 3.5,
+      "RATE_DIFFERENTIAL": 1.63
+    },
+    {
+      "month": "2024-10",
+      "EUR_USD": 1.0904,
+      "US_EFFECTIVE_FED_FUNDS": 4.83,
+      "EA_DEPOSIT_RATE": 3.25,
+      "RATE_DIFFERENTIAL": 1.58
+    },
+    {
+      "month": "2024-11",
+      "EUR_USD": 1.063,
+      "US_EFFECTIVE_FED_FUNDS": 4.6458,
+      "EA_DEPOSIT_RATE": 3.25,
+      "RATE_DIFFERENTIAL": 1.3958
+    },
+    {
+      "month": "2024-12",
+      "EUR_USD": 1.0479,
+      "US_EFFECTIVE_FED_FUNDS": 4.4848,
+      "EA_DEPOSIT_RATE": 3,
+      "RATE_DIFFERENTIAL": 1.4848
+    },
+    {
+      "month": "2025-01",
+      "EUR_USD": 1.0354,
+      "US_EFFECTIVE_FED_FUNDS": 4.33,
+      "EA_DEPOSIT_RATE": 3,
+      "RATE_DIFFERENTIAL": 1.33
+    },
+    {
+      "month": "2025-02",
+      "EUR_USD": 1.0413,
+      "US_EFFECTIVE_FED_FUNDS": 4.33,
+      "EA_DEPOSIT_RATE": 2.75,
+      "RATE_DIFFERENTIAL": 1.58
+    },
+    {
+      "month": "2025-03",
+      "EUR_USD": 1.0807,
+      "US_EFFECTIVE_FED_FUNDS": 4.33,
+      "EA_DEPOSIT_RATE": 2.5,
+      "RATE_DIFFERENTIAL": 1.83
+    },
+    {
+      "month": "2025-04",
+      "EUR_USD": 1.1214,
+      "US_EFFECTIVE_FED_FUNDS": 4.33,
+      "EA_DEPOSIT_RATE": 2.25,
+      "RATE_DIFFERENTIAL": 2.08
+    },
+    {
+      "month": "2025-05",
+      "EUR_USD": 1.1278,
+      "US_EFFECTIVE_FED_FUNDS": 4.33,
+      "EA_DEPOSIT_RATE": 2.25,
+      "RATE_DIFFERENTIAL": 2.08
+    },
+    {
+      "month": "2025-06",
+      "EUR_USD": 1.1516,
+      "US_EFFECTIVE_FED_FUNDS": 4.33,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 2.33
+    },
+    {
+      "month": "2025-07",
+      "EUR_USD": 1.1677,
+      "US_EFFECTIVE_FED_FUNDS": 4.33,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 2.33
+    },
+    {
+      "month": "2025-08",
+      "EUR_USD": 1.1631,
+      "US_EFFECTIVE_FED_FUNDS": 4.33,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 2.33
+    },
+    {
+      "month": "2025-09",
+      "EUR_USD": 1.1732,
+      "US_EFFECTIVE_FED_FUNDS": 4.2262,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 2.2262
+    },
+    {
+      "month": "2025-10",
+      "EUR_USD": 1.163,
+      "US_EFFECTIVE_FED_FUNDS": 4.0823,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 2.0823
+    },
+    {
+      "month": "2025-11",
+      "EUR_USD": 1.156,
+      "US_EFFECTIVE_FED_FUNDS": 3.8767,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 1.8767
+    },
+    {
+      "month": "2025-12",
+      "EUR_USD": 1.1709,
+      "US_EFFECTIVE_FED_FUNDS": 3.7309,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 1.7309
+    },
+    {
+      "month": "2026-01",
+      "EUR_USD": 1.1738,
+      "US_EFFECTIVE_FED_FUNDS": 3.64,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 1.64
+    },
+    {
+      "month": "2026-02",
+      "EUR_USD": 1.1824,
+      "US_EFFECTIVE_FED_FUNDS": 3.64,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 1.64
+    },
+    {
+      "month": "2026-03",
+      "EUR_USD": 1.1558,
+      "US_EFFECTIVE_FED_FUNDS": 3.64,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 1.64
+    },
+    {
+      "month": "2026-04",
+      "EUR_USD": 1.1706,
+      "US_EFFECTIVE_FED_FUNDS": 3.64,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 1.64
+    },
+    {
+      "month": "2026-05",
+      "EUR_USD": 1.1673,
+      "US_EFFECTIVE_FED_FUNDS": 3.628,
+      "EA_DEPOSIT_RATE": 2,
+      "RATE_DIFFERENTIAL": 1.628
+    },
+    {
+      "month": "2026-06",
+      "EUR_USD": 1.1518,
+      "US_EFFECTIVE_FED_FUNDS": 3.6252,
+      "EA_DEPOSIT_RATE": 2.25,
+      "RATE_DIFFERENTIAL": 1.3752
+    },
+    {
+      "month": "2026-07",
+      "EUR_USD": 1.1417,
+      "US_EFFECTIVE_FED_FUNDS": 3.6283,
+      "EA_DEPOSIT_RATE": 2.25,
+      "RATE_DIFFERENTIAL": 1.3783
+    },
+    {
+      "month": "2026-08",
+      "EUR_USD": 1.1593,
+      "US_EFFECTIVE_FED_FUNDS": 3.63,
+      "EA_DEPOSIT_RATE": 2.25,
+      "RATE_DIFFERENTIAL": 1.38
+    },
+    {
+      "month": "2026-09",
+      "EUR_USD": 1.1513,
+      "US_EFFECTIVE_FED_FUNDS": 3.749,
+      "EA_DEPOSIT_RATE": 2.5,
+      "RATE_DIFFERENTIAL": 1.249
+    }
+  ]
+}

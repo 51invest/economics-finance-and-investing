@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-ECO-057-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:20230709_English_classroom_in_school.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/20230709_English_classroom_in_school.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:20230709 English classroom in school.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Orgio89",
+  "credit": "Own work",
+  "dateCreated": "2023-07-09 17:59:41",
+  "description": "English classroom in school",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "b51672788d53055dffc79dd21b8ec5c0ceed5499da527fcfee8f50d9b31cfa0c",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "b51672788d53055dffc79dd21b8ec5c0ceed5499da527fcfee8f50d9b31cfa0c",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

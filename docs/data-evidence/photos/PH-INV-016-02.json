@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-INV-016-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Brussels_Stock_Exchange_(3).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Brussels_Stock_Exchange_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Brussels Stock Exchange (3).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Bernard Lee",
+  "credit": "Own work",
+  "dateCreated": "2024-11-20 10:58:45",
+  "description": "View of Brussels Stock Exchange",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "original file",
+  "downloadedSha256": "974780db3edfe0df161222000589d07ee29a49170ee6a15d2f369cd2f70daf38",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "974780db3edfe0df161222000589d07ee29a49170ee6a15d2f369cd2f70daf38",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

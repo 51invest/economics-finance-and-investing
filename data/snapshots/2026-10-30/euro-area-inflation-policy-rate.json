@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-10-30",
+  "seriesId": "EA_INFLATION_POLICY_RATE",
+  "titleZh": "欧元区通胀与利率",
+  "titleEn": "Euro-area inflation and the deposit facility rate",
+  "sources": [
+    {
+      "name": "European Central Bank",
+      "dataset": "HICP - Overall index, annual rate of change, euro area (changing composition)",
+      "seriesKey": "ICP.M.U2.N.000000.4.ANR",
+      "url": "https://data-api.ecb.europa.eu/service/data/ICP/M.U2.N.000000.4.ANR?format=csvdata",
+      "definition": "HICP overall index, annual rate of change, percent; neither seasonally nor working-day adjusted; source agency Eurostat.",
+      "license": "ECB statistics terms; attribution required. Source: European Central Bank."
+    },
+    {
+      "name": "European Central Bank",
+      "dataset": "Deposit facility - date of changes (raw data) - Level",
+      "seriesKey": "FM.D.U2.EUR.4F.KR.DFR.LEV",
+      "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata",
+      "definition": "ECB deposit facility rate, percent per annum; rate in effect on the last available date of each month.",
+      "license": "ECB statistics terms; attribution required. Source: European Central Bank."
+    }
+  ],
+  "definition": "Monthly euro-area HICP annual inflation rate paired with the month-end ECB deposit facility rate.",
+  "units": {
+    "EA_HICP": "percent (annual rate of change)",
+    "EA_DEPOSIT_RATE": "percent per annum"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "HICP series is neither seasonally nor working-day adjusted; deposit rate is a policy rate.",
+  "derived": {
+    "EA_DEPOSIT_RATE": "Last available daily policy-rate observation in each month; no interpolation.",
+    "EA_HICP": "Source monthly annual-rate observation."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2025-12"
+  },
+  "retrievedAt": "2026-11-05T00:04:30.001Z",
+  "license": {
+    "name": "ECB statistics terms; attribution required",
+    "attribution": "Source: European Central Bank. HICP source agency: Eurostat.",
+    "note": "The data are used with attribution. This record is not a legal opinion and does not imply ECB endorsement."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/ecb/hicp.csv",
+      "bytes": 98839,
+      "sha256": "a511b279c5da5db278c4b21ce8aa9b87ad6de7a86c68f66dd079d11c061588c7"
+    },
+    {
+      "file": "data/raw/ecb/dfr.csv",
+      "bytes": 3020522,
+      "sha256": "79f7d264fad4091a89066881c42889713ee3d6e05e54bab18c6aa38fc9a16dee"
+    }
+  ],
+  "quality": {
+    "observations": 24,
+    "missingValues": 0,
+    "minDate": "2024-01",
+    "maxDate": "2025-12",
+    "hicpMinimum": 1.7,
+    "hicpMaximum": 2.8,
+    "rateMinimum": 2,
+    "rateMaximum": 4
+  },
+  "observations": [
+    {
+      "month": "2024-01",
+      "EA_HICP": 2.8,
+      "EA_DEPOSIT_RATE": 4
+    },
+    {
+      "month": "2024-02",
+      "EA_HICP": 2.6,
+      "EA_DEPOSIT_RATE": 4
+    },
+    {
+      "month": "2024-03",
+      "EA_HICP": 2.4,
+      "EA_DEPOSIT_RATE": 4
+    },
+    {
+      "month": "2024-04",
+      "EA_HICP": 2.4,
+      "EA_DEPOSIT_RATE": 4
+    },
+    {
+      "month": "2024-05",
+      "EA_HICP": 2.6,
+      "EA_DEPOSIT_RATE": 4
+    },
+    {
+      "month": "2024-06",
+      "EA_HICP": 2.5,
+      "EA_DEPOSIT_RATE": 3.75
+    },
+    {
+      "month": "2024-07",
+      "EA_HICP": 2.6,
+      "EA_DEPOSIT_RATE": 3.75
+    },
+    {
+      "month": "2024-08",
+      "EA_HICP": 2.2,
+      "EA_DEPOSIT_RATE": 3.75
+    },
+    {
+      "month": "2024-09",
+      "EA_HICP": 1.7,
+      "EA_DEPOSIT_RATE": 3.5
+    },
+    {
+      "month": "2024-10",
+      "EA_HICP": 2,
+      "EA_DEPOSIT_RATE": 3.25
+    },
+    {
+      "month": "2024-11",
+      "EA_HICP": 2.2,
+      "EA_DEPOSIT_RATE": 3.25
+    },
+    {
+      "month": "2024-12",
+      "EA_HICP": 2.4,
+      "EA_DEPOSIT_RATE": 3
+    },
+    {
+      "month": "2025-01",
+      "EA_HICP": 2.5,
+      "EA_DEPOSIT_RATE": 3
+    },
+    {
+      "month": "2025-02",
+      "EA_HICP": 2.3,
+      "EA_DEPOSIT_RATE": 2.75
+    },
+    {
+      "month": "2025-03",
+      "EA_HICP": 2.2,
+      "EA_DEPOSIT_RATE": 2.5
+    },
+    {
+      "month": "2025-04",
+      "EA_HICP": 2.2,
+      "EA_DEPOSIT_RATE": 2.25
+    },
+    {
+      "month": "2025-05",
+      "EA_HICP": 1.9,
+      "EA_DEPOSIT_RATE": 2.25
+    },
+    {
+      "month": "2025-06",
+      "EA_HICP": 2,
+      "EA_DEPOSIT_RATE": 2
+    },
+    {
+      "month": "2025-07",
+      "EA_HICP": 2,
+      "EA_DEPOSIT_RATE": 2
+    },
+    {
+      "month": "2025-08",
+      "EA_HICP": 2,
+      "EA_DEPOSIT_RATE": 2
+    },
+    {
+      "month": "2025-09",
+      "EA_HICP": 2.2,
+      "EA_DEPOSIT_RATE": 2
+    },
+    {
+      "month": "2025-10",
+      "EA_HICP": 2.1,
+      "EA_DEPOSIT_RATE": 2
+    },
+    {
+      "month": "2025-11",
+      "EA_HICP": 2.1,
+      "EA_DEPOSIT_RATE": 2
+    },
+    {
+      "month": "2025-12",
+      "EA_HICP": 1.9,
+      "EA_DEPOSIT_RATE": 2
+    }
+  ]
+}

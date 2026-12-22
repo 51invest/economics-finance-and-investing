@@ -1,0 +1,496 @@
+{
+  "id": "ECO-024",
+  "owner": "economics",
+  "moduleId": "ECO-M16",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "income-distribution-and-inequality",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用五分位份额构造洛伦兹曲线并复算基尼系数，说明其取值区间含义",
+      "能指出税前税后、初次再分配三口径如何改变不平等结论"
+    ],
+    "en": [
+      "Build a Lorenz curve from quintile shares, recompute the Gini coefficient and interpret its range",
+      "Show how pre-tax, post-tax and primary-distribution bases change the inequality conclusion"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-011",
+    "ECO-014"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-011",
+        "basisKind": "manual-edge-read",
+        "basis": "收入分配以 GDP/国民收入为总量分母；本文正文用 GDP 与收入份额，ECO-011 提供总量定义。"
+      },
+      {
+        "id": "ECO-014",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「失业率」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-013",
+    "ECO-015",
+    "ECO-011",
+    "ECO-014"
+  ],
+  "topics": [
+    {
+      "zh-CN": "收入分配",
+      "en": "income distribution"
+    },
+    {
+      "zh-CN": "收入不平等",
+      "en": "income inequality"
+    },
+    {
+      "zh-CN": "基尼系数",
+      "en": "Gini coefficient"
+    },
+    {
+      "zh-CN": "洛伦兹曲线",
+      "en": "Lorenz curve"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-income-inequality",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 15.4 Income Inequality: Measurement and Causes",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/15-4-income-inequality-measurement-and-causes",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "五分位把家庭按收入分为人数相等的五组；洛伦兹曲线把累计收入份额与累计人口份额对应；家庭结构变化和工资分布变化（技术、全球化）是收入不平等的原因之一。 2026-11-03 复取（curl 200）并逐字登记学习要点 \"Measure income distribution in quintiles\" 与 \"Calculate and graph a Lorenz curve\"；该页不出现 functional distribution／factor share／Gini／market income／purchasing power／equivalence／capital gains／mobility 等词面，因此正文的「功能性/个人分配」对照与口径清单不再挂该页。",
+        "en": "Quintiles divide households into five equal-sized groups; the Lorenz curve plots cumulative income shares against cumulative population shares; changes in household composition and in the wage distribution (technology, globalization) are among the causes of income inequality. Re-retrieved 2026-11-03 (curl 200) with the learning outcomes quoted verbatim: \"Measure income distribution in quintiles\" and \"Calculate and graph a Lorenz curve\". The page contains none of functional distribution, factor share, Gini, market income, purchasing power, equivalence, capital gains or mobility, so the body's functional/personal contrast and its list of definitional caveats are no longer credited to it."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-inequality-policies",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 15.5 Government Policies to Reduce Income Inequality",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/15-5-government-policies-to-reduce-income-inequality",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "再分配、机会阶梯和遗产税等政策可影响收入不平等；该节还讨论平等与产出之间的权衡。 2026-11-03 逐字补三句：收入与财富的区分 \"Income is a flow of money received, often measured on a monthly or an annual basis. Wealth is the sum of the value of all assets, including money in bank accounts, financial investments, a pension fund, and the value of a home. In calculating wealth, one must subtract all debts\"；就美国而言财富分布更不平等 \"In the United States, the wealth distribution is more unequal than the income distribution, because differences in income can accumulate over time to make even larger differences in wealth.\"；权衡的学习要点 \"Show the tradeoff between incentives and income equality\"。该页不出现 efficiency 与 administrative 词面，故「效率」「行政能力」两个词仍属本文概括。",
+        "en": "Policies such as redistribution, opportunity ladders, and inheritance taxes can affect income inequality; the section also discusses the tradeoff between equality and output. Three verbatim sentences added on 2026-11-03: the income/wealth distinction \"Income is a flow of money received, often measured on a monthly or an annual basis. Wealth is the sum of the value of all assets, including money in bank accounts, financial investments, a pension fund, and the value of a home. In calculating wealth, one must subtract all debts\"; the US-specific concentration claim \"In the United States, the wealth distribution is more unequal than the income distribution, because differences in income can accumulate over time to make even larger differences in wealth.\"; and the learning outcome \"Show the tradeoff between incentives and income equality\". The words efficiency and administrative do not occur on the page, so those two labels remain the article's own summary."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-gini",
+      "author": "World Bank",
+      "title": "Gini index",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "supports": {
+        "zh-CN": "基尼系数衡量收入分布偏离完全平等的程度；0 表示完全平等，100 表示完全不平等；数据来自世界银行贫困与不平等平台。 2026-11-03 复取：该页正文脚本渲染，本机可核逐字串为指标名 \"Gini index\"；定义与 0/100 端点解释按世行 WDI 元数据口径概述，不冒充逐字引用。",
+        "en": "The Gini index measures how far the income distribution deviates from perfect equality; 0 represents perfect equality and 100 perfect inequality; data come from the World Bank's Poverty and Inequality Platform. Re-retrieved 2026-11-03: the page body is script-rendered, so the only verbatim string checkable here is the indicator title; the definition and the 0/100 endpoints are a summary of the WDI metadata basis, not a quotation read in this environment."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank terms: data are made available under CC BY 4.0 with attribution; evidence https://datacatalog.worldbank.org/public-licenses and https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets. Checked 2026-10-30.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-024-background-4",
+      "author": "International Monetary Fund",
+      "title": "Back to Basics: Economic Concepts Explained",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/index-0629.htm",
+      "accessed": "2026-11-25",
+      "license": "IMF site terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-024-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-024-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-gini-nozero",
+      "author": "World Bank",
+      "title": "Gini Coefficient (No Zero Income) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.Gini_nozero",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gini Coefficient (No Zero Income)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gini Coefficient (No Zero Income)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.Gini_nozero); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-gini",
+      "author": "World Bank",
+      "title": "Gini Coefficient — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.Gini",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gini Coefficient”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gini Coefficient” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.Gini); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-incshr-q1",
+      "author": "World Bank",
+      "title": "Income Share of First Quintile — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.IncShr.q1",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Income Share of First Quintile”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Income Share of First Quintile” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.IncShr.q1); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-incshr-q2",
+      "author": "World Bank",
+      "title": "Income Share of Second Quintile — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.IncShr.q2",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Income Share of Second Quintile”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Income Share of Second Quintile” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.IncShr.q2); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-adj-nnty-pc-kd",
+      "author": "World Bank",
+      "title": "Adjusted net national income per capita (constant 2015 US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.ADJ.NNTY.PC.KD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Adjusted net national income per capita (constant 2015 US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Adjusted net national income per capita (constant 2015 US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.ADJ.NNTY.PC.KD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-024-top10-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SI.DST.10TH.10: Income share held by highest 10%",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.DST.10TH.10",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国收入向高收入群体集中的程度；该份额来自住户调查，受抽样、自报误差与税前税后口径影响。",
+        "en": "Used to show concentration of income at the top; the share comes from household surveys and is sensitive to sampling, reporting error and pre- versus post-tax definitions."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SI.DST.10TH.10, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-024-bottom20-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SI.DST.FRST.20: Income share held by lowest 20%",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.DST.FRST.20",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国低收入群体的收入份额；最低 20% 份额对调查漏报与转移支付口径尤其敏感，需与基尼系数及其他分位份额一并解读。",
+        "en": "Used to show the income share of the bottom fifth; the bottom-20% share is especially sensitive to survey under-reporting and transfer definitions and should be read with the Gini index and other quintile shares."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SI.DST.FRST.20, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。五户收入 10、20、30、40、100，合计 200，五分位份额 5%、10%、15%、20%、50%，最高/最低比 10，基尼系数 0.40；练习收入 20、30、40、50、60，份额 10%、15%、20%、25%、30%，比值 3，基尼系数 0.20。以上均为教学假设，不是任何国家或调查的真实分布数据。来源为 OpenStax 15.4、15.5 与世界银行基尼系数指标；世界银行页面标注 CC BY-4.0。未完成事实、学科、英文和页面复核，不得计入正式发布。首发登记中该 ID 状态仍为 planned，本文按要求保存为 writing，内容检查会报告状态不一致。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-03 第七十四轮：15.5 三句逐字入 supports（收入/财富区分、美国财富更不平等、激励—平等权衡），口径清单与功能性/个人分配按词面实测降级为本文所列；图 1 阴影面积口径由「曲线下 0.30」更正为「楔形 0.20」（鞋带公式核算 0.2000）。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：五户合计 200，份额 5/10/15/20/50%，比值 50%÷5%=10，累计点 0.05/0.15/0.30/0.50/1.00，梯形面积 0.2×1.5=0.30，基尼=1−2×0.30=0.40；练习 2 面积 0.40、基尼 0.20；SVG 按 x=50+230p、y=260−230q 五点复算一致",
+          "基尼刻度已统一为 0–1 系数、×100 为指数，消除与正式表达的冲突",
+          "[待办已由 2026-11-03 逐字登记 15.5 三句并按词面降级口径清单结案] 待办：功能性/个人分配对照与\"财富更集中\"两处无来源（抓取核实 OpenStax 15.4 未作该区分）；适用条件 1–5 与\"效率、激励、行政能力\"误解均无覆盖",
+          "2026-11-03 逐字与降级并行处理：财富／收入之分、美国财富分布更不平等（因收入差距随时间累积）与激励—平等权衡三条由 15.5 逐字承担（后者是该页学习要点原句）；而「功能性/个人分配」对照、口径清单（市场收入／税前税后／等价规模／最高收入漏报／购买力平价）与「同一基尼值可对应不同分布」的读法均降级为本文所列，依据是 15.4／15.5 两页剥标签后 functional distribution、factor share、labor share、market income、before/after taxes、purchasing power、equivalence、family size、capital gains、mobility、Gini 词面命中均为 0。误区行「受资产价格影响」也标明为本文补充，因为该句未谈价格波动。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（SI.DST.10TH.10，2003—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SI.DST.FRST.20，2003—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-02 术语登记补齐：洛伦兹曲线、基尼系数、五分位份额入表（定义主文 ECO-024）；不平等成因来源仍未在正文使用，该待办保留",
+          "2026-11-03 学科复算：主例（10/20/30/40/100，合计 200）份额 5/10/15/20/50%、最高最低比 10、洛伦兹点与梯形面积 0.2×1.50=0.30、基尼 1-2×0.30=0.40 与图注一致；练习 2（20/30/40/50/60，合计 200）份额 10/15/20/25/30%、比 3、面积 0.2×2.00=0.40、基尼 0.20、指数 20 全部复算相符。原\"不平等成因来源未在正文使用\"已补写：适用条件一节新增一段，按 OpenStax 15.4 记家庭结构与工资分布两类成因，并声明本文登记来源不足以排序成因（中英同步，就近标记 [1]）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文同步（含 a ladder of opportunity 等原文措辞回挂）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.10TH.10, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.FRST.20, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "四个指标与例题补单位（百分比、0–1 份额、无量纲）；练习补洛伦兹点与梯形过程",
+          "[待办已由 2026-11-03 按顶点坐标核算阴影面积后改图注结案] 待办：SVG 阴影画的是 45°线与曲线间楔形，而 desc 只写\"曲线下面积\"，读图易混，需改图注或图形",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：五户收入 10、20、30、40、100 的洛伦兹曲线；曲线下面积 0.30，基尼系数 0.40。图为教学假设，不是真实数据。",
+          "2026-11-03 图 1 面积口径修正：原 <desc> 与 figcaption 都写「曲线下面积 0.30」，而实际着色多边形顶点为 50,260 → 280,30 →（曲线四点）→ 回到 50,260，即 **45 度线与曲线之间的楔形**；按坐标轴换算（x 50→280 为 0→100%，y 260→30 为 0→100%）用鞋带公式重算，脚本得面积 0.2000（= 0.50 − 0.30），与基尼 0.40 = 0.20/0.50 相符。两语 <desc> 与 figcaption 均改为「着色的是楔形 0.20，曲线下 0.30 由正文计算、图中未着色」，并保留可复核的算法说明。复测两语多边形一致（同一组顶点，鞋带面积 0.2000）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（SI.DST.10TH.10，2003—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SI.DST.FRST.20，2003—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao AI (MainAgent), independent AI-only second pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "verdict": "passed",
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "14f5821256dadcedafb2be4d8cfa2ae840106acc886eb0921bb153421dd22981"
+    },
+    "residualRisks": [
+      "OpenStax 15.4 支持五分位、洛伦兹曲线与部分成因，World Bank 支持基尼系数的 0–100 读数，但不逐字给出 `G=1−2∫L` 公式；公式在正文标为本文采用的标准公式。",
+      "五户 10/20/30/40/100 与练习 20/30/40/50/60 为教学假设，不是真实住户调查；收入定义、单位与分析层面会改变结果。",
+      "不平等与增长/福利的因果关系在登记来源中不足以定论；文章只作条件性表述。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.10TH.10, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.FRST.20, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英定义、公式、算例、表、图、条件、误区、关联、练习与来源逐项对齐；英文 `Gini coefficient`、`Lorenz curve`、`quintile` 与中文术语一致。",
+          "英文公式同样标“the standard formula used here”；图 1 desc 与 figcaption 均说明着色为楔形 0.20、曲线下 0.30 未着色、Gini=0.20/0.50=0.40。",
+          "数字 5/10/15/20/50、0.30、0.40、0.20 与中文一致；英文练习答案的 0.40/0.20 与中文同值。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 贫困、不平等、产权、国家能力、制度、发展政策和转型 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.10TH.10, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.FRST.20, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.10TH.10, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.FRST.20, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

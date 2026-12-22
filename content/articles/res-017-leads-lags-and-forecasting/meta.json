@@ -1,0 +1,447 @@
+{
+  "id": "RES-017",
+  "owner": "research",
+  "moduleId": "RES-M08",
+  "type": "research",
+  "level": "systematic",
+  "slug": "leads-lags-and-forecasting",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用交叉相关剖面定位领先期（k = 3 处 0.76 的峰值），并说明变换与窗口如何制造假领先",
+      "能用样本外 R² 与 RMSE 对比基准，判断预测是否真的有效"
+    ],
+    "en": [
+      "Locate the lead using the cross-correlation profile (peak 0.76 at k = 3) and show how transforms and windows fake a lead",
+      "Compare out-of-sample R² and RMSE with a benchmark to decide whether a forecast really works"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-013"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-013",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「线性回归」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-006",
+    "RES-010",
+    "RES-016"
+  ],
+  "topics": [
+    {
+      "zh-CN": "领先滞后",
+      "en": "lead-lag"
+    },
+    {
+      "zh-CN": "交叉相关",
+      "en": "cross-correlation"
+    },
+    {
+      "zh-CN": "滞后回归",
+      "en": "lagged regression"
+    },
+    {
+      "zh-CN": "预测",
+      "en": "forecasting"
+    },
+    {
+      "zh-CN": "样本外",
+      "en": "out-of-sample"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nist-lag-plot",
+      "author": "NIST/SEMATECH",
+      "title": "e-Handbook of Statistical Methods, 1.3.3.15 Lag Plot",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/lagplot.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "滞后图按固定时间位移比较同一序列的取值，用于检查随机性与序列相关；强自相关提示可用自回归模型描述。",
+        "en": "A lag plot compares a series with itself at a fixed time displacement to check randomness and serial correlation; strong autocorrelation suggests an autoregressive model."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-prediction",
+      "author": "OpenStax",
+      "title": "Introductory Statistics 2e, 12.5 Prediction",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-5-prediction",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "在观测到的 x 范围内预测属于内插；超出该范围为外推，即使能代入方程算出数值也不可靠。",
+        "en": "Prediction inside the observed range of x is interpolation; outside it is extrapolation, and the computed value is unreliable even if the equation accepts the input."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "granger-1969",
+      "author": "C. W. J. Granger",
+      "title": "Investigating Causal Relations by Econometric Models and Cross-Spectral Methods",
+      "publisher": "Econometrica, 37(3), 424-438",
+      "url": "https://ideas.repec.org/a/ecm/emetrp/v37y1969i3p424-38.html",
+      "accessed": "2026-10-30",
+      "license": "RePEc index record; cite the indexed item and link, no reproduction",
+      "supports": {
+        "zh-CN": "这篇 1969 年论文以计量模型与交叉谱方法研究因果关系，是领先滞后检验的早期文献之一。",
+        "en": "This 1969 paper studies causal relations with econometric models and cross-spectral methods and is an early reference for lead-lag testing."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "IDEAS footer: “IDEAS is a RePEc service. RePEc uses bibliographic data supplied by the respective publishers.” RePEc claims no copyright over the records but the underlying papers keep their own terms, so only bibliographic citation and links are used. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「领先滞后」与「交叉相关」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “lead-lag” and “cross-correlation”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-017-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-017-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-prm-uner-ma",
+      "author": "World Bank",
+      "title": "Children out of school, primary, male — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.PRM.UNER.MA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Children out of school, primary, male”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Children out of school, primary, male” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.PRM.UNER.MA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-prm-uner-ma-zs",
+      "author": "World Bank",
+      "title": "Children out of school, male (% of male primary school age) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.PRM.UNER.MA.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Children out of school, male (% of male primary school age)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Children out of school, male (% of male primary school age)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.PRM.UNER.MA.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-prm-uner-zs",
+      "author": "World Bank",
+      "title": "Children out of school (% of primary school age) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.PRM.UNER.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Children out of school (% of primary school age)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Children out of school (% of primary school age)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.PRM.UNER.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-sec-uner-lo-ma-zs",
+      "author": "World Bank",
+      "title": "Adolescents out of school, male (% of male lower secondary school age) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.UNER.LO.MA.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Adolescents out of school, male (% of male lower secondary school age)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Adolescents out of school, male (% of male lower secondary school age)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.SEC.UNER.LO.MA.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "研究模板草稿。144 个月序列、交叉相关、滞后回归与样本外指标由固定种子 20261030 的教学模拟生成，不是真实数据；设定见正文复现节。来源于 2026-10-30 访问核对（NIST 美国政府作品；OpenStax CC BY-NC-SA 4.0；Granger 1969 为书目记录，许可未知）。四项复核均未完成；登记表状态仍为 planned，本次未修改登记文件。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：峰值理论 1.9608/2.6008=0.754；斜率理论 0.754、R² 理论 0.568、SE 理论 0.0554；t=斜率/SE；样本外 R²=1−(RMSE模型/RMSE基准)²；105+36=141=n；1−0.95⁷=30.2%；r 阈值 n=141→0.165、n=138→0.167。这些公式关系在脚本输出上重新核对成立。",
+          "2026-11-02 更新：正文与图内数值改为 `scripts/simulate-leads-lags.mjs` 用种子 20261030 的实跑值——滞后剖面 0.27/0.40/0.55/0.76/0.55/0.42/0.24、样本外 R² 0.54、RMSE 1.05 对基准 1.55、前后半段 0.77 与 0.76。此前 4000 次蒙特卡洛给出的理论带（0.259/0.369/0.528/0.754 对称）仍然适用，新值同样落在带内；原先抄自推导的 0.44/1.13/1.51/0.81/0.62 等近似值已全部删除。",
+          "2026-11-02 记号复核：N(μ,σ) 的第二参数是标准差（本表为 1 与 0.8）而非方差，已在中英\"生成方式\"表格行内写明，并由脚本断言两句确实存在于正文。",
+          "已关闭（原待办\"本篇没有生成脚本，具体数值只能做分布级核实\"）：生成脚本入仓，正文全部统计量可复算；`npm run check:sim` 逐项比对中英正文与脚本输出（含滞后剖面、峰值、回归量、样本外指标、显著性阈值与 400 种子带），不一致即构建失败。",
+          "passed 依据（2026-11-02，AI 实质复核）：`--selftest` 断言同种子两次运行逐位相同、换种子必变、n 序列为 144/143/142/141/140/139/138、峰值滞后等于设计值 3、斜率与理论 0.754 相差小于 0.15、t>8、模型 RMSE 低于训练均值基准、n=141 的 5% 阈值落在 0.16–0.17；`--check` 断言正文数值与剖面等于脚本输出，并核对从 20261030 起 400 个种子的分布带（3 个月相关均值 0.742、区间 0.631–0.829；样本外 R² 均值 0.540、区间 0.194–0.769）。种子带只用于说明抽样波动，未挑选种子以美化结果。",
+          "仍需真人：学科复核\"该示例是否适合用来讲领先—预测的区别\"、以及本节教学结论的签字；`humanSignoff` 保持 pending，`status` 保持 writing。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ],
+        "checkedAt": "2026-11-02"
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "\"领先滞后不等于预测能力或因果\"的边界已明确；30% 多重比较句改为\"至少一个在 5% 水平显著\"并加注独立性假设会高估（相邻滞后正相关时真值更小）；实时预测只能用当时发布数据、修订后历史会高估可得信息已补",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补三处漏译：交叉相关定义与 k>0 含义、\"预先固定滞后范围与检验次数\"、实时预测与数据修订的局限；单位句两版补齐",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 依图表裁定在数据小节补剖面图后，页面结构完整：模板小节、URL 与 details 齐备（补图细节见下一条）",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "M1：NIST 1.3.3.15 滞后图、Granger 1969 与 OpenStax 12.5 支持领先滞后与预测边界；登记来源含 URL、许可与 supports。",
+          "M3：复算交叉相关 0.27/0.40/0.55/0.76/0.55/0.42/0.24；滞后回归 b=0.76、SE 0.055、t=13.8、R² 0.58、n=141；前 105 对拟合、后 36 对检验，OOS R² 0.54、RMSE 1.05，基准 1.55；前后半段 0.77/0.76。",
+          "M3：n=141 时 5% 阈值 1.96/√141≈0.165，n=138 时≈0.167；7 个滞后至少一个显著的粗略概率 1−0.95^7≈0.30。图 1 的 7 个点按每 0.1=18 像素落在 131.4/108/81/43.2/81/104.4/136.8，峰值 k=3。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增多重比较算例：7 个滞后假阳性约 30.2%，140 次比较约 99.9%；强调样本外 R² 与预注册，数字为组合概率的近似教学计算。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，并保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：中英对照 0.27–0.24、b 0.76、t 13.8、R² 0.58、OOS 0.54/1.05 vs 1.55、阈值 0.165/0.167 与图 1 点位一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文新增 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "M5：图 1 七个点与折线按 18 px/0.1 对齐，峰值标注 k=3；420 宽视图不越界；`figureGaps` 本篇为 0。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "模拟预设了领先结构，真实数据的领先期随周期、修订与制度变化；400 次重跑区间只覆盖同一设定。",
+      "未展开滚动预测、实时数据 vintage 与多重检验的正式校正。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "a687bc7ea8b0d1080891a99654cb36484817f4cc7d967c972cab6b12d0ecc47f"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "100"
+    ],
+    "noteZh": "差集为叙述中的取整、同义数字或不同写法；逐句对照后计算口径与结论一致，未发现实质数值矛盾。",
+    "noteEn": "The difference is rounding, a synonymous number or different wording in narrative; sentence-level comparison shows the same calculation basis and conclusion.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

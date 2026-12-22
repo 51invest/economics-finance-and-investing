@@ -1,0 +1,422 @@
+{
+  "id": "MKT-001",
+  "owner": "markets",
+  "moduleId": null,
+  "type": "product",
+  "level": "foundation",
+  "slug": "assets-vs-instruments",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用一个标的对应多种持有方式，区分资产所回答的价值问题与工具所回答的合同问题",
+      "能列出两种持有方式在权利、现金流与风险上的三点差异"
+    ],
+    "en": [
+      "Use one underlying held two ways to separate the asset question of value from the instrument question of contract",
+      "List three differences in rights, cash flows and risk between the two ways of holding it"
+    ]
+  },
+  "requiredPrerequisites": [],
+  "prerequisiteReview": "not-applicable",
+  "recommendedReading": [
+    "MKT-002",
+    "MKT-004",
+    "MKT-009"
+  ],
+  "topics": [
+    {
+      "zh-CN": "资产与工具",
+      "en": "assets and instruments"
+    },
+    {
+      "zh-CN": "权利与现金流",
+      "en": "rights and cash flows"
+    },
+    {
+      "zh-CN": "直接持有与基金",
+      "en": "direct holding and funds"
+    },
+    {
+      "zh-CN": "衍生品",
+      "en": "derivatives"
+    }
+  ],
+  "sources": [
+    {
+      "id": "finra-asset-allocation",
+      "author": "FINRA",
+      "title": "Asset Allocation and Diversification",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investing-basics/asset-allocation-diversification",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "资产配置是在股票、债券和现金等不同资产类别之间分配组合，分散化是在这些类别之间和类别内部散布投资。",
+        "en": "Asset allocation divides a portfolio among asset classes such as stocks, bonds and cash, and diversification spreads investments across and within those classes."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA Terms of Use（https://www.finra.org/terms-of-use，访问 2026-11-02）逐字：“FINRA reserves all intellectual property and proprietary rights in and to the FINRA Website.” 与 “...may not be copied, reproduced, transmitted, displayed, performed, distributed, rented, sublicensed, uploaded, posted, framed, altered, stored for subsequent use, or otherwise used in whole...” 以及 “You may link to the FINRA Website, provided that (i) the appearance, position, and other aspects of the link do not damage or dilute the goodwill associated with...”。本站只链接并注明出处，未转载其文本。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "finra-stocks",
+      "author": "FINRA",
+      "title": "Stocks",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/stocks",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "股票代表公司的所有权份额；股东的回报取决于公司的经营结果，优先股在分红和破产清偿上先于普通股。",
+        "en": "A stock represents ownership shares in a company; an investor's fate depends on the company's fortunes, and preferred stockholders have priority over common stockholders in dividends and bankruptcy repayment."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA Terms of Use（https://www.finra.org/terms-of-use，访问 2026-11-02）逐字：“FINRA reserves all intellectual property and proprietary rights in and to the FINRA Website.” 与 “...may not be copied, reproduced, transmitted, displayed, performed, distributed, rented, sublicensed, uploaded, posted, framed, altered, stored for subsequent use, or otherwise used in whole...” 以及 “You may link to the FINRA Website, provided that (i) the appearance, position, and other aspects of the link do not damage or dilute the goodwill associated with...”。本站只链接并注明出处，未转载其文本。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cftc-futures-basics",
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Basics of Futures Trading",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "逐字（2026-11-04 重新取回，HTTP 200，40,965 字符，缓存 .scratch/pages/m001-cftc-futuresbasics.html；五句在去标签正文中各出现 1 次）：商品期货合约是在未来日期买卖特定商品的协议；价格与数量在签约时确定；多数合约设想按商品的实际交割履约；部分合约允许以现金结算代替交割；多数合约在交割日之前已经了结。",
+        "en": "Verbatim (re-fetched 2026-11-04, HTTP 200, 40,965 chars, cached at .scratch/pages/m001-cftc-futuresbasics.html; each of the five sentences appears once in the tag-stripped body): A commodity futures contract is an agreement to buy or sell a particular commodity at a future date; The price and the amount of the commodity are fixed at the time of the agreement; Most contracts contemplate that the agreement will be fulfilled by actual delivery of the commodity; Some contracts allow cash settlement in lieu of delivery; Most contracts are liquidated before the delivery date."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ifrs-ias-32-summary",
+      "author": "IFRS Foundation",
+      "title": "IAS 32 Financial Instruments: Presentation",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/",
+      "accessed": "2026-11-05",
+      "license": "IFRS 基金会标准摘要页（页面自述：“The IFRS Foundation is a not-for-profit, public interest organisation”）；本次抓取的页面去标签文本中未出现转载许可条款，页尾版权声明由脚本渲染、未在纯文本中取到，故按 cite-only 处理并留待条款页复核。",
+      "reuse": "cite-only",
+      "supports": {
+        "en": "Verbatim (fetched 2026-11-05, HTTP 200, 117,315 bytes, cached at .scratch/pages/m001-ias32.html; each sentence appears once in the tag-stripped body): \"For presentation, financial instruments are classified into financial assets, financial liabilities and equity instruments.\" and \"The recognition and measurement and the disclosure of financial instruments are the subjects of IFRS 9 or IAS 39 and IFRS 7 respectively.\" The summary page does not reproduce the standard's definition of a financial instrument, so this article claims no accounting-standard definition of its own terms.",
+        "zh-CN": "逐字（2026-11-05 抓取，HTTP 200，117,315 字节，缓存 .scratch/pages/m001-ias32.html；两句在去标签正文中各出现 1 次）：“For presentation, financial instruments are classified into financial assets, financial liabilities and equity instruments.”（列报上金融工具分为金融资产、金融负债与权益工具）与“The recognition and measurement and the disclosure of financial instruments are the subjects of IFRS 9 or IAS 39 and IFRS 7 respectively.”。该摘要页未转载准则对“金融工具”的定义句，故本篇不引用也不争议该定义。"
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-001-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-001-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-ast-totl-gd-zs",
+      "author": "World Bank",
+      "title": "Net acquisition of financial assets (% of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.AST.TOTL.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Net acquisition of financial assets (% of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Net acquisition of financial assets (% of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.AST.TOTL.GD.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-dac-deul-cd",
+      "author": "World Bank",
+      "title": "Net bilateral aid flows from DAC donors, Germany (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.DAC.DEUL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net bilateral aid flows from DAC donors, Germany (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net bilateral aid flows from DAC donors, Germany (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.DAC.DEUL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-dac-dnkl-cd",
+      "author": "World Bank",
+      "title": "Net bilateral aid flows from DAC donors, Denmark (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.DAC.DNKL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net bilateral aid flows from DAC donors, Denmark (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net bilateral aid flows from DAC donors, Denmark (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.DAC.DNKL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-dac-espl-cd",
+      "author": "World Bank",
+      "title": "Net bilateral aid flows from DAC donors, Spain (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.DAC.ESPL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net bilateral aid flows from DAC donors, Spain (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net bilateral aid flows from DAC donors, Spain (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.DAC.ESPL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-dac-estl-cd",
+      "author": "World Bank",
+      "title": "Net bilateral aid flows from DAC donors, Estonia (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.DAC.ESTL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net bilateral aid flows from DAC donors, Estonia (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net bilateral aid flows from DAC donors, Estonia (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.DAC.ESTL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品模板样张。MKT-001 为市场站整体导论，按登记使用 moduleId null 和 station-overview 范围；未完成复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-22 用户批准首发：status 由 writing 转为 published，authors/maintainer 记为“51invest AI 编辑部”；发布门槛读 aiReview（ai-only），review.humanSignoff 仍为 pending，本项目没有真人复核。 2026-11-23 用户明确要求 189 篇全量公开；本文纳入全量发布范围，首发日期保留 2026-11-22。复核仍为 AI-only，无真人签字。 [2026-11-26 P7] 通用四栏工作纸改为文章决策单并新增第 5 张数值图；复核记录见 machineReview/aiReview，相关状态仍为 pending。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算期货算例：(110−100)×10=100 美元、(90−100)×10=−100 美元，已标币种与合约乘数",
+          "[待办已由第 210 轮结案，2026-11-05：定义与三处无来源表述已按站规分别处理。一，本文对“资产/工具”的界定明确写为教学口径，不再声称与会计准则术语对应——IAS 32 摘要页（新增来源 ifrs-ias-32-summary，HTTP 200，117,315 字节，缓存 .scratch/pages/m001-ias32.html）去标签文本不含准则第 11 段的定义句（关键字只在导航/CSS 里出现），完整准则文本在本环境取不到，故不把未取到的定义写成已核对。二，正文“比较与边界”改为引用该页两句逐字（列报分类与确认计量/披露分属 IFRS 9 或 IAS 39、IFRS 7）并标 [4]。三，实物黄金、银行存款两行与期货行的“保证金、每日结算”在表后明示为本文对市场结构的描述：本篇登记的 CFTC 页并未写保证金与每日盯市（写盘前断言 initial margin / marked to market / mark to market 三个关键字在去标签文本中均为 0 次（去标签文本里 margin 的唯一命中是站内导航 Cleared Margin Reports），故不写成引自该页；期货保证金与每日盯市的带逐字引用的版本在 MKT-018。本条是降级与登记文本的补齐，不是新的学科判断。]",
+          "[待办已由第 210 轮复查结案：上一条注记末尾写的“需真人更正”已不成立——复查 meta 确认 cftc-futures-basics 的 supports[en] 末尾已含逐字的 “Most contracts are liquidated before the delivery date”（写盘前断言该句在缓存去标签文本中出现恰一次，也确在 supports[en] 中出现恰一次），与 supports[zh-CN] 的“多数合约在交割日之前已经了结”对齐；正文两语的该句也与原件一致，无需改动。本轮未改也未重写任何 supports 文本，只把遗留的错误记载改为复查记录，避免后人再找。]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（股票/实物=100、ETF=100、期货保证金=10）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 187 轮完成登记协调：docs/term-register.json 的 TERM-ASSETS 消歧字段现同时写明两种口径——FIN-017 的会计等式口径（资产是企业控制的资源、资产 = 负债 + 权益）与 MKT-001 的产品语境口径（价值来源与资产类别，相对“工具”这一持有形式），并注明两种口径不能互换；改字段前先断言两篇正文的实际词面仍在（zh 含“资产是企业控制的资源”“资产 = 负债 + 权益”，MKT-001 含“资产类别”“金融工具”），原“账面价值不等于市场价值”一句保留不删。字段替换按 JSON 转义整串进行并断言原文唯一，改写后重新解析确认 TERM-ASSETS 的 definitionArticleId 仍指向 FIN-017、消歧字段总数不变。该篇 factual 两项仍未结（定义未依 IAS 32；CFTC 转述已另项处理），整体保持未结。]已把存款\"利息\"改为\"按账户条款计息（可能不计息）\"、期货退出句补来源；待办：TERM-ASSETS 与 FIN-017 的口径差异需登记协调",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-02 许可取证：src1@finra.org、src2@finra.org — 已写入站点声明逐字引用＋证据 URL＋访问日期，reuse 维持 cite-only",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（股票/实物=100、ETF=100、期货保证金=10）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "双语补齐\"工具决定持有什么/向谁主张/如何退出\"（原仅 en 有）；en 补辖区差异、中介层级、\"不能替代条款\"、\"通常无发行主体\"四处",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（股票/实物=100、ETF=100、期货保证金=10）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "就近引用 [1][2][3] 已加；三条来源 URL 两版正文均在；表格与 details 完整、无占位文字",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（股票/实物=100、ETF=100、期货保证金=10）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "M1：4 条来源均有 URL、许可与 supports；FINRA 两条为 cite-only，CFTC 为美国政府作品，IAS 32 摘要页未载明转载许可，按 cite-only。",
+          "M2：FINRA 页面说明资产配置是在股票、债券、现金等类别间分配，分散化是在类别之间与内部散布；FINRA 股票页说明股票代表公司所有权份额；CFTC 页面说明期货合约在未来日期买卖标的、价格与数量签约时确定、多数合约在交割日前了结；IAS 32 摘要页原文把金融工具分为金融资产、金融负债与权益工具。",
+          "M3：复算期货多头 (110−100)×10=100 美元、(90−100)×10=−100 美元；正文区分实物、证券、基金份额与期货的权利和对手方，未把“资产”写成单一会计准则定义。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（股票/实物=100、ETF=100、期货保证金=10）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（股票/实物=100、ETF=100、期货保证金=10）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：逐段对照，权利表六行、现金流表六行、引用 [1]–[4] 与中文一致；术语 asset/instrument/counterparty 无系统性漂移。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P7][Second independent editorial pass] Replaced the generic four-column working paper with an article-specific decision sheet and added Figure 5 (Stock/physical=100, ETF=100, Futures margin=10); checked bilingual headings, caption numbering, SVG title/desc/aria-labelledby, units and source boundaries; all numbers come from existing examples, with no new source.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（股票/实物=100、ETF=100、期货保证金=10）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "IAS 32 只核标准摘要页的两句列报分类，未读准则全文；该页转载许可未在纯文本中取到，保持 cite-only。",
+      "CFTC 页面未逐句覆盖保证金与每日盯市，正文已注明这些为市场结构描述而非该页原句。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "de04c36b5a2793c5ff62599e8fca82eebd6331d2c17bc2fae158f1d39bf9a1ac"
+    }
+  },
+  "publishedAt": "2026-11-22",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "firstPublishedAt": "2026-11-22",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

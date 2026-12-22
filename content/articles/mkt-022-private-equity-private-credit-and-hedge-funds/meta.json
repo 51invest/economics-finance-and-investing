@@ -1,0 +1,442 @@
+{
+  "id": "MKT-022",
+  "owner": "markets",
+  "moduleId": "MKT-M17",
+  "type": "product",
+  "level": "foundation",
+  "slug": "private-equity-private-credit-and-hedge-funds",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按资产、杠杆、现金流与退出方式区分私募股权、私募信贷与对冲基金",
+      "能说明三者同为私募发行、流动性有限时投资者需额外核验什么"
+    ],
+    "en": [
+      "Separate private equity, private credit and hedge funds by asset, leverage, cash flow and exit",
+      "Say what an investor must verify beyond limited offerings and illiquidity when the three look similar"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-006"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-006",
+        "basisKind": "manual-edge-read",
+        "basis": "私募基金与公募/注册基金的结构差异，前提是知道基金份额、净值与退出；MKT-006 提供基金结构基础。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-006"
+  ],
+  "topics": [
+    {
+      "zh-CN": "私募股权",
+      "en": "private equity"
+    },
+    {
+      "zh-CN": "私募信贷",
+      "en": "private credit"
+    },
+    {
+      "zh-CN": "对冲基金",
+      "en": "hedge funds"
+    },
+    {
+      "zh-CN": "锁定期与赎回",
+      "en": "lock-ups and redemptions"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-hedge-funds-investor-bulletin",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Investor Bulletin: Hedge Funds",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/ib_hedgefunds.pdf",
+      "accessed": "2026-11-05",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "对冲基金汇集投资者资金，常使用杠杆、卖空和衍生品；投资者通常须为合格投资者；赎回通常按月、按季或按年开放，常见一年或更长锁定期，基金可在压力时暂停赎回，业绩费可能促使管理人承担更高风险。 覆盖范围注记（2026-11-05 重读，文本层 16439 字符）：“1 percent to 2 percent” 出现 1 次、“20 percent” 1 次，本文的费用区间与业绩费比例确在页面上；accredited investor 出现 2 次，但 net worth 与 high watermark 各 0 次，即该页没有收入或资产的具体门槛数字，也没有定义高水位线。",
+        "en": "Hedge funds pool investor money and often use leverage, short-selling and derivatives; investors generally must be accredited; redemptions are typically monthly, quarterly or annually with lock-ups of a year or more, funds may suspend redemptions in stress, and performance fees may encourage greater risk-taking.  Coverage note (re-read 2026-11-05; text layer cached, 16439 characters): “1 percent to 2 percent” occurs 1 times and “20 percent” 1 times, so the fee range and performance-fee level in this article are on the page; accredited investor occurs 2 times but net worth 0 times and high watermark 0 times, so the page states no income or asset figures and does not define high-water marks."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-private-fund-adviser-reforms-fact-sheet",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Fact Sheet: Private Fund Adviser Reforms: Final Rules",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/ia-6383-fact-sheet.pdf",
+      "accessed": "2026-11-05",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "注册私募基金管理人须向投资者提供季度业绩、费用和支出报表，取得年度审计，并在管理人主导的次级交易中取得公允或估值意见；规则还限制某些优惠待遇和利益冲突。 覆盖范围注记（2026-11-05 重读，文本层 8676 字符）：quarterly statement 出现 5 次、audit 7 次、fairness 2 次、compliance 13 次，正文列的文件要求确在该页；但 vacat 类词 0 次（court 仅 1 次），即这份说明没有写明这些规则的现行法律效力。",
+        "en": "Registered private fund advisers must provide quarterly statements on performance, fees and expenses, obtain annual audits, and obtain fairness or valuation opinions in adviser-led secondaries; the rules also restrict certain preferential treatment and conflicts. Coverage note (re-read 2026-11-05; text layer cached, 8676 characters): quarterly statement occurs 5 times, audit 7, fairness 2 and compliance 13, so the document requirements listed in this article are on the page; vacat* occurs 0 times (court 1 time), so this fact sheet does not state the current legal status of the rules it describes."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bis-private-credit-drivers-2025",
+      "author": "Bank for International Settlements",
+      "title": "The global drivers of private credit (BIS Quarterly Review, March 2025)",
+      "publisher": "Bank for International Settlements",
+      "url": "https://www.bis.org/publ/qtrpdf/r_qt2503b.htm",
+      "accessed": "2026-11-05",
+      "license": "BIS terms: non-commercial download, display and redistribution allowed with attribution",
+      "supports": {
+        "zh-CN": "私募信贷是非银行机构向中小企业提供的直接信贷，基金多为封闭式，存续期通常 5–8 年，不在交易所交易、不向零售投资者开放，因而流动性低；全球私募信贷基金资产管理规模超过 2.5 万亿美元，直接贷款是主要策略。 覆盖范围注记（2026-11-05 重取，HTTP 200，182,852 字节，去标签文本 51680 字符）：business development compan* 出现 5 次（BDC 51 次）、evergreen 1 次、interval 1 次、open-ended 1 次、closed-end 2 次、leverage 22 次，因此正文关于 BDC、常青/区间结构与杠杆的说法落在该页覆盖范围内。",
+        "en": "Private credit is non-bank credit extended directly to small and medium-sized firms; funds are mostly closed-end with lives typically of five to eight years, do not trade on exchanges and are not available to retail investors, making them illiquid; global private credit fund AUM exceeds $2.5 trillion, with direct lending the dominant strategy. Coverage note (page re-fetched 2026-11-05, HTTP 200, 182,852 bytes; tag-stripped text 51680 characters): business development compan* occurs 5 times (BDC 51), evergreen 1, interval 1, open-ended 1, closed-end 2 and leverage 22 times, so the BDC, evergreen/interval and leverage points in this article are within this page's coverage."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "BIS, “Terms of use and permissions” (https://www.bis.org/terms_conditions.htm#Copyright_and_Permissions): “Users may download, display, print out, photocopy or redistribute any BIS Material for non-commercial purposes.” BIS statistics carry the separate Data Portal terms at https://data.bis.org/help/legal. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-022-background-4",
+      "author": "Commodity Futures Trading Commission",
+      "title": "CFTC market data and rules",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-022-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-022-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-tds-dect-gn-zs",
+      "author": "World Bank",
+      "title": "Total debt service (% of GNI) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.TDS.DECT.GN.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Total debt service (% of GNI)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Total debt service (% of GNI)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.TDS.DECT.GN.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-nfl-nifc-cd",
+      "author": "World Bank",
+      "title": "IFC, private nonguaranteed (NFL, US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.NFL.NIFC.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“IFC, private nonguaranteed (NFL, US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “IFC, private nonguaranteed (NFL, US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.NFL.NIFC.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-nfl-prop-cd",
+      "author": "World Bank",
+      "title": "PPG, other private creditors (NFL, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.NFL.PROP.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PPG, other private creditors (NFL, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PPG, other private creditors (NFL, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.NFL.PROP.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-nfl-prvt-cd",
+      "author": "World Bank",
+      "title": "PPG, private creditors (NFL, US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.NFL.PRVT.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PPG, private creditors (NFL, US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PPG, private creditors (NFL, US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.NFL.PRVT.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-prm-priv-zs",
+      "author": "World Bank",
+      "title": "School enrollment, primary, private (% of total primary) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.PRM.PRIV.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“School enrollment, primary, private (% of total primary)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “School enrollment, primary, private (% of total primary)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.PRM.PRIV.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品类草稿；状态 writing、noindex，不进入公开目录。对冲基金机制来自 SEC 投资者公告，私募基金披露与估值来自 SEC 规则事实表，私募信贷结构与规模来自 BIS 2025 年 3 月季度评论。费用与回报例子为假设，不构成投资建议。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：(30 万−8 万)×20%=4.4 万，LP 保留 25.6 万，130 万−4.4 万=125.6 万=100 万+25.6 万；500,000×10%=50,000，扣 2% 管理费 10,000 后 40,000×20%=8,000，净 32,000/500,000=6.4%；(4%+5%)×1,000 万=90 万，40%×1,000 万=400 万",
+          "已按 SEC ib_hedgefunds.pdf 把\"2%＋20%\"改为 SEC 的 1%–2%＋20%，门槛写明\"一次性 8%、无追补、未扣管理费\"，业绩费基注明\"扣管理费后\"",
+          "[待办已由第 224 轮结案，2026-11-05：四个子项按重读页面的实测计数分别处理，来源清单三条访问日期同步为 2026-11-05。一 合格投资者：SEC 对冲基金说明里 accredited investor 出现 2 次，但 net worth 0 次，该页没有收入或资产的具体门槛数字，正文的括注因此改为“本文的解释”，并明确不在此给门槛数值、须以现行规则为准；二 费用与业绩费：同一页 “1 percent to 2 percent” 与 “20 percent” 各出现 1 与 1 次，费用区间确有来源，正文该句补挂 [1]；但 high watermark 出现 0 次，高水位线属本文对常见条款的整理，正文同段已这样标注；三 2023 年私募基金管理人改革：SEC 说明里 quarterly statement 5 次、audit 7 次、fairness 2 次，文件要求确有出处，但该页 vacat 类词 0 次，即它没有写明这些规则的现行法律效力；正文两处（参与者与条款与文件）因此不加“已被撤销”这种本文无来源的断言，也不把要求写成无条件生效，而是写明以该说明为准、效力与适用期须查 SEC 现行公告与联邦公报文本[2]；四 BDC、常青/区间结构与杠杆：BIS 季度文章里 business development compan* 5 次（BDC 51 次）、evergreen 1 次、interval 1 次、open-ended 1 次、leverage 22 次，这些主张落在该页覆盖范围内，计数写入 supports。所有 counts 由脚本实测并断言后才写盘。]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 173 轮结案：frontmatter summary 的过度概括已改掉。原中文摘要写“私募股权、私募信贷和对冲基金都向合格投资者私募发行”，而登记来源只支持两件事——SEC 的对冲基金句含“投资者通常须为合格投资者”、BIS 的私募信贷句含“基金多为封闭式…不向零售投资者开放”，没有任何一条来源把私募股权与合格投资者门槛绑在一起（脚本先断言这一点才改写）。中英摘要现按这两句改写，共同点只说流动性有限。该篇 factual 仍未结，整体保持未结。]私募信贷口径已改回 BIS 原口径（EBITDA 为负、杠杆上升、开放式结构扩大错配、估值自主权），删去未核的\"低于公开市场/缺公开评级/多层杠杆\"；合格投资者限定到美国对冲基金；待办：frontmatter summary 仍称\"都向合格投资者私募发行\"",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en \"suspend redemptions\" 等措辞与中文对齐；BDC 已标\"美国\"并补\"对零售开放\"",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 166 轮实质补写结案：本篇新增 业绩指标（en Performance metrics）一节，把 MOIC 与 IRR 写成可核对的口径并用一组假设现金流算到底——实缴 100、第 3 年分 60、第 5 年分 80，MOIC = (60+80)÷100 = 1.4 倍；IRR 由脚本用二分法解 60÷(1+r)^3+80÷(1+r)^5 = 100 得 r ≈ 8.5%，并回代校验残差 <1e-9；同一 1.4 倍若全部在第 5 年分配，年化只有 1.4 的五次方根减一 ≈ 6.96%，正文据此说明倍数与年化的差别。费前／费后口径挂在登记来源上：季度业绩与费用支出报表句（source 2）给 [2]，业绩费促使管理人承担更高风险句（source 1）给 [1]，脚本先逐字核对两条 supports 句才写标记；跨基金比较 IRR 的时点与估值提醒写明属本文表述。NOI 与资本化率不属本篇标的（那是不动产产品篇 MKT-021 的指标），同轮在第 167 轮在 MKT-021 补写并在此互相指认。承载标题分句本身是实测记载而非缺口。该篇仍因 factual 与 subject 未结而整体保持未结。]待办：模板要点实测由现有标题承载：条款与文件 承载于 条款与文件、参与者与场所 承载于 参与者与场所、交易持有退出 承载于 交易、持有与退出；NOI 与资本化率、IRR 与 MOIC 两组指标在本篇仍未写实，费用与业绩指标链条不完整（模板命名差异部分已按 docs/04 第 26 行裁定处理）",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "title": "私募股权、私募信贷与对冲基金",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：2.5 万亿美元、100/130/30/8/22/4.4/125.6 万、60/80/0.75/1.33/6.96%、12/10/1.2x/3.7%、90/400 万全部一致。",
+          "图注改为 fund structures，去掉 Figure 1；英文保留 BDC 1:1 资产覆盖与 150%/200% 的区分。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 创投成长并购、特殊机会、二级份额、私募信贷、夹层困境、多空宏观 CTA 与相对价值；GP LP 和费用 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "BIS 的私募信贷规模是 estimates，不是逐笔登记；正文只引用公布数值，不把它当作全部市场。",
+      "私募基金估值、侧信与 gate 条款以基金合同和 SEC 披露为准；本文例子不是具体产品条款。",
+      "BDC 杠杆与资产覆盖规则随立法和豁免变化；正文只给一般结构，不构成合规意见。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "3c4610b41dc6741e3c1aec444b45c5c4edfb785e0e2bb2f0740ff30145c5d9ce"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

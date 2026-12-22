@@ -1,0 +1,862 @@
+                                                                                                      Index Methodology
+
+MSCI Mexico ESG
+Select Focus Index
+Methodology
+
+November 2024
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.
+                                                         MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                       2024
+
+Contents
+
+1. Introduction ..........................................................................................................3
+2. Constructing the MSCI Mexico ESG Select Focus Index ........................................4
+
+   2.1 Defining the Security Level Carbon Exposure ......................................................... 4
+      2.1.1 Greenhouse Gas Emissions .................................................................................. 4
+      2.1.2 Potential Carbon Emissions from Fossil Fuels.................................................... 4
+
+   2.2 Defining the Business Exclusion Criteria................................................................. 5
+   2.3 Defining the Optimization Constraints .................................................................... 5
+
+      2.3.1 ESG Optimization ................................................................................................... 5
+      2.3.2 Capping Optimization ............................................................................................ 5
+   2.4 Determining the Optimized Portfolio ....................................................................... 6
+   2.5 Treatment of Unrated Companies ........................................................................... 6
+3. Maintaining the MSCI Mexico ESG Select Focus Index ..........................................7
+   3.1 Quarterly Index Reviews............................................................................................ 7
+   3.2 Rebalancing due to non-compliance ....................................................................... 7
+   3.3 Ongoing event-related maintenance........................................................................ 7
+4. MSCI ESG Research..............................................................................................9
+   4.1 MSCI ESG Ratings ..................................................................................................... 9
+   4.2 MSCI ESG Business Involvement Screening Research .......................................... 9
+   4.3 MSCI Climate Change Metrics ................................................................................. 9
+Appendix I: Business Exclusion Criteria .....................................................................10
+Appendix II: Optimization Constraints........................................................................11
+Appendix III: New release of Barra® Equity Model or Barra® Optimizer .....................15
+Appendix IV: Methodology Set ...................................................................................16
+Appendix V: Changes to this Document .....................................................................17
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 2 OF 19
+                                                                   MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                                  2024
+
+1. Introduction
+
+          The MSCI Mexico ESG Select Focus Index (the `Index') is designed to maximize its exposure to
+          positive environmental, social and governance (ESG) factors while keeping the carbon-equivalent
+          exposure to carbon dioxide (CO2) and other greenhouse gases (GHG) as well as the exposure to
+          potential emissions risk of fossil fuel reserves similar to that of the MSCI Mexico Index (the `Parent
+          Index'). The Index also aims to maintain risk and return characteristics similar to those of the Parent
+          Index.
+
+          The Index is constructed by selecting constituents of the Parent Index through an optimization
+          process that aims to maximize exposure to ESG factors for a target tracking error budget and
+          maintaining a carbon-equivalent exposure to CO2 and other GHG as well as the exposure to potential
+          emissions risk of fossil fuel reserves comparable to that of the Parent Index under certain under
+          certain constraints.
+
+          The Index aims to be sector-diversified and targets companies with high ESG ratings in each sector.
+          Considering the concentration limits defined by the National Commission for the Pension System
+          (Comision Nacional del Sistema de Ahorro para el Retiro" or CONSAR) in Mexico, MSCI applies
+          constraints on the weights of the Index after the ESG optimization. These constraints are applied in
+          line with the MSCI 35/65 Index Methodology1.
+
+1 The Index is governed by a set of methodology and policy documents ("Methodology Set"), including the present index
+methodology document. Please refer to Appendix IV for more details
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 3 OF 19
+                                                                   MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                                  2024
+
+2. Constructing the MSCI Mexico ESG Select Focus Index
+
+          The Index uses company ratings and research provided by MSCI ESG Research2 for the Index
+          construction.
+
+          Constructing the MSCI Mexico ESG Select Focus Index involves the following steps:
+
+               · Defining the Security Level Carbon Exposure
+
+               · Defining the Business Exclusion Criteria
+
+               · Defining the Optimization Constraints
+
+               · Determining the Optimized Portfolio
+
+               · The steps mentioned above are defined in detail in the subsequent sections.
+
+2.1 Defining the Security Level Carbon Exposure
+
+          The carbon exposure of a security is measured in terms of its greenhouse gas emissions and its
+          potential carbon emissions from fossil fuel reserves. The MSCI Mexico ESG Select Focus Index uses
+          MSCI ESG Climate Change Metrics data from MSCI ESG Research.
+
+2.1.1 Greenhouse Gas Emissions
+
+          MSCI ESG Research collects company-specific direct (Scope 1) and indirect (Scope 2) greenhouse
+          gas (GHG) emissions data from company public documents and/or the Carbon Disclosure Project. If
+          a company does not report GHG emissions, then MSCI ESG Research uses its proprietary
+          methodology to estimate Scope 1 and Scope 2 GHG emissions. The data is updated on an annual
+          basis. Since the current carbon emissions of a company are directly influenced by its current
+          business activity, MSCI normalizes for size by dividing the annual carbon emissions of the company
+          by the annual sales of the company.
+
+          For newly added companies to the Index which do not report emission data and where MSCI ESG
+          Research has not estimated the greenhouse gas emissions yet, MSCI uses the Average Emissions
+          per dollar of issuer market capitalization for the companies in the same industry group, multiplied by
+          the market capitalization of the company as the estimated emission for the company.
+
+2.1.2 Potential Carbon Emissions from Fossil Fuels
+
+          MSCI ESG Research collects fossil fuel reserves data where relevant for companies which have
+          reserves, typically in the Oil & Gas, Coal Mining and Electric Utilities industries3. Fossil fuel reserves
+          can be used for several applications including energy or industrial (e.g. coking coal used for steel
+          production). For the development of the MSCI Mexico ESG Select Focus Index, only fossil fuel
+          reserves used for energy are taken into account. The data is updated on an annual basis and based
+          on information disclosed by companies. Sources include company publications, other public records
+
+             2 See section 4 for further information regarding ESG and climate data used in the Indexes that MSCI Limited and MSCI Deutschland
+             GmbH source from MSCI ESG Research LLC, a separate subsidiary of MSCI Inc. MSCI ESG Research is solely responsible for the
+             creation, determination and management of such data as a provider to MSCI Limited and MSCI Deutschland GmbH. MSCI Limited
+             and MSCI Deutschland GmbH are the benchmark administrators for the MSCI indexes.
+             3 For more information on MSCI ESG Climate Change Metrics, please refer to https://www.msci.com/index-carbonfootprint-metric
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 4 OF 19
+                                                                   MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                                  2024
+
+          and third-party data providers. For newly added companies to the Index where data is not available
+          yet, MSCI uses zero fossil fuel reserves. The size of reserves of a company typically influences its
+          market valuation, and hence MSCI normalizes for size by dividing the potential carbon emissions of
+          the company by its market capitalization.
+          To convert reserves data to potential carbon emissions, MSCI ESG Research applies a formula from
+          the Potsdam Institute for Climate Impact Research4.
+
+2.2 Defining the Business Exclusion Criteria
+
+          Companies that are involved in specific businesses which have high potential for negative social
+          and/or environmental impact are ineligible for inclusion in the Index.
+
+               · Controversial Weapons
+               · Civilian Firearms
+               · Tobacco
+               · Thermal Coal
+               · Oil Sands
+
+2.3 Defining the Optimization Constraints
+
+2.3.1 ESG Optimization
+
+          The Optimization process aims to maximize the Index's exposure to ESG Scores and simultaneously
+          ensuring that the carbon emissions intensity, weighted carbon emission intensity, and potential
+          emissions are comparable to that of the MSCI Mexico Index for a tracking error budget of 150 basis
+          points (1.5%).
+          ESG Scores are normalized and used in the optimization process.
+          Normalization of the ESG Scores is designed to allow the optimization process to assess each score
+          in the context of the overall distribution of the ESG Scores.
+
+2.3.2 Capping Optimization
+
+          The MSCI 35/65 Capped Indexes methodology as defined below is applied using a separate
+          optimization process after the ESG Optimized Index construction step to obtain the Final Index.
+
+               · The weight of any single security will be constrained at 35%.
+               · The sum of the largest five securities will be constrained at 65%.
+               · A buffer of 5% of the value of each constraint is applied at each index review. As a result, at
+
+                    the point of constructing or rebalancing the MSCI 35/65 Capped Index, the weight of any
+
+             4 Malte Meinshausen, Nicolai Meinshausen, William Hare, Sarah C. B. Raper, Katja Frieler, Reto Knutti, David J. Frame & Myles R.
+             Allen. Greenhouse-gas emission Target for limiting global warming to 2 °C. Nature 458, 1158-1162 (30 April 2009) | doi:
+             10.1038/nature08017; Received 25 September 2008; Accepted 25 March 2009. Supplementary Information, p. 7.
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 5 OF 19
+                                                                   MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                                  2024
+
+                    single security cannot exceed 33.25% and the sum of the largest five securities cannot
+                    exceed 61.75%
+          In general, the 35/65 Capped Index follows the event maintenance of the MSCI 35/65 Capped
+          Indexes Methodology.
+          Please refer to section 4.6 of the MSCI Capped Indexes methodology for additional details on the
+          MSCI 35/65 Capped Indexes Methodology at https://www.msci.com/index-methodology
+          Please refer to Appendix 2 for the optimization constraints.
+
+2.4 Determining the Optimized Portfolio
+
+               · The Index is constructed using MSCI's Barra® Open Optimizer in combination with the
+                    relevant Barra Equity Model5. The optimization uses a universe of eligible securities and the
+                    specified optimization objective and constraints to determine the constituents of the MSCI
+                    Mexico ESG Select Focus Index.
+
+2.5 Treatment of Unrated Companies
+
+          Companies not assessed by MSCI ESG Research on data for any of the following MSCI ESG
+          Research products are not eligible for inclusion in the Indexes.
+
+               · MSCI ESG Ratings
+
+          For the treatment of missing emissions data as used in the calculation of target metrics for the
+          optimization, please refer to Appendix II
+
+5 Please refer to Appendix III for the detailed information on model usage                         MSCI.COM | PAGE 6 OF 19
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.
+                                                                   MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                                  2024
+
+3. Maintaining the MSCI Mexico ESG Select Focus Index
+
+3.1 Quarterly Index Reviews
+
+          The Index is rebalanced on a quarterly basis to coincide with the regular Index Reviews (Semi-Annual
+          Index Reviews in May and November and Quarterly Index Reviews in February and August) of the
+          MSCI Global Investable Market Indexes. Changes are implemented at the end of February, May,
+          August and November. The pro forma indexes are in general announced nine business days before
+          the effective date.
+
+          At each Index Review, the optimization process outlined in Section 3 is implemented.
+
+          In general, MSCI uses MSCI ESG Research data (including MSCI ESG Ratings, MSCI Business
+          Involvement Screening Research, and MSCI ESG Climate Change Metrics) as of the end of the month
+          preceding the Index Reviews6. For some securities, such data may not be published by MSCI ESG
+          Research by the end of the month preceding the Index Review. For such securities, MSCI will use
+          ESG data published after the end of month, when available.
+
+3.2 Rebalancing due to non-compliance
+
+          The 35/65 Index is also rebalanced on an "as needed" basis. This means that the 35/65 Index is
+          rebalanced at the end of any day on which the constraints as specified in Section 3.3 (without the
+          buffer) are breached. The breach of the constraints can be, for example, triggered by the market
+          performance of one constituent.
+
+          The rebalancing will take place as of the close of the day when the Index breaches the constraints,
+          based on closing prices, such that the MSCI 35/65 Index will always be within the constraints before
+          the opening of the following trading day.
+
+          Any rebalancing driven due to non-compliance, does not trigger the ESG Optimization (as described
+          in section 3.3.1), and only triggers a capping optimization (as described in section 3.3.2).
+
+3.3 Ongoing event-related maintenance
+
+          The general treatment of corporate events in the MSCI Mexico ESG Select Focus Index aims to
+          minimize turnover outside of Index Reviews. The methodology aims to appropriately represent an
+          investor's participation in an event based on relevant deal terms and pre-event weighting of the Index
+          constituents that are involved. Further, changes in index market capitalization that occur as a result
+          of corporate event implementation will be offset by a corresponding change in the Variable
+          Weighting Factor (VWF) of the constituent.
+
+          Additionally, if the frequency of Index Reviews in the Parent Index is greater than the frequency of
+          Index Reviews in the MSCI Mexico ESG Select Focus Index, the changes made to the Parent Index
+          during intermediate Index Reviews will be neutralized in the MSCI Mexico ESG Select Focus Index.
+
+           The following section briefly describes the treatment of common corporate events for the MSCI
+          Mexico ESG Select Focus Index.
+
+             6 Emissions data, whenever available, will be taken as of the same calendar year as sales data. Depending on availability, such data
+             may be based on values reported at least two years prior.
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 7 OF 19
+                                     MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                   2024
+
+No new securities will be added (except where noted below) to the Index between Index Reviews.
+Parent Index deletions will be reflected simultaneously.
+
+EVENT TYPE                           EVENT DETAILS
+New additions to the Parent Index
+Spin-Offs                            A new security added to the Parent Index (such as IPO
+Merger/Acquisition                   and other early inclusions) will not be added to the
+                                     index.
+Changes in Security Characteristics
+                                     All securities created as a result of the spin-off of an
+                                     existing Index constituent will be added to the Index
+                                     at the time of event implementation. Reevaluation for
+                                     continued inclusion in the Index will occur at the
+                                     subsequent Index Review.
+
+                                     For Mergers and Acquisitions, the acquirer's post
+                                     event weight will account for the proportionate
+                                     amount of shares involved in deal consideration, while
+                                     cash proceeds will be invested across the index.
+
+                                     If an existing Index constituent is acquired by a non-
+                                     Index constituent, the existing constituent will be
+                                     deleted from the Index and the acquiring non-
+                                     constituent will not be added to the Index.
+
+                                     A security will continue to be an Index constituent if
+                                     there are changes in characteristics (country, sector,
+                                     size segment, etc.) Reevaluation for continued
+                                     inclusion in the Index will occur at the subsequent
+                                     Index Review.
+
+Further detail and illustration regarding specific treatment of corporate events relevant to this Index
+can be found in the MSCI Corporate Events Methodology book.
+
+The MSCI Corporate Events methodology book is available at:
+
+https://www.msci.com/index/methodology/latest/CE
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 8 OF 19
+                                                                   MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                                  2024
+
+4. MSCI ESG Research
+
+          The Indexes are products of MSCI Inc. that utilize information such as company ratings and
+          research produced and provided by MSCI ESG Research LLC (MSCI ESG Research), a subsidiary of
+          MSCI Inc. In particular, the Indexes use the following MSCI ESG Research products: MSCI ESG
+          Controversies, MSCI ESG Business Involvement Screening Research and MSCI Climate Change
+          Metrics. MSCI Indexes are administered by MSCI Limited and MSCI Deutschland GmbH.
+
+4.1 MSCI ESG Ratings
+
+          MSCI ESG Ratings aim to measure entities' management of environmental, social and governance
+          risks and opportunities. MSCI ESG Ratings use a weighted average key issue calculation that is
+          normalized by industry to arrive at an industry-adjusted ESG score (0-10), which is then translated to
+          a seven-point scale from `AAA' to `CCC', indicating how an entity manages relevant key issues
+          relative to industry peers
+
+          The MSCI ESG Ratings methodology can be found at: https://www.msci.com/legal/disclosures/esg-
+          disclosures.
+
+4.2 MSCI ESG Business Involvement Screening Research
+
+          MSCI ESG Business Involvement Screening Research (BISR) aims to enable institutional investors to
+          manage environmental, social and governance (ESG) standards and restrictions reliably and
+          efficiently.
+
+          The MSCI Business Involvement Screening Research methodology can be found at:
+          https://www.msci.com/legal/disclosures/esg-disclosures.
+
+4.3 MSCI Climate Change Metrics
+
+          MSCI Climate Change Metrics provide climate data & tools to support institutional investors seeking
+          to integrate climate risk & opportunities into their investment strategy and processes. This includes
+          investors seeking to achieve a range of objectives, including measuring and reporting on climate risk
+          exposure, implementing low carbon and fossil fuel-free strategies, alignment with temperature
+          pathways and factoring climate change research into their risk management processes, in particular
+          through climate scenario analysis for both transition and physical risks.
+
+          The dataset spans across the four dimensions of a climate strategy: transition risks, green
+          opportunities, physical risks and 1.5° alignment.
+
+          For more details on MSCI Climate Change Metrics, please refer to https://www.msci.com/climate-
+          change-solutions.
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 9 OF 19
+                                                         MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                       2024
+
+Appendix I: Business Exclusion Criteria
+
+     · Controversial Weapons
+
+               o All companies with any tie to Controversial Weapons (cluster munitions, landmines,
+                    depleted uranium weapons, biological/chemical weapons, blinding lasers,
+                    nondetectable fragments and incendiary weapons), as defined by the methodology
+                    of the MSCI Global Ex-Controversial Weapons Indexes available at
+                    https://www.msci.com/index-methodology.
+
+     · Civilian Firearms
+
+               o All companies classified as "Producer" of firearms and small arms ammunitions for
+                    civilian markets. It does not include companies that cater to the military, government,
+                    and law enforcement markets.
+
+     · Tobacco
+
+               o All companies classified as a "Producer".
+
+     · Thermal Coal
+
+               o All companies deriving 5% or more revenue (either reported or estimated) from the
+                    mining of thermal coal (including lignite, bituminous, anthracite and steam coal) and
+                    its sale to external parties. It does not cover: revenue from metallurgical coal; coal
+                    mined for internal power generation (e.g. in the case of vertically integrated power
+                    producers); intra-company sales of mined thermal coal; and revenue from coal
+                    trading.
+
+               o All companies deriving 5% or more revenue (either reported or estimated) from the
+                    thermal coal-based power generation.
+
+     · Oil Sands
+
+               o All companies deriving 5% or more revenue from oil sands extraction, which own oil
+                    sands reserves and disclose evidence of deriving revenue from oil sands extraction.
+                    Companies that derive revenue from non-extraction activities (e.g. exploration,
+                    surveying, processing, refining) or intra-company sales are not excluded. Additionally,
+                    companies that own oil sands reserves with no associated revenue are also not
+                    excluded.
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 10 OF 19
+                                 MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                               2024
+
+Appendix II: Optimization Constraints
+
+ESG optimization constraints
+
+At each Quarterly Index Review, the following optimization constraints with the ex-ante tracking error
+target of 150 basis points (1.5%) are used to ensure replicability and investability for the ESG
+Optimization.
+
+Screened Parent
+
+The Screened Parent is constructed by excluding securities from the Parent Index based on the
+exclusion criteria as defined in Section 3.2. The security weights are then normalized to 100%
+
+Optimization Constraints
+
+No.                Parameter                                                                       Values
+
+1    Minimum Constituent Weight                   Minimum constituent weight in the
+                                                  Screened Parent
+
+2^ Asset Lower Bound                              Maximum (Minimum constituent weight in
+                                                  the Screened Parent, 0.5 * Security Weight
+                                                  in the Screened Parent)
+
+3^ Asset Upper Bound                              Minimum (3 * Security Weight in the
+                                                  Screened Parent, Security Weight in the
+                                                  Screened Parent +2%)
+
+4^ Active Sector Weights                          +/-10%
+
+5^ Carbon Emission Intensity relative to the Target Carbon Emission Intensity of the
+
+     Parent Index                                 Parent Index or lower
+
+6^ Potential Emissions per dollar of market Target Potential Emissions per dollar of
+          capitalization relative to the Parent Index market capitalization of the Parent Index or
+                                                                     Lower
+
+7^ Weighted Average Carbon Emission               Target Weighted Average Carbon Emission
+          Intensity relative to the Parent Index  Intensity of the Parent Index or lower
+
+8^ One Way Turnover during May and                10%
+
+     November Index Review
+
+9^ One Way Turnover during Feb an Aug             5%
+
+     Index Review
+
+10 Specific Risk Aversion                         0.075
+
+11 Common Factor Risk Aversion                    0.0075
+
+^ The Optimization Constraints are applied relative to the Parent Index.
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 11 OF 19
+                                                         MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                       2024
+
+Infeasible Solution - During the Quarterly Index Reviews, in the event that there is no optimal solution
+that satisfies all the optimization constraints, the following constraints will be relaxed one by one,
+until an optimal solution is found:
+
+1. The turnover constraint will be relaxed in steps of 1% up to a maximum value of 30%, until a
+     feasible solution is found.
+
+2. If a feasible solution is not found at turnover of 30%, the turnover is maintained at the maximum
+     value of 30%.
+
+3. The predicted tracking error will be relaxed in steps of 0.1% up to a maximum of 5 times of the
+     original predicted tracking error until an optimal solution is found.
+
+In the event that no feasible solution is found after the above constraints have been relaxed, the
+Index will not be rebalanced for that index review
+
+The Carbon Emission Intensity and the Potential Emissions per dollar of market capitalization of the
+Index are calculated using the formulae defined as -
+
+Index Carbon Emissions -
+
+Greenhouse Gas (GHG) Emissions
+MSCI ESG Research collects company-specific direct (Scope 1) and indirect (Scope 2) greenhouse
+gas emissions (GHG) data from company public documents and/or the Carbon Disclosure Project. If
+a company does not report GHG emissions, then MSCI ESG Research estimates Scope 1 and Scope
+2 GHG emissions.
+
+Calculation of GHG Intensity
+First, index level carbon emissions are calculated using the Scope 1+2 carbon emissions of a
+company.
+
+Parent Index Carbon Emissions -
+                                  (     )
+
+                            (   í )
+
+                                          
+
+Derived Index Carbon Emissions -
+                                (     )
+
+                          (   í )
+
+                                       
+
+Parent Index Carbon Emission Intensity is defined as Parent Index Carbon Emissions, as defined
+above, divided by Parent Index Sales -
+
+                                  (     )
+                            (   í )
+
+                                          
+
+                                              (     )
+                                       / (   í )
+
+                                                           
+
+Derived Index Carbon Emissions Intensity is defined as Derived Index Carbon Emissions, as defined
+above, divided by Derived Index Sales -
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 12 OF 19
+                                                         MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                       2024
+
+                                (     )
+                          (   í )
+
+                                       
+
+                                            (     )
+                                     / (   í )
+
+                                                        
+
+Derived Index Carbon Emissions Intensity is defined as Derived Index Carbon Emissions, as defined
+above, divided by Derived Index Sales -
+
+                                (     )
+                          (   í )
+
+                                       
+
+                                            (     )
+                                     / (   í )
+
+                                                        
+
+Estimation of missing Carbon Intensity data
+For a security, if Scope 1+2 carbon emissions are not available but Sales are available, MSCI
+estimates emissions by multiplying the Sales of the security with the average Sales intensity (i.e.,
+Scope 1+2 emissions / Sales) of all constituents of MSCI ACWI in the same GICS Industry Group
+that have both Scope 1+2 Emissions and Sales available.
+If Sales are not available for a security but Scope 1+2 emissions are available, MSCI estimates Sales
+by dividing the security's Scope 1+2 emissions by the average Sales intensity (i.e., Scope 1+2
+emissions / Sales) of all constituents of MSCI ACWI in the same GICS Industry group that have both
+Scope 1+2 emissions and Sales available.
+
+In case both Scope 1+2 emissions and Sales are not available for a security:
+
+     · The Sales are estimated by dividing the security's Issuer market capitalization by the average
+          Issuer market capitalization to Sales ratio of all constituents of MSCI ACWI in the same GICS
+          Industry Group that have Sales available.
+
+     · The emissions are estimated by multiplying the estimated Sales of the security by the
+          average Sales intensity (i.e., Scope 1+2 emissions / Sales) of all constituents of MSCI ACWI
+          in the same GICS Industry group that have both Scope 1+2 emissions and Sales available.
+
+In case there are no securities in the GICS Industry Group with relevant data available for the
+estimation, then the estimation is applied at the level of the corresponding GICS Sector.
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 13 OF 19
+                          MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                        2024
+
+Index Potential Carbon Emissions from Fossil Fuels -
+
+Parent Index Potential Carbon Emissions from Fossil Fuels-
+                           (      )
+
+                     (   í )
+
+                                
+
+Derived Index Potential Carbon Emissions from Fossil Fuels-
+                     (       )
+
+               (   í )
+
+                        
+
+The Weighted Average Carbon Emission Intensity of the Index is achieved by calculating the Carbon
+Emission Intensity for each security in the Index and calculating the weighted average by index
+weight.
+
+At the security level, the Carbon Emission Intensity is defined as -
+
+         =                                                                                          
+
+                                                                                                   
+
+Where Carbon Emissions is calculated as defined in the Section 3.1.1
+
+35/65 capping optimization constraints
+
+No.                       Parameter                                                                  Values
+
+1    Buffer for Maximum Security Weight and Sum of Top 5                                             5%
+
+     Securities Weight at Index Review
+
+3    Maximum Security Weight as a Multiple of its weight                                             3
+
+     in the Parent Index
+
+Infeasible Capping Solution - During the Quarterly Index Reviews, in the event that there is no
+optimal solution that satisfies all the optimization constraints, the following constraints will be
+relaxed one by one, until an optimal solution is found:
+
+     · Relax the maximum security weight multiple in steps of 1 up to a maximum value of 5.
+
+     · Reduce the Top 5 security weight constraint buffer in steps of 2.5% up to a buffer value of 0.
+
+     · Reduce the Top security weight constraint buffer in steps of 2.5% up to a buffer value of 0.
+
+In the event that no optimal solution is found after the above constraints have been relaxed, after a
+total of 50 iterations, the Index will not be rebalanced for that index review.
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.    MSCI.COM | PAGE 14 OF 19
+                                                         MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                       2024
+
+Appendix III: New release of Barra® Equity Model or Barra®
+Optimizer
+
+The methodology presently uses MSCI Barra Global Equity Model for Long-Term Investors
+("GEMLTL") for the optimization. A new release of the relevant Barra Equity Model or Barra Optimizer
+may replace the former version within a suitable timeframe.
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 15 OF 19
+                                                         MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                       2024
+
+Appendix IV: Methodology Set
+
+The Indexes are governed by a set of methodology and policy documents ("Methodology Set"),
+including the present index methodology document as mentioned below:
+
+     · Description of methodology set -
+          https://www.msci.com/index/methodology/latest/ReadMe
+
+     · MSCI Corporate Events Methodology -
+          https://www.msci.com/index/methodology/latest/CE
+
+     · MSCI Fundamental Data Methodology -
+          https://www.msci.com/index/methodology/latest/FundData
+
+     · MSCI Index Calculation Methodology -
+          https://www.msci.com/index/methodology/latest/IndexCalc
+
+     · MSCI Index Glossary of Terms -
+          https://www.msci.com/index/methodology/latest/IndexGlossary
+
+     · MSCI Index Policies - https://www.msci.com/index/methodology/latest/IndexPolicy
+     · MSCI Global Industry Classification Standard (GICS) Methodology -
+
+          https://www.msci.com/index/methodology/latest/GICS
+     · MSCI Global Investable Market Indexes Methodology -
+
+          https://www.msci.com/index/methodology/latest/GIMI
+     · MSCI Global ex Controversial Weapons Indexes Methodology -
+
+          https://www.msci.com/index/methodology/latest/XCW
+     · ESG Factors In Methodology*
+
+The Methodology Set for the Indexes can also be accessed from MSCI's webpage
+https://www.msci.com/index-methodology in the section `Search Methodology by Index Name or
+Index Code'.
+* `ESG Factors in Methodology' contains the list of environmental, social, and governance factors
+considered, and how they are applied in the methodology (e.g., selection, weighting or exclusion). It
+can be accessed in the Methodology Set as described above.
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 16 OF 19
+                                                         MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                       2024
+
+Appendix V: Changes to this Document
+
+The following sections have been modified as of December 2022:
+     · Appendix II: Added formulae used for Carbon Emissions Intensity and Potential Emissions
+          per dollar of market capitalization calculation.
+
+The following sections have been modified as of February 2024:
+Section 2.5: Treatment of Unrated Companies
+
+     · New section detailing the treatment of companies with ratings and research not available
+          from MSCI ESG Research
+
+Section 4: MSCI ESG Research
+     · Moved that section after the Section 3 (Maintaining the MSCI Mexico ESG Select Focus
+         Index).
+
+Appendix II: Optimization Constraints
+     · Steps clarification for Infeasible Solution
+     · Addition of GHG Intensity introduction with treatment of missing data
+     · Addition of Potential Emissions intensity introduction
+
+Appendix IV: Methodology Set
+     · Added details on the Methodology Set for the Index
+
+The following section has been modified as of May 2024
+Section 3.3: Ongoing Event-Related Maintenance
+
+     · Clarification of the Spin-Off Treatment
+
+The following section has been modified as of November 2024
+
+Appendix II: Optimization Constraints
+
+     · Updated language for Infeasible Solution
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 17 OF 19
+                                      MSCI Mexico ESG Select Focus Index Methodology | November 2024
+
+Contact us
+
+msci.com/contact-us
+
+AMERICAS       + 1 888 588 4567 *     About MSCI
+               + 1 416 687 6270
+United States  + 55 11 4040 7830      MSCI is a leading provider of critical decision
+Canada         + 52 81 1253 4020      support tools and services for the global
+Brazil                                investment community. With over 50 years of
+Mexico                                expertise in research, data and technology, we
+                                      power better investment decisions by enabling
+EUROPE, MIDDLE EAST & AFRICA          clients to understand and analyze key drivers of risk
+                                      and return and confidently build more effective
+South Africa + 27 21 673 0103         portfolios. We create industry-leading research-
+                                      enhanced solutions that clients use to gain insight
+Germany        + 49 69 133 859 00     into and improve transparency across the
+                                      investment process.
+Switzerland + 41 22 817 9777
+                                      To learn more, please visit www.msci.com.
+United Kingdom + 44 20 7618 2222
+                                      The process for submitting a formal index
+Italy          + 39 02 5849 0415      complaint can be found on the index regulation
+                                      page of MSCI's website
+France         + 33 17 6769 810       at: https://www.msci.com/index-regulation.
+
+ASIA PACIFIC   + 86 21 61326611
+               + 852 2844 9333
+China          + 91 22 6784 9160
+Hong Kong      1800818185 *
+India          + 82 70 4769 4231
+Malaysia       + 65 67011177
+South Korea    + 612 9033 9333
+Singapore      008 0112 7513 *
+Australia      0018 0015 6207 7181 *
+Taiwan         + 81 3 4579 0333
+Thailand
+Japan
+
+* toll-free
+
+© 2024 MSCI Inc. All rights reserved. Please refer to the disclaimer at the end of this document.  MSCI.COM | PAGE 18 OF 19
+                                                         MSCI Mexico ESG Select Focus Index Methodology | November
+                                                                                                                                       2024
+
+Notice and disclaimer
+
+This document is research for informational purposes only and is intended for institutional professionals with the analytical resources and tools necessary to
+interpret any performance information. Nothing herein is intended to promote or recommend any product, tool or service.
+
+This document and all of the information contained in it, including without limitation all text, data, graphs, charts (collectively, the "Information") is the property of
+MSCI Inc. or its subsidiaries (collectively, "MSCI"), or MSCI's licensors, direct or indirect suppliers or any third party involved in making or compiling any Information
+(collectively, with MSCI, the "Information Providers") and is provided for informational purposes only. The Information may not be modified, reverse-engineered,
+reproduced or redisseminated in whole or in part without prior written permission from MSCI. All rights in the Information are reserved by MSCI and/or its Information
+Providers.
+
+The Information may not be used to create derivative works or to verify or correct other data or information. For example (but without limitation), the Information
+may not be used to create indexes, databases, risk models, analytics, software, or in connection with the issuing, offering, sponsoring, managing or marketing of any
+securities, portfolios, financial products or other investment vehicles utilizing or based on, linked to, tracking or otherwise derived from the Information or any other
+MSCI data, information, products or services.
+
+The user of the Information assumes the entire risk of any use it may make or permit to be made of the Information. NONE OF THE INFORMATION PROVIDERS
+MAKES ANY EXPRESS OR IMPLIED WARRANTIES OR REPRESENTATIONS WITH RESPECT TO THE INFORMATION (OR THE RESULTS TO BE OBTAINED BY THE USE
+THEREOF), AND TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, EACH INFORMATION PROVIDER EXPRESSLY DISCLAIMS ALL IMPLIED
+WARRANTIES (INCLUDING, WITHOUT LIMITATION, ANY IMPLIED WARRANTIES OF ORIGINALITY, ACCURACY, TIMELINESS, NON-INFRINGEMENT,
+COMPLETENESS, MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE) WITH RESPECT TO ANY OF THE INFORMATION.
+
+Without limiting any of the foregoing and to the maximum extent permitted by applicable law, in no event shall any Information Provider have any liability regarding
+any of the Information for any direct, indirect, special, punitive, consequential (including lost profits) or any other damages even if notified of the possibility of such
+damages. The foregoing shall not exclude or limit any liability that may not by applicable law be excluded or limited, including without limitation (as applicable), any
+liability for death or personal injury to the extent that such injury results from the negligence or willful default of itself, its servants, agents or sub-contractors.
+
+Information containing any historical information, data or analysis should not be taken as an indication or guarantee of any future performance, analysis, forecast
+or prediction. Past performance does not guarantee future results.
+
+The Information may include "Signals," defined as quantitative attributes or the product of methods or formulas that describe or are derived from calculations using
+historical data. Neither these Signals nor any description of historical data are intended to provide investment advice or a recommendation to make (or refrain from
+making) any investment decision or asset allocation and should not be relied upon as such. Signals are inherently backward-looking because of their use of historical
+data, and they are not intended to predict the future. The relevance, correlations and accuracy of Signals frequently will change materially.
+The Information should not be relied on and is not a substitute for the skill, judgment and experience of the user, its management, employees, advisors and/or clients
+when making investment and other business decisions. All Information is impersonal and not tailored to the needs of any person, entity or group of persons.
+
+None of the Information constitutes an offer to sell (or a solicitation of an offer to buy), any security, financial product or other investment vehicle or any trading
+strategy.
+
+It is not possible to invest directly in an index. Exposure to an asset class or trading strategy or other category represented by an index is only available through third
+party investable instruments (if any) based on that index. MSCI does not issue, sponsor, endorse, market, offer, review or otherwise express any opinion regarding
+any fund, ETF, derivative or other security, investment, financial product or trading strategy that is based on, linked to or seeks to provide an investment return related
+to the performance of any MSCI index (collectively, "Index Linked Investments"). MSCI makes no assurance that any Index Linked Investments will accurately track
+index performance or provide positive investment returns. MSCI Inc. is not an investment adviser or fiduciary and MSCI makes no representation regarding the
+advisability of investing in any Index Linked Investments.
+
+Index returns do not represent the results of actual trading of investible assets/securities. MSCI maintains and calculates indexes, but does not manage actual
+assets. The calculation of indexes and index returns may deviate from the stated methodology. Index returns do not reflect payment of any sales charges or fees
+an investor may pay to purchase the securities underlying the index or Index Linked Investments. The imposition of these fees and charges would cause the
+performance of an Index Linked Investment to be different than the MSCI index performance.
+
+The Information may contain back tested data. Back-tested performance is not actual performance, but is hypothetical. There are frequently material differences
+between back tested performance results and actual results subsequently achieved by any investment strategy.
+
+Constituents of MSCI equity indexes are listed companies, which are included in or excluded from the indexes according to the application of the relevant index
+methodologies. Accordingly, constituents in MSCI equity indexes may include MSCI Inc., clients of MSCI or suppliers to MSCI. Inclusion of a security within an MSCI
+index is not a recommendation by MSCI to buy, sell, or hold such security, nor is it considered to be investment advice.
+
+Data and information produced by various affiliates of MSCI Inc., including MSCI ESG Research LLC and Barra LLC, may be used in calculating certain MSCI indexes.
+More information can be found in the relevant index methodologies on www.msci.com.
+
+MSCI receives compensation in connection with licensing its indexes to third parties. MSCI Inc.'s revenue includes fees based on assets in Index Linked Investments.
+Information can be found in MSCI Inc.'s company filings on the Investor Relations section of msci.com.
+
+MSCI ESG Research LLC is a Registered Investment Adviser under the Investment Advisers Act of 1940 and a subsidiary of MSCI Inc. Neither MSCI nor any of its
+products or services recommends, endorses, approves or otherwise expresses any opinion regarding any issuer, securities, financial products or instruments or
+trading strategies and MSCI's products or services are not a recommendation to make (or refrain from making) any kind of investment decision and may not be
+relied on as such, provided that applicable products or services from MSCI ESG Research may constitute investment advice. MSCI ESG Research materials, including
+materials utilized in any MSCI ESG Indexes or other products, have not been submitted to, nor received approval from, the Uni ted States Securities and Exchange
+Commission or any other regulatory body. MSCI ESG and climate ratings, research and data are produced by MSCI ESG Research LLC, a subsidiary of MSCI Inc.
+MSCI ESG Indexes, Analytics and Real Estate are products of MSCI Inc. that utilize information from MSCI ESG Research LLC. MSCI Indexes are administered by
+MSCI Limited (UK) and MSCI Deutschland GmbH.
+
+Please note that the issuers mentioned in MSCI ESG Research materials sometimes have commercial relationships with MSCI ESG Research and/or MSCI Inc.
+(collectively, "MSCI") and that these relationships create potential conflicts of interest. In some cases, the issuers or their affiliates purchase research or other
+products or services from one or more MSCI affiliates. In other cases, MSCI ESG Research rates financial products such as mutual funds or ETFs that are managed
+by MSCI's clients or their affiliates, or are based on MSCI Inc. Indexes. In addition, constituents in MSCI Inc. equity indexes include companies that subscribe to
+MSCI products or services. In some cases, MSCI clients pay fees based in whole or part on the assets they manage. MSCI ESG Research has taken a number of
+steps to mitigate potential conflicts of interest and safeguard the integrity and independence of its research and ratings. More information about these conflict
+mitigation measures is available in our Form ADV, available at https://adviserinfo.sec.gov/firm/summary/169222.
+
+Any use of or access to products, services or information of MSCI requires a license from MSCI. MSCI, Barra, RiskMetrics, IPD and other MSCI brands and product
+names are the trademarks, service marks, or registered trademarks of MSCI or its subsidiaries in the United States and other jurisdictions. The Global Industry
+Classification Standard (GICS) was developed by and is the exclusive property of MSCI and S&P Global Market Intelligence. "Global Industry Classification Standard
+(GICS)" is a service mark of MSCI and S&P Global Market Intelligence.
+
+MIFID2/MIFIR notice: MSCI ESG Research LLC does not distribute or act as an intermediary for financial instruments or structured deposits, nor does it deal on its
+own account, provide execution services for others or manage client accounts. No MSCI ESG Research product or service supports, promotes or is intended to
+support or promote any such activity. MSCI ESG Research is an independent provider of ESG data.
+
+Privacy notice: For information about how MSCI collects and uses personal data, please refer to our Privacy Notice at https://www.msci.com/privacy-pledge.
+
+© 2024 MSCI Inc. All rights reserved.  MSCI.COM | PAGE 19 OF 19
+

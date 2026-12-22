@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-RES-004-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Weather-bureau.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Weather-bureau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Weather-bureau.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Fred Driscoll",
+  "credit": "https://www.loc.gov/pictures/item/owi2001036133/PP/",
+  "dateCreated": "October 1943 date QS:P571,+1943-10-00T00:00:00Z/10",
+  "description": "Washington, D.C. The U.S. Weather Bureau station at the National Airport. Surface temperature readings being recorded by an observer at a Weather Bureau instrument shelter",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1024px thumbnail",
+  "downloadedSha256": "531dc3db6c355235480e81069886fe2e6b435004ef827f7a7375adfb2b4792dd",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "531dc3db6c355235480e81069886fe2e6b435004ef827f7a7375adfb2b4792dd",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

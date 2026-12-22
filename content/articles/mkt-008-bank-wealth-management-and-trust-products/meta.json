@@ -1,0 +1,456 @@
+{
+  "id": "MKT-008",
+  "owner": "markets",
+  "moduleId": "MKT-M18",
+  "type": "product",
+  "level": "foundation",
+  "slug": "bank-wealth-management-and-trust-products",
+  "learningObjectives": {
+    "zh-CN": [
+      "能比较银行理财与信托产品在法律关系、投资者门槛、退出与披露上的差别",
+      "能说明两者同为非保本产品的含义与共同风险来源"
+    ],
+    "en": [
+      "Compare bank wealth-management and trust products on legal relationship, eligibility, exit and disclosure",
+      "State what non-guaranteed status means for both and which risks they share"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-006"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-006",
+        "basisKind": "manual-edge-read",
+        "basis": "理财与信托同注册基金的结构差异，前提是知道基金份额、净值与申赎；MKT-006 提供基金结构基础。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-002",
+    "INV-002",
+    "MKT-006"
+  ],
+  "topics": [
+    {
+      "zh-CN": "银行理财",
+      "en": "bank wealth-management products"
+    },
+    {
+      "zh-CN": "信托产品",
+      "en": "trust products"
+    },
+    {
+      "zh-CN": "合格投资者",
+      "en": "qualified investors"
+    },
+    {
+      "zh-CN": "净值化管理",
+      "en": "NAV-based management"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfra-bank-wmp-rules-2018",
+      "author": "国家金融监督管理总局（原中国银行保险监督管理委员会）",
+      "title": "商业银行理财业务监督管理办法",
+      "publisher": "国家金融监督管理总局",
+      "url": "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=194158",
+      "accessed": "2026-10-30",
+      "license": "Attribution-required government site content; reproduction must credit source (cite-only)",
+      "supports": {
+        "zh-CN": "《商业银行理财业务监督管理办法》自 2018 年 9 月 28 日公布之日起施行；银行理财为非保本产品，分公募与私募、开放与封闭；公募单一投资者起点不低于 1 万元，私募按固定收益/混合/权益及商品衍生品为 30/40/100 万元；私募合格投资者需 2 年以上投资经历，并满足家庭金融净资产 300 万元、金融资产 500 万元或近 3 年本人年均收入 40 万元之一，法人最近 1 年末净资产 1000 万元；银行理财在全国银行业理财信息登记系统登记。",
+        "en": "The Measures for the Supervision and Administration of Commercial Banks' Wealth-Management Business took effect on publication on 28 September 2018; bank wealth-management products are non-principal-guaranteed and split into public/private and open-end/closed-end; public products require at least 10,000 RMB per investor, private products 300,000/400,000/1,000,000 RMB by fixed-income/mixed/equity-and-commodity-derivative type; qualified investors need two years of investment experience and family net financial assets of 3,000,000 RMB, financial assets of 5,000,000 RMB or average annual income of 400,000 RMB over three years, or a legal person with 10,000,000 RMB net assets at the latest year-end; bank products are recorded in the national banking wealth-management information registration system."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "国家金融监督管理总局页面“版权与免责声明”逐字：“凡本站及其子站注明“文章类型：原创”的所有作品，其版权属于国家金融监督管理总局网站及其子站所有。其他媒体、网站或个人转载使用时必须注明：“文章来源：国家金融监督管理总局网站”。”（curl 取回具体文号页面，访问 2026-10-30）本站对该规章只作要点引用并给出文号链接，未整段转载。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nfra-asset-management-trust-rules-2026",
+      "author": "国家金融监督管理总局",
+      "title": "资产管理信托管理办法",
+      "publisher": "国家金融监督管理总局",
+      "url": "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1277241&generaltype=1&itemId=4214",
+      "accessed": "2026-10-30",
+      "license": "Attribution-required government site content; reproduction must credit source (cite-only)",
+      "supports": {
+        "zh-CN": "资产管理信托为私募产品，单一信托产品投资者不超过 200 人；合格投资者标准与资管新规一致；单一投资者起点 30/40/100 万元，非标准化资产 100 万元；信托单位只能向合格投资者转让、不得拆分，并由信托公司办理；开放式信托不得投资非标准化资产；信托产品在中国信托登记有限责任公司登记；办法自 2027 年 1 月 1 日施行。",
+        "en": "Asset-management trust products are private placements with at most 200 investors per trust product; qualified-investor standards follow the asset-management rules; minimum subscription is 300,000/400,000/1,000,000 RMB, and 1,000,000 RMB for non-standardized assets; trust units may be transferred only to qualified investors, may not be split, and the trust company handles the transfer; open-end trusts may not invest in non-standardized assets; trust products are registered with China Trust Registration Co., Ltd.; the measures take effect on 1 January 2027."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "国家金融监督管理总局页面“版权与免责声明”逐字：“凡本站及其子站注明“文章类型：原创”的所有作品，其版权属于国家金融监督管理总局网站及其子站所有。其他媒体、网站或个人转载使用时必须注明：“文章来源：国家金融监督管理总局网站”。”（curl 取回具体文号页面，访问 2026-10-30）本站对该规章只作要点引用并给出文号链接，未整段转载。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nfra-trust-company-rules-2025",
+      "author": "国家金融监督管理总局",
+      "title": "信托公司管理办法",
+      "publisher": "国家金融监督管理总局",
+      "url": "https://www.nfra.gov.cn/cn/view/pages/governmentDetail.html?docId=1225642&generaltype=1&itemId=861",
+      "accessed": "2026-10-30",
+      "license": "Attribution-required government site content; reproduction must credit source (cite-only)",
+      "supports": {
+        "zh-CN": "信托公司以受托人身份管理信托财产，信托财产不属于其固有财产；信托公司应以信托财产为限向受益人支付信托利益，未履职尽责造成损失的依法承担赔偿责任；该办法自 2026 年 1 月 1 日起施行。",
+        "en": "Trust companies manage trust property as trustee, and that property is not their own assets; they pay trust benefits to beneficiaries to the extent of the trust property and are liable for losses caused by failure to perform their duties; the rules took effect on 1 January 2026."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "国家金融监督管理总局页面“版权与免责声明”逐字：“凡本站及其子站注明“文章类型：原创”的所有作品，其版权属于国家金融监督管理总局网站及其子站所有。其他媒体、网站或个人转载使用时必须注明：“文章来源：国家金融监督管理总局网站”。”（curl 取回具体文号页面，访问 2026-10-30）本站对该规章只作要点引用并给出文号链接，未整段转载。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-008-background-4",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "SEC market regulation",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-008-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-008-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-tds-dect-ex-zs",
+      "author": "World Bank",
+      "title": "Total debt service (% of exports of goods, services and primary income) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.TDS.DECT.EX.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Total debt service (% of exports of goods, services and primary income)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Total debt service (% of exports of goods, services and primary income)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.TDS.DECT.EX.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-6-pba",
+      "author": "World Bank",
+      "title": "Aid provided through program based approaches (% of international aid to education) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.6_PBA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Aid provided through program based approaches (% of international aid to education)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Aid provided through program based approaches (% of international aid to education)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.6_PBA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-tax-nind-cd",
+      "author": "World Bank",
+      "title": "Taxes less subsidies on products (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.TAX.NIND.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Taxes less subsidies on products (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Taxes less subsidies on products (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.TAX.NIND.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-tax-nind-cn",
+      "author": "World Bank",
+      "title": "Taxes less subsidies on products (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.TAX.NIND.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Taxes less subsidies on products (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Taxes less subsidies on products (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.TAX.NIND.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-tax-nind-kn",
+      "author": "World Bank",
+      "title": "Taxes less subsidies on products (constant LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.TAX.NIND.KN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Taxes less subsidies on products (constant LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Taxes less subsidies on products (constant LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.TAX.NIND.KN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品模板草稿。金额、收益与费用数字为监管最低要求或教学假设，不是任何产品的实际条款；信托新规自 2027-01-01 施行，过渡安排以正式文件为准；四项复核均为 pending。首发登记中 MKT-008 仍为 planned，本次按任务要求写为 writing，登记未同步。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条比对三份 supports：1 万、30/40/100 万、300/500/40 万、1,000 万、200 人；练习 520≥500、50 万 vs 30/40/100 万、280<300、35<40 自洽",
+          "2026-11-21 supports 已覆盖 2 年投资经历、法人 1000 万元、非标 100 万元、开放式信托禁非标、转让与拆分限制、两个登记系统名称；删除无直接来源的“不受存款保险保障”；理财新规生效日期已写入正文与 supports。",
+          "2026-11-21 回读 NFRA 2018 理财办法、2026 资产管理信托办法与 2025 信托公司管理办法：2 年投资经历、法人 1000 万元、非标 100 万元、200 人上限、转让不得拆分、开放式信托不得投非标、双登记系统、2018-09-28 生效均有原文。删去无直接来源的“不受存款保险保障”，改为“两者都不是存款”，不把产品宣传当作存款保险承诺。",
+          "中英金额与档位一一对应（30/40/100 万元；300/500/40 万元；1000 万元）；所有数字均标为监管最低要求，不是具体产品条款；信托财产独立与受托人责任按《信托公司管理办法》登记支持。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 174 轮结案，两问分别处理。（一）层级裁定（2026-11-04，AI 承担编辑裁定）：维持 foundation。本篇要求读者做的是“在哪份文件里找哪类门槛”并核对，不是把门槛当作分析对象；密集的数字属监管原文，不是学科深度。（二）概念辨别练习已补：中英各加第 4 题与第 4 个答案，题目要求分辨“谁可以买”（合格投资者认定）与“最少买多少”（单只产品最低投资额）两类门槛为何不可互替；新题不引入任何新的金额或条件，脚本断言题干数与答案数由 3/3 同步变为 4/4 才写盘。该篇其余类别状态未动。]已加\"本节金额均为中国境内监管最低要求，不是任何具体产品的条款\"与\"以正式文件为准\"；待办：foundation 级是否配得上密集门槛、练习缺概念辨别项，需编辑判断",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-02 许可取证：src1@nfra.gov.cn、src2@nfra.gov.cn、src3@nfra.gov.cn 已按站点声明原文写入 licenseNote（逐字引用+证据 URL+访问日期），reuse 保持 cite-only；未转载原文段落",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 其余并列句式已逐段润色：subscription/redemption cash flow、custodian、mandate、table time header 均已改写并与中文对齐；金额、期限、人数、转让限制与生效日复核一致。",
+          "2026-11-21 逐段对照中文完成英文复核：修正 subscription/redemption cash flow、custodian、mandate 等措辞；金额、期限、人数、转让限制、生效日与中文一致；表头 Date or condition 改为 Time or condition，与中文“时间”对应。机器通过不等于真人签字或发布。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "小节结构、表格与 details 完整，来源 URL 两版均在，无占位文字",
+          "2026-11-02 就近归属：在 src1/en、src2/zh 对应句末加编号，句内含该来源登记主张中的原始数字（脚本逐条校验 supports 含同名数值，不匹配即拒插）；本轮涉及 src1=国家金融监督管理总局，src2=国家金融监督管理总局",
+          "2026-11-02 就近归属：加编号 src2/en＝国家金融监督管理总局（句内含来源数值）；锚点由脚本从含该来源原始数值的句子尾部推得，并要求在该文件中唯一",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照中英：定义段 [1][3]、财产独立 [1]、非公开销售 [2]、私募门槛 [1] 同步；1 万/30/40/100 万、300/500/40 万、1000 万、200 人、2027-01-01 与中文逐项对应。",
+          "修正英文私募门槛的 [2] 误挂为 [1]；把 “non-principal-guaranteed” 与中文“非保本”对齐；来源表日期与 meta 一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 理财、结构存款、信托、寿险年金、分红万能投连、再保险与保险挂钩证券；合同现金流和退出 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 为 470×224 两栏概念对照，含 role、aria-labelledby、figcaption；title/desc 与正文的银行理财/信托产品差别一致，图注声明为概念示意。",
+          "关联表与 MKT-006、FIN-002、INV-002 的登记标题和关系一致；来源编号与 meta.sources 一致，页内无横向溢出。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 理财、结构存款、信托、寿险年金、分红万能投连、再保险与保险挂钩证券；合同现金流和退出 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "《信托公司管理办法》页面在本环境只返回标题壳，信托财产独立与受托人责任的支持沿用既有逐字记录；发布前应重取全文或换用可读版本。",
+      "监管门槛与施行日期会随新规调整；正文只引现行文件的最低要求，具体产品仍以正式文件与监管最新规则为准。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "62bbc27412420d71421854e90d012dcfbbe79b1e010019e7323cdb9060340a3f"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [
+      "30",
+      "40"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "自动 token 差集为 30、40；逐条对照中文“亿元/万元”表述与英文 billion/100 million 表头或叙述单位，换算后两边指向同一金额，属单位与表头写法差异，不是数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

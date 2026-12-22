@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="chart011-title chart011-desc">
+  <title id="chart011-title">欧元区通胀与利率 / Euro-area inflation and the deposit facility rate</title>
+  <desc id="chart011-desc">Monthly euro-area HICP annual inflation and the ECB deposit facility rate from 2024-01 to 2026-09, both in percent. HICP ranges from 1.7 to 3.8; the deposit rate ranges from 2 to 4.</desc>
+  <rect width="1000" height="520" fill="#ffffff" />
+  <text x="76" y="32" fill="#172a31" font-size="22" font-weight="700">欧元区通胀与利率</text>
+  <text x="76" y="76" fill="#61737c" font-size="13">Euro-area HICP annual inflation and the ECB deposit facility rate · 2024-01 to 2026-09</text>
+  <line x1="76" y1="54" x2="104" y2="54" stroke="#b42335" stroke-width="3" /><text x="112" y="59" fill="#172a31" font-size="13">HICP annual inflation (ECB HICP dataflow)</text>
+<line x1="296" y1="54" x2="324" y2="54" stroke="#077769" stroke-width="3" stroke-dasharray="6 4" /><text x="332" y="59" fill="#172a31" font-size="13">ECB deposit facility rate</text>
+  <line x1="76" y1="448" x2="958" y2="448" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="452" text-anchor="end" fill="#61737c" font-size="12">1.5%</text>
+<line x1="76" y1="387.6666666666667" x2="958" y2="387.6666666666667" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="391.6666666666667" text-anchor="end" fill="#61737c" font-size="12">2.0%</text>
+<line x1="76" y1="327.3333333333333" x2="958" y2="327.3333333333333" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="331.3333333333333" text-anchor="end" fill="#61737c" font-size="12">2.5%</text>
+<line x1="76" y1="267" x2="958" y2="267" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="271" text-anchor="end" fill="#61737c" font-size="12">3.0%</text>
+<line x1="76" y1="206.66666666666666" x2="958" y2="206.66666666666666" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="210.66666666666666" text-anchor="end" fill="#61737c" font-size="12">3.5%</text>
+<line x1="76" y1="146.33333333333331" x2="958" y2="146.33333333333331" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="150.33333333333331" text-anchor="end" fill="#61737c" font-size="12">4.0%</text>
+<line x1="76" y1="86" x2="958" y2="86" stroke="#e7edef" stroke-dasharray="3 4" /><text x="64" y="90" text-anchor="end" fill="#61737c" font-size="12">4.5%</text>
+  <line x1="76" y1="86" x2="76" y2="448" stroke="#e7edef" stroke-dasharray="3 4" /><text x="76" y="472" text-anchor="middle" fill="#61737c" font-size="12">2024-01</text>
+<line x1="406.75" y1="86" x2="406.75" y2="448" stroke="#e7edef" stroke-dasharray="3 4" /><text x="406.75" y="472" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
+<line x1="737.5" y1="86" x2="737.5" y2="448" stroke="#e7edef" stroke-dasharray="3 4" /><text x="737.5" y="472" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
+<line x1="958" y1="86" x2="958" y2="448" stroke="#e7edef" stroke-dasharray="3 4" /><text x="958" y="472" text-anchor="middle" fill="#61737c" font-size="12">2026-09</text>
+  <line x1="76" y1="448" x2="958" y2="448" stroke="#53676e" />
+  <line x1="76" y1="86" x2="76" y2="448" stroke="#53676e" />
+  <path d="M76.00,291.13 L103.56,315.27 L131.13,339.40 L158.69,339.40 L186.25,315.27 L213.81,327.33 L241.38,315.27 L268.94,363.53 L296.50,423.87 L324.06,387.67 L351.63,363.53 L379.19,339.40 L406.75,327.33 L434.31,351.47 L461.88,363.53 L489.44,363.53 L517.00,399.73 L544.56,387.67 L572.13,387.67 L599.69,387.67 L627.25,363.53 L654.81,375.60 L682.38,375.60 L709.94,387.67 L737.50,423.87 L765.06,399.73 L792.63,315.27 L820.19,267.00 L847.75,242.87 L875.31,291.13 L902.88,279.07 L930.44,242.87 L958.00,170.47" fill="none" stroke="#b42335" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M76.00,146.33 L103.56,146.33 L131.13,146.33 L158.69,146.33 L186.25,146.33 L213.81,176.50 L241.38,176.50 L268.94,176.50 L296.50,206.67 L324.06,236.83 L351.63,236.83 L379.19,267.00 L406.75,267.00 L434.31,297.17 L461.88,327.33 L489.44,357.50 L517.00,357.50 L544.56,387.67 L572.13,387.67 L599.69,387.67 L627.25,387.67 L654.81,387.67 L682.38,387.67 L709.94,387.67 L737.50,387.67 L765.06,387.67 L792.63,387.67 L820.19,387.67 L847.75,387.67 L875.31,357.50 L902.88,357.50 L930.44,357.50 L958.00,327.33" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" />
+  <text x="76" y="500" fill="#61737c" font-size="10">Source: European Central Bank, HICP annual rate and deposit facility rate. Attribution required. Monthly HICP; month-end policy rate. Internal preview; research review pending.</text>
+</svg>

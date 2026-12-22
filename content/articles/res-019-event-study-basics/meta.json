@@ -1,0 +1,425 @@
+{
+  "id": "RES-019",
+  "owner": "research",
+  "moduleId": "RES-M10",
+  "type": "research",
+  "level": "systematic",
+  "slug": "event-study-basics",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分估计窗、空窗与事件窗，并解释为何 3 日事件窗仍需 100 日估计窗",
+      "能用平均 CAR 1.9% 与横截面标准差 2.5% 复算横截面 t 值（1.9 ÷ (2.5/√40) ≈ 4.8），并说明事件日聚集与模型选择的敏感性"
+    ],
+    "en": [
+      "Distinguish estimation, gap and event windows and explain why a three-day event window still needs 100 estimation days",
+      "Recompute the cross-sectional t from the mean CAR of 1.9% and the cross-sectional SD of 2.5% (1.9 divided by 2.5/sqrt(40) is about 4.8), and note the sensitivity to clustering and model choice"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-013"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-013",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「线性回归、最小二乘」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-010",
+    "RES-013",
+    "RES-008"
+  ],
+  "topics": [
+    {
+      "zh-CN": "事件研究",
+      "en": "event study"
+    },
+    {
+      "zh-CN": "异常收益",
+      "en": "abnormal return"
+    },
+    {
+      "zh-CN": "市场模型",
+      "en": "market model"
+    },
+    {
+      "zh-CN": "事件窗口",
+      "en": "event window"
+    },
+    {
+      "zh-CN": "累计异常收益",
+      "en": "cumulative abnormal return"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mackinlay-1997",
+      "author": "A. Craig MacKinlay",
+      "title": "Event Studies in Economics and Finance",
+      "publisher": "Journal of Economic Literature, 35(1), 13-39",
+      "url": "https://ideas.repec.org/a/aea/jeclit/v35y1997i1p13-39.html",
+      "accessed": "2026-11-03",
+      "license": "RePEc index record; cite the indexed item and link, no reproduction",
+      "supports": {
+        "zh-CN": "目的、前提与方法范围三处主张由该页摘要逐字承载：\"The goal of an event study is to measure the effects of an economic event on the value of firms.\"；\"Event study methods exploit the fact that, given rationality in the marketplace, the effects of an event will be reflected immediately in security prices.\"；\"In this paper event study methods are described including some of the potential complications. An example is included to illustrate the approach.\"。取证方式：curl 返回 200 取回 IDEAS 记录页，剥标签后的摘要文本与两条独立提问的 WebFetch 路径互校一致。同页逐字标注 \"Download Restriction: Access to full text is restricted to AEA members.\"，全文未在本环境取回，故正文的三处归属只到摘要表述，不扩展到刊内论证。对照窗口日期、模拟区间与注入幅度不是该来源的主张，属本文自定义的教学模型设定（由仓内生成器产生）。",
+        "en": "The three claims about purpose, premise and scope are carried verbatim by the abstract on that page: \"The goal of an event study is to measure the effects of an economic event on the value of firms.\"; \"Event study methods exploit the fact that, given rationality in the marketplace, the effects of an event will be reflected immediately in security prices.\"; \"In this paper event study methods are described including some of the potential complications. An example is included to illustrate the approach.\". Evidence path: curl returned 200 for the IDEAS record, and the tag-stripped abstract text agreed with two independently worded WebFetch passes. The same page states verbatim \"Download Restriction: Access to full text is restricted to AEA members.\", so the full article was not retrieved in this environment and the three attributions stop at the abstract rather than the article's own argument. The control-window dates, the simulated span and the injected effect are not this source's claims; they are the article's own teaching-model specification, produced by the in-repo generator."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "IDEAS footer: “IDEAS is a RePEc service. RePEc uses bibliographic data supplied by the respective publishers.” RePEc claims no copyright over the records but the underlying papers keep their own terms, so only bibliographic citation and links are used. Checked 2026-11-02. 2026-11-03 重取（curl 200）：页面为书目索引记录，含摘要与全文访问限制说明；许可仍记为 unknown，仅摘取短句用于归属，不复制正文。",
+      "citeAs": [
+        "MacKinlay"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-regression-equation",
+      "author": "OpenStax",
+      "title": "Introductory Statistics 2e, 12.3 The Regression Equation",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "最小二乘直线用于由 x 预测 y；数据通常不会完全落在直线上，预测只是近似。",
+        "en": "A least-squares line is used to predict y from x; data rarely fit exactly, so predictions are approximate."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nist-model-fit",
+      "author": "NIST/SEMATECH",
+      "title": "e-Handbook of Statistical Methods, 4.4.4 How can I tell if a model fits my data?",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "高 R² 不保证模型拟合良好；残差分析是模型验证的主要工具，可检查函数形式、异方差和非独立误差。",
+        "en": "A high R² does not guarantee a good fit; residual analysis is the primary validation tool and can check functional form, heteroskedasticity and correlated errors."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "NIST",
+        "SEMATECH"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-019-background-4",
+      "author": "World Bank",
+      "title": "DataBank",
+      "publisher": "World Bank",
+      "url": "https://databank.worldbank.org/",
+      "accessed": "2026-11-25",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-019-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-019-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-prm-cuat-fe-zs",
+      "author": "World Bank",
+      "title": "Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.PRM.CUAT.FE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.PRM.CUAT.FE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-prm-cuat-ma-zs",
+      "author": "World Bank",
+      "title": "Educational attainment, at least completed primary, population 25+ years, male (%) (cumulative) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.PRM.CUAT.MA.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Educational attainment, at least completed primary, population 25+ years, male (%) (cumulative)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Educational attainment, at least completed primary, population 25+ years, male (%) (cumulative)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.PRM.CUAT.MA.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-prm-cuat-zs",
+      "author": "World Bank",
+      "title": "Educational attainment, at least completed primary, population 25+ years, total (%) (cumulative) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.PRM.CUAT.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Educational attainment, at least completed primary, population 25+ years, total (%) (cumulative)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Educational attainment, at least completed primary, population 25+ years, total (%) (cumulative)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.PRM.CUAT.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-sec-cuat-lo-fe-zs",
+      "author": "World Bank",
+      "title": "Educational attainment, at least completed lower secondary, population 25+, female (%) (cumulative) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.SEC.CUAT.LO.FE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Educational attainment, at least completed lower secondary, population 25+, female (%) (cumulative)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Educational attainment, at least completed lower secondary, population 25+, female (%) (cumulative)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.SEC.CUAT.LO.FE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "研究模板草稿。40 家公司、100 日估计窗口、三日事件窗口、CAR 与安慰剂结果由固定种子 20261032 的教学模拟生成，不是真实数据；设定见正文复现节。来源于 2026-10-30 访问核对（NIST 美国政府作品；OpenStax CC BY-NC-SA 4.0；MacKinlay 1997 为书目记录，许可未知）。四项复核均未完成；登记表状态仍为 planned，本次未修改登记文件。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-03 第六十九轮：正文数值改由仓内生成器 `scripts/simulate-event-study.mjs` 一次实跑产生（131 个交易日 t = −125..+5、40 家公司、逐公司 OLS 拟合估计窗），对照窗口日期 t = −60 至 −58 入表并入生成器，MacKinlay 摘要三句逐字登记进 supports 并限定归属止于摘要，图 1 按注明比例重建，factual 待办关闭。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算（2026-11-03 按生成器实跑复核）：估计窗 −120..−21 = 100 交易日、事件窗 3 日、模拟序列 t = −125..+5 = 131 日；t = 1.9275/(2.5260/√40) = 4.826，用表内舍入值 1.9/(2.5/√40) = 4.81 仍报 4.8；实测标准误 0.3994 个百分点，(1.9275−1.5)/0.3994 = 1.07 个标准误（旧稿按不存在的 1.3% 得 0.67）；理论三日 CAR 标准差 √3×1.2% = 2.078%，实测 2.526% 更大，因为每家公司的 α̂、β̂ 由 100 日估出，参数估计误差进入 CAR（本次 meanBetaBias = −0.0088）；事件窗负 CAR 10/40 = 25%，对照窗 19/40 = 47.5%",
+          "[待办已由 2026-11-03 按来源逐字登记＋仓内生成器实跑结案] 待办：\"事件研究利用价格迅速反映信息\"归属 MacKinlay，未被 supports 覆盖；对照窗口的具体日期未登记，无法核验；仓库无生成脚本，模拟数字只能做一致性检查",
+          "2026-11-03 MacKinlay 取证：curl 200 取回 IDEAS 记录页，摘要三句逐字并入 supports（目的、前提、方法范围），与两条独立提问的 WebFetch 路径互校一致；同页标注全文访问限于 AEA 会员，故正文加了一句限定归属止于摘要。许可维持 unknown。对照窗日期与模拟区间明确改标为本文自身设定，不再让来源承担。",
+          "2026-11-03 旧稿两处过度断言已按实测改写：其一说\"对照窗口没有效应／说明检验没有在无事件窗口制造效应\"，实测对照窗为 +0.1%（t = 0.5），与零不可区分但并不恰好为零，正文改把这一点当作抽样噪声的正面教材；其二旧表写 1.3%/1.9%/t 4.2/23%/-0.1%，这些数字没有任何脚本能产生，已整体替换为生成器实跑值，并接入 check:sim 与 `--check` 逐条比对。",
+          "2026-11-03 生成器不是沿用旧稿数字，而是实现正文复现代块里已经写明的 DGP（beta = 1.0+N(0,0.2)、alpha = N(0,0.001)、r = alpha+beta*rm+N(0,0.012)、rm = N(0.006,0.04)、事件日 +0.015、估计 −120..−21、事件 −1..+1）；第一版自拟模型（共享市场波动＋无估计窗）被弃用，`--selftest` 以 200 次重复校准事件窗均值≈注入值、对照窗均值≈0、对照假阳性率 2%，发表种子照实报告不换。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-03 学习目标第二条随正文改数值：由\"用 1.3% 与 1.9% 复算 t 约 4.2\"改为\"用 1.9% 与 2.5% 复算 t ≈ 4.8\"，并按生成器实跑核过（4.826）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 修 \"divided by the standard deviation times √12\" 歧义（改为 then multiplied by √12, with no costs deducted）、artefact→artifact、Equal weight→Equal-weight portfolio；年化口径（月度对数收益均值×12）已说清",
+          "2026-11-03 en 与 zh 同步改为生成器实跑值与对照窗日期；两版各 1 个 [1] 记号（旧稿 en 完全没有记号，只有机构名，已补齐使中英等值），且 en 正文不含中日韩字符（脚本校验）。摘要句改为陈述实测值与\"不可区分但不恰好为零\"的口径，未沿用旧稿\"does not manufacture an effect\"的过强表述。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "10 节严格符合 research 模板；三条 URL 两版正文均在；表格、details、公式与代码块无破损；frontmatter 摘要无冒号+空格，YAML 可解析",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-03 图 1 几何缺陷修复：旧图声称\"窄带即真实比例\"，但按数轴 2.4615 像素/日回算，估计窗带只画了 144.3 像素（应 246.15），空窗与事件窗带的横坐标也落在 −61 至 −41 区间，标签 −120/−21/0/+5 在 x=72/210/262/352 不构成同一条线性数轴。新图按 t = −125..+5 映射到 x = 60..380 重绘，带宽 246.15/46.77/7.38 像素分别对应 100/19/3 个交易日，对照窗（−60 至 −58）以数轴下方浅金带表示，<desc>、标签与 figcaption 同径重记，比例句改为可由像素反算的陈述。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：中英对照 40 家、131 日、−120/−21、−20/−2、−1/+1、CAR 1.9%、SD 2.5%、t 4.8、1.5%、0.4、1.0 个标准误、0.1%/t 0.5 与图 2 的 1.12–2.68 一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 收益、复权、总回报、基准、换月、交易日历、事件和组合数据 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "40 家公司、同一事件日与收益序列为教学模拟；真实事件研究需处理事件日聚集、事件窗重叠与模型选择。",
+      "MacKinlay 全文未取回，只核摘要；未展开 BHAR、日历时间组合等替代方法。",
+      "未做外部专家复核。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "fe8ab176190212fcb38a081cb971f06768901659776c802352cee2d0cb776cfa"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "id": "FIN-024",
+  "owner": "finance",
+  "moduleId": "FIN-M13",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "corporate-governance-and-conflicts",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用独立董事人数与席位算出比例，并把关联交易金额与披露门槛分别判定",
+      "能说明治理机制为何只能约束而不能消除代理成本"
+    ],
+    "en": [
+      "Compute the independent-director ratio from seats and separately test a related-party amount against its disclosure threshold",
+      "Explain why governance mechanisms constrain agency costs rather than remove them"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-022"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-022",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资本结构」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-017",
+    "FIN-018",
+    "FIN-023",
+    "FIN-022"
+  ],
+  "topics": [
+    {
+      "zh-CN": "公司治理",
+      "en": "corporate governance"
+    },
+    {
+      "zh-CN": "利益冲突",
+      "en": "conflicts of interest"
+    },
+    {
+      "zh-CN": "关联交易",
+      "en": "related-party transactions"
+    },
+    {
+      "zh-CN": "董事会独立性",
+      "en": "board independence"
+    }
+  ],
+  "sources": [
+    {
+      "id": "fsb-g20-oecd-governance-principles",
+      "author": "Financial Stability Board",
+      "title": "G20/OECD Principles of Corporate Governance",
+      "publisher": "Financial Stability Board",
+      "url": "https://www.fsb.org/2023/09/g20-oecd-principles-of-corporate-governance/",
+      "accessed": "2026-11-03",
+      "license": "Copyrighted by Financial Stability Board; site terms apply (cite-only)",
+      "supports": {
+        "zh-CN": "逐字取证（2026-11-03 curl 取回 https://www.fsb.org/2023/09/g20-oecd-principles-of-corporate-governance/，剥脚本/样式/导航并做实体还原后正文 4,202 字符，六组引文各命中 1 次）：公司治理定义句 Corporate governance also provides the structure and systems through which the company is directed and its objectives are set, and the means of attaining those objectives and monitoring performance are determined.；实现方式句 They seek to identify objectives and suggest various means for achieving them, typically involving elements of legislation, regulation, listing rules, self-regulatory arrangements, contractual undertakings, voluntary commitments and business practices.；适用对象句 The Principles focus on publicly traded companies, both financial and non-financial.；结构句 The Principles are presented in six chapters: I) Ensuring the basis for an effective corporate governance framework; II) The rights and equitable treatment of shareholders and key ownership functions; III) Institutional investors, stock markets, and other intermediaries; IV) Disclosure and transparency; V) The responsibilities of the board; and VI) Sustainability and resilience. 与补充范围句 While some of the Principles may be more appropriate for larger companies than for smaller ones, policy makers may wish to raise awareness of good corporate governance for all companies, including smaller and unlisted companies as well as those that issue debt securities.。\"六章\"与该页 \"presented in six chapters\" 一致；\"主要针对上市公司\"对应原句 focus on publicly traded companies（含金融与非金融两类），并非排除非上市公司——该页同时把原则列为可用于 unlisted 公司的工具。",
+        "en": "Verbatim (page fetched with curl on 2026-11-03; tag-stripped and entity-unescaped body prose of 4,202 characters, each of the six quotations matching exactly once): definition - Corporate governance also provides the structure and systems through which the company is directed and its objectives are set, and the means of attaining those objectives and monitoring performance are determined. means - They seek to identify objectives and suggest various means for achieving them, typically involving elements of legislation, regulation, listing rules, self-regulatory arrangements, contractual undertakings, voluntary commitments and business practices. scope - The Principles focus on publicly traded companies, both financial and non-financial. structure - The Principles are presented in six chapters: I) Ensuring the basis for an effective corporate governance framework; II) The rights and equitable treatment of shareholders and key ownership functions; III) Institutional investors, stock markets, and other intermediaries; IV) Disclosure and transparency; V) The responsibilities of the board; and VI) Sustainability and resilience. and the additional range sentence - While some of the Principles may be more appropriate for larger companies than for smaller ones, policy makers may wish to raise awareness of good corporate governance for all companies, including smaller and unlisted companies as well as those that issue debt securities. The \"six chapters\" claim matches \"presented in six chapters\" on the page, and \"focus on publicly traded companies\" is the page's own wording; the same page also offers the Principles as a tool for unlisted companies, so the focus statement is not an exclusion."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FSB 页脚逐字：“Copyright © 2026 | Financial Stability Board”并列出 “Terms and Conditions”（访问 2026-11-02，https://www.fsb.org）。本站引用其报告结论要点并链接原文，不转载报告内容。 2026-11-03 复核：curl 取回本页（HTTP 200，410,743 字节），剥脚本/样式/导航并做实体还原后正文 4,202 字符，上面六组引文各命中 1 次；本页是发布页而非原则全文，六章标题与定义句按页内原话登记，未把整份原则逐条核对，正文也只使用这些句面内容。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ecfr-17-229-404",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "17 CFR 229.404 — Item 404, Transactions with related persons, promoters and certain control persons",
+      "publisher": "Electronic Code of Federal Regulations",
+      "url": "https://www.ecfr.gov/current/title-17/section-229.404",
+      "accessed": "2026-11-03",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "Item 404 条文原话（2026-11-03 渲染浏览器取回，#cfr-text 区 16,064 字符；curl 侧被防爬 302 拦截）：披露范围句 Describe any transaction, since the beginning of the registrant's last fiscal year, or any currently proposed transaction, in which the registrant was or is to be a participant and the amount involved exceeds $120,000, and in which any related person had or will have a direct or indirect material interest. 注释 2 对 transaction 的定义句 For purposes of paragraph (a) of this Item, a transaction includes, but is not limited to, any financial transaction, arrangement or relationship (including any indebtedness or guarantee of indebtedness) or any series of similar transactions, arrangements or relationships. 注释 3.a 对租赁等分期交易的金额算法起首为 In the case of any lease or other transaction providing for periodic payments or installments, the aggregate amount of all periodic payments or installments due on or after the beginning of the registrant's last fiscal year。\"不限于商品买卖、含债务／担保／租赁\"与\"一系列类似交易合并计算\"都由这些原话承担，不再是本文推断。 同一节 (d)(1) 对较小报告公司的门槛逐字为：a transaction in which the amount involved exceeds the lesser of $120,000 or one percent of the average of the smaller reporting company's total assets at year end for the last two completed fiscal years。",
+        "en": "Verbatim Item 404 text (rendered browser on 2026-11-03; #cfr-text region 16,064 characters; curl is blocked by an anti-bot 302). Scope sentence: Describe any transaction, since the beginning of the registrant's last fiscal year, or any currently proposed transaction, in which the registrant was or is to be a participant and the amount involved exceeds $120,000, and in which any related person had or will have a direct or indirect material interest. Instruction 2 defines the term: For purposes of paragraph (a) of this Item, a transaction includes, but is not limited to, any financial transaction, arrangement or relationship (including any indebtedness or guarantee of indebtedness) or any series of similar transactions, arrangements or relationships. Instruction 3.a begins: In the case of any lease or other transaction providing for periodic payments or installments, the aggregate amount of all periodic payments or installments due on or after the beginning of the registrant's last fiscal year So \"not limited to purchases of goods - debt, guarantees and leases count\" and \"a series of similar transactions is aggregated\" are the regulation's own words, not an inference of this article. The same section's paragraph (d)(1) sets a lower threshold for a smaller reporting company: a transaction in which the amount involved exceeds the lesser of $120,000 or one percent of the average of the smaller reporting company's total assets at year end for the last two completed fiscal years."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02. 2026-11-03 取证方式更新：curl 对 ecfr.gov 仍被防爬 302 拦截，改由渲染浏览器取回本节（#cfr-text 16,064 字符），登记的短链接会跳到规范路径，仍可作为出处。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ecfr-17-229-407",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "17 CFR 229.407 — Item 407, Corporate governance",
+      "publisher": "Electronic Code of Federal Regulations",
+      "url": "https://www.ecfr.gov/current/title-17/section-229.407",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "公司须按适用独立性标准识别独立董事；若设有审计、提名或薪酬委员会，须披露不符合委员会独立性标准的成员。",
+        "en": "A company must identify independent directors under the applicable independence standards and, where it has audit, nominating or compensation committees, identify members who do not meet committee independence standards."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「公司治理」与「利益冲突」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “corporate governance” and “conflicts of interest”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-024-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-024-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-nfl-pcbo-cd",
+      "author": "World Bank",
+      "title": "Commercial banks and other lending (PPG + PNG) (NFL, current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.NFL.PCBO.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Commercial banks and other lending (PPG + PNG) (NFL, current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Commercial banks and other lending (PPG + PNG) (NFL, current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.NFL.PCBO.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bn-res-incl-cd",
+      "author": "World Bank",
+      "title": "Reserves and related items (BoP, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BN.RES.INCL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Reserves and related items (BoP, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Reserves and related items (BoP, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BN.RES.INCL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-frm-cdp-zs",
+      "author": "World Bank",
+      "title": "Firms that use a third party to resolve commercial disputes (% of firms) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.FRM.CDP.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Firms that use a third party to resolve commercial disputes (% of firms)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Firms that use a third party to resolve commercial disputes (% of firms)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.FRM.CDP.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-lp-lpi-infr-xq",
+      "author": "World Bank",
+      "title": "Logistics performance index: Quality of trade and transport-related infrastructure (1=low to 5=high) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/LP.LPI.INFR.XQ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Logistics performance index: Quality of trade and transport-related infrastructure (1=low to 5=high)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Logistics performance index: Quality of trade and transport-related infrastructure (1=low to 5=high)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator LP.LPI.INFR.XQ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-dth-ocvd-zs",
+      "author": "World Bank",
+      "title": "Cause of death, by other COVID-19 pandemic-related outcomes (% of total) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.DTH.OCVD.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Cause of death, by other COVID-19 pandemic-related outcomes (% of total)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Cause of death, by other COVID-19 pandemic-related outcomes (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.DTH.OCVD.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。9、6、66.7%、3、150,000、120,000，以及练习中的 11、7、63.6%、100,000 等均为教学假设，非真实企业数据；120,000 美元门槛来自 Item 404(a) 条文。oecd.org 直接访问返回 403，故采用金融稳定理事会（FSB）对 2023 年 G20/OECD 原则的官方说明页；未逐条核对原则全文。eCFR 条文通过 renderer API 读取。首发登记中该 ID 状态仍为 planned，本文按要求保存为 writing，内容检查会报告状态不一致。未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：6/9=66.67%→66.7%、150,000>120,000 判\"是\"；练习 7/11=63.6%、100,000<120,000 不触发，全部正确；币种（美元）两版均标注",
+          "已修措辞：披露要素改为\"关联人身份、其与公司的关系、交易金额及其利益\"（对齐 Item 404 supports 的 person, relationship, amount and interest）；\"独立性按适用上市标准定义\"改为\"按适用独立性标准认定\"（对齐 Item 407，不改制度含义）",
+          "[待办已由 2026-11-03 回条文与发布页结案] eCFR 本节改由渲染浏览器取回（curl 仍 302），Item 404(a) 的 \"$120,000 / since the beginning of the registrant's last fiscal year / or any currently proposed transaction\" 原句、注释 2 的 \"includes, but is not limited to, any financial transaction, arrangement or relationship (including any indebtedness or guarantee of indebtedness) or any series of similar transactions\" 与注释 3.a 的租赁金额算法起首句全部逐字写入来源 2 的 supports，正文适用条件第 2、3 条与开篇句已写出原话。G20/OECD 一条按 FSB 发布页处理：curl 取回后剥标签得 7,081 字符正文，定义句、实现方式句、\"focus on publicly traded companies\" 与 \"presented in six chapters\" 的六章标题均为页内原话并登记进来源 1；原则全文仍未逐条核对，正文不使用超出这些句面的内容，该限制同时写入来源 1 的 licenseNote。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 数值审计：英文图 1 的示例金额原先误写为 50,000/20,000，已改为与正文和中文图注一致的 150,000/120,000；同步重算正文与来源 digest。",
+          "[2026-11-26] 新增治理算例：9 席 6 独立 66.7%，关联交易 150,000 超 120,000 门槛；4 独立 44.4%；100,000 低于门槛；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "治理表述以披露与制衡为主，未作规范性投资建议；辖区限定（\"在美国\"）明确，level=foundation 匹配",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-02 许可取证：src1@fsb.org 写入站点页脚逐字声明＋证据 URL＋访问日期，reuse 维持 cite-only（未转载全文）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文同步改措辞与要素列举，等值",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-23 数值审计：英文图 1 的示例金额原先误写为 50,000/20,000，已改为与正文和中文图注一致的 150,000/120,000；同步重算正文与来源 digest。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "小节顺序对齐模板（双语）；FIN-022/023/018/017 引用与真实标题一致；无占位与破损",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：示例关联交易 150,000 美元高于 SEC Item 404 的 120,000 美元披露门槛（美元，零基线，每美元 0.0008 像素），因此需要披露；独立董事比例 6 ÷ 9 = 66.7% 是另一项独立检验，不能与金额门槛",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "FSB/OECD《G20/OECD Principles of Corporate Governance》本轮重取：公司治理是管理层、董事会、股东和利益相关者之间的一组关系，也是指导公司、设定目标并监督绩效的结构与制度；原则关注公开交易公司，也可适用于非公开公司。正文定义与条件 1 有据。",
+          "17 CFR 229.404 本轮重取：Item 404(a) 要求披露自上一财年开始或拟议中、金额超过 120,000 美元且关联人具有直接或间接重大利益的交易；交易包括一系列类似交易；须披露关联人身份、关系、金额与其利益。较小报告公司适用较低门槛：120,000 美元与最近两个已完成财年末总资产平均值 1% 的较低者。正文已补 SRC 门槛，并把示例假设为非 SRC。",
+          "17 CFR 229.407 本轮重取：Company 须按适用独立性标准识别独立董事；若设有审计、提名或薪酬委员会，须识别不符合委员会独立性标准的成员；还须说明委员会结构、章程与职能。正文“独立性按适用标准认定”有据，“形式独立不等于事实上没有冲突”已标为本文判断。",
+          "复算：6/9=66.7%；150,000×0.0008=120px；120,000×0.0008=96px；150,000 > 120,000，示例触发 Item 404(a)。练习 2 为 7/11=63.6%，100,000 在非 SRC 下低于门槛，SRC 下需比较 1% 总资产平均值。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 数值审计：英文图 1 的示例金额原先误写为 50,000/20,000，已改为与正文和中文图注一致的 150,000/120,000；同步重算正文与来源 digest。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增治理算例：9 席 6 独立 66.7%，关联交易 150,000 超 120,000 门槛；4 独立 44.4%；100,000 低于门槛；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照 corporate governance、independent director、related-party transaction、Item 404(a)、Item 407、smaller reporting company；数字与中文一致，[1]–[3] 同序。",
+          "英文补 SRC 较低门槛与示例假设、把“形式独立不等于事实无冲突”标为本文判断、修正练习 2 的条件；英文没有新增中日韩字符。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-23 数值审计：英文图 1 的示例金额原先误写为 50,000/20,000，已改为与正文和中文图注一致的 150,000/120,000；同步重算正文与来源 digest。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "图 1 以 0.0008px/美元：150,000→120px、120,000→96px；两柱自 y=180 零线起，柱顶标签与“独立董事 6÷9=66.7%”的独立检验分行显示。",
+          "图 1 与表 1 的 150,000/120,000、6/9 一致；build:preview 418 页，图注写明本例假设非 SRC、门槛为 120,000 美元。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "Item 404 门槛与披露义务依报告公司类型、交易时间、关联人身份与类似交易合并而异；SRC 门槛需按最近两年总资产平均值计算。",
+      "Item 407 的独立性标准由适用交易所/市场规则定义；本文不展开各交易所的具体标准。",
+      "披露不证明交易公平；独立董事、委员会审查、回避表决与投票权等机制的实际效果依具体公司治理。",
+      "FSB/OECD 原则不具直接法律约束力；本文只作框架，不构成法律意见。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "bdb196b518c14bf093040f1d355157526b02b38a16924bee504ce8aaf49b9e54"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

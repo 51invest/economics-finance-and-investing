@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-INV-052-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Board_Of_Trade_Pit_Of_Craziness_(265184314).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Board_Of_Trade_Pit_Of_Craziness_%28265184314%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Board Of Trade Pit Of Craziness (265184314).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Richie Diesterheft from Santa Barbara, CA, USA",
+  "credit": "Board Of Trade Pit Of Craziness",
+  "dateCreated": "2006-07-28 12:21",
+  "description": "Chicago",
+  "licenseName": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 2.0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "b17794e78ee1cda03a04748b28c1433ad33c885a73c83ca3e694c4b65b34aba5",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 2.0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "b17794e78ee1cda03a04748b28c1433ad33c885a73c83ca3e694c4b65b34aba5",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

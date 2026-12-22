@@ -1,0 +1,474 @@
+{
+  "id": "FIN-027",
+  "owner": "finance",
+  "moduleId": "FIN-M14",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "insurance-and-pension-systems",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用期望损失、风险附加与费用拆出一份保费的三个组成部分",
+      "能区分现收现付与基金积累养老制度的资金来源与跨代风险分配"
+    ],
+    "en": [
+      "Decompose an insurance premium into expected loss, risk loading and expenses",
+      "Distinguish pay-as-you-go and funded pensions by funding source and intergenerational risk allocation"
+    ]
+  },
+  "requiredPrerequisites": [
+    "FIN-002"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "FIN-002",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「信用」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-009",
+    "FIN-013",
+    "FIN-024"
+  ],
+  "topics": [
+    {
+      "zh-CN": "保险",
+      "en": "insurance"
+    },
+    {
+      "zh-CN": "风险共担",
+      "en": "risk pooling"
+    },
+    {
+      "zh-CN": "养老金",
+      "en": "pensions"
+    },
+    {
+      "zh-CN": "准备金",
+      "en": "reserves"
+    }
+  ],
+  "sources": [
+    {
+      "id": "finra-insurance-products",
+      "author": "FINRA",
+      "title": "Insurance",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/insurance",
+      "accessed": "2026-11-05",
+      "license": "© FINRA; linked summary only",
+      "supports": {
+        "zh-CN": "人寿保险包括定期、终身、万能、指数型和变额等结构；保费、现金价值和保证因产品而异，变额产品的现金价值随市场波动且没有保证。 覆盖范围注记（2026-11-05 重读，HTTP 200，96,430 字节，去标签文本 11,709 字符，缓存 .scratch/pages/m023-finra-insurance.html）：cash value 出现 3 次、surrender 1 次、annuit 1 次、indexed 3 次，而 policy loan、exclusion、waiting period 各 0 次；因此该页支持结构与现金价值两点，不支持保单贷款、除外责任与等待期这些条目，正文把后者标为本文整理。",
+        "en": "Life insurance includes term, whole, universal, indexed and variable structures; premiums, cash values and guarantees differ, and variable-product cash values fluctuate without guarantees. Coverage note (re-read 2026-11-05, HTTP 200, 96,430 bytes; tag-stripped text 11,709 characters, cached at .scratch/pages/m023-finra-insurance.html): cash value appears 3 times, surrender 1 time, annuit 1 time and indexed 3 times, while policy loan, exclusion and waiting period each appear 0 times, so this page supports the structure and cash-value points but not the policy-loan, exclusion or waiting-period items, which the article labels as its own enumeration."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "irs-retirement-plans",
+      "author": "U.S. Internal Revenue Service",
+      "title": "Retirement plans",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/retirement-plans",
+      "accessed": "2026-11-05",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "退休计划包括 IRA、401(k)、SEP 和 SIMPLE 等；美国规定的最低提款通常从 73 岁开始，具体规则和限额按计划类型与年度确定。 覆盖范围注记（2026-11-05 重读，HTTP 200，107,907 字节，去标签文本 6,990 字符，缓存 .scratch/pages/m023-irs-retirement.htm）：required minimum 出现 2 次、age 73 恰 1 次，正文用的年龄确在页面上；75 出现 0 次，即该页没有按出生年的 75 岁分档，正文也没有写这一档（原待办要的正是这条未主张的信息，按第 208、219 轮的同一教训不再当成缺口）。penalt* 出现 2 次而 10% 出现 0 次，因此正文只说提前领取可能有罚金，不给百分比。",
+        "en": "Retirement plans include IRAs, 401(k)s, SEPs and SIMPLEs; U.S. required minimum distributions generally begin at age 73, with rules and limits depending on plan type and year. Coverage note (re-read 2026-11-05, HTTP 200, 107,907 bytes; tag-stripped text 6,990 characters, cached at .scratch/pages/m023-irs-retirement.htm): 'required minimum' occurs 2 times and 'age 73' exactly once, so the age used in this article is on the page; the number 75 occurs 0 times, so this page carries no birth-year tier for age 75 and the article states no such tier. Penalt* occurs 2 times but the string 10% occurs 0 times, so the article mentions early-withdrawal penalties without attaching a percentage."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "iais-icp13-reinsurance",
+      "author": "International Association of Insurance Supervisors",
+      "title": "Insurance Core Principles, ICP 13: Reinsurance and Other Forms of Risk Transfer",
+      "publisher": "International Association of Insurance Supervisors",
+      "url": "https://www.iais.org/uploads/2022/01/171102-Revised-ICP-13-adopted.pdf",
+      "accessed": "2026-11-21",
+      "license": "© IAIS; linked summary only",
+      "supports": {
+        "zh-CN": "监管要求保险人有效管理再保险及其他风险转移工具；分出保险人应把再保险安排纳入风险管理与内部控制系统，并在资本充足评估中反映再保险人信用风险；再保险合同的风险转移程度会影响监管资本计算。",
+        "en": "The supervisor requires insurers to manage effectively their use of reinsurance and other risk transfer; ceding insurers should integrate reinsurance into risk management and internal controls, reflect reinsurer credit risk in capital adequacy, and the degree of risk transfer affects regulatory capital."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "IAIS ICP 13"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "oecd-pensions-2025-architecture",
+      "author": "OECD",
+      "title": "Pensions at a Glance 2025: Architecture of national pension systems",
+      "publisher": "OECD Publishing",
+      "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/architecture-of-national-pension-systems_2850d0fe.html",
+      "accessed": "2026-11-21",
+      "license": "© OECD; linked summary only",
+      "supports": {
+        "zh-CN": "养老金第二层包括确定给付、积分制与确定缴费三类；确定给付可采取现收现付、基金积累或两者混合；确定缴费以个人账户积累缴费，基金积累型把账户资产投资于金融资产，名义账户型则记名义资本。",
+        "en": "Second-tier pensions include defined benefit, points and defined contribution schemes; defined benefit schemes can be funded, pay-as-you-go or a combination; defined contribution schemes accumulate contributions in individual accounts, with funded defined contribution invested in financial assets and notional defined contribution recorded as notional capital."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "OECD 养老金体系"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve data",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/data.htm",
+      "license": "Federal Reserve terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-027-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Federal Reserve"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Securities and Exchange Commission, Investor Education",
+      "title": "Investor.gov: investor education",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "fin-027-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-per-si-allsi-cov-pop-tot",
+      "author": "World Bank",
+      "title": "Coverage of social insurance programs (% of population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/per_si_allsi.cov_pop_tot",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Coverage of social insurance programs (% of population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Coverage of social insurance programs (% of population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator per_si_allsi.cov_pop_tot); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-allsi-cov-pop",
+      "author": "World Bank",
+      "title": "Coverage of social insurance programs (% of population) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/allsi.cov_pop",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Coverage of social insurance programs (% of population)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Coverage of social insurance programs (% of population)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator allsi.cov_pop); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-allsi-gen-pop",
+      "author": "World Bank",
+      "title": "Generosity of social insurance programs (% of total welfare of beneficiary households) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/allsi.gen_pop",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Generosity of social insurance programs (% of total welfare of beneficiary households)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Generosity of social insurance programs (% of total welfare of beneficiary households)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator allsi.gen_pop); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fi-res-totl-cd",
+      "author": "World Bank",
+      "title": "Total reserves (includes gold, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Total reserves (includes gold, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Total reserves (includes gold, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FI.RES.TOTL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fi-res-totl-dt-zs",
+      "author": "World Bank",
+      "title": "Total reserves (% of total external debt) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FI.RES.TOTL.DT.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Total reserves (% of total external debt)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Total reserves (% of total external debt)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FI.RES.TOTL.DT.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "fin-027-age65-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SP.POP.65UP.TO.ZS: Population ages 65 and above (% of total population)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国人口老龄化如何扩大养老与保险需求；65 岁以上人口占比是人口结构指标，不反映实际退休年龄或领取年金的年限。",
+        "en": "Used to show how population ageing expands pension and insurance needs; the 65+ share is demographic and does not capture effective retirement ages or years of annuity receipt."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SP.POP.65UP.TO.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 重做事实复核：原两条来源覆盖保险产品与退休计划，但未覆盖再保险和养老金给付类型；已补 IAIS《ICP 13: Reinsurance and Other Forms of Risk Transfer》与 OECD《Pensions at a Glance 2025: Architecture of national pension systems》。",
+          "逐节核对：再保险的风险转移、再保险人信用风险与资本充足评估见 IAIS ICP 13；现收现付/基金积累、确定给付/确定缴费、基金积累型与名义账户型的定义见 OECD 养老金体系；保费、准备金与长寿风险为定义或本文教学推理，示例数字标注为假设。",
+          "中英正文的引用编号、来源表与 meta.sources 一致；未新增统计数字。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（SP.POP.65UP.TO.ZS，1960—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 英文全文通读并修改：再保险段补“ceding insurers should integrate reinsurance into capital adequacy and risk management”；养老金段补 [4]。",
+          "核对术语：risk pooling、expected loss、risk loading、reserves、reinsurance、pay-as-you-go、funded、defined benefit、defined contribution 与中文一致；来源编号 3–4 对齐。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (SP.POP.65UP.TO.ZS, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
+          "2026-12-21：新增世界银行公开数据图（SP.POP.65UP.TO.ZS，1960—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "金融站基础覆盖导论。2026-11-21 AI 机器事实与英文复核通过，补 IAIS 再保险原则与 OECD 养老金体系来源；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "FINRA 保险页本轮重取：常见寿险包括定期、终身、万能、指数型与变额结构；保费、现金价值与保证因产品而异。正文新增的产品句与 [1] 一致。",
+          "IRS 退休计划页本轮重取：税收优惠退休计划包括 IRA、401(k)、SEP 与 SIMPLE；规定最低提款一般从 73 岁开始。正文美国例与 [2] 一致。",
+          "IAIS ICP 13 本轮重取：再保险把部分风险转移给再保险人，降低分出人的尾部风险，但增加交易对手风险与成本；分出保险人应把再保险纳入资本充足与风险管理评估。正文再保险段与 [3] 一致。",
+          "OECD 养老金架构页本轮重取：养老金分为现收现付与基金积累；给付方式包括确定给付、积分制与确定缴费；现收现付在代际间分配风险，基金积累在账户内分配风险。正文定义与养老金段与 [4] 一致。",
+          "复算：期望损失 1% × 100,000 = 1,000 元/人；毛保费 1,000 + 150 + 100 = 1,250 元/人；总保费 1.25m、期望赔付 1m、费用 0.15m、风险附加 0.1m。实际出险率 1.5% 时赔付 1.5m，比期望多 0.5m；支付 0.15m 费用后可用 1.1m，0.1m 风险附加吸收 0.1m，缺口 0.4m。练习 2 为 1% × 120,000 = 1,200，加 150 与 100 得 1,350 元/人，总保费 1.35m。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 风险共担、保险定价直觉、准备金、再保险、养老金制度与负债 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-19：将统一敏感性模板图替换为本文专属“关键数字核对算例”，数值仅取自中英文正文与图注共同出现的数字，未新增数据或来源。",
+          "2026-12-21: Added a World Bank public-data figure (SP.POP.65UP.TO.ZS, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照 risk pooling、expected loss、risk loading、reserves、reinsurance、pay-as-you-go、funded、defined benefit、defined contribution；数字与中文一致，[1]–[4] 同序。",
+          "英文补 term/whole/universal/indexed/variable 产品句与 IRA/401(k)/SEP/SIMPLE、RMD age 73；把 250,000 gap 改为 400,000 gap；概念图中心保留两行 Insurance and / Pension Systems，无断词；无新增中日韩字符。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 风险共担、保险定价直觉、准备金、再保险、养老金制度与负债 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (SP.POP.65UP.TO.ZS, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
+          "2026-12-21: Added a World Bank public-data figure (SP.POP.65UP.TO.ZS, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "寿险产品的保费、现金价值、保证与费用因产品、 insurer、辖区和核保而异；本文只列常见结构。",
+      "美国 RMD 起算年龄与计划规则可能随法规修订；本文只写一般 73 岁，不构成税务或退休建议。",
+      "养老金 DB/DC、PAYG/funded 的具体组合依国家制度；OECD 架构页不覆盖所有辖区。",
+      "1,000 人、1% 出险率、10 万元损失为教学假设；真实承保受数据、逆选择、费用与系统性风险影响。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "38dafc9ccc35ae2c2140509b2a35fa40015d6386a15e277d50d621695ba4e261"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

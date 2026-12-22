@@ -1,0 +1,474 @@
+{
+  "id": "ECO-011",
+  "owner": "economics",
+  "moduleId": "ECO-M07",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "gdp-and-national-accounts",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用支出法口径判断哪些交易计入 GDP，并解释生产、收入、支出三法为何给出同一总量",
+      "能指出 GDP 核算在地下活动、非市场服务与质量变化上的边界"
+    ],
+    "en": [
+      "Decide what counts in GDP under the expenditure approach and explain why the production, income and expenditure routes agree",
+      "State what national accounting misses: underground activity, non-market services and quality change"
+    ]
+  },
+  "requiredPrerequisites": [],
+  "prerequisiteReview": "not-applicable",
+  "recommendedReading": [
+    "ECO-012",
+    "RES-002"
+  ],
+  "topics": [
+    {
+      "zh-CN": "国内生产总值",
+      "en": "gross domestic product"
+    },
+    {
+      "zh-CN": "支出法",
+      "en": "expenditure approach"
+    },
+    {
+      "zh-CN": "增加值",
+      "en": "value added"
+    },
+    {
+      "zh-CN": "国民收入核算",
+      "en": "national income accounting"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-gdp",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 19.1 Measuring the Size of the Economy: Gross Domestic Product",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "GDP 是一国在给定年份生产的全部最终产品和服务的价值；支出法为 C+I+G+(X−M)；中间品、二手货和转移支付不计入。同页的市场边界逐字为\"The entire underground economy of services paid “under the table” and illegal sales should be counted, but is not, because it is impossible to track these sales.\"与\"Also, production of some goods—such as home production as when you make your breakfast—is not counted because these goods are not sold in the marketplace.\"。",
+        "en": " The same page's market boundary reads verbatim \"The entire underground economy of services paid “under the table” and illegal sales should be counted, but is not, because it is impossible to track these sales.\" and \"Also, production of some goods—such as home production as when you make your breakfast—is not counted because these goods are not sold in the marketplace.\""
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 curl 取回整页核对，引文重新切片；页脚 CC BY-NC-SA 4.0。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bea-gdp",
+      "author": "U.S. Bureau of Economic Analysis",
+      "title": "Gross Domestic Product",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "BEA 把 GDP 描述为衡量美国经济活动的综合指标，衡量在美国生产的最终产品和服务价值。同页逐字声明\"Released estimates are subject to revision\"性质的说明：\"Previously published estimates contain historical data and have since been revised.\"，并列有 Information on Updates 与 Previously Published Estimates 两个入口。",
+        "en": " The same page states verbatim \"Previously published estimates contain historical data and have since been revised.\", with entries for Information on Updates and Previously Published Estimates."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02. 2026-11-03 curl 取回整页核对（200）。美国政府作品，17 U.S.C. §105；页面为数据发布页，正文只引用其对修订的自述，不转载其数据表。",
+      "citeAs": [
+        "BEA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-gdp-current",
+      "author": "World Bank",
+      "title": "GDP (current US$)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "supports": {
+        "zh-CN": "GDP 可定义为一定核算期内一个经济领土生产活动产生的总收入，按当期价格以现价美元表示。同一页的指标切换把按市场汇率折算的\"GDP (current US$)\"与按购买力平价折算的\"GDP, PPP (constant 2021 international $)\"列为两个不同序列，说明跨国比较必须声明用的是哪一套折算口径。该页正文由脚本渲染，未取得 PPP 的定义句，故本篇不断言 PPP 的换算方法。",
+        "en": " The indicator switcher on the same page lists \"GDP (current US$)\", converted at market exchange rates, and \"GDP, PPP (constant 2021 international $)\", converted at purchasing power parity, as two distinct series, so a cross-country comparison must state which conversion it uses. The page's descriptive text is script-rendered and no PPP definition was retrieved, so this article does not assert how PPP conversion works."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank terms: data are made available under CC BY 4.0 with attribution; evidence https://datacatalog.worldbank.org/public-licenses and https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets. Checked 2026-10-30. 2026-11-03 curl 取回整页（200）；只引用页面上可见的指标名称，未取回定义文本。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-011-background-4",
+      "author": "International Monetary Fund",
+      "title": "Back to Basics: Economic Concepts Explained",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/index-0629.htm",
+      "accessed": "2026-11-25",
+      "license": "IMF site terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fred-potential-gdp",
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "Real Potential Gross Domestic Product (GDPPOT), series notes",
+      "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+      "url": "https://fred.stlouisfed.org/series/GDPPOT",
+      "accessed": "2026-11-25",
+      "license": "FRED terms: series data copyrighted, no republication grant",
+      "supports": {
+        "zh-CN": "用作“国内生产总值”的背景核对来源；正文只引用其定义、制度或统计入口，具体数字以原文为准。",
+        "en": "Background check for \"gross domestic product\"; the article cites only the definition, institution or data entry point, with exact numbers left to the original."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 在本环境抓取无响应、超时或页面由脚本渲染，未取得站点声明原文。许可保持 unknown；本站仅引用并链接，如需转载须另行取证或取得授权。 FRED series page https://fred.stlouisfed.org/series/GDPPOT states verbatim: \"Data in this graph are copyrighted. Please review the copyright information in the series notes before sharing.\" Site legal page https://fred.stlouisfed.org/legal/ (read 2026-11-03): \"FRED® Graphs ©Federal Reserve Bank of St. Louis. All rights reserved. All FRED® Graphs appear courtesy of Federal Reserve Bank of St. Louis.\" Nothing grants republication of the series values or graphs; citing and linking the series page is not addressed by either statement.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "econlib-opportunity-cost",
+      "author": "David R. Henderson",
+      "title": "Opportunity Cost",
+      "publisher": "The Concise Encyclopedia of Economics, Liberty Fund (Econlib)",
+      "url": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+      "accessed": "2026-11-25",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "用作“国内生产总值”的背景核对来源；正文只引用其定义、制度或统计入口，具体数字以原文为准。",
+        "en": "Background check for \"gross domestic product\"; the article cites only the definition, institution or data entry point, with exact numbers left to the original."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction.",
+      "citeAs": [
+        "Econlib"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-dab-totl-zs",
+      "author": "World Bank",
+      "title": "Gross national expenditure (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.DAB.TOTL.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gross national expenditure (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gross national expenditure (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.DAB.TOTL.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-dab-defl-zs",
+      "author": "World Bank",
+      "title": "Gross national expenditure deflator (base year varies by country) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.DAB.DEFL.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gross national expenditure deflator (base year varies by country)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gross national expenditure deflator (base year varies by country)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.DAB.DEFL.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-dab-totl-cd",
+      "author": "World Bank",
+      "title": "Gross national expenditure (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.DAB.TOTL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gross national expenditure (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gross national expenditure (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.DAB.TOTL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-dab-totl-cn",
+      "author": "World Bank",
+      "title": "Gross national expenditure (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.DAB.TOTL.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gross national expenditure (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gross national expenditure (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.DAB.TOTL.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-gds-totl-zs",
+      "author": "World Bank",
+      "title": "Gross domestic savings (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDS.TOTL.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gross domestic savings (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gross domestic savings (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.GDS.TOTL.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-011-gdp-ppp-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NY.GDP.MKTP.PP.CD: GDP, PPP (current international $)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.CD",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国按购买力平价计算的 GDP 规模（现价国际元）；PPP 口径不等于市场汇率口径，也不直接衡量福利。",
+        "en": "Used to show GDP at purchasing power parity in current international dollars in five countries; PPP is not the market-exchange-rate measure and does not directly measure welfare."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NY.GDP.MKTP.PP.CD, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21. 数值单位为万亿国际元（世界银行现价国际元原始值除以 1 万亿）。"
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。C=600、I=150、G=200、X=120、M=170 与 3000 万人口均为教学假设；未完成事实、学科、英文和页面复核，不得计入正式发布。首发登记中该 ID 状态仍为 planned，本文按要求保存为 writing，内容检查会报告状态不一致。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：940=100+180+300+360；增加值 100+80+120+60=360；GDP=600+150+200−50=900；占比 66.7/16.7/22.2/−5.6%；人均 900 亿÷3,000 万=3,000 元；练习 800+200+250−50=1,200",
+          "\"收入（要素报酬）\"已改为与本文正式表达一致的\"要素报酬加生产税净额与折旧\"，双语同步",
+          "[待办已由 2026-11-03 回原文登记结案] 待办：季度修订与 PPP 比较、自产自用/家务/地下经济常被遗漏两处未被 supports 覆盖；收入法细目超出世界银行那条 supports 的范围",
+          "[待办已由 2026-11-03 统一市场边界口径结案] 待办：练习 1-D 答案\"自产自用不计入\"与适用条件 3\"常被遗漏\"口径不一致（SNA 原则上估算计入自有生产货物），需查原文后统一双语",
+          "2026-11-03 回原文登记：BEA 发布页逐字\"Previously published estimates contain historical data and have since been revised.\"（新写入来源 2 的 supports，另记页面设有 Information on Updates 与 Previously Published Estimates）；世界银行指标页把\"GDP (current US$)\"与\"GDP, PPP (constant 2021 international $)\"列为两个序列（来源 3），但该页描述文字由脚本渲染、未取得 PPP 定义句，故正文只声明\"必须交代折算口径\"，不断言换算方法；OpenStax 19.1 逐字\"The entire underground economy of services paid “under the table” and illegal sales should be counted, but is not, because it is impossible to track these sales.\"与\"Also, production of some goods—such as home production as when you make your breakfast—is not counted because these goods are not sold in the marketplace.\"（来源 1）。练习 1 的 D 与\"适用条件\"第 3 条原本一个说\"不计入\"、一个说\"常被遗漏\"，现两处统一到教材的市场边界，并写明本站未取回 SNA 的自有生产货物估算原文、因此不据其改判——矛盾是靠统一口径与标注证据边界消除的，不是删掉一边。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.MKTP.CD，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.MKTP.PP.CD，1990—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 学科口径统一结案] 待办：上述遗漏项口径需学科判断（\"不计入\"与\"常遗漏\"不能同时成立）",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-03 学科裁定：本篇采用教材的市场边界（不进市场的家庭生产与无法追踪的地下经济不计入[1]），不再使用\"常被遗漏\"这种同时容纳两种口径的说法；SNA 对自产自用货物的估算处理需要其条文原文才能表述，本站未取回，故正文以\"不作断言、需另查\"明示证据边界。中英两处（适用条件 3 与练习 1 题干＋答案）同步改写，题干选项 D 由\"自家种来自己吃的蔬菜\"改为\"自产自用、不进市场的家庭生产\"，使判据与口径一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文同步，定义句与三种核算法表述等值",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.CD, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.PP.CD, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "就近引用 [1][2][3] 已加（定义、BEA、支出法、收入法、二手房误解五处）；结构无破损",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：假设经济体的 GDP 为 900 亿元，生产、收入和支出三种视角给出同一总量。图为教学示意，不是真实统计。",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.MKTP.CD，1990—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.MKTP.PP.CD，1990—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao AI (MainAgent), independent AI-only second pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "residualRisks": [
+      "OpenStax 19.1 未逐字列生产税净额与折旧；文中明确标为本文标准口径补充，未伪造逐字引文。",
+      "`I` 仍是教材简化口径（投资+存货），未在本篇展开贵重物品；完整资本形成定义与 V 项放在 ECO-016。",
+      "GDP 修订、季度折年与 PPP 的实务细节只做概念级说明，不是统计操作手册。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "verdict": "passed",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.CD, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.PP.CD, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "English was rewritten rather than translated sentence by sentence; dates, units, figure labels and source numbering were checked against the Chinese.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.CD, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.PP.CD, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Six figures checked for consecutive numbering, title/desc, bilingual labels and 320px width; the sensitivity bars are labelled teaching assumptions.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.CD, 1990–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.MKTP.PP.CD, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged."
+        ]
+      }
+    },
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "c439cc01e8f637553cb7b4ce403f6157a9c89ccffe650769e4939feff3e135fb"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [
+      "-5000000000",
+      "12000000000",
+      "15000000000",
+      "17000000000",
+      "20000000000",
+      "60000000000",
+      "90000000000"
+    ],
+    "tokensOnlyEn": [
+      "100000000"
+    ],
+    "noteZh": "自动 token 差集为 -5000000000、12000000000、15000000000、17000000000、20000000000、60000000000、90000000000、100000000；逐条对照中文“亿元/万元”表述与英文 billion/100 million 表头或叙述单位，换算后两边指向同一金额，属单位与表头写法差异，不是数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

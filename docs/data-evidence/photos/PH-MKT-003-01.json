@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-MKT-003-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:AMLU_Stock_Certificate_(hi_res).png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/AMLU_Stock_Certificate_%28hi_res%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:AMLU Stock Certificate (hi res).png",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown",
+  "credit": "Private collection",
+  "dateCreated": "1857",
+  "description": "This is a stock certificate for the AMLU that existed in Albany, Ohio from 1847 until the Civil War. It went under several names during that period -- Lewis Academy, Albany Manual Labor Academy and Albany Manual Labor University.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "7a903e520f4aa33e60472f075a398f4e5a17c94ef0b55ce7696f9d3e6054566f"
+}

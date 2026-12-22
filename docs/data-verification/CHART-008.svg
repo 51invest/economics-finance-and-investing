@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="chart-008-title chart-008-desc">
+  <title id="chart-008-title">白银与工业活动 / Silver and industrial activity</title>
+  <desc id="chart-008-desc">US industrial production and Silver, each rebased to 2024-01 = 100, from 2024-01 to 2026-09. US industrial production source unit index, 2017 = 100, range 99.2223 to 103.9506; Silver source unit USD per troy ounce, range 22.7 to 92.1. The index axis runs from 50 to 450. This panel shows co-movement only, not a causal relationship.</desc>
+  <rect width="1000" height="560" fill="#ffffff" />
+  <text x="82" y="32" fill="#172a31" font-size="22" font-weight="700">白银与工业活动</text>
+  <text x="82" y="54" fill="#61737c" font-size="13">Silver and industrial activity · 2024-01 to 2026-09</text>
+  <text x="82" y="82" fill="#077769" font-size="13" font-weight="650">US industrial production, 2024-01 = 100</text>
+<text x="382" y="82" fill="#7f8c93" font-size="13" font-weight="650">Silver, 2024-01 = 100</text>
+  <line x1="82" y1="460.00" x2="958" y2="460.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="464.00" text-anchor="end" fill="#61737c" font-size="12">50</text>
+<line x1="82" y1="417.00" x2="958" y2="417.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="421.00" text-anchor="end" fill="#61737c" font-size="12">100</text>
+<line x1="82" y1="374.00" x2="958" y2="374.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="378.00" text-anchor="end" fill="#61737c" font-size="12">150</text>
+<line x1="82" y1="331.00" x2="958" y2="331.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="335.00" text-anchor="end" fill="#61737c" font-size="12">200</text>
+<line x1="82" y1="288.00" x2="958" y2="288.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="292.00" text-anchor="end" fill="#61737c" font-size="12">250</text>
+<line x1="82" y1="245.00" x2="958" y2="245.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="249.00" text-anchor="end" fill="#61737c" font-size="12">300</text>
+<line x1="82" y1="202.00" x2="958" y2="202.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="206.00" text-anchor="end" fill="#61737c" font-size="12">350</text>
+<line x1="82" y1="159.00" x2="958" y2="159.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="163.00" text-anchor="end" fill="#61737c" font-size="12">400</text>
+<line x1="82" y1="116.00" x2="958" y2="116.00" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="70" y="120.00" text-anchor="end" fill="#61737c" font-size="12">450</text>
+  <line x1="82.00" y1="116" x2="82.00" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="82.00" y="534" text-anchor="middle" fill="#61737c" font-size="12">2024-01</text>
+<line x1="246.25" y1="116" x2="246.25" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="246.25" y="534" text-anchor="middle" fill="#61737c" font-size="12">2024-07</text>
+<line x1="410.50" y1="116" x2="410.50" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="410.50" y="534" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
+<line x1="574.75" y1="116" x2="574.75" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="574.75" y="534" text-anchor="middle" fill="#61737c" font-size="12">2025-07</text>
+<line x1="739.00" y1="116" x2="739.00" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="739.00" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
+<line x1="903.25" y1="116" x2="903.25" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="903.25" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-07</text>
+<line x1="958.00" y1="116" x2="958.00" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="958.00" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-09</text>
+  <line x1="82" y1="116" x2="82" y2="460" stroke="#53676e" />
+  <line x1="82" y1="460" x2="958" y2="460" stroke="#53676e" />
+  <path d="M82.00,417.00 L109.38,416.08 L136.75,415.93 L164.13,416.11 L191.50,415.58 L218.88,415.55 L246.25,416.35 L273.63,415.95 L301.00,416.49 L328.38,416.79 L355.75,416.94 L383.13,416.04 L410.50,416.27 L437.88,415.37 L465.25,415.42 L492.63,415.35 L520.00,415.49 L547.38,415.04 L574.75,414.68 L602.13,414.92 L629.50,414.88 L656.88,415.27 L684.25,415.43 L711.63,415.03 L739.00,415.43 L766.38,414.67 L793.75,414.82 L821.13,414.09 L848.50,413.97 L875.88,413.76 L903.25,413.55 L930.63,413.49 L958.00,412.90" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82.00,417.00 L109.38,417.75 L136.75,410.99 L164.13,399.72 L191.50,392.59 L218.88,391.84 L246.25,391.09 L273.63,395.97 L301.00,389.96 L328.38,381.32 L355.75,386.21 L383.13,387.33 L410.50,388.83 L437.88,382.07 L465.25,378.32 L492.63,382.07 L520.00,379.82 L547.38,367.80 L574.75,361.42 L602.13,359.54 L629.50,342.27 L656.88,317.48 L684.25,313.72 L711.63,269.03 L739.00,157.12 L766.38,195.43 L793.75,210.45 L821.13,217.96 L848.50,210.07 L875.88,252.51 L903.25,282.18 L930.63,257.39 L958.00,260.40" fill="none" stroke="#7f8c93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="82" y="556" fill="#61737c" font-size="10">Board of Governors of the Federal Reserve System, G.17; World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0. Indexes are this site's arithmetic on source monthly observations. Internal preview; research review pending.</text>
+</svg>

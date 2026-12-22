@@ -1,0 +1,2167 @@
+{
+  "version": "glossary-expanded-2026-12-18",
+  "scope": "Bilingual terminology register for P01. Each term points to one canonical definition article; aliases and disambiguation are unreviewed drafts.",
+  "terms": [
+    {
+      "id": "TERM-OPPORTUNITY-COST",
+      "zh": "机会成本",
+      "en": "opportunity cost",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-003",
+      "aliases": {
+        "zh-CN": [
+          "替代成本"
+        ],
+        "en": [
+          "alternative cost"
+        ]
+      },
+      "disambiguation": "按次优替代方案计价，不是所有未选方案之和。",
+      "exampleZh": "机会成本（opportunity cost）是做出一种选择时，所放弃的次优替代方案的价值。",
+      "exampleEn": "Opportunity cost is the value of the next-best alternative forgone when a choice is made.",
+      "relatedArticleIds": [
+        "ECO-003",
+        "ECO-001",
+        "ECO-002"
+      ]
+    },
+    {
+      "id": "TERM-SUNK-COST",
+      "zh": "沉没成本",
+      "en": "sunk cost",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-003",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "已发生且无法收回的支出，不等于机会成本。",
+      "exampleZh": "与机会成本相对，沉没成本（sunk cost）是已经发生、无法收回的支出。",
+      "exampleEn": "A sunk cost, by contrast, is an expense that has already occurred and cannot be recovered.",
+      "relatedArticleIds": [
+        "ECO-003",
+        "ECO-001",
+        "ECO-002"
+      ]
+    },
+    {
+      "id": "TERM-DEMAND",
+      "zh": "需求",
+      "en": "demand",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-005",
+      "aliases": {
+        "zh-CN": [
+          "需求量"
+        ],
+        "en": [
+          "quantity demanded"
+        ]
+      },
+      "disambiguation": "需求曲线描述价格与需求量的关系，不是单纯“想要”。",
+      "exampleZh": "需求曲线表示在其他条件不变时，消费者在不同价格下愿意并能够购买的数量；",
+      "exampleEn": "A demand curve shows the quantity consumers are willing and able to buy at different prices, holding other conditions constant.",
+      "relatedArticleIds": [
+        "ECO-005",
+        "ECO-001",
+        "ECO-002"
+      ]
+    },
+    {
+      "id": "TERM-SUPPLY",
+      "zh": "供给",
+      "en": "supply",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-005",
+      "aliases": {
+        "zh-CN": [
+          "供给量"
+        ],
+        "en": [
+          "quantity supplied"
+        ]
+      },
+      "disambiguation": "供给曲线描述价格与供给量的关系，区别于供给能力。",
+      "exampleZh": "供给曲线表示生产者在不同价格下愿意并能够出售的数量。",
+      "exampleEn": "A supply curve shows the quantity producers are willing and able to sell.",
+      "relatedArticleIds": [
+        "ECO-005",
+        "ECO-001",
+        "ECO-002"
+      ]
+    },
+    {
+      "id": "TERM-MARKET-EQUILIBRIUM",
+      "zh": "市场均衡",
+      "en": "market equilibrium",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-005",
+      "aliases": {
+        "zh-CN": [
+          "均衡价格"
+        ],
+        "en": [
+          "equilibrium price"
+        ]
+      },
+      "disambiguation": "需求与供给曲线的交点；不等于公平或社会最优。",
+      "exampleZh": "两条曲线相交处是市场均衡：在这个价格下，需求量等于供给量。",
+      "exampleEn": "The market equilibrium is the intersection: at that price, quantity demanded equals quantity supplied.",
+      "relatedArticleIds": [
+        "ECO-005",
+        "ECO-001",
+        "ECO-002"
+      ]
+    },
+    {
+      "id": "TERM-TIME-VALUE",
+      "zh": "货币的时间价值",
+      "en": "time value of money",
+      "abbreviation": "TVM",
+      "definitionArticleId": "FIN-009",
+      "aliases": {
+        "zh-CN": [
+          "时间价值"
+        ],
+        "en": [
+          "time value"
+        ]
+      },
+      "disambiguation": "不同时点现金流的换算关系，不是保证的正收益。",
+      "exampleZh": "货币的时间价值方法把不同时点的现金流换算到同一时点，用于比较投资、贷款、储蓄和项目。",
+      "exampleEn": "Compare cash flows at different dates using compounding and discounting.",
+      "relatedArticleIds": [
+        "FIN-009",
+        "FIN-010",
+        "FIN-011"
+      ]
+    },
+    {
+      "id": "TERM-COMPOUNDING",
+      "zh": "复利",
+      "en": "compounding",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-009",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "利息再投资并继续生息；需说明复利频率。",
+      "exampleZh": "复利使资金在前期已赚利息上继续增长，贴现把未来现金流换算为现值；",
+      "exampleEn": "Compounding grows a sum on interest already earned, and discounting converts a future cash flow into a present value; this article treats the two as opposite directions of one time-value relation.",
+      "relatedArticleIds": [
+        "FIN-009",
+        "FIN-010",
+        "FIN-011"
+      ]
+    },
+    {
+      "id": "TERM-PRESENT-VALUE",
+      "zh": "现值",
+      "en": "present value",
+      "abbreviation": "PV",
+      "definitionArticleId": "FIN-009",
+      "aliases": {
+        "zh-CN": [
+          "折现值"
+        ],
+        "en": [
+          "discounted value"
+        ]
+      },
+      "disambiguation": "按给定贴现率把未来现金流换算到今天。",
+      "exampleZh": "输出通常是一个现值、终值、年金现值或净现值（NPV），而不是一个没有期限和利率背景的“总回报”。",
+      "exampleEn": "Compounding grows a sum on interest already earned, and discounting converts a future cash flow into a present value; this article treats the two as opposite directions of one time-value relation.",
+      "relatedArticleIds": [
+        "FIN-009",
+        "FIN-010",
+        "FIN-011"
+      ]
+    },
+    {
+      "id": "TERM-ACCOUNTING-EQUATION",
+      "zh": "会计等式",
+      "en": "accounting equation",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-017",
+      "aliases": {
+        "zh-CN": [
+          "资产负债等式"
+        ],
+        "en": [
+          "balance-sheet equation"
+        ]
+      },
+      "disambiguation": "资产等于负债加权益；是时点恒等式。",
+      "exampleZh": "会计等式把资源的用途与资金来源对应起来，并不是“资产越多越好”的判断。",
+      "exampleEn": "Explain the balance-sheet identity using assets, liabilities and equity.",
+      "relatedArticleIds": [
+        "FIN-017",
+        "FIN-009",
+        "FIN-018"
+      ]
+    },
+    {
+      "id": "TERM-ASSETS",
+      "zh": "资产",
+      "en": "assets",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-017",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "企业控制的资源（FIN-017 的会计等式口径：资产 = 负债 + 权益）；在 MKT-001 的分类语境里，“资产”指价值来源（现金、股票、债券、房产、黄金等资产类别），与“工具”即持有形式的法律结构相对；两种口径不能互换。账面价值不等于市场价值。",
+      "exampleZh": "会计等式把资源的用途与资金来源对应起来，并不是“资产越多越好”的判断。",
+      "exampleEn": "The equation is not a claim that more assets are always better; it matches the uses of resources with their sources.",
+      "relatedArticleIds": [
+        "FIN-017",
+        "FIN-009",
+        "FIN-018"
+      ]
+    },
+    {
+      "id": "TERM-LIABILITIES",
+      "zh": "负债",
+      "en": "liabilities",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-017",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "向外部主体承担的义务。",
+      "exampleZh": "资产负债表描述某一时点的余额，利润表和现金流量表描述一段期间的变化。",
+      "exampleEn": "Borrowing cash increases cash and liabilities; an owner contribution increases cash and equity; buying equipment with cash changes the composition of assets without changing the total.",
+      "relatedArticleIds": [
+        "FIN-017",
+        "FIN-009",
+        "FIN-018"
+      ]
+    },
+    {
+      "id": "TERM-EQUITY",
+      "zh": "权益",
+      "en": "equity",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-017",
+      "aliases": {
+        "zh-CN": [
+          "所有者权益",
+          "股东权益"
+        ],
+        "en": [
+          "owners' equity",
+          "shareholders' equity"
+        ]
+      },
+      "disambiguation": "会计上指资产减负债的剩余权益；股票/股权见 MKT-003。",
+      "exampleZh": "权益不是单独存放的一笔现金，它是对净资产的主张。",
+      "exampleEn": "Borrowing cash increases cash and liabilities; an owner contribution increases cash and equity; buying equipment with cash changes the composition of assets without changing the total.",
+      "relatedArticleIds": [
+        "FIN-017",
+        "FIN-009",
+        "FIN-018"
+      ]
+    },
+    {
+      "id": "TERM-BOND",
+      "zh": "债券",
+      "en": "bond",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-004",
+      "aliases": {
+        "zh-CN": [
+          "固定收益证券"
+        ],
+        "en": [
+          "fixed-income security"
+        ]
+      },
+      "disambiguation": "债务证券，不是所有权；具体条款以发行文件为准。",
+      "exampleZh": "产品定义 债券是发行人向投资者借款，并承诺按发行文件支付利息和本金的债务证券。",
+      "exampleEn": "What the product is A bond is a debt security in which an issuer borrows from investors and promises to pay interest and principal under the offering documents.",
+      "relatedArticleIds": [
+        "MKT-004",
+        "FIN-009",
+        "FIN-011"
+      ]
+    },
+    {
+      "id": "TERM-COUPON",
+      "zh": "票息",
+      "en": "coupon",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-004",
+      "aliases": {
+        "zh-CN": [
+          "票面利息"
+        ],
+        "en": [
+          "coupon payment"
+        ]
+      },
+      "disambiguation": "按面值和票面利率计算的合同利息，不等于到期收益率。",
+      "exampleZh": "FINRA 把债券描述为具有明确条款、票息和到期日的债务证券；",
+      "exampleEn": "FINRA describes bonds as debt securities with defined terms, coupons and maturity dates.",
+      "relatedArticleIds": [
+        "MKT-004",
+        "FIN-009",
+        "FIN-011"
+      ]
+    },
+    {
+      "id": "TERM-YTM",
+      "zh": "到期收益率",
+      "en": "yield to maturity",
+      "abbreviation": "YTM",
+      "definitionArticleId": "MKT-004",
+      "aliases": {
+        "zh-CN": [
+          "到期收益"
+        ],
+        "en": [
+          "redemption yield"
+        ]
+      },
+      "disambiguation": "使未来现金流现值等于价格的贴现率；需说明频率和假设。",
+      "exampleZh": "当期收益率只看一年票息，不能替代到期收益率，也不能单独衡量总回报。",
+      "exampleEn": "Current yield looks only at one year’s coupon; it is not a substitute for yield to maturity and does not measure total return by itself.",
+      "relatedArticleIds": [
+        "MKT-004",
+        "FIN-009",
+        "FIN-011"
+      ]
+    },
+    {
+      "id": "TERM-GOLD-ETF",
+      "zh": "黄金 ETF",
+      "en": "gold ETF",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-009",
+      "aliases": {
+        "zh-CN": [
+          "黄金交易所交易基金"
+        ],
+        "en": [
+          "gold exchange-traded fund"
+        ]
+      },
+      "disambiguation": "基金/信托份额，不等于直接持有金条；结构以发行文件为准。",
+      "exampleZh": "通常无利息 金条、金币或指定金库存储 黄金 ETF 基金或信托份额，不一定能直接赎回金属 管理费、交易价差、跟踪误差；",
+      "exampleEn": "A gold ETF is not the same as owning a bar.",
+      "relatedArticleIds": [
+        "MKT-009",
+        "MKT-010",
+        "MKT-018"
+      ]
+    },
+    {
+      "id": "TERM-GOLD-FUTURES",
+      "zh": "黄金期货",
+      "en": "gold futures",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-009",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "交易所标准化衍生合约，有保证金、到期和每日结算。",
+      "exampleZh": "基金可能持有实物或用衍生品 基金、托管人、授权参与者、交易所 黄金期货 按交易所规则交割或现金结算的合约权利义务 保证金、佣金、展期和资金成本；",
+      "exampleEn": "What the product is “Holding gold” can describe several arrangements: owning bars or coins directly, holding fund shares backed by gold, holding a gold futures contract, or owning shares of a gold-mining company.",
+      "relatedArticleIds": [
+        "MKT-009",
+        "MKT-010",
+        "MKT-018"
+      ]
+    },
+    {
+      "id": "TERM-DIVERSIFICATION",
+      "zh": "分散化",
+      "en": "diversification",
+      "abbreviation": null,
+      "definitionArticleId": "INV-017",
+      "aliases": {
+        "zh-CN": [
+          "分散投资"
+        ],
+        "en": [
+          "diversifying"
+        ]
+      },
+      "disambiguation": "降低特有风险，不消除共同风险；不等于保本。",
+      "exampleZh": "分散化可以降低个别公司、行业或地区的特有风险，但无法消除所有资产共同暴露的宏观风险。",
+      "exampleEn": "Diversification can reduce company-, industry- or region-specific risk, but it cannot remove macro risks shared by all assets.",
+      "relatedArticleIds": [
+        "INV-017",
+        "INV-001",
+        "RES-010"
+      ]
+    },
+    {
+      "id": "TERM-IDIOSYNCRATIC-RISK",
+      "zh": "特有风险",
+      "en": "idiosyncratic risk",
+      "abbreviation": null,
+      "definitionArticleId": "INV-017",
+      "aliases": {
+        "zh-CN": [
+          "非系统性风险"
+        ],
+        "en": [
+          "unsystematic risk"
+        ]
+      },
+      "disambiguation": "个别公司或行业风险，可通过分散化降低。",
+      "exampleZh": "分散化可以降低个别公司、行业或地区的特有风险，但无法消除所有资产共同暴露的宏观风险。",
+      "exampleEn": "Problem and output If money is spread across several stocks, bonds or other assets, is risk eliminated?",
+      "relatedArticleIds": [
+        "INV-017",
+        "INV-001",
+        "RES-010"
+      ]
+    },
+    {
+      "id": "TERM-COMMON-RISK",
+      "zh": "共同风险",
+      "en": "common risk",
+      "abbreviation": null,
+      "definitionArticleId": "INV-017",
+      "aliases": {
+        "zh-CN": [
+          "系统性风险",
+          "市场风险"
+        ],
+        "en": [
+          "systematic risk",
+          "market risk"
+        ]
+      },
+      "disambiguation": "所有资产共同承受的宏观风险，分散化不能消除。",
+      "exampleZh": "它降低的主要是特有风险，共同风险不会因持有更多资产而消失，这是组合理论的标准结论。",
+      "exampleEn": "- When all assets are exposed to the same macro shock, the portfolio can still lose value; diversification does not remove common risk, also called systematic or market risk.",
+      "relatedArticleIds": [
+        "INV-017",
+        "INV-001",
+        "RES-010"
+      ]
+    },
+    {
+      "id": "TERM-COVARIANCE",
+      "zh": "协方差",
+      "en": "covariance",
+      "abbreviation": null,
+      "definitionArticleId": "RES-010",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "两个变量离差乘积的平均；有单位，受量纲影响。",
+      "exampleZh": "本文明确定义协方差与相关系数，说明它们能回答什么、不能回答什么，并用一个小样本演示计算。",
+      "exampleEn": "This article defines covariance and correlation, explains what they can and cannot answer, and demonstrates the calculation with a small sample.",
+      "relatedArticleIds": [
+        "RES-010",
+        "RES-001",
+        "RES-009"
+      ]
+    },
+    {
+      "id": "TERM-CORRELATION",
+      "zh": "相关系数",
+      "en": "correlation coefficient",
+      "abbreviation": null,
+      "definitionArticleId": "RES-010",
+      "aliases": {
+        "zh-CN": [
+          "相关性"
+        ],
+        "en": [
+          "correlation"
+        ]
+      },
+      "disambiguation": "标准化的线性关联，范围 −1 到 1；不等于因果。",
+      "exampleZh": "本文明确定义协方差与相关系数，说明它们能回答什么、不能回答什么，并用一个小样本演示计算。",
+      "exampleEn": "This article defines covariance and correlation, explains what they can and cannot answer, and demonstrates the calculation with a small sample.",
+      "relatedArticleIds": [
+        "RES-010",
+        "RES-001",
+        "RES-009"
+      ]
+    },
+    {
+      "id": "TERM-DATA-UNIT",
+      "zh": "数据单位",
+      "en": "data unit",
+      "abbreviation": null,
+      "definitionArticleId": "RES-001",
+      "aliases": {
+        "zh-CN": [
+          "计量单位"
+        ],
+        "en": [
+          "unit of measurement"
+        ]
+      },
+      "disambiguation": "数值必须带单位；比率还要说明分母。",
+      "exampleZh": "说“今年债务增加了 2 万亿（本例假设为美元，且是年度流量）”时，要区分当年新增借款（流量）和债务余额（存量）；",
+      "exampleEn": "Suppose 8.5 million people are unemployed and the labor force is 170 million.",
+      "relatedArticleIds": [
+        "RES-001",
+        "RES-002",
+        "RES-003"
+      ]
+    },
+    {
+      "id": "TERM-STOCK-FLOW",
+      "zh": "存量与流量",
+      "en": "stocks and flows",
+      "abbreviation": null,
+      "definitionArticleId": "RES-002",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "存量是时点余额，流量是一段期间的发生额。",
+      "exampleZh": "存量与流量不能直接相加，也不能把不同日期的余额相加当作期间流量。",
+      "exampleEn": "Stocks and flows cannot be added, and balances from different dates cannot be treated as a period flow.",
+      "relatedArticleIds": [
+        "RES-002",
+        "RES-003",
+        "RES-004"
+      ]
+    },
+    {
+      "id": "TERM-SEASONAL-ADJUSTMENT",
+      "zh": "季节调整",
+      "en": "seasonal adjustment",
+      "abbreviation": null,
+      "definitionArticleId": "RES-004",
+      "aliases": {
+        "zh-CN": [
+          "季调"
+        ],
+        "en": [
+          "seasonally adjusted"
+        ]
+      },
+      "disambiguation": "去除规律性季节和日历效应；季调与未季调不能混用。",
+      "exampleZh": "首次发布的季调环比为 0.0%，下一次发布又把十二月季调值下调 0.6%。",
+      "exampleEn": "The first release shows a seasonally adjusted change of 0.0%, and the next release cuts the December adjusted level by 0.6%.",
+      "relatedArticleIds": [
+        "RES-004",
+        "RES-002",
+        "RES-006"
+      ]
+    },
+    {
+      "id": "TERM-CPI",
+      "zh": "消费者价格指数",
+      "en": "consumer price index",
+      "abbreviation": "CPI",
+      "definitionArticleId": "ECO-013",
+      "aliases": {
+        "zh-CN": [
+          "CPI"
+        ],
+        "en": [
+          "CPI"
+        ]
+      },
+      "disambiguation": "价格指数水平本身不是通胀率；通胀率是相对变化。",
+      "exampleZh": "消费者价格指数（consumer price index，CPI）按居民消费篮子编制 。",
+      "exampleEn": "The consumer price index (CPI) is built from a household consumption basket .",
+      "relatedArticleIds": [
+        "ECO-013",
+        "INV-003",
+        "RES-006"
+      ]
+    },
+    {
+      "id": "TERM-UNEMPLOYMENT-RATE",
+      "zh": "失业率",
+      "en": "unemployment rate",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-014",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "分母是劳动力，不是总人口。",
+      "exampleZh": "失业率是失业人数占劳动力的百分比，劳动参与率是劳动力占成年人口的百分比 。",
+      "exampleEn": "The unemployment rate is the unemployed as a percentage of the labor force, and the labor force participation rate is the labor force as a percentage of the adult population .",
+      "relatedArticleIds": [
+        "ECO-014",
+        "RES-001",
+        "INV-006"
+      ]
+    },
+    {
+      "id": "TERM-HINDSIGHT-BIAS",
+      "zh": "事后偏差",
+      "en": "hindsight bias",
+      "abbreviation": null,
+      "definitionArticleId": "HIS-002",
+      "aliases": {
+        "zh-CN": [
+          "后见之明偏差"
+        ],
+        "en": [
+          "knew-it-all-along effect"
+        ]
+      },
+      "disambiguation": "知道结果后高估事前的可预测性。",
+      "exampleZh": "本文说明如何用机制、制度、规模和时点比较历史事件，如何识别事后偏差，以及如何为类比写出可反驳条件。",
+      "exampleEn": "This article explains how to compare events through mechanisms, institutions, scale and timing, how to recognize hindsight bias, and how to state falsification conditions for an analogy.",
+      "relatedArticleIds": [
+        "HIS-002",
+        "HIS-001",
+        "HIS-024"
+      ]
+    },
+    {
+      "id": "TERM-HISTORICAL-ANALOGY",
+      "zh": "历史类比",
+      "en": "historical analogy",
+      "abbreviation": null,
+      "definitionArticleId": "HIS-002",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "比较机制、制度和规模，不是只比较表面结果。",
+      "exampleZh": "历史类比可以帮助提出问题和列出机制，也可能把表面相似误当成因果相同。",
+      "exampleEn": "Analogy checklist A usable historical analogy should compare: - Mechanism: how a shock travels into prices, cash flows, balance sheets, and policy.",
+      "relatedArticleIds": [
+        "HIS-002",
+        "HIS-001",
+        "HIS-024"
+      ]
+    },
+    {
+      "id": "TERM-PRIMARY-SOURCE",
+      "zh": "原始材料",
+      "en": "primary source",
+      "abbreviation": null,
+      "definitionArticleId": "HIS-001",
+      "aliases": {
+        "zh-CN": [
+          "一手材料"
+        ],
+        "en": [
+          "primary text"
+        ]
+      },
+      "disambiguation": "需记录版本、作者、年代和语境；区别于后世解释。",
+      "exampleZh": "原始材料与版本 阅读思想史，先记录文本的版本信息，而不是只复制一句名言： 时间 文本或版本 阅读时要记录 --- --- --- 1759 《道德情操论》初版 作者当时的论证结构与读者 1776 《国富论》初版 出版背景、分卷结构和讨论对象 1790 《道德情操论》第六版 作者生前最后修订；",
+      "exampleEn": "Find the primary text or the closest available edition and record its version.",
+      "relatedArticleIds": [
+        "HIS-001",
+        "HIS-002",
+        "HIS-005"
+      ]
+    },
+    {
+      "id": "TERM-LABOUR-FORCE",
+      "zh": "劳动力",
+      "en": "labour force",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-014",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "就业与失业人口之和，不是成年人口；就业加失业的人才是分母；非劳动力不入内",
+      "exampleZh": "既没有工作也不积极找工作的人属于非劳动力。",
+      "exampleEn": "Intuition Suppose there are 100 adults: 60 employed, 4 unemployed, and 36 out of the labor force.",
+      "relatedArticleIds": [
+        "ECO-014",
+        "RES-001",
+        "INV-006"
+      ]
+    },
+    {
+      "id": "TERM-LABOUR-FORCE-PARTICIPATION-RATE",
+      "zh": "劳动参与率",
+      "en": "labor force participation rate",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-014",
+      "aliases": {
+        "zh-CN": [],
+        "en": [
+          "labour force participation rate"
+        ]
+      },
+      "disambiguation": "劳动力占成年人口的比例；与失业率分母不同，不可互换",
+      "exampleZh": "失业率是失业人数占劳动力的百分比，劳动参与率是劳动力占成年人口的百分比 。",
+      "exampleEn": "The unemployment rate is the unemployed as a percentage of the labor force, and the labor force participation rate is the labor force as a percentage of the adult population .",
+      "relatedArticleIds": [
+        "ECO-014",
+        "RES-001",
+        "INV-006"
+      ]
+    },
+    {
+      "id": "TERM-NATURAL-RATE-OF-UNEMPLOYMENT",
+      "zh": "自然失业率",
+      "en": "natural rate of unemployment",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-014",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "不引发通胀加速的失业水平，是估计值而非观测值；不是零失业，也不是某年的实际读数",
+      "exampleZh": "长期看，失业率围绕自然失业率波动 。",
+      "exampleEn": "Over the long run, the unemployment rate fluctuates around the natural rate of unemployment .",
+      "relatedArticleIds": [
+        "ECO-014",
+        "RES-001",
+        "INV-006"
+      ]
+    },
+    {
+      "id": "TERM-LABOUR-PRODUCTIVITY",
+      "zh": "劳动生产率",
+      "en": "labor productivity",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-017",
+      "aliases": {
+        "zh-CN": [],
+        "en": [
+          "labour productivity"
+        ]
+      },
+      "disambiguation": "单位劳动投入的产出，通常按每小时计算；与人均产出不同，后者还受参与率与工时影响",
+      "exampleZh": "劳动生产率（labor productivity）是单位劳动投入创造的产出，常用每小时工作的实际 GDP 衡量 。",
+      "exampleEn": "Labor productivity is output per unit of labor input, commonly real GDP per hour worked .",
+      "relatedArticleIds": [
+        "ECO-017",
+        "ECO-018",
+        "INV-003"
+      ]
+    },
+    {
+      "id": "TERM-TOTAL-FACTOR-PRODUCTIVITY",
+      "zh": "全要素生产率",
+      "en": "total factor productivity",
+      "abbreviation": "TFP",
+      "definitionArticleId": "ECO-017",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "扣除投入贡献后剩余的产出增长，是残差而非直接观测；不可直接当作技术进步的测量值",
+      "exampleZh": "全要素生产率（total factor productivity，TFP）是产出增长中不能由资本和劳动等可测投入解释的部分，常被用作技术、组织与效率变化的综合代理 。",
+      "exampleEn": "Total factor productivity (TFP) is output growth not explained by measured inputs such as capital and labor; it proxies for technology, organization, and efficiency .",
+      "relatedArticleIds": [
+        "ECO-017",
+        "ECO-018",
+        "INV-003"
+      ]
+    },
+    {
+      "id": "TERM-OUTPUT-PER-CAPITA",
+      "zh": "人均产出",
+      "en": "output per capita",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-017",
+      "aliases": {
+        "zh-CN": [],
+        "en": [
+          "output per person"
+        ]
+      },
+      "disambiguation": "总产出除以人口；含人口结构效应，不等于生产率",
+      "exampleZh": "工时缩短时，人均产出可能下降而小时产出上升。",
+      "exampleEn": "Why is capital accumulation alone unlikely to sustain rapid growth in output per person?",
+      "relatedArticleIds": [
+        "ECO-017",
+        "ECO-018",
+        "INV-003"
+      ]
+    },
+    {
+      "id": "TERM-BUSINESS-CYCLE",
+      "zh": "经济周期",
+      "en": "business cycle",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-018",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "总体活动在扩张与收缩之间的交替，日期由峰谷事后确定；周期是围绕趋势的波动，不是趋势本身",
+      "exampleZh": "经济周期（business cycle）是总体经济活动在扩张与收缩之间的交替。",
+      "exampleEn": "The business cycle is the alternation of expansion and contraction in overall economic activity.",
+      "relatedArticleIds": [
+        "ECO-018",
+        "ECO-019",
+        "ECO-020"
+      ]
+    },
+    {
+      "id": "TERM-RECESSION",
+      "zh": "衰退",
+      "en": "recession",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-018",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "从峰到谷的活动收缩；不同机构的判定标准不同；与技术性两季负增长的定义不通用",
+      "exampleZh": "衰退（recession）是实际 GDP 的显著下降；",
+      "exampleEn": "A recession is a significant decline in real GDP; a depression is an especially lengthy and deep recession .",
+      "relatedArticleIds": [
+        "ECO-018",
+        "ECO-019",
+        "ECO-020"
+      ]
+    },
+    {
+      "id": "TERM-OUTPUT-GAP",
+      "zh": "产出缺口",
+      "en": "output gap",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-018",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "实际产出与潜在产出的差，依赖对潜在产出的估计；正负号含义随估计方法变化",
+      "exampleZh": "产出缺口依赖模型与估计，事后修订会改变结论。",
+      "exampleEn": "The output gap depends on models and estimates and can be revised.",
+      "relatedArticleIds": [
+        "ECO-018",
+        "ECO-019",
+        "ECO-020"
+      ]
+    },
+    {
+      "id": "TERM-LORENZ-CURVE",
+      "zh": "洛伦兹曲线",
+      "en": "Lorenz curve",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-024",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "按人口累计份额排列的收入累计份额曲线；曲线本身不给出不平等程度判断，需配合指数",
+      "exampleZh": "洛伦兹曲线把累计人口份额与累计收入份额对应；",
+      "exampleEn": "The Lorenz curve plots cumulative population shares against cumulative income shares; the farther the curve lies below the 45-degree line, the greater the inequality .",
+      "relatedArticleIds": [
+        "ECO-024",
+        "ECO-013",
+        "ECO-015"
+      ]
+    },
+    {
+      "id": "TERM-GINI-COEFFICIENT",
+      "zh": "基尼系数",
+      "en": "Gini coefficient",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-024",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "洛伦兹曲线与均匀线之间面积的两倍，取值 0 到 1；不同口径（税前税后）之间不可直接比较",
+      "exampleZh": "基尼系数把这一差距压缩为一个 0 到 1 的数值，乘 100 就是 0 到 100 的基尼指数；",
+      "exampleEn": "The Gini coefficient compresses that gap into a value between 0 and 1; multiplying by 100 gives a Gini index from 0 to 100, and on either scale 0 means perfect equality and the top end means perfect inequality .",
+      "relatedArticleIds": [
+        "ECO-024",
+        "ECO-013",
+        "ECO-015"
+      ]
+    },
+    {
+      "id": "TERM-QUINTILE-SHARE",
+      "zh": "五分位份额",
+      "en": "quintile share",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-024",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "最高与最低 20% 人群所占的收入比例；份额与基尼系数的口径必须一致",
+      "exampleZh": "2. 计算： 五户收入 20、30、40、50、60（同一货币单位），求五分位份额、最高/最低比和基尼系数。",
+      "exampleEn": "Find the quintile shares, the top-to-bottom ratio, and the Gini coefficient.",
+      "relatedArticleIds": [
+        "ECO-024",
+        "ECO-013",
+        "ECO-015"
+      ]
+    },
+    {
+      "id": "TERM-RISK-CAPACITY",
+      "zh": "风险承受能力",
+      "en": "risk capacity",
+      "abbreviation": null,
+      "definitionArticleId": "INV-001",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "财务上可吸收损失而不破坏目标的程度，取决于收入、负债与期限；与主观意愿不同，冲突时以能力为约束",
+      "exampleZh": "- 风险承受能力：财务状况能承受多大回撤；",
+      "exampleEn": "- Risk capacity: how much loss the financial situation can absorb.",
+      "relatedArticleIds": [
+        "INV-001",
+        "INV-017",
+        "FIN-009"
+      ]
+    },
+    {
+      "id": "TERM-RISK-WILLINGNESS",
+      "zh": "风险意愿",
+      "en": "risk willingness",
+      "abbreviation": null,
+      "definitionArticleId": "INV-001",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "主观上愿意承担波动的程度；不是能力，也不能作为超限的理由",
+      "exampleZh": "- 风险意愿：心理上愿意承担多大波动；",
+      "exampleEn": "- Risk willingness: how much volatility the investor is prepared to tolerate.",
+      "relatedArticleIds": [
+        "INV-001",
+        "INV-017",
+        "FIN-009"
+      ]
+    },
+    {
+      "id": "TERM-REAL-RETURN",
+      "zh": "实际收益",
+      "en": "real return",
+      "abbreviation": null,
+      "definitionArticleId": "INV-003",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "扣除通胀后的购买力增长；与名义收益差别在费雪关系中体现，不可混用",
+      "exampleZh": "问题与输出 名义收益增加的是账户数字，实际收益增加的是能买到的东西；",
+      "exampleEn": "Problem and output Nominal return grows the account balance; real return grows what you can buy.",
+      "relatedArticleIds": [
+        "INV-003",
+        "FIN-009",
+        "RES-001"
+      ]
+    },
+    {
+      "id": "TERM-NOMINAL-RETURN",
+      "zh": "名义收益",
+      "en": "nominal return",
+      "abbreviation": null,
+      "definitionArticleId": "INV-003",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "以货币金额计的增长，未剔除通胀；名义为正不代表购买力增加",
+      "exampleZh": "问题与输出 名义收益增加的是账户数字，实际收益增加的是能买到的东西；",
+      "exampleEn": "Problem and output Nominal return grows the account balance; real return grows what you can buy.",
+      "relatedArticleIds": [
+        "INV-003",
+        "FIN-009",
+        "RES-001"
+      ]
+    },
+    {
+      "id": "TERM-PURCHASING-POWER",
+      "zh": "购买力",
+      "en": "purchasing power",
+      "abbreviation": null,
+      "definitionArticleId": "INV-003",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "单位金额可换取的商品与服务数量；需要价格指数口径才能测量",
+      "exampleZh": "本文要解决的问题是：给定名义收益、通胀、费用和税费，如何计算购买力的变化，以及这个结果不能回答什么。",
+      "exampleEn": "The question it answers is: given a nominal return, inflation, fees and taxes, how do you calculate the change in purchasing power, and what can the result not tell you?",
+      "relatedArticleIds": [
+        "INV-003",
+        "FIN-009",
+        "RES-001"
+      ]
+    },
+    {
+      "id": "TERM-BUSHEL",
+      "zh": "蒲式耳",
+      "en": "bushel",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-015",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "谷物按品种换算的体积计量单位，各品种重量不同；不能跨品种直接当作重量单位",
+      "exampleZh": "CBOT 玉米期货为 5,000 蒲式耳/手，报价美分/蒲式耳，最小变动 1/4 美分/蒲式耳（每手 12.50 美元），实物交割，合约月份为 3、5、7、9、12 月。",
+      "exampleEn": "The CBOT corn contract is 5,000 bushels, quoted in cents per bushel, with a 1/4-cent tick ($12.50 per contract), physical delivery, and March, May, July, September and December contract months.",
+      "relatedArticleIds": [
+        "MKT-015",
+        "MKT-001",
+        "MKT-016"
+      ]
+    },
+    {
+      "id": "TERM-SHORT-TON",
+      "zh": "短吨",
+      "en": "short ton",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-015",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "2,000 磅的美制重量单位；与公吨、长吨不可互换",
+      "exampleZh": "按 WASDE-676 对 2026/27 的投影价取大豆 12.00 美元/蒲式耳、豆粕 340 美元/短吨、豆油 0.70 美元/磅，出率按本文采用的 44 磅豆粕与 11 磅豆油/蒲式耳（该出率未取自登记来源）计算毛利润。",
+      "exampleEn": "Price grain and oilseeds by variety, grade and delivery month and explain how the basis arises",
+      "relatedArticleIds": [
+        "MKT-015",
+        "MKT-001",
+        "MKT-016"
+      ]
+    },
+    {
+      "id": "TERM-METRIC-TON",
+      "zh": "公吨",
+      "en": "metric ton",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-015",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "1,000 千克的质量单位；约等于 1.1023 短吨，报价须写明",
+      "exampleZh": "世界银行 Pink Sheet 的玉米序列是美国 2 号黄玉米、墨西哥湾 FOB 的月度均价，单位为美元/公吨。",
+      "exampleEn": "Price grain and oilseeds by variety, grade and delivery month and explain how the basis arises",
+      "relatedArticleIds": [
+        "MKT-015",
+        "MKT-001",
+        "MKT-016"
+      ]
+    },
+    {
+      "id": "TERM-BASIS",
+      "zh": "基差",
+      "en": "basis",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-015",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "现货价与期货价之差，随交割地与月份变化；不是持有的必然成本，也不能当作收益来源",
+      "exampleZh": "风险包括天气、病虫害、贸易政策、出口需求、物流、汇率、基差、质量、仓储损耗、杠杆与追保。",
+      "exampleEn": "Basis contracts fix the futures price during a pricing window.",
+      "relatedArticleIds": [
+        "MKT-015",
+        "MKT-001",
+        "MKT-016"
+      ]
+    },
+    {
+      "id": "TERM-CRUSH-YIELD",
+      "zh": "压榨出率",
+      "en": "crush yield",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-015",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "单位油籽压榨所得油品与粕的比例；决定压榨利润，需与期货换算率一起使用",
+      "attestationNote": "中英词面均已在定义主文 MKT-015 正文出现（2026-11-03 复测），此前的豁免已不需要。",
+      "exampleZh": "展期成本 大豆压榨环节 付原料与加工成本，收豆粕与豆油 出品率 × 产出价 − 原料成本 销售币种 压榨出率与两种产品价差同时变动 储存待售 付仓储与资金占用，收销售款 库存量 × 储存费；",
+      "exampleEn": "Price grain and oilseeds by variety, grade and delivery month and explain how the basis arises",
+      "relatedArticleIds": [
+        "MKT-015",
+        "MKT-001",
+        "MKT-016"
+      ]
+    },
+    {
+      "id": "TERM-EXCHANGE-DELIVERABLE-GRADE",
+      "zh": "交易所标准级",
+      "en": "exchange-deliverable grade",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-016",
+      "aliases": {
+        "zh-CN": [],
+        "en": [
+          "exchange-grade"
+        ]
+      },
+      "disambiguation": "合约允许交割的品质范围及其升贴水安排；不等同于市场上最好的等级",
+      "exampleZh": "ICE 咖啡 C 期货为 37,500 磅/手，报价美分/磅，最小变动 0.05 美分/磅（每手 18.75 美元），实物交割指定产地的交易所标准级绿咖啡豆。",
+      "exampleEn": "ICE Coffee C is 37,500 pounds per contract, quoted in cents per pound, with a 0.05-cent per pound tick ($18.75 per contract), and physical delivery of exchange-grade green coffee from specified origins .",
+      "relatedArticleIds": [
+        "MKT-016",
+        "MKT-015",
+        "MKT-001"
+      ]
+    },
+    {
+      "id": "TERM-CUSTODIAN",
+      "zh": "托管人",
+      "en": "custodian",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-008",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "持有并保管客户资产、办理登记与划拨的机构；不是资产的最终受益人，也不替持有人作投资判断。",
+      "exampleZh": "托管（custody）是为保管目的而持有客户的资金与证券，通常由合格托管人代为保管、执行交收与公司行动并提供记录。",
+      "exampleEn": "Custody is the holding of client funds and securities for safekeeping, normally by a qualified custodian that handles settlement, corporate actions and account records.",
+      "relatedArticleIds": [
+        "FIN-008",
+        "MKT-003",
+        "MKT-004"
+      ]
+    },
+    {
+      "id": "TERM-BENEFICIAL-OWNER",
+      "zh": "受益所有人",
+      "en": "beneficial owner",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-008",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "最终享有资产收益或行使控制权的自然人；与名义持有人、托管人不同，识别要看实际控制链而非登记名。",
+      "exampleZh": "资产权利（asset rights）是受益所有人对资产的收益、投票、转让与求偿权。",
+      "exampleEn": "Asset rights are the beneficial owner’s rights to income, voting, transfer and claims.",
+      "relatedArticleIds": [
+        "FIN-008",
+        "MKT-003",
+        "MKT-004"
+      ]
+    },
+    {
+      "id": "TERM-CLEARING",
+      "zh": "清算",
+      "en": "clearing",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-007",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "成交后计算应收应付、确认权利义务并安排结算的过程；不等于支付（资金转移本身）与结算（权利义务最终了结）。",
+      "exampleZh": "清算（clearing）是结算前传递、核对并确认指令、计算应收应付净额并确定最终结算头寸的过程。",
+      "exampleEn": "Clearing is the pre-settlement process of transmitting, reconciling and confirming instructions, calculating amounts due between participants and establishing final positions for settlement .",
+      "relatedArticleIds": [
+        "FIN-007",
+        "FIN-003",
+        "FIN-005"
+      ]
+    },
+    {
+      "id": "TERM-PAYMENT-SYSTEM",
+      "zh": "支付系统",
+      "en": "payment system",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-007",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "在参与者之间转移资金的基础设施与规则；其风险集中在结算前的日间授信、流动性与最终性安排。",
+      "exampleZh": "支付系统有两种常见结算模式：实时全额结算（RTGS）逐笔、全额、实时结算，通常需要日内流动性；",
+      "exampleEn": "Payment systems usually settle in one of two ways.",
+      "relatedArticleIds": [
+        "FIN-007",
+        "FIN-003",
+        "FIN-005"
+      ]
+    },
+    {
+      "id": "TERM-AUTHORIZED-PARTICIPANT",
+      "zh": "授权参与者",
+      "en": "authorized participant",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-009",
+      "aliases": {
+        "zh-CN": [],
+        "en": [
+          "authorised participant"
+        ]
+      },
+      "disambiguation": "与基金签约、可用一篮子证券发起申购赎回的机构；普通投资者只能在二级市场买卖份额，不直接对基金申赎。",
+      "exampleZh": "基金可能持有实物或用衍生品 基金、托管人、授权参与者、交易所 黄金期货 按交易所规则交割或现金结算的合约权利义务 保证金、佣金、展期和资金成本；",
+      "exampleEn": "ETFs involve a sponsor, custodian, authorized participants, exchanges and market makers.",
+      "relatedArticleIds": [
+        "MKT-009",
+        "MKT-010",
+        "MKT-018"
+      ]
+    },
+    {
+      "id": "TERM-CASH-DRAG",
+      "zh": "现金拖累",
+      "en": "cash drag",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-009",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "为应对赎回与费用而持有的现金在上涨市中低于满仓标的造成的收益缺口；只是跟踪误差的一个来源，两者不可互换。",
+      "exampleZh": "ETF 可能因费用、现金拖累、衍生品或托管安排偏离金价；",
+      "exampleEn": "ETFs can deviate from gold because of fees, cash drag, derivatives or custody; ETNs and similar structures may not hold the underlying asset and carry different credit risk.",
+      "relatedArticleIds": [
+        "MKT-009",
+        "MKT-010",
+        "MKT-018"
+      ]
+    },
+    {
+      "id": "TERM-SETTLEMENT-FINALITY",
+      "zh": "结算最终性",
+      "en": "settlement finality",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-007",
+      "disambiguation": "结算在法律上不可撤销、无条件的状态；到账、授权或记账都不等于最终，最终时点由系统规则与法律界定",
+      "aliases": {
+        "zh-CN": [
+          "最终性"
+        ],
+        "en": [
+          "finality"
+        ]
+      },
+      "exampleZh": "完成结算即结算最终性（settlement finality），转账不可撤销、无条件。",
+      "exampleEn": "Settlement is the actual transfer of funds or securities using central bank money or eligible assets to discharge obligations; completed settlement reaches settlement finality: it is irrevocable and unconditional .",
+      "relatedArticleIds": [
+        "FIN-007",
+        "FIN-003",
+        "FIN-005"
+      ]
+    },
+    {
+      "id": "TERM-QUALIFIED-CUSTODIAN",
+      "zh": "合格托管人",
+      "en": "qualified custodian",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-008",
+      "disambiguation": "按辖区规则被允许持有客户资金或证券的机构类别；不等于任何自称保管资产的对手方",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "exampleZh": "托管（custody）是为保管目的而持有客户的资金与证券，通常由合格托管人代为保管、执行交收与公司行动并提供记录。",
+      "exampleEn": "Custody is the holding of client funds and securities for safekeeping, normally by a qualified custodian that handles settlement, corporate actions and account records.",
+      "relatedArticleIds": [
+        "FIN-008",
+        "MKT-003",
+        "MKT-004"
+      ]
+    },
+    {
+      "id": "TERM-ASSET-SEGREGATION",
+      "zh": "资产隔离",
+      "en": "segregation of client assets",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-008",
+      "disambiguation": "客户资产与机构自有资产分开持有；是否隔离与破产时能否取回取决于账户结构、协议与适用法律",
+      "aliases": {
+        "zh-CN": [
+          "客户资产隔离"
+        ],
+        "en": [
+          "client asset segregation",
+          "segregation"
+        ]
+      },
+      "exampleZh": "关键是账户名义、授权与资产隔离（segregation of client assets）。",
+      "exampleEn": "Key variables are the account name, authority and segregation of client assets.",
+      "relatedArticleIds": [
+        "FIN-008",
+        "MKT-003",
+        "MKT-004"
+      ]
+    },
+    {
+      "id": "TERM-MONETARY-BASE",
+      "zh": "基础货币",
+      "en": "monetary base",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-005",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "流通中通货加银行准备金，由中央银行资产负债表创造；与外汇货币对里被计价一方的 base currency（基础货币）同名异义，后者见 MKT-017。",
+      "exampleZh": "负债侧主要是流通中现金和银行准备金，合称基础货币；",
+      "exampleEn": "The liability side is mainly currency in circulation and bank reserves, which together make the monetary base; the asset side is mainly securities, lending to banks and foreign reserves.",
+      "relatedArticleIds": [
+        "FIN-005",
+        "FIN-004",
+        "FIN-006"
+      ]
+    },
+    {
+      "id": "TERM-QUOTE-CURRENCY",
+      "zh": "报价货币",
+      "en": "quote currency",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-017",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "货币对 EUR/USD 中后写的 1.1000 那一方，即以基础货币计价得到的货币；同篇的 base currency 指前一方，与中央银行的 monetary base 无关。",
+      "exampleZh": "产品定义 外汇交易是把一种货币兑换成另一种货币，以货币对报价：示例报价 EUR/USD＝1.1000 表示 1 欧元兑 1.1000 美元，前者为基础货币（base currency），后者为报价货币（quote currency）。",
+      "exampleEn": "dollars, so the first currency is the base currency and the second the quote currency.",
+      "relatedArticleIds": [
+        "MKT-017",
+        "MKT-001",
+        "MKT-018"
+      ]
+    },
+    {
+      "id": "TERM-EXTERNALITY",
+      "zh": "外部性",
+      "en": "externality",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-010",
+      "aliases": {
+        "zh-CN": [
+          "负外部性",
+          "正外部性"
+        ],
+        "en": [
+          "negative externality",
+          "positive externality"
+        ]
+      },
+      "disambiguation": "影响不经过价格；通过投入品价格或工资传导的属于货币性外部性（pecuniary externality），不是本文讨论的外部性。",
+      "exampleZh": "外部性（externality）是市场交易对交易双方之外的第三方产生、且不通过价格反映的影响；",
+      "exampleEn": "A negative externality harms third parties; a positive externality benefits them .",
+      "relatedArticleIds": [
+        "ECO-010",
+        "ECO-008",
+        "ECO-011"
+      ]
+    },
+    {
+      "id": "TERM-PUBLIC-GOOD",
+      "zh": "公共品",
+      "en": "public good",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-010",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "非排他性与非竞争性同时成立；只有非排他性、仍有竞争性的是共有资源，只有非竞争性的接近俱乐部品。",
+      "exampleZh": "公共品（public good）同时具有非排他性和非竞争性：无法阻止他人使用，且一人使用不减少他人可用量。",
+      "exampleEn": "A public good is both nonexcludable and non-rival: no one can prevent others from using it, and one person's use does not reduce what others can use .",
+      "relatedArticleIds": [
+        "ECO-010",
+        "ECO-008",
+        "ECO-011"
+      ]
+    },
+    {
+      "id": "TERM-COFFEE-C",
+      "zh": "咖啡 C",
+      "en": "Coffee C",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-016",
+      "aliases": {
+        "zh-CN": [
+          "Coffee C 期货"
+        ],
+        "en": [
+          "Coffee C futures"
+        ]
+      },
+      "disambiguation": "ICE 上市的阿拉比卡咖啡期货合约，不是所有咖啡的价格指数。",
+      "exampleZh": "ICE 咖啡 C 期货为 37,500 磅/手，报价美分/磅，最小变动 0.05 美分/磅（每手 18.75 美元），实物交割指定产地的交易所标准级绿咖啡豆。",
+      "exampleEn": "ICE Coffee C is 37,500 pounds per contract, quoted in cents per pound, with a 0.05-cent per pound tick ($18.75 per contract), and physical delivery of exchange-grade green coffee from specified origins .",
+      "relatedArticleIds": [
+        "MKT-016",
+        "MKT-015",
+        "MKT-001"
+      ]
+    },
+    {
+      "id": "TERM-FEEDLOT-CATTLE",
+      "zh": "育肥牛",
+      "en": "feedlot cattle",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-016",
+      "aliases": {
+        "zh-CN": [
+          "入栏育肥牛"
+        ],
+        "en": [
+          "feedlot animal"
+        ]
+      },
+      "disambiguation": "进入育肥场、按日增重和饲料转化管理的牛，不是母牛-犊牛繁育阶段的牛。",
+      "exampleZh": "育肥牛指进入育肥场、按日增重和饲料转化管理的牛，与繁育阶段的母牛-犊牛不同。",
+      "exampleEn": "Cattle move from cow-calf to 600–800 pound feedlot placements, then to packers and retail; feedlot cattle are animals in the feeding phase, managed for daily gain and feed conversion, not the cow-calf breeding herd.",
+      "relatedArticleIds": [
+        "MKT-016",
+        "MKT-015",
+        "MKT-001"
+      ]
+    },
+    {
+      "id": "TERM-GDP",
+      "zh": "国内生产总值",
+      "en": "gross domestic product (GDP)",
+      "abbreviation": "GDP",
+      "definitionArticleId": "ECO-011",
+      "aliases": {
+        "zh-CN": [
+          "GDP"
+        ],
+        "en": [
+          "GDP"
+        ]
+      },
+      "disambiguation": "按市场价格计算的一国（地区）境内最终产品与服务的总价值；是流量，不是财富存量。",
+      "exampleZh": "国内生产总值（GDP）同时可以从支出、收入和生产三个方向核算，三者口径一致但观察角度不同。",
+      "exampleEn": "Gross domestic product can be measured from the expenditure, income and production sides; the three approaches describe the same flow from different angles.",
+      "relatedArticleIds": [
+        "ECO-011",
+        "ECO-012",
+        "ECO-063"
+      ]
+    },
+    {
+      "id": "TERM-INFLATION",
+      "zh": "通货膨胀",
+      "en": "inflation",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-013",
+      "aliases": {
+        "zh-CN": [
+          "通胀"
+        ],
+        "en": [
+          "price inflation"
+        ]
+      },
+      "disambiguation": "一般价格水平持续上升；不是某一种商品涨价，也不等于购买力在任一短期内的确定变化。",
+      "exampleZh": "通货膨胀通常用消费者价格指数等价格指数的同比变化衡量，不同指数覆盖的篮子不同。",
+      "exampleEn": "Inflation is commonly measured by the year-on-year change in a price index such as the consumer price index; different indices cover different baskets.",
+      "relatedArticleIds": [
+        "ECO-013",
+        "ECO-050",
+        "FIN-012"
+      ]
+    },
+    {
+      "id": "TERM-COMPARATIVE-ADVANTAGE",
+      "zh": "比较优势",
+      "en": "comparative advantage",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-023",
+      "aliases": {
+        "zh-CN": [
+          "相对优势"
+        ],
+        "en": [
+          "relative advantage"
+        ]
+      },
+      "disambiguation": "按机会成本相对较低来判断分工方向，不是按绝对生产率高低判断。",
+      "exampleZh": "比较优势（comparative advantage）说明即使一方在所有产品上都更高效，按较低机会成本分工仍可能扩大总产出。",
+      "exampleEn": "Comparative advantage explains why specialising by lower opportunity cost can raise total output even when one party is more productive in every good.",
+      "relatedArticleIds": [
+        "ECO-023",
+        "ECO-041",
+        "ECO-052"
+      ]
+    },
+    {
+      "id": "TERM-FISCAL-MULTIPLIER",
+      "zh": "财政乘数",
+      "en": "fiscal multiplier",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-040",
+      "aliases": {
+        "zh-CN": [
+          "政府支出乘数"
+        ],
+        "en": [
+          "government spending multiplier"
+        ]
+      },
+      "disambiguation": "衡量财政收支变化对总产出的放大效应，数值取决于闲置产能、利率反应和进口漏出等条件。",
+      "exampleZh": "财政乘数（fiscal multiplier）大于 1 意味着初始支出变化带来更大的总需求变化，但它不是固定常数。",
+      "exampleEn": "A fiscal multiplier above one means an initial spending change produces a larger change in aggregate demand; it is not a fixed constant.",
+      "relatedArticleIds": [
+        "ECO-040",
+        "ECO-050",
+        "ECO-018"
+      ]
+    },
+    {
+      "id": "TERM-TARIFF",
+      "zh": "关税",
+      "en": "tariff",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-041",
+      "aliases": {
+        "zh-CN": [
+          "进口税"
+        ],
+        "en": [
+          "import duty"
+        ]
+      },
+      "disambiguation": "对跨境商品征收的税，税收归宿由供需弹性决定，名义纳税人未必是实际负担者。",
+      "exampleZh": "关税（tariff）会改变进口商品价格、国内产量和消费者剩余，其福利效果取决于市场结构与替代弹性。",
+      "exampleEn": "A tariff changes import prices, domestic output and consumer surplus; its welfare effect depends on market structure and substitution elasticities.",
+      "relatedArticleIds": [
+        "ECO-041",
+        "ECO-052",
+        "ECO-023"
+      ]
+    },
+    {
+      "id": "TERM-PHILLIPS-CURVE",
+      "zh": "菲利普斯曲线",
+      "en": "Phillips curve",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-050",
+      "aliases": {
+        "zh-CN": [
+          "菲利普斯关系"
+        ],
+        "en": [
+          "Phillips relation"
+        ]
+      },
+      "disambiguation": "描述通胀与失业（或产出缺口）之间关系的经验曲线；短期斜率与长期是否垂直取决于预期和制度。",
+      "exampleZh": "菲利普斯曲线（Phillips curve）在供给冲击或预期变化时会发生移动，不能当成稳定的政策菜单。",
+      "exampleEn": "The Phillips curve shifts when supply shocks or expectations change; it is not a stable policy menu.",
+      "relatedArticleIds": [
+        "ECO-050",
+        "ECO-013",
+        "ECO-014"
+      ]
+    },
+    {
+      "id": "TERM-NPV",
+      "zh": "净现值",
+      "en": "net present value (NPV)",
+      "abbreviation": "NPV",
+      "definitionArticleId": "FIN-011",
+      "aliases": {
+        "zh-CN": [
+          "NPV"
+        ],
+        "en": [
+          "NPV"
+        ]
+      },
+      "disambiguation": "把未来现金流按折现率折算为现值后减去初始投资；结果对折现率和现金流时点敏感。",
+      "exampleZh": "净现值（NPV）等于未来现金流入现值减去现金流出现值，比较互斥项目时要结合期限与风险。",
+      "exampleEn": "Net present value equals the present value of future cash inflows minus the present value of outflows; mutually exclusive projects also require comparing timing and risk.",
+      "relatedArticleIds": [
+        "FIN-011",
+        "FIN-009",
+        "INV-009"
+      ]
+    },
+    {
+      "id": "TERM-FREE-CASH-FLOW",
+      "zh": "自由现金流",
+      "en": "free cash flow",
+      "abbreviation": "FCF",
+      "definitionArticleId": "FIN-019",
+      "aliases": {
+        "zh-CN": [
+          "FCF"
+        ],
+        "en": [
+          "FCF"
+        ]
+      },
+      "disambiguation": "经营现金流扣除维持或扩张所需资本开支后的剩余现金流；不同定义对利息和营运资本处理不同。",
+      "exampleZh": "自由现金流（FCF）不是会计利润的同义词，折旧、资本开支与营运资本变化都会造成差异。",
+      "exampleEn": "Free cash flow is not a synonym for accounting profit; depreciation, capital expenditure and working-capital changes drive the differences.",
+      "relatedArticleIds": [
+        "FIN-019",
+        "FIN-045",
+        "INV-008"
+      ]
+    },
+    {
+      "id": "TERM-SHARE-BUYBACK",
+      "zh": "股份回购",
+      "en": "share repurchase",
+      "abbreviation": "buyback",
+      "definitionArticleId": "FIN-023",
+      "aliases": {
+        "zh-CN": [
+          "buyback"
+        ],
+        "en": [
+          "buyback",
+          "repurchase"
+        ]
+      },
+      "disambiguation": "公司用现金或其他对价购回已发行股份；英文正文使用 share repurchase（亦称 buyback）。",
+      "exampleZh": "股份回购（share repurchase）会减少流通股数，但只有在价格低于内在价值时才对留存股东创造价值。",
+      "exampleEn": "A share repurchase (buyback) reduces shares outstanding, but it creates value for remaining shareholders only when the purchase price is below intrinsic value.",
+      "relatedArticleIds": [
+        "FIN-023",
+        "FIN-046",
+        "MKT-032"
+      ]
+    },
+    {
+      "id": "TERM-STABLECOIN",
+      "zh": "稳定币",
+      "en": "stablecoin",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-049",
+      "aliases": {
+        "zh-CN": [
+          "稳定币"
+        ],
+        "en": [
+          "fiat-backed stablecoin"
+        ]
+      },
+      "disambiguation": "以法币资产或机制维持价格锚定的加密资产；锚定机制与储备透明度决定其风险。",
+      "exampleZh": "稳定币（stablecoin）的储备资产若期限错配或流动性不足，赎回压力会使其面临类似银行存款挤兑的风险。",
+      "exampleEn": "If a stablecoin’s reserves are duration-mismatched or illiquid, redemption pressure can create bank-run-like risks.",
+      "relatedArticleIds": [
+        "FIN-049",
+        "FIN-037",
+        "MKT-039"
+      ]
+    },
+    {
+      "id": "TERM-BANK-RUN",
+      "zh": "银行挤兑",
+      "en": "bank run",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-038",
+      "aliases": {
+        "zh-CN": [
+          "挤兑"
+        ],
+        "en": [
+          "run on a bank"
+        ]
+      },
+      "disambiguation": "大量存款人或债权人同时要求提款或赎回；核心机制是负债流动性冲击，而非必然由资不抵债引起。",
+      "exampleZh": "银行挤兑（bank run）常由信心冲击触发，存款保险、流动性支持和资本充足度会影响其扩散范围。",
+      "exampleEn": "A bank run is triggered by a confidence shock; deposit insurance, liquidity support and capital adequacy shape whether it spreads.",
+      "relatedArticleIds": [
+        "FIN-038",
+        "FIN-050",
+        "MKT-039"
+      ]
+    },
+    {
+      "id": "TERM-REPO",
+      "zh": "回购协议",
+      "en": "repurchase agreement (repo)",
+      "abbreviation": "repo",
+      "definitionArticleId": "MKT-032",
+      "aliases": {
+        "zh-CN": [
+          "回购",
+          "回购交易"
+        ],
+        "en": [
+          "repo",
+          "repurchase agreement"
+        ]
+      },
+      "disambiguation": "用证券做抵押、约定未来买回的短期融资；与公司股份回购完全不同。",
+      "exampleZh": "回购协议（repo）的利率反映抵押品质量与资金供需，是货币市场的重要定价基准。",
+      "exampleEn": "The repo rate reflects collateral quality and funding demand, making it a key money-market benchmark.",
+      "relatedArticleIds": [
+        "MKT-032",
+        "FIN-046",
+        "FIN-023"
+      ]
+    },
+    {
+      "id": "TERM-ETF",
+      "zh": "交易型开放式指数基金",
+      "en": "exchange-traded fund (ETF)",
+      "abbreviation": "ETF",
+      "definitionArticleId": "MKT-007",
+      "aliases": {
+        "zh-CN": [
+          "ETF"
+        ],
+        "en": [
+          "ETF"
+        ]
+      },
+      "disambiguation": "在交易所上市交易的基金份额，通过授权参与者申赎与二级市场交易，价格可能偏离净值。",
+      "exampleZh": "ETF（exchange-traded fund）的折溢价取决于申赎套利效率、底层流动性和交易时段差异。",
+      "exampleEn": "ETF premiums and discounts depend on creation-redemption arbitrage, underlying liquidity and trading-hour differences.",
+      "relatedArticleIds": [
+        "MKT-007",
+        "MKT-050",
+        "MKT-009"
+      ]
+    },
+    {
+      "id": "TERM-MARGIN",
+      "zh": "保证金",
+      "en": "margin",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-018",
+      "aliases": {
+        "zh-CN": [
+          "期货保证金"
+        ],
+        "en": [
+          "futures margin"
+        ]
+      },
+      "disambiguation": "期货等衍生品交易中为覆盖潜在损失而缴纳的担保资金；与股票融资交易中的保证金含义不同。",
+      "exampleZh": "保证金（margin）随每日盯市调整，价格不利变动会触发追保或强平，形成保证金螺旋。",
+      "exampleEn": "Margin is marked to market daily; adverse price moves trigger margin calls or liquidation, creating margin spirals.",
+      "relatedArticleIds": [
+        "MKT-018",
+        "FIN-058",
+        "MKT-065"
+      ]
+    },
+    {
+      "id": "TERM-OPTION",
+      "zh": "期权",
+      "en": "option",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-019",
+      "aliases": {
+        "zh-CN": [
+          "期权合约"
+        ],
+        "en": [
+          "options contract"
+        ]
+      },
+      "disambiguation": "买方支付权利金后获得在约定条件下买入或卖出的权利而非义务；看涨与看跌的权利方向不同。",
+      "exampleZh": "期权（option）的收益结构非线性，买方最大损失为权利金，卖方则承担履约义务和保证金压力。",
+      "exampleEn": "An option has a non-linear payoff: the buyer’s maximum loss is the premium, while the seller carries performance obligations and margin pressure.",
+      "relatedArticleIds": [
+        "MKT-019",
+        "MKT-034",
+        "MKT-058"
+      ]
+    },
+    {
+      "id": "TERM-ROLL-YIELD",
+      "zh": "展期",
+      "en": "roll",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-031",
+      "aliases": {
+        "zh-CN": [
+          "展期成本",
+          "展期收益"
+        ],
+        "en": [
+          "roll yield",
+          "roll return"
+        ]
+      },
+      "disambiguation": "把临近到期合约平仓并换到远月合约；由此产生的价差收益或成本常称为 roll yield，但正文以保证金与基差下的“展期”为基础术语。",
+      "exampleZh": "展期（roll）把旧合约换成远月合约，远月高于近月时多头支付正展期成本，反之可能获得展期收益。",
+      "exampleEn": "A roll closes the expiring contract and buys a later one; when the later contract trades higher, a long position pays a positive roll cost.",
+      "relatedArticleIds": [
+        "MKT-031",
+        "MKT-013",
+        "MKT-069"
+      ]
+    },
+    {
+      "id": "TERM-CREDIT-SPREAD",
+      "zh": "信用利差",
+      "en": "credit spread",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-038",
+      "aliases": {
+        "zh-CN": [
+          "利差"
+        ],
+        "en": [
+          "spread"
+        ]
+      },
+      "disambiguation": "信用债收益率相对同期限无风险利率的差额；包含违约、流动性与风险溢价，不等于违约概率本身。",
+      "exampleZh": "信用利差（credit spread）走阔可能来自违约预期上升、流动性恶化或风险偏好下降，需要分解判断。",
+      "exampleEn": "A widening credit spread may reflect higher default expectations, worse liquidity or lower risk appetite and needs decomposition.",
+      "relatedArticleIds": [
+        "MKT-038",
+        "MKT-049",
+        "MKT-059"
+      ]
+    },
+    {
+      "id": "TERM-DURATION",
+      "zh": "久期",
+      "en": "duration",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-038",
+      "aliases": {
+        "zh-CN": [
+          "麦考利久期",
+          "修正久期"
+        ],
+        "en": [
+          "Macaulay duration",
+          "modified duration"
+        ]
+      },
+      "disambiguation": "衡量债券价格对利率变化敏感度或现金流平均到达时间的指标；不同定义口径不同。",
+      "exampleZh": "久期（duration）越长，利率上升导致的债券价格下跌通常越大，但凸性会修正这一近似。",
+      "exampleEn": "Longer duration generally means a larger price fall when rates rise, with convexity correcting the linear approximation.",
+      "relatedArticleIds": [
+        "MKT-038",
+        "MKT-004",
+        "MKT-062"
+      ]
+    },
+    {
+      "id": "TERM-VOLATILITY-SURFACE",
+      "zh": "波动率曲面",
+      "en": "volatility surface",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-034",
+      "aliases": {
+        "zh-CN": [
+          "波动率微笑"
+        ],
+        "en": [
+          "volatility smile"
+        ]
+      },
+      "disambiguation": "把不同行权价与到期日的隐含波动率放在一起形成的曲面，不是单一的历史波动率。",
+      "exampleZh": "波动率曲面（volatility surface）同时刻画偏斜与期限结构，事件前后会发生明显变形。",
+      "exampleEn": "The volatility surface captures both skew and term structure and deforms around events.",
+      "relatedArticleIds": [
+        "MKT-034",
+        "MKT-058",
+        "MKT-019"
+      ]
+    },
+    {
+      "id": "TERM-REIT",
+      "zh": "房地产投资信托",
+      "en": "real estate investment trust (REIT)",
+      "abbreviation": "REIT",
+      "definitionArticleId": "MKT-041",
+      "aliases": {
+        "zh-CN": [
+          "REIT",
+          "REITs"
+        ],
+        "en": [
+          "REIT",
+          "REITs"
+        ]
+      },
+      "disambiguation": "持有并运营不动产或相关资产、按规定分配大部分应税收入的上市或非上市信托工具；不是直接持有房产。",
+      "exampleZh": "REIT（real estate investment trust）的现金流受租金、入住率、融资成本与资本开支共同影响。",
+      "exampleEn": "REIT cash flow is shaped by rents, occupancy, financing costs and capital expenditure.",
+      "relatedArticleIds": [
+        "MKT-041",
+        "MKT-016",
+        "INV-011"
+      ]
+    },
+    {
+      "id": "TERM-CDS",
+      "zh": "信用违约互换",
+      "en": "credit default swap (CDS)",
+      "abbreviation": "CDS",
+      "definitionArticleId": "MKT-059",
+      "aliases": {
+        "zh-CN": [
+          "CDS"
+        ],
+        "en": [
+          "CDS"
+        ]
+      },
+      "disambiguation": "对参考实体信用事件提供保护的信用衍生品；与债券本身不同，存在交易对手和基差风险。",
+      "exampleZh": "CDS（credit default swap）利差与债券信用利差可能背离，反映流动性、交付选择和基差交易。",
+      "exampleEn": "CDS spreads and bond credit spreads can diverge because of liquidity, delivery options and basis trades.",
+      "relatedArticleIds": [
+        "MKT-059",
+        "MKT-038",
+        "FIN-059"
+      ]
+    },
+    {
+      "id": "TERM-BETA",
+      "zh": "beta",
+      "en": "beta",
+      "abbreviation": null,
+      "definitionArticleId": "INV-031",
+      "aliases": {
+        "zh-CN": [
+          "贝塔系数",
+          "贝塔"
+        ],
+        "en": [
+          "market beta"
+        ]
+      },
+      "disambiguation": "资产收益相对市场组合的系统性敏感度（中文常译“贝塔系数”）；依赖样本区间、频率与基准选择，不是固定属性。",
+      "exampleZh": "beta 衡量市场因子暴露，但不能单独解释因子收益、流动性与特质风险。",
+      "exampleEn": "Beta measures exposure to the market factor, but it does not capture factor returns, liquidity or idiosyncratic risk alone.",
+      "relatedArticleIds": [
+        "INV-031",
+        "INV-015",
+        "RES-006"
+      ]
+    },
+    {
+      "id": "TERM-ALPHA",
+      "zh": "阿尔法",
+      "en": "alpha",
+      "abbreviation": null,
+      "definitionArticleId": "INV-031",
+      "aliases": {
+        "zh-CN": [
+          "超额收益"
+        ],
+        "en": [
+          "excess return"
+        ]
+      },
+      "disambiguation": "经风险因子或基准调整后的超额收益；不是简单的总收益减去无风险利率，也不是技能的同义词。",
+      "exampleZh": "阿尔法（alpha）的估计依赖所选因子模型，遗漏因子会把风险溢价误记为技能。",
+      "exampleEn": "Alpha estimates depend on the factor model used; omitted factors can turn risk premia into apparent skill.",
+      "relatedArticleIds": [
+        "INV-031",
+        "INV-040",
+        "INV-015"
+      ]
+    },
+    {
+      "id": "TERM-FACTOR-CROWDING",
+      "zh": "因子拥挤",
+      "en": "factor crowding",
+      "abbreviation": null,
+      "definitionArticleId": "INV-040",
+      "aliases": {
+        "zh-CN": [
+          "拥挤交易"
+        ],
+        "en": [
+          "crowded trade"
+        ]
+      },
+      "disambiguation": "大量资金使用相似因子或策略导致估值偏离、相关性与平仓冲击上升的状态；不是单一因子本身。",
+      "exampleZh": "因子拥挤（factor crowding）会放大回撤和相关性，流动性收紧时平仓可能形成负反馈。",
+      "exampleEn": "Factor crowding amplifies drawdowns and correlations; when liquidity tightens, unwinding can create feedback loops.",
+      "relatedArticleIds": [
+        "INV-040",
+        "INV-015",
+        "INV-052"
+      ]
+    },
+    {
+      "id": "TERM-HEDGE-RATIO",
+      "zh": "对冲比率",
+      "en": "hedge ratio",
+      "abbreviation": null,
+      "definitionArticleId": "INV-041",
+      "aliases": {
+        "zh-CN": [
+          "套保比率"
+        ],
+        "en": [
+          "hedge ratio"
+        ]
+      },
+      "disambiguation": "对冲头寸相对被对冲暴露的比例；方差最小比率、基差与尾部保护目标会给出不同选择。",
+      "exampleZh": "对冲比率（hedge ratio）不是越高越好，过度对冲会引入新的基差与保证金风险。",
+      "exampleEn": "A higher hedge ratio is not always better; over-hedging introduces basis and margin risks.",
+      "relatedArticleIds": [
+        "INV-041",
+        "INV-020",
+        "INV-032"
+      ]
+    },
+    {
+      "id": "TERM-DRAWDOWN",
+      "zh": "回撤",
+      "en": "drawdown",
+      "abbreviation": null,
+      "definitionArticleId": "INV-052",
+      "aliases": {
+        "zh-CN": [
+          "最大回撤"
+        ],
+        "en": [
+          "maximum drawdown"
+        ]
+      },
+      "disambiguation": "资产或组合从峰值到随后谷值的跌幅；最大回撤描述历史路径，不预测未来。",
+      "exampleZh": "回撤（drawdown）与波动率不同，它刻画损失路径和恢复时间，集中持仓会放大回撤。",
+      "exampleEn": "Drawdown differs from volatility: it captures the loss path and recovery time, and concentrated holdings amplify it.",
+      "relatedArticleIds": [
+        "INV-052",
+        "INV-013",
+        "INV-020"
+      ]
+    },
+    {
+      "id": "TERM-LCR",
+      "zh": "流动性覆盖率",
+      "en": "liquidity coverage ratio (LCR)",
+      "abbreviation": "LCR",
+      "definitionArticleId": "FIN-050",
+      "aliases": {
+        "zh-CN": [
+          "LCR"
+        ],
+        "en": [
+          "LCR"
+        ]
+      },
+      "disambiguation": "银行优质流动性资产与未来 30 天净现金流出之比，是压力条件下的短期流动性监管指标。",
+      "exampleZh": "流动性覆盖率（LCR）要求高质量流动资产足以覆盖压力情景下的 30 天净流出。",
+      "exampleEn": "The LCR requires high-quality liquid assets to cover net cash outflows over 30 days under stress.",
+      "relatedArticleIds": [
+        "FIN-050",
+        "FIN-038",
+        "FIN-006"
+      ]
+    },
+    {
+      "id": "TERM-NSFR",
+      "zh": "净稳定资金比例",
+      "en": "net stable funding ratio (NSFR)",
+      "abbreviation": "NSFR",
+      "definitionArticleId": "FIN-050",
+      "aliases": {
+        "zh-CN": [
+          "NSFR"
+        ],
+        "en": [
+          "NSFR"
+        ]
+      },
+      "disambiguation": "可用稳定资金与业务所需稳定资金之比，关注一年期的结构性融资稳定，不是短期流动性指标。",
+      "exampleZh": "净稳定资金比例（NSFR）鼓励银行用长期稳定资金支持长期资产，抑制期限错配。",
+      "exampleEn": "The NSFR encourages banks to fund longer-term assets with stable funding and limits maturity mismatch.",
+      "relatedArticleIds": [
+        "FIN-050",
+        "FIN-006",
+        "FIN-038"
+      ]
+    },
+    {
+      "id": "TERM-TOKENIZED-DEPOSIT",
+      "zh": "代币化存款",
+      "en": "tokenized deposit",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-037",
+      "aliases": {
+        "zh-CN": [
+          "存款代币化"
+        ],
+        "en": [
+          "tokenised deposit"
+        ]
+      },
+      "disambiguation": "把商业银行存款债权记录在可编程账本上的形式；仍是对银行的债权，不等同于稳定币或央行货币。",
+      "exampleZh": "代币化存款（tokenized deposit）保留银行负债属性，与以储备资产支持的稳定币在清偿顺位上不同。",
+      "exampleEn": "A tokenized deposit remains a bank liability and differs in claim priority from a reserve-backed stablecoin.",
+      "relatedArticleIds": [
+        "FIN-037",
+        "FIN-049",
+        "MKT-039"
+      ]
+    },
+    {
+      "id": "TERM-RECOVERY-RATE",
+      "zh": "违约回收率",
+      "en": "recovery rate",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-059",
+      "aliases": {
+        "zh-CN": [
+          "回收率"
+        ],
+        "en": [
+          "recovery value"
+        ]
+      },
+      "disambiguation": "违约后债权人最终收回金额占违约时债权的比例；受担保、清偿顺序和处置成本影响。",
+      "exampleZh": "违约回收率（recovery rate）不是固定常数，担保与优先权结构会显著影响实际回收。",
+      "exampleEn": "The recovery rate is not a constant; collateral and seniority strongly affect actual recoveries.",
+      "relatedArticleIds": [
+        "FIN-059",
+        "MKT-038",
+        "HIS-043"
+      ]
+    },
+    {
+      "id": "TERM-SOVEREIGN-DEBT",
+      "zh": "主权债务",
+      "en": "sovereign debt",
+      "abbreviation": null,
+      "definitionArticleId": "HIS-034",
+      "aliases": {
+        "zh-CN": [
+          "政府债务"
+        ],
+        "en": [
+          "government debt"
+        ]
+      },
+      "disambiguation": "中央政府以财政信用发行的债务；本币债务与外币债务的违约约束不同。",
+      "exampleZh": "主权债务（sovereign debt）的可持续性取决于增长率、利率、初级余额与融资条件，而不只是债务水平。",
+      "exampleEn": "Sovereign debt sustainability depends on growth, interest rates, primary balances and financing conditions, not the debt level alone.",
+      "relatedArticleIds": [
+        "HIS-034",
+        "HIS-043",
+        "FIN-012"
+      ]
+    },
+    {
+      "id": "TERM-GDP-DEFLATOR",
+      "zh": "GDP 平减指数",
+      "en": "GDP deflator",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-012",
+      "aliases": {
+        "zh-CN": [
+          "国内生产总值平减指数"
+        ],
+        "en": [
+          "implicit price deflator"
+        ]
+      },
+      "disambiguation": "名义 GDP 与实际 GDP 之比，覆盖全部国内生产的产品与服务；与固定篮子的 CPI 口径不同。",
+      "exampleZh": "GDP 平减指数（GDP deflator）的价格覆盖范围随生产结构变化，不等于 CPI 或 PPI。",
+      "exampleEn": "The GDP deflator covers the changing composition of domestic output, so it differs from the CPI or PPI.",
+      "relatedArticleIds": [
+        "ECO-012",
+        "ECO-011",
+        "ECO-013"
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-18"
+}

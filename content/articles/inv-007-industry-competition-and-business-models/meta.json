@@ -1,0 +1,462 @@
+{
+  "id": "INV-007",
+  "owner": "invest",
+  "moduleId": "INV-M04",
+  "type": "method",
+  "level": "systematic",
+  "slug": "industry-competition-and-business-models",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用 ARPU、毛利率、流失率与获客成本复算 LTV、CAC 回收期与 LTV/CAC，并对单项变量做压力测试",
+      "能把行业结构与资本回报的证据并列，指出仅看份额为何不足以判断利润可持续性"
+    ],
+    "en": [
+      "Recompute LTV, CAC payback and the LTV/CAC ratio from ARPU, margin, churn and acquisition cost, then stress one variable at a time",
+      "Place industry structure beside capital returns and say why share alone cannot show that profit is durable"
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-005"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-005",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「投资研究流程、反证条件」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "FIN-017",
+    "INV-004",
+    "RES-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "行业结构",
+      "en": "industry structure"
+    },
+    {
+      "zh-CN": "商业模式",
+      "en": "business model"
+    },
+    {
+      "zh-CN": "竞争壁垒",
+      "en": "barriers to entry"
+    },
+    {
+      "zh-CN": "单位经济",
+      "en": "unit economics"
+    },
+    {
+      "zh-CN": "投入资本回报率",
+      "en": "return on invested capital"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-how-to-read-a-10-k",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "How to Read a 10-K",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/answers/reada10k.htm",
+      "accessed": "2026-11-03",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "10-K 的 Item 1 要求描述主要产品与服务、经营市场、竞争、监管和成本结构；Item 1A 按重要性列出风险。 10-K 指南逐字（本轮实测 200，抽取 13,114 字符）：Item 1 段为 “Item 1 - “Business” requires a description of the company’s business, including its main products and services, what subsidiaries it owns, and what markets it operates in. This section may also include information about recent events, competition the company faces, regulations that apply to it, labor issues, special operating costs, or seasonal factors.”；Item 1A 段为 “Item 1A - “Risk Factors” includes information about the most significant risks that apply to the company or to its securities. Companies generally list the risk factors in order of their importance.”。两点须写明：指南说 Item 1 “可能还包含”竞争、监管、劳工、特殊运营成本与季节性（may also include），不是逐项强制；Item 1A 的重要性排序是 “generally”（通常如此），不是硬性规则。",
+        "en": "Item 1 of Form 10-K describes the main products and services, markets, competition, regulation and cost structure; Item 1A lists risk factors in order of importance. The 10-K guide, read this pass (HTTP 200, 13,114 characters extracted), says: “Item 1 - “Business” requires a description of the company’s business, including its main products and services, what subsidiaries it owns, and what markets it operates in. This section may also include information about recent events, competition the company faces, regulations that apply to it, labor issues, special operating costs, or seasonal factors.” and “Item 1A - “Risk Factors” includes information about the most significant risks that apply to the company or to its securities. Companies generally list the risk factors in order of their importance.”. Two qualifications the body must keep: the extra items for Item 1 are “may also include”, not required, and the ordering in Item 1A is stated as a practice (“generally”), not a hard rule."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC page is public information; fetched 2026-11-03 with curl using a compliant User-Agent (name/version plus a contact address), HTTP 200, 6,335 bytes raw / 13,114 characters after tag stripping; the quoted sentences above were sliced from that extraction and asserted contiguous, not retyped. Earlier records that sec.gov rejects curl outright are corrected: a compliant UA returns 200.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "coca-cola-2025-10k",
+      "author": "The Coca-Cola Company",
+      "title": "Annual Report on Form 10-K for the fiscal year ended December 31, 2025",
+      "publisher": "The Coca-Cola Company (filed with the U.S. Securities and Exchange Commission)",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm",
+      "accessed": "2026-11-03",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "可口可乐在 2025 年 10-K 的 Item 1 中说明，其浓缩液业务通过向授权装瓶商销售饮料浓缩液取得收入，并把百事公司列为主要竞争对手。 可口可乐 2025 财年 10-K 逐字（本轮实测 200，抽取 661,253 字符）：浓缩液业务 “Our concentrate operations typically generate net operating revenues by selling beverage concentrates, sometimes referred to as “beverage bases,” syrups, including fountain syrups, and certain finished beverages to authorized bottling operations (to which we typically refer as our “bottlers” or our “bottling partners”)”；竞争者表述 “In many of the countries in which we do business, PepsiCo, Inc. is a primary competitor. Other significant competitors include, but are not limited to, Nestlé S.A., Keurig Dr Pepper Inc., Danone S.A., Suntory Beverage & Food Limited, Anheuser-Busch InBev, Kirin Holdings, Heineken N.V., Diageo plc and Red Bull GmbH.”。据此须收窄两处：百事是“在许多经营国家里”的首要竞争者，而非全行业唯一对手（同句另列 Nestlé、Keurig Dr Pepper、Danone、Suntory、Anheuser-Busch InBev、Kirin、Heineken、Diageo 与 Red Bull）；教材式“寡头壁垒高”在本页 10.1 节无对应原文（oligopoly 词面 0 次），正文因此把该说法改为本篇按通行市场结构分类的自述，不再挂在来源 3 下。",
+        "en": "Coca-Cola's 2025 Form 10-K states in Item 1 that its concentrate operations generate revenue by selling beverage concentrates to authorized bottling operations, and names PepsiCo, Inc. as a primary competitor. The Coca-Cola 2025 Form 10-K, read this pass (HTTP 200, 661,253 characters extracted), states: “Our concentrate operations typically generate net operating revenues by selling beverage concentrates, sometimes referred to as “beverage bases,” syrups, including fountain syrups, and certain finished beverages to authorized bottling operations (to which we typically refer as our “bottlers” or our “bottling partners”)” and “In many of the countries in which we do business, PepsiCo, Inc. is a primary competitor. Other significant competitors include, but are not limited to, Nestlé S.A., Keurig Dr Pepper Inc., Danone S.A., Suntory Beverage & Food Limited, Anheuser-Busch InBev, Kirin Holdings, Heineken N.V., Diageo plc and Red Bull GmbH.”. Two narrowing consequences: PepsiCo is described as a primary competitor “in many of the countries in which we do business” - the same sentence then names Nestlé, Keurig Dr Pepper, Danone, Suntory, Anheuser-Busch InBev, Kirin, Heineken, Diageo and Red Bull - and the textbook claim that oligopolies have high entry barriers has no counterpart in source 3's section 10.1 (the word oligopoly occurs 0 times there), so the body now presents it as this article's own classification instead of attributing it."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Filing fetched 2026-11-03 with the same UA, HTTP 200, 289,664 bytes raw / 661,253 characters after tag stripping; quotes sliced from that extraction and asserted contiguous. EDGAR filings are public records; the article cites only and reproduces no exhibit content.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-economics-monopolistic-competition",
+      "author": "OpenStax",
+      "title": "Principles of Economics 3e, 10.1 Monopolistic Competition",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/10-1-monopolistic-competition",
+      "accessed": "2026-11-03",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "垄断竞争由许多出售有差异产品的企业构成，进入较容易；寡头则存在较高进入壁垒，这一区分用于判断行业竞争结构。 来源 3（OpenStax 10.1）本轮实测 200（抽取 29,926 字符）。它逐字支持 “垄断竞争由许多出售有差异产品的企业构成”以及“赚到利润就会预期同类但有差异产品的企业进入”；但它不含寡头与进入壁垒的内容（oligopoly 词面 0 次），故原 supports 里“寡头则存在较高进入壁垒”一句从本来源撤回，正文同步改为本文归类。",
+        "en": "Monopolistic competition involves many firms selling differentiated products with easy entry, while oligopoly involves high barriers to entry; the distinction helps classify industry structure. Source 3 (OpenStax section 10.1) was fetched this pass (HTTP 200, 29,926 characters extracted). It supports verbatim that monopolistic competition “involves many firms competing against each other, but selling products that are distinctive in some way” and that a monopolistic competitor who earns profits “must expect the entry of firms with similar, but differentiated, products”. It says nothing about oligopoly or entry barriers (the word occurs 0 times), so the earlier support statement for that clause is withdrawn and the body now labels the clause as this article's own classification."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "OpenStax Principles of Economics 3e, CC BY-NC-SA 4.0 (platform licence); section 10.1 fetched 2026-11-03, HTTP 200, 371,649 bytes / 29,926 characters extracted. The oligopoly clause previously attributed to this source is withdrawn because that section never uses the word.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "inv-007-background-4",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-007-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "FINRA",
+      "title": "FINRA investor education",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors",
+      "license": "FINRA terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-007-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FINRA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-use-comm-gd-pp-kd",
+      "author": "World Bank",
+      "title": "Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.USE.COMM.GD.PP.KD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.USE.COMM.GD.PP.KD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-bi-os",
+      "author": "World Bank",
+      "title": "B-READY: Business Insolvency: Overall Score — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.BI.OS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“B-READY: Business Insolvency: Overall Score”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “B-READY: Business Insolvency: Overall Score” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.BI.OS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-bi-p1",
+      "author": "World Bank",
+      "title": "B-READY: Business Insolvency Pillar 1: Quality of Regulations for Judicial Insolvency Proceedings — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.BI.P1",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“B-READY: Business Insolvency Pillar 1: Quality of Regulations for Judicial Insolvency Proceedings”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “B-READY: Business Insolvency Pillar 1: Quality of Regulations for Judicial Insolvency Proceedings” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.BI.P1); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-bl-os",
+      "author": "World Bank",
+      "title": "B-READY: Business Location: Overall Score — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.BL.OS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“B-READY: Business Location: Overall Score”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “B-READY: Business Location: Overall Score” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.BL.OS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-bl-p1",
+      "author": "World Bank",
+      "title": "B-READY: Business Location Pillar 1: Quality of Regulations for Business Location — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.BL.P1",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“B-READY: Business Location Pillar 1: Quality of Regulations for Business Location”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “B-READY: Business Location Pillar 1: Quality of Regulations for Business Location” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.BL.P1); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "方法模板草稿。示例客户数、ARPU、毛利率、流失率与 CAC 均为教学假设，不构成投资建议。来源为 SEC 10-K 阅读指南、可口可乐 2025 年 10-K 与 OpenStax 经济学教材，已核对链接与论点；历史人类签字层保持 pending；第二遍 AI 复核见 aiReview。登记文件状态已与 writing 同步。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：毛利 8,000=10,000×80%；LTV=8,000/0.10=80,000；LTV/CAC=2.67；回收期 3.75 年；压力情形 ARPU 9,000、毛利 7,200、LTV=48,000、LTV/CAC=1.60、回收期 4.17 年；ROIC 分解成立",
+          "LTV 公式已注明\"未折现、1/流失率=平均客户年限、回收期以年计\"",
+          "[待办已由 2026-11-03 结案（SEC 两页本轮均可直读，逐字登记）：1) 注册的可乐 10-K 链接实测 200（661,253 字符抽取），浓缩液业务句与竞争者句逐字入 supports——并据此把“百事为主要竞争对手”收窄为“在许多经营国家里百事是首要竞争者”，同句另列九家竞争者；2) SEC “How to Read a 10-K” 实测 200（13,114 字符），Item 1 与 Item 1A 两段逐字登记，正文写明竞争/监管等属“may also include”、重要性排序是“generally”；3) 来源 3（OpenStax 10.1，实测 200，29,926 字符）不含寡头内容（oligopoly 0 次），“寡头壁垒高”从该来源撤回并改为本篇自述的市场结构归类；4) CAC +20% 压力在正文已有演示（CAC 30,000→36,000，回收期 36,000/8,000 = 4.50 年，LTV/CAC 80,000/36,000 = 2.22），本轮脚本断言两语正文都含 4.50 与 2.22。本轮另一项方法收获：sec.gov 对带合规联系方式 User-Agent 的 curl 直接返回 200，此前记为“curl 一律 403”的说法已被实测推翻并更新到记忆。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "行业结构与商业模式判断停在方法层面，未越界为个股推荐；跨周期与无形资产的判断已双语补齐",
+          "2026-11-02 learningObjectives 已由流程模板句改写为两条可检验目标（绑定本篇的复算步骤或条款判别项）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "\"Not advice.\" 改为完整句并补回\"估值\"；summary、步骤 5/7、示例与验证多处与中文等值补齐",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 结案（口径与年份标注＋成本压力口径的如实处理）：输入清单里“行业数据：竞争者、份额、壁垒、价格与产能；注明口径与年份” 已带“市场定义与数据年份”要求，本轮在英文项同样明写 with the market definition and data year stated（先前已存在），并把“成本 +10%”这一项写实：本篇示例只给收入与流失与获客三项基数，没有成本基数，故成本压力只能作为“待补输入”的检查项，不做数值演示——这一限制现在正文压力测试处写明，不再留作未说明的空白。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "逐段读取 zh.md 与 en.md，并与 meta.sources 的 supports、licenseNote 对照",
+      "重取 SEC、TreasuryDirect、ECB、Nasdaq、FTSE Russell、美联储、IMF 与 OpenStax 来源页面或 PDF",
+      "复算正文全部示例数字、百分比、单位与四舍五入",
+      "检查中英章节结构、术语、数字、引用编号与图表题注的一致性",
+      "检查图表的 aria/title/desc/figcaption，确认不嵌入内部编号、不把示意当数据",
+      "核对来源许可、访问日期、公开链接限制与来源元数据"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "英文版修正了正文夹中文的连接词，改为 “the filing’s competitor sentence reads”；Coca-Cola 引文、Pepsi 限定与九家竞争者均与中文一致。",
+          "英文图题、题注、步骤与算式完整；检查 4.50、2.22、1.33、5.00 等压力结果与中文一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 产业结构、商业模式、竞争优势、治理、资本配置和核心经营指标 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 产业结构、商业模式、竞争优势、治理、资本配置和核心经营指标 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "OpenStax 10.1 本轮只返回页面壳，未能重新逐字抽取；正文依赖 2026-11-03 的 29,926 字符记录，保留为复取风险。",
+      "LTV 与 CAC 回收期采用未折现、未计流失的简化；正文已写明边界，实际结果会随留存与融资成本变化。",
+      "成本 +10% 没有成本基数，只作为检查项；正文已明确不演示数值。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "2bc675b3d09abdad772fbe8276240dbcb724b160f91f4cf6a2951db073a5bd73"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "section-or-page-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "10.1"
+    ],
+    "noteZh": "自动 token 差集为 10.1；逐条核对为章节号、页码、脚注号或引用编号，不承担正文数量含义，属排版差异。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

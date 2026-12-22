@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-MKT-071-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Cobalt-Metall.JPG",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Cobalt-Metall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Cobalt-Metall.JPG",
+  "institution": "Wikimedia Commons",
+  "author": "J. Murawski",
+  "credit": "Own work",
+  "dateCreated": "10 February 2010 (upload date)",
+  "description": "High purity cobalt metal (&gt;99,9%), turnings.",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "5ef50108bb06bdc3b7c5b8ff41cfc09da5baf6b0851ab816a9d528f875426b74",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "5ef50108bb06bdc3b7c5b8ff41cfc09da5baf6b0851ab816a9d528f875426b74",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

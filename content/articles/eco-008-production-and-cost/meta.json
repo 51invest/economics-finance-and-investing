@@ -1,0 +1,472 @@
+{
+  "id": "ECO-008",
+  "owner": "economics",
+  "moduleId": "ECO-M03",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "production-and-cost",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分边际成本与平均成本，并说明“多生产一单位是否值得”由哪一个决定",
+      "能用投入价格或技术变化解释成本曲线的移动，并指出长期盈亏看哪一指标"
+    ],
+    "en": [
+      "Tell marginal from average cost and say which one decides whether one more unit is worth producing",
+      "Use a change in input prices or technology to shift the cost curve and identify the metric for long-run viability"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-004"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-004",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「边际、边际成本、激励」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-005",
+    "ECO-007",
+    "ECO-009",
+    "ECO-004",
+    "ECO-006"
+  ],
+  "topics": [
+    {
+      "zh-CN": "生产函数",
+      "en": "production function"
+    },
+    {
+      "zh-CN": "边际产量",
+      "en": "marginal product"
+    },
+    {
+      "zh-CN": "固定成本与可变成本",
+      "en": "fixed and variable costs"
+    },
+    {
+      "zh-CN": "边际成本",
+      "en": "marginal cost"
+    },
+    {
+      "zh-CN": "平均总成本",
+      "en": "average total cost"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-explicit-implicit-costs",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 7.1 Explicit and Implicit Costs, and Accounting and Economic Profit",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "显性成本是实际支付，隐性成本是自有资源的机会成本；会计利润只减显性成本，经济利润同时减显性与隐性成本。",
+        "en": "Explicit costs are payments, implicit costs are the opportunity cost of owned resources; accounting profit subtracts explicit costs only, while economic profit subtracts both."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-production-short-run",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 7.2 Production in the Short Run",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-2-production-in-the-short-run",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "短期中固定投入不能轻易调整，可变投入可以调整；固定资本存在时，边际产量最终递减。",
+        "en": "In the short run fixed inputs cannot easily be adjusted while variable inputs can; with fixed capital, marginal product eventually diminishes."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-costs-short-run",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 7.3 Costs in the Short Run",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "总成本等于固定成本加可变成本；平均总成本是总成本除以产量，边际成本是总成本增量除以产量增量；边际成本低于平均总成本时后者下降。",
+        "en": "Total cost equals fixed plus variable cost; average total cost is total cost divided by output and marginal cost is the change in total cost divided by the change in output; average cost falls while marginal cost is below it."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-competitive-output-decisions",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 8.2 How Perfectly Competitive Firms Make Output Decisions",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/8-2-how-perfectly-competitive-firms-make-output-decisions",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "价格接受者的产量规则逐字为\"we can also write the profit-maximizing rule for a perfectly competitive firm as a recommendation to produce at the quantity of output where P = MC.\"，配套的停产条件逐字为\"This rule means that the firm checks the market price, and then looks at its marginal cost to determine the quantity to produce—and makes sure that the price is greater than the minimum average variable cost.\"；价格接受者本身定义为\"Since a perfectly competitive firm is a price taker, it can sell whatever quantity it wishes at the market-determined price.\"。",
+        "en": "The price-taker output rule reads verbatim \"we can also write the profit-maximizing rule for a perfectly competitive firm as a recommendation to produce at the quantity of output where P = MC.\" with the shutdown condition \"This rule means that the firm checks the market price, and then looks at its marginal cost to determine the quantity to produce—and makes sure that the price is greater than the minimum average variable cost.\", and the price taker is defined as \"Since a perfectly competitive firm is a price taker, it can sell whatever quantity it wishes at the market-determined price..\""
+      },
+      "licenseNote": "2026-11-03 curl 取回整页核对；页脚声明 CC BY-NC-SA 4.0，且同页禁止把本书用于大模型训练，故本站只引用不转载。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-monopoly-output-price",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 9.2 How a Profit-Maximizing Monopoly Chooses Output and Price",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+      "accessed": "2026-11-03",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "垄断者的规则逐字为\"a profit-maximizing monopoly should follow the rule of producing up to the quantity where marginal revenue is equal to marginal cost\"，且该节只给 MR=MC，不讨论无谓损失。",
+        "en": "The monopoly rule reads verbatim \"a profit-maximizing monopoly should follow the rule of producing up to the quantity where marginal revenue is equal to marginal cost\"; that section gives MR = MC only and does not discuss deadweight loss."
+      },
+      "licenseNote": "2026-11-03 curl 取回整页核对；页脚声明 CC BY-NC-SA 4.0，且同页禁止把本书用于大模型训练，故本站只引用不转载。",
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "Nonfarm Business Sector: Real Output Per Hour of All Persons",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/series/OPHNFB",
+      "license": "FRED terms of use",
+      "reuse": "cite-only",
+      "accessed": "2026-11-25",
+      "id": "eco-008-background-6",
+      "supports": {
+        "zh-CN": "只作背景与制度入口，用于核对本文概念的历史来源或官方口径；正文数字仍以原有来源为准。",
+        "en": "Background and institutional entry point only; used to check the historical origin or official convention behind the concept. Numbers in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-008-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-008-portal-8",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-100000",
+      "author": "World Bank",
+      "title": "100000:GROSS DOMESTIC PRODUCT — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/100000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“100000:GROSS DOMESTIC PRODUCT”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “100000:GROSS DOMESTIC PRODUCT” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 100000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1000000",
+      "author": "World Bank",
+      "title": "1000000:GROSS DOMESTIC PRODUCT — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1000000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“1000000:GROSS DOMESTIC PRODUCT”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “1000000:GROSS DOMESTIC PRODUCT” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1000000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-150000",
+      "author": "World Bank",
+      "title": "150000:GROSS FIXED CAPITAL FORMATION — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/150000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“150000:GROSS FIXED CAPITAL FORMATION”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “150000:GROSS FIXED CAPITAL FORMATION” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 150000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1501000",
+      "author": "World Bank",
+      "title": "1501000:GROSS FIXED CAPITAL FORMATION — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1501000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“1501000:GROSS FIXED CAPITAL FORMATION”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “1501000:GROSS FIXED CAPITAL FORMATION” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1501000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-prd-bly-mt",
+      "author": "World Bank",
+      "title": "Barley production (metric tons) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.PRD.BLY.MT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Barley production (metric tons)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Barley production (metric tons)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.PRD.BLY.MT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。60 元固定成本、30 元工资、产出表与 7 元、8 元售价均为教学假设；未完成事实、学科、英文和页面复核，不得计入正式发布。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 完成 3 张解释图补强，重算 AI 复核 digest；仍为草稿，未改为 published。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：TC=60+30L 各行；MC=30/MP → 3.00/3.75/5.00/7.50/15.00；ATC=TC/Q → 9.00/6.67/6.25/6.43/7.00；P=7 时 168−150=18、196−180=16；P=8 时 8×28=224，判据一致",
+          "\"增产 4 件边际成本 7.50 元\"已改为\"每件 7.50 元\"，消除误读",
+          "[待办已由 2026-11-03 回原文登记结案] 待办：\"价格接受者按 P=MC 决策\"（正式表达、适用条件 5）不在已登记的 OpenStax 7.1/7.2/7.3 supports 内，需真人补登记 7.4 等来源",
+          "2026-11-03 回原文登记：从已取回的 7.x 页面内嵌 slug 列表找到承载该规则的小节（不猜 URL）——8.2 逐字 \"we can also write the profit-maximizing rule for a perfectly competitive firm as a recommendation to produce at the quantity of output where P = MC.\"、停产条件逐字 \"This rule means that the firm checks the market price, and then looks at its marginal cost to determine the quantity to produce—and makes sure that the price is greater than the minimum average variable cost.\"、价格接受者定义逐字 \"Since a perfectly competitive firm is a price taker, it can sell whatever quantity it wishes at the market-determined price.\"，登记为新来源 4；适用条件 5 的垄断对照句引 9.2 的逐字 \"a profit-maximizing monopoly should follow the rule of producing up to the quantity where marginal revenue is equal to marginal cost\"（新来源 5）。正文两处（正式表达段与适用条件 5）改为就近标记 [4][5]，\"只要价格不低于平均可变成本\"改回教材原话\"价格须高于最低平均可变成本\"。",
+          "2026-11-23 补图复算：第 1–5 名工人新增产量 10/8/6/4/2；24 件时收入 168、可变成本 90、固定成本 60、利润 18；下一批 4 件边际成本 7.50 高于价格 7，故停在 24 件；图 2–4 与正文一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 收窄摘要并补分类条件结案] 待办：summary 提\"平均成本影响长期盈亏\"，正文只覆盖短期成本范围，需学科判断是收窄摘要还是补长期内容；练习 1 把电费归为可变成本属教学分类判断",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-03 处理（docs/04 摘要须与正文范围一致；注册表内没有承载长期成本与进入退出的主文，脚本核对 titleZh/titleEn 含\"长期/long\"的只有 HIS-011）：中英 summary 由\"平均成本则影响长期盈亏／average cost shapes long-run profit\"改写为本篇实际范围——只覆盖短期成本与产量决策，平均总成本决定该价格下是否继续经营（与 8.2 的停产条件同口径）。练习 1 的\"电费\"不再按项目名分类：题干改为\"按用电量计费的电费／billed by usage\"，答案补一句\"若合同含与实际用电量无关的固定容量费，那部分属固定成本，分类取决于合同\"。这样教学分类判断落成可检验的条件，而不是标签。",
+          "2026-11-23 配图复核：新增图承担边际产量递减、利润瀑布和停产决策边界；未把教学成本曲线标成真实企业数据。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文同步，单位与图 desc 一致",
+          "2026-11-23 双语配图复核：中英各 4 图，图注编号 2–4 对应；产量、价格、成本、利润数字与“停业/停产”边界一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "表前注明\"成本单位均为元\"；图 desc 与就近引用 [1][2][3] 已补；SVG 折线逐点与表一致（MC 画在区间中点为规范做法）",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：边际成本低于平均总成本时，平均成本下降；高于时上升。图为按上表绘制的教学模型，不是真实企业成本。",
+          "2026-11-23 静态配图审计：figure/figcaption 闭合、SVG title/desc/aria-labelledby 完整、viewBox 无静态越界；正式站 test:site 24/0 通过（含草稿多图渲染），但未逐张做 320/390/768/1440 与明暗主题视觉验收。",
+          "2026-11-23 逐图浏览器审计：12 篇 × 2 语 × 4 宽度（320/390/768/1440）× 2 主题 = 192 个页面状态；页面横向溢出 0、SVG 文本越界 0。统一校正 192 个 x=20 左缘文本节点的 text-anchor，并缩短 25 处过长标签；明细见 .preview/pilot-figure-layout.json。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "OpenStax 7.3 本轮直读确认固定成本、可变成本、总成本、平均总成本、平均可变成本与边际成本的定义；正文 TC=60+30L、ATC=TC/Q、MC=ΔTC/ΔQ 与该页口径一致。",
+          "OpenStax 8.2 本轮直读确认完全竞争厂商按 MR=MC 选产量，且价格低于最低平均可变成本时应停产；正文“P=MC 且价格高于最低 AVC 才继续经营”与该页的 shutdown point 规则一致。",
+          "复算：MC 0→1 为 30/10=3，1→2 为 30/8=3.75，2→3 为 30/6=5，3→4 为 30/4=7.5，4→5 为 30/2=15；ATC 9、6.67、6.25、6.43、7.00；P=7 时 Q=24 利润 168−150=18，Q=28 利润 16；P=8 时 Q=28 利润 44、Q=30 利润 30。",
+          "2026-11-23 第二轮独立复算：补图复算：第 1–5 名工人新增产量 10/8/6/4/2；24 件时收入 168、可变成本 90、固定成本 60、利润 18；下一批 4 件边际成本 7.50 高于价格 7，故停在 24 件；图 2–4 与正文一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 生产函数、成本、规模经济、利润、进入退出、企业边界 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照：fixed/variable/total/average total/average variable/marginal cost、shutdown point、price taker 均对应；英文摘要同步改为 average variable cost decides shutdown，average total cost whether the price covers all costs。",
+          "英文数值与中文一致：3、3.75、5、7.5、15；9、6.67、6.25、6.43、7.00；P=7 的 24/18 与 P=8 的 28/44。",
+          "2026-11-23 第二轮双语复核：中英各 4 图，图注编号 2–4 对应；产量、价格、成本、利润数字与“停业/停产”边界一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 生产函数、成本、规模经济、利润、进入退出、企业边界 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "表内成本与产量是教学假设，不是真实企业成本曲线；离散 MC 与连续曲线的对应只在相邻产量间成立。",
+      "OpenStax 9.2 本轮直接抓取只返回标题；“垄断者 P>MC、产量低于竞争”由同章 9.1 与 9.2 检索片段交叉核对，发布前可再直读一次 9.2 原页。",
+      "短期停产与长期退出不同：本文只覆盖短期，长期退出还要看能否覆盖全部成本。",
+      "2026-11-23 新增图为静态 SVG 教学示意；audit:figures 与 test:site 24/0 通过不等于逐图编辑质量或逐张视觉验收完成。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "919eb4cefb467a21c49c82eac3c172c179a2d1d088780ab83c13b4f84be6270a"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

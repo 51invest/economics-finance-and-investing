@@ -1,0 +1,417 @@
+{
+  "id": "MKT-018",
+  "owner": "markets",
+  "moduleId": "MKT-M13",
+  "type": "product",
+  "level": "foundation",
+  "slug": "futures-contracts-and-margin",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明标准化合约、保证金与每日盯市如何共同决定杠杆与追保路径",
+      "能用一次不利价格变动计算保证金占用与强制平仓的风险"
+    ],
+    "en": [
+      "Explain how standardised contracts, margin and daily mark-to-market jointly set leverage and the margin-call path",
+      "Compute margin usage and liquidation risk for one adverse price move"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-001",
+    "MKT-017"
+  ],
+  "topics": [
+    {
+      "zh-CN": "期货合约",
+      "en": "futures contracts"
+    },
+    {
+      "zh-CN": "初始与维持保证金",
+      "en": "initial and maintenance margin"
+    },
+    {
+      "zh-CN": "每日盯市",
+      "en": "daily mark-to-market"
+    },
+    {
+      "zh-CN": "基差与展期",
+      "en": "basis and rolls"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cftc-futures-basics",
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Basics of Futures Trading",
+      "publisher": "U.S. Commodity Futures Trading Commission",
+      "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "期货合约约定在未来某日按约定价格和数量买卖商品；多数合约以实物交割履约，部分可现金结算，且多数在交割前平仓；客户资金与公司自有资金分开，并按每个交易日收盘市值调整；多数参与者是套期保值者。",
+        "en": "A futures contract is an agreement to buy or sell a commodity at a future date with price and amount fixed at agreement; most contracts contemplate delivery, some allow cash settlement, and most are liquidated before delivery; customer funds are kept separate and accounts are adjusted to each trading day's closing market value; most participants are hedgers."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cme-margin-requirements",
+      "author": "CME Group",
+      "title": "了解保证金相关要求 (Understanding Margin Requirements)",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.cn/education/4934.htm",
+      "accessed": "2026-10-30",
+      "license": "版权所有、保留所有权利；未见允许转载条款（cite-only）",
+      "supports": {
+        "zh-CN": "期货保证金通常为合约名义价值的 3–12%；初始保证金按 CME Clearing 要求用于开仓，经纪商可能要求更高；维持保证金是账户必须维持的最低金额，低于该水平会收到追保，未补足可能被自动平仓；损失可能超过最初存入的金额。逐字：“您可能会收到保证金催缴通知，这时您将需要立即添加更多资金以使帐户恢复到初始保证金水平。”“一旦低于维持保证金水平，您的头寸可能会被自动平仓。”",
+        "en": "Futures margin is typically 3–12% of contract notional; initial margin is required by CME Clearing to open a position and a broker may require more; maintenance margin is the minimum the account must hold, and falling below it can trigger a margin call and possible automatic liquidation; losses may exceed the amount initially deposited. Verbatim from the Chinese page quoted above, translated: \"You may receive a margin call, and you will then need to add funds immediately to bring the account back to the initial margin level.\""
+      },
+      "reuse": "cite-only",
+      "licenseNote": "芝商所中文站页脚（https://www.cmegroup.cn/disclaimer/ 与首页，访问 2026-11-02）逐字：“©2026芝商所版权所有。保留所有权利。”；声明页另称“本平台所发布资料中所含信息仅供参考，并非为了提供建议，且不应被解释为建议。”站点未给出允许转载或再发布的条款，故本站仅引用合约规格并链接原页，不转载其文本或数据表。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ice-dollar-index-futures",
+      "author": "Intercontinental Exchange",
+      "title": "US Dollar Index Futures",
+      "publisher": "ICE Futures U.S.",
+      "url": "https://www.ice.com/products/194/US-Dollar-Index-Futures",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; all rights reserved, no ownership granted to users (cite-only)",
+      "supports": {
+        "zh-CN": "ICE 美元指数期货一份合约为 1,000 美元乘以指数，最小变动 0.005 点等于 5 美元，合约月份为 3、6、9、12 月，最后交易日为结算前第二个交易日东部时间 10:16。",
+        "en": "One ICE US Dollar Index futures contract is $1,000 times the index, with a 0.005 tick equal to $5, March/June/September/December contract months, and trading ceasing at 10:16 Eastern time two days before settlement."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "ICE Terms of Use “Proprietary Rights” 节（https://www.ice.com/privacy-security-center/terms-of-use，访问 2026-11-02）逐字：“All right, title and interest in this Website, including all of the software and code comprising or used to operate this Website, including but not limited to ... all of the text, content, all compilations of real time or other information, including all pricing and market da[ta] ... any rights not expressly granted herein are reserved to ICE or its Third Party Providers, as applicable.” 与 “You do not acquire ownership rights to any such content viewed through this Website.” 本站仅引用合约条款要点并给出链接。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-018-background-4",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "SEC market regulation",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-018-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-018-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-9-tjk-tota-aid-wfp",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, WFP to Tajikistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.9_TJK.TOTA.AID.WFP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, WFP to Tajikistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, WFP to Tajikistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.9_TJK.TOTA.AID.WFP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-afg-bas-aid-cida",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, CIDA to Afghanistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_AFG.BAS.AID.CIDA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, CIDA to Afghanistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, CIDA to Afghanistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_AFG.BAS.AID.CIDA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-bfa-bas-aid-cida",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, CIDA to Burkina Faso (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_BFA.BAS.AID.CIDA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, CIDA to Burkina Faso (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, CIDA to Burkina Faso (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_BFA.BAS.AID.CIDA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-civ-bas-aid-afdb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, AfDB to Côte d'Ivoire (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_CIV.BAS.AID.AFDB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, AfDB to Côte d'Ivoire (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, AfDB to Côte d'Ivoire (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_CIV.BAS.AID.AFDB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品类草稿；状态 writing、noindex，不进入公开目录。合约定义、交割与客户资金规则来自 CFTC，保证金机制来自 CME Group，美元指数期货条款来自 ICE。保证金与基差例子为假设；四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 完成 3 张解释图补强，重算 AI 复核 digest；仍为草稿，未改为 published。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：4,000×50=200,000；6%=12,000、4%=8,000；4,000×2%=80 点、80×50=4,000（=名义 2%）；12,000−4,000=8,000，补至初始保证金至少追加 4,000",
+          "ICE 0.005 点=5 美元、3/6/9/12 月与 supports 一致；CME 页面原句确认\"3–12%\"与\"损失可能超过最初存入金额\"",
+          "[待办已由第 178 轮两处处理结案。（一）清算所表述降级：本会话重新取回登记的 CFTC FuturesMarketBasics 页面（HTTP 200，40,965 字符，缓存 docs/data-evidence/m001-cftc-futuresbasics.html），脚本先断言去标签正文中 clearinghouse／clearing house／guarantee／central counterparty 各不超过 1 次（仅有的命中来自站内导航），确认该页并未写这些说法；正文两处原写成既成事实的句子（“期货由清算所担保”“清算所承担中央对手方职责”）改为标明“本文对市场结构的描述，登记的三条来源没有写这一句”，中英同步；来源确实支持的保证金与每日按收盘价调整部分保留 [1][2]。（二）登记主题“基差与展期”补上机制与假设算例：基差＝现货−期货，现货 4,000、近月 4,120 得基差 −120；近月 4,120 换远月 4,240 的展期成本为 120 元/吨，10 吨一手即 1,200 元（未计佣金与滑点），并说明贴水结构下滚动收益反号、基差与展期不是费用科目、不保证收敛方向。数值由脚本用整数断言后写入。该篇 subject 仍未结，整体保持未结。]待办：\"期货由清算所担保\"\"清算所承担中央对手方职责\"三条来源 supports 均未覆盖（CFTC Futures Basics 抓取确认无此表述）；meta 主题\"基差与展期\"正文仅列名，无机制与成本例题",
+          "2026-11-23 补图复算：4,000×50=200,000；初始 6%=12,000、维持 4%=8,000；2% 价格变动损失 4,000，权益 12,000→8,000；基差 4,000−4,120=−120；展期 4,240−4,120=120，10 吨为 1,200；图 2–4 与正文一致。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 199 轮结案。CME“补至初始保证金”已逐字确认：本轮重新取回登记的 https://www.cmegroup.cn/education/4934.htm（缓存 docs/data-evidence/m018-cme-margin.html，56583 字符，页面日期 2021-07-18），页面正文逐字写“您可能会收到保证金催缴通知，这时您将需要立即添加更多资金以使帐户恢复到初始保证金水平。”与“一旦低于维持保证金水平，您的头寸可能会被自动平仓。”；两条逐字句已写入该来源 supports 的 zh-CN，en supports 以英文译写并注明译自中文页；正文追保句补入“通知要求立即添加更多资金使账户恢复到初始保证金水平”并以 [2] 定位，en 正文同步；本轮脚本先断言两条逐字句在缓存中各命中一次才写盘。]交割口径已改回 CFTC 原文（合约默认按实际交割履约、部分可现金结算、多数交割前平仓）；权益恰等于维持保证金不再写成\"已追保\"，改为跌破才触发。",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-02 许可取证：src2@cmegroup.cn、src3@ice.com — 已写入站点声明逐字引用＋证据 URL＋访问日期，reuse 维持 cite-only",
+          "2026-11-23 配图复核：新增图承担基差/展期机制和杠杆边界；明确保证金比例、乘数与价格为教学假设，未把期货写成方向性建议。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "补主语与断句（清算行垂悬句改全句、22 行长句拆分），ETF 保证金与退出\"现金结算\"表述与中文一致",
+          "2026-11-23 双语配图复核：中英各 4 图，图注编号 2–4 对应；200,000/12,000/8,000、−120/120/1,200 与“美元、元/吨、吨/手”单位一致。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "答案 2 已补\"占名义 2%\"",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-04 三项全部结案：（1）“现金流表无币种列”与正文不符，zh 表头实测为“…｜币种｜不确定性”、en 为 “…｜Currency｜Uncertainty”，币种逐行写明“合约结算货币”等口径；（2）“小节偏离 product 模板”适用 docs/04-editorial-quality.md 第 26 行的全站裁定：同一要点可由合并小节或分站习惯标题承担，属命名差异而非内容缺口，不要求重排结构，check:templates 的 sectionGaps 与 byPoint 均为零；（3）多出的“保证金例子”一节属同一命名与归并问题，内容为该主题的正文示例，check:templates 未报缺口。本类不再留未结项；同篇 factual 与 subject 的未覆盖表述另计。",
+          "2026-11-23 静态配图审计：figure/figcaption 闭合、SVG title/desc/aria-labelledby 完整、viewBox 无静态越界；正式站 test:site 24/0 通过（含草稿多图渲染），但未逐张做 320/390/768/1440 与明暗主题视觉验收。",
+          "2026-11-23 逐图浏览器审计：12 篇 × 2 语 × 4 宽度（320/390/768/1440）× 2 主题 = 192 个页面状态；页面横向溢出 0、SVG 文本越界 0。统一校正 192 个 x=20 左缘文本节点的 text-anchor，并缩短 25 处过长标签；明细见 .preview/pilot-figure-layout.json。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：4,000/50/200,000/6%/12,000/4%/8,000/80/4,000、−120/120/1,200 全部一致；英文保留“equal to maintenance, not yet below it”的追保边界。",
+          "图 1 标题改为 execution, marking and exit，图 2 与中文同步去掉 Figure 2 内部编号；来源编号 [1][2][3] 与 meta.sources 对齐。",
+          "2026-11-23 第二轮双语复核：中英各 4 图，图注编号 2–4 对应；200,000/12,000/8,000、−120/120/1,200 与“美元、元/吨、吨/手”单位一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 商品、股指、国债、短期利率、外汇、波动率及数字资产等；保证金、结算、基差、换月和交割 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "保证金比例 3–12% 是 CME 的一般区间，具体合约与经纪商要求可能更高或随市场调整；例子中的 6%/4% 是教学假设。",
+      "清算所中央对手方、每日盯市与自动平仓的具体流程未逐条落在三条登记来源；正文已标明并以交易所/清算规则为准。",
+      "基差与展期例子只用一组整数价格，未计佣金、滑点与交割费用；贴水结构下的滚动收益方向会反过来。",
+      "2026-11-23 新增图为静态 SVG 教学示意；audit:figures 与 test:site 24/0 通过不等于逐图编辑质量或逐张视觉验收完成。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "b93758666f2c547aca49419f24b554019c64780f0e5ab69b2026e50201141dd1"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

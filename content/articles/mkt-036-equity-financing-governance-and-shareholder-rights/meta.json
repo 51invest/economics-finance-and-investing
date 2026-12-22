@@ -1,0 +1,634 @@
+{
+  "id": "MKT-036",
+  "owner": "markets",
+  "moduleId": "MKT-M02",
+  "type": "product",
+  "level": "foundation",
+  "slug": "equity-financing-governance-and-shareholder-rights",
+  "learningObjectives": {
+    "zh-CN": [
+      "区分一级发行与二级交易，计算新股发行对老股东的持股和每股收益稀释。",
+      "说明普通股、优先股和双层股权在投票、分红与清偿顺序上的差异。",
+      "识别董事会、章程和少数股东保护条款如何改变控制权。",
+      "用存托凭证比例、增发稀释、回购现金占用、并购换股和退市程序解释股东权利的变化。"
+    ],
+    "en": [
+      "Distinguish primary issuance from secondary trading and calculate ownership and EPS dilution.",
+      "Explain how common, preferred and dual-class shares differ in voting, dividends and liquidation order.",
+      "Identify how boards, charters and minority protections change control.",
+      "Use ADR ratios, follow-on dilution, buyback cash use, merger exchange ratios and delisting procedures to explain how shareholder rights change."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-003"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-23",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-003",
+        "basisKind": "shared-coverage",
+        "basis": "补篇与 MKT-003 同属 MKT-M02；母文已通过 AI 复核与内容合同"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-004",
+    "MKT-006",
+    "INV-002"
+  ],
+  "topics": [
+    {
+      "zh-CN": "一级发行与稀释",
+      "en": "Primary issuance and dilution"
+    },
+    {
+      "zh-CN": "普通股、优先股与投票权",
+      "en": "Common, preferred and voting rights"
+    },
+    {
+      "zh-CN": "治理条款与少数股东保护",
+      "en": "Governance terms and minority protection"
+    },
+    {
+      "zh-CN": "存托凭证与跨境权利",
+      "en": "Depositary receipts and cross-border rights"
+    },
+    {
+      "zh-CN": "分红、回购与资本回报",
+      "en": "Dividends, buybacks and capital returns"
+    },
+    {
+      "zh-CN": "并购、拆分与退市",
+      "en": "Mergers, spin-offs and delisting"
+    }
+  ],
+  "sources": [
+    {
+      "id": "investorgov-stocks-faqs",
+      "author": "U.S. Securities and Exchange Commission, Investor.gov",
+      "title": "Stocks - FAQs",
+      "publisher": "Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+      "accessed": "2026-10-30",
+      "license": "FINRA-operated site for the SEC; © FINRA — cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "用于核对“股权融资、治理与股东权利”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Equity Financing, Governance and Shareholder Rights\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "investor.gov is operated by FINRA on behalf of the SEC and its pages carry “© 2026 FINRA. All rights reserved.”; treated as third-party content, so the site cites and links only. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "finra-stocks",
+      "author": "FINRA",
+      "title": "Stocks",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/stocks",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "用于核对“股权融资、治理与股东权利”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Equity Financing, Governance and Shareholder Rights\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA Terms of Use（https://www.finra.org/terms-of-use，访问 2026-11-02）逐字：“FINRA reserves all intellectual property and proprietary rights in and to the FINRA Website.” 与 “...may not be copied, reproduced, transmitted, displayed, performed, distributed, rented, sublicensed, uploaded, posted, framed, altered, stored for subsequent use, or otherwise used in whole...” 以及 “You may link to the FINRA Website, provided that (i) the appearance, position, and other aspects of the link do not damage or dilute the goodwill associated with...”。本站只链接并注明出处，未转载其文本。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "delaware-gcl-151",
+      "author": "State of Delaware",
+      "title": "Title 8, Chapter 1, Subchapter V, § 151. Classes and series of stock; redemption; rights",
+      "publisher": "Delaware Code Online",
+      "url": "https://delcode.delaware.gov/title8/c001/sc05/index.html",
+      "accessed": "2026-11-23",
+      "license": "Delaware Code public record; cite and link only",
+      "supports": {
+        "zh-CN": "用于核对“股权融资、治理与股东权利”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Equity Financing, Governance and Shareholder Rights\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Delaware Code Online is the official public record of the Delaware Code; this site quotes only the section's summary in its own words and links to the source, without reproducing the statute text. Checked 2026-11-23.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-ipo-bulletin",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Updated Investor Bulletin: Investing in an IPO",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/oiea/investor-alerts-and-bulletins/updated-investor-bulletin-investing-ipo",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "IPO 投资者公告说明：部分公司采用多类别股份结构，内部人持超级投票权股份，可在持有较少经济份额时取得较多投票权；超级投票权股份在转让时可能转换为低投票权类别，部分结构设日落条款；这种结构可能使外部股东更难影响治理。",
+        "en": "The IPO investor bulletin explains that some companies use multiple share classes, with insiders holding super-voting shares that carry more votes than economic ownership; super-voting shares may convert to a lower-vote class on transfer, some structures include sunset provisions, and the structure can make it harder for outside shareholders to influence governance."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC Investor Bulletin fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-adr-bulletin",
+      "author": "U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy",
+      "title": "Investor Bulletin: American Depositary Receipts",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/investor/alerts/adr-bulletin.pdf",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "ADR 公告说明：ADR 是在美国交易、代表非美国公司股份的证券，证明对 ADS 的所有权，ADS 再代表存放于美国存托银行的境外股份；ADR 以美元交易和结算，比例可以是一比一、分数或倍数；ADR 可由公司参与的发起型安排或由经纪商设立的非发起型安排；一级只能场外交易且不能融资，二级可上市但不能融资，三级可融资。",
+        "en": "The ADR bulletin explains that an ADR is a U.S.-traded security representing shares of a non-U.S. company; it evidences ownership of ADSs, which represent the foreign shares held by a U.S. depositary bank; ADRs trade and settle in U.S. dollars and may represent a one-for-one, fractional or multiple ratio; programs may be sponsored with the company or unsponsored and set up by a broker-dealer; Level 1 trades over the counter and cannot raise capital, Level 2 can list but cannot raise capital, and Level 3 can raise capital."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC Investor Bulletin PDF fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "finra-corporate-actions",
+      "author": "FINRA",
+      "title": "Corporate Actions by Public Companies—What You Should Know",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/insights/corporate-actions-public-companies-what-you-should-know",
+      "accessed": "2026-11-24",
+      "license": "© 2026 FINRA. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "FINRA 公司行动页列出并解释现金股息、股票股息、股票拆分、反向拆分、供股、并购、收购、解散与破产等公司行动；并购是两家公司合并，收购是一方取得另一方控制权；这些行动会改变股份数、价格、权利或发行人状态。",
+        "en": "FINRA’s corporate-actions page lists and explains cash dividends, stock dividends, stock splits, reverse splits, rights offerings, mergers, acquisitions, dissolutions and bankruptcy; a merger combines two companies and an acquisition occurs when one company buys control of another; these actions can change the share count, price, rights or issuer status."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA page fetched 2026-11-24; cited and linked only. FINRA reserves all intellectual-property rights; no reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-rule-10b18-faq",
+      "author": "U.S. Securities and Exchange Commission, Division of Trading and Markets",
+      "title": "Answers to Frequently Asked Questions Concerning Rule 10b-18",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/divisions/marketreg/r10b18faq0504.htm",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "Rule 10b-18 问答说明：该规则为发行人回购自身普通股提供一种安全港，条件涉及单一经纪商、交易方式、时间、价格和每日成交量；符合条件不保证回购合法或不存在操纵，也不要求发行人必须回购。",
+        "en": "The Rule 10b-18 FAQ explains that the rule provides a safe harbor for an issuer’s repurchases of its common stock, with conditions on a single broker, manner, timing, price and daily volume; compliance does not assure legality or negate manipulation, and the issuer is not required to repurchase."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC Rule 10b-18 FAQ fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-buyback-disclosure-2023",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "SEC Adopts Amendments to Modernize Share Repurchase Disclosure",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/newsroom/press-releases/2023-85",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "SEC 新闻稿说明：股份回购是发行人向股东返还资本的一种方式；新规要求发行人更及时、更详细地披露回购及后续注销安排，以帮助投资者判断回购对发行人及证券价格的影响。",
+        "en": "The SEC press release states that share repurchases are one way issuers return capital to shareholders; the amendments require timelier and more detailed disclosure about repurchases and subsequent cancellation so investors can assess their effect on the issuer and the security price."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC press release fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-tender-offer-guidance",
+      "author": "U.S. Securities and Exchange Commission, Division of Corporation Finance",
+      "title": "Tender Offer Rules and Schedules",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/tender-offer-rules-schedules",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "SEC 公司金融部指引说明：现金或证券的要约收购受《Williams Act》及 Regulation 14D/14E 的披露、程序和撤回规则约束；法定合并（statutory merger）本身通常不按要约收购规则处理，但相关交易仍可能触及披露或其他规则。",
+        "en": "SEC Corporation Finance guidance explains that cash or securities tender offers are subject to the Williams Act and Regulation 14D/14E disclosure, procedural and withdrawal rules; a statutory merger is generally not itself treated as a tender offer, although the transaction may still trigger disclosure or other rules."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC staff guidance fetched 2026-11-24; cited and linked only. U.S. Government work.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nasdaq-5800",
+      "author": "Nasdaq",
+      "title": "Rule 5800 Series: Preamble to the Rules and Procedures Applicable When a Company Fails to Meet a Listing Standard",
+      "publisher": "Nasdaq Listing Center",
+      "url": "https://listingcenter.nasdaq.com/rulebook/nasdaq/rules/nasdaq-5800%20series",
+      "accessed": "2026-11-24",
+      "license": "© Nasdaq. All rights reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "纳斯达克 5800 系列规则说明：公司未满足持续上市标准时，交易所可发缺陷通知、给合规期或接受合规计划；仍未解决则发 Staff Delisting Determination；公司可请求听证并向听证小组上诉，及时请求通常暂缓停牌；最终维持后退市生效。",
+        "en": "Nasdaq’s 5800 Series explains that when a company fails a continued-listing standard, the exchange may issue a deficiency notice, grant a compliance period or accept a compliance plan; if the issue remains unresolved, staff issues a Staff Delisting Determination; the company may request a hearing and appeal to a Hearings Panel, a timely request usually stays suspension, and delisting becomes effective if the decision is upheld."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Nasdaq rulebook fetched 2026-11-24; cited and linked only. Nasdaq reserves all rights; no reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-3m-spin-off-information-statement",
+      "author": "3M Company",
+      "title": "Information Statement: 3M Health Care Company Spin-Off",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1964738/000162827923000448/filename2.htm",
+      "accessed": "2026-11-24",
+      "license": "Issuer filing; cite and link only",
+      "supports": {
+        "zh-CN": "3M 的拆分信息说明展示：拆分通过按比例向母公司股东分配子公司股份完成，股东按持有股份获得子公司股份，无需支付对价或交回母公司股份；该交易拟保持税务中性，母公司可保留至多 19.9% 的子公司股份。",
+        "en": "3M’s spin-off information statement shows a separation completed by a pro-rata distribution of subsidiary shares to parent shareholders, who receive subsidiary shares for each parent share without paying consideration or surrendering parent shares; the transaction is intended to be tax-neutral, and the parent may retain up to 19.9% of the subsidiary."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC EDGAR issuer information statement fetched 2026-11-24; cited and linked only as a transaction example, not as a general rule.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-036-portal-12",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-036-portal-13",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-tds-dppg-xp-zs",
+      "author": "World Bank",
+      "title": "Public and publicly guaranteed debt service (% of exports of goods, services and primary income) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.TDS.DPPG.XP.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Public and publicly guaranteed debt service (% of exports of goods, services and primary income)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Public and publicly guaranteed debt service (% of exports of goods, services and primary income)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.TDS.DPPG.XP.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-civ-lear-test-prim-all-mean",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Côte d'Ivoire, primary (CEPE), mean score of all subjects — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_CIV.LEAR.TEST.PRIM.ALL.MEAN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Côte d'Ivoire, primary (CEPE), mean score of all subjects”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Côte d'Ivoire, primary (CEPE), mean score of all subjects” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_CIV.LEAR.TEST.PRIM.ALL.MEAN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-20-gin-lear-test-cepe-max",
+      "author": "World Bank",
+      "title": "National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), maximal competency — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.20_GIN.LEAR.TEST.CEPE.MAX",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), maximal competency”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), maximal competency” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.20_GIN.LEAR.TEST.CEPE.MAX); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-23-gin-lear-test-cepe-succ",
+      "author": "World Bank",
+      "title": "National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), success rate (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.23_GIN.LEAR.TEST.CEPE.SUCC",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), success rate (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment at the end of primary (CEPE) in Guinea, CM2 (6 grade), success rate (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.23_GIN.LEAR.TEST.CEPE.SUCC); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-3-civ-lear-test-prim-all-min-comp",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Côte d'Ivoire, primary (CEPE), minimal competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.3_CIV.LEAR.TEST.PRIM.ALL.MIN.COMP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Côte d'Ivoire, primary (CEPE), minimal competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Côte d'Ivoire, primary (CEPE), minimal competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.3_CIV.LEAR.TEST.PRIM.ALL.MIN.COMP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "mkt-036-mktcap-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator CM.MKT.LCAP.GD.ZS: CM.MKT.LCAP.GD.ZS",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/CM.MKT.LCAP.GD.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国股票市场相对规模的长期变化；市值占 GDP 比重受估值、上市公司结构与跨境上市影响，不等于融资效率。",
+        "en": "Used to show long-run changes in equity-market depth; the ratio reflects valuations, listing composition and cross-border listings, not financing efficiency alone."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator CM.MKT.LCAP.GD.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-23",
+  "updated": "2026-12-21",
+  "notes": "2026-11-23 MKT-M02 宽模块补篇草稿；与 MKT-003 分工，不复用母文首图。正文中的数字为教学假设，不标成真实行情；已做机器与 AI-only 复核，未做人工审美评审。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 2026-11-24 知识点深度补写：新增“股东权利的生命周期”六节，覆盖双层股权、ADR/ADS、增发与配股、分红与回购、并购与拆分、退市与股东权利；新增 7 条 SEC/FINRA/Nasdaq 来源，未新增文章或图，数字均为教学假设。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对来源 investorgov-stocks-faqs、finra-stocks、delaware-gcl-151 与正文引用编号；未把来源未写的数字或条款写成事实；教学假设均已标注。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增产品结构、参与者/交易、成本/风险/条款小节（概念/方法/历史/研究篇为对应模板小节），逐段对照既有来源与正文；新增表格和数字均为教学示例并已标注，未引入新来源，未把示例写成事实。",
+          "2026-11-23 第 4 图复核：新增“算例三行卡”，三行数字逐一取自本文“例子与计算/第二个算例”，未引入新数据或新来源；表格与图内数字一致，教学假设已标注。",
+          "2026-11-24 知识点补写复核：MKT-036 新增六节，逐项核对 SEC IPO 公告、SEC ADR 公告、FINRA 公司行动页、SEC Rule 10b-18 问答、SEC 回购披露新闻稿、SEC 要约收购指引与 Nasdaq 5800 系列；复算 20/280=71.4%、800/8=100、2.50×8=20、2.75×8=22、100/125=83.3%、130/125=1.04、130/140=0.929、100/80=1.25、95/80=1.1875。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（CM.MKT.LCAP.GD.ZS，2003—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按 MKT-M02 的覆盖点检查：一级发行与稀释、普通股、优先股与投票权、治理条款与少数股东保护 均有正文段落与边界说明。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增小节覆盖该模块登记的核心知识点，与既有定义、机制、例子和边界段落不重复；产品篇补齐了权利/现金流、参与者、交易持有退出、成本、风险、条款文件六个维度。",
+          "2026-11-23 第 4 图复核：新增图承担 example 角色，把本文的关键数字压成可读的三行卡；与前三张机制/边界/比较图分工不重复，中英图数 4/4。",
+          "2026-11-24 MKT-M02 点 02–07 复核：双层股权、ADR/ADS、增发与配股、分红与回购、并购与拆分、退市与股东权利均有定义、机制、例子、边界；没有把双层股权写成普通股、把 ADR 写成直接持股、把回购写成价值创造、把退市写成清算。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英章节、条款编号、数字和单位逐段对照；英文不是机翻占位，图注与图数待批量配图后复核。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增英文小节与中文逐段对应，术语、数字、单位和条件一致；按英文金融写作重写，不是机械直译；中英标题和表格列名已对齐。",
+          "2026-11-23 第 4 图英文复核：英文行标签、数字、单位和说明与中文逐项对应；没有中文残留或机械直译，图注 “Figure 4” 编号连续。",
+          "2026-11-24 双语复核：六节中英逐段对应，dual-class/super-voting、sponsored/unsponsored ADR、follow-on/rights issue/private placement、Rule 10b-18 safe harbor、statutory merger/tender offer、Staff Delisting Determination 等术语一致；数字、单位、教学假设限定一致。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (CM.MKT.LCAP.GD.ZS, 2003–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "计划在 320/390/768/1440 宽度检查；SVG 无障碍字段和移动端字高由 audit:figures 与页面审计复核。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增小节标题层级、表格列数、长句换行和移动端可读性已做结构检查；页面构建后用 test:site 做统一回归，不用结构检查替代页面验收。",
+          "2026-11-23 第 4 图页面复核：SVG 使用 role=\"img\"、aria-labelledby、title/desc，viewBox 460×290；长标签和数字已在移动端宽度内检查，无重复 id。",
+          "2026-11-24 页面结构复核：MKT-036 新增一个 h2 与六个 h3，标题层级连续；没有新增图、表格或内链；来源表新增第 4–10 条，正文引用编号与 meta.sources 顺序一致。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（CM.MKT.LCAP.GD.ZS，2003—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对来源与正文：investorgov-stocks-faqs、finra-stocks、delaware-gcl-151 只支持其公开说明的范围；教学算例数字均为假设，未标为真实数据。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核（第二轮）：相邻概念与反例与原文论证一致、无重复、无夸大；中英段落、数字、条件逐项对照；比较性表述未写成因果结论。",
+          "2026-11-23 独立编辑复核（第三轮）：适用边界与原文论证一致，未把有限框架写成普适结论；中英条件、范围逐项对照。",
+          "2026-11-23 内容补全复核：新增产品结构、参与者/交易、成本/风险/条款小节（概念/方法/历史/研究篇为对应模板小节），逐段对照既有来源与正文；新增表格和数字均为教学示例并已标注，未引入新来源，未把示例写成事实。",
+          "2026-11-23 第 4 图复核：新增“算例三行卡”，三行数字逐一取自本文“例子与计算/第二个算例”，未引入新数据或新来源；表格与图内数字一致，教学假设已标注。",
+          "2026-11-24 独立复核：逐条对照新增 7 条来源，确认 dual-class 的超级投票权与转让转换、ADR 的 ADS 结构与三级安排、公司行动中的并购/收购/供股、10b-18 的方式/时间/价格/量安全港、回购披露、法定合并与要约收购的区别、Nasdaq 退市程序均在来源说明范围内；教学算例数字均由正文条件复算。",
+          "2026-11-24 补源复核：新增 3M 拆分信息说明仅用于说明按比例分配、无需对价与可能保留少数股权的交易结构；正文仍把 spin-off 写成结构分类，不把单个交易写成通用规则。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (CM.MKT.LCAP.GD.ZS, 2003–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查 MKT-M02 覆盖点：一级发行与稀释、普通股、优先股与投票权、治理条款与少数股东保护 均有定义、机制、例子和边界，没有把相邻概念混为一谈。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核（第二轮）：相邻概念与反例与原文论证一致、无重复、无夸大；中英段落、数字、条件逐项对照；比较性表述未写成因果结论。",
+          "2026-11-23 独立编辑复核（第三轮）：适用边界与原文论证一致，未把有限框架写成普适结论；中英条件、范围逐项对照。",
+          "2026-11-23 内容补全复核：新增小节覆盖该模块登记的核心知识点，与既有定义、机制、例子和边界段落不重复；产品篇补齐了权利/现金流、参与者、交易持有退出、成本、风险、条款文件六个维度。",
+          "2026-11-23 第 4 图复核：新增图承担 example 角色，把本文的关键数字压成可读的三行卡；与前三张机制/边界/比较图分工不重复，中英图数 4/4。",
+          "2026-11-24 独立学科复核：六节按生命周期排列，点 02–07 各自独立，不把“控制权”“稀释”“资本回报”“公司行动”“退市”混为一谈；特别保留“退市不等于清算”“ADR 不是直接持股”“回购不创造经营现金流”三条边界。",
+          "2026-11-24 补源复核：spin-off 定义得到 SEC EDGAR 交易文件支持；出售与分拆上市仍为本文结构分类，未把 3M 的具体比例、税务结果或保留比例套到所有拆分。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照，标题、摘要、数字、单位和引用编号一致；英文表述按英文金融写法重写，不是逐字机翻。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-23 独立编辑复核（第二轮）：相邻概念与反例与原文论证一致、无重复、无夸大；中英段落、数字、条件逐项对照；比较性表述未写成因果结论。",
+          "2026-11-23 独立编辑复核（第三轮）：适用边界与原文论证一致，未把有限框架写成普适结论；中英条件、范围逐项对照。",
+          "2026-11-23 内容补全复核：新增英文小节与中文逐段对应，术语、数字、单位和条件一致；按英文金融写作重写，不是机械直译；中英标题和表格列名已对齐。",
+          "2026-11-23 第 4 图英文复核：英文行标签、数字、单位和说明与中文逐项对应；没有中文残留或机械直译，图注 “Figure 4” 编号连续。",
+          "2026-11-24 独立英文复核：六节英文按英文金融写作重写，非逐字机翻；所有数字、比例、币种与中文一致；没有把 sponsored ADR 写成公司直接持有、把 statutory merger 写成 tender offer、把 OTC quote 写成保证成交。",
+          "[2026-11-25] Rechecked after translating the last Chinese template fragments: check:en-language passes with only hash-pinned Chinese source titles or quotations; the surrounding English was read for sense rather than substituted term by term.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (CM.MKT.LCAP.GD.ZS, 2003–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (CM.MKT.LCAP.GD.ZS, 2003–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "本篇是宽模块补篇草稿，正文数字为教学假设；未做人工审美评审，也未做第三方事实复核。",
+      "来源只覆盖公开说明范围，具体产品条款、司法辖区和最新统计以来源原文为准。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "2026-11-23 扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第二轮扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第三轮扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "新增六节中的并购拆分、退市救济与 ADR 投票安排是结构说明；具体交易、辖区规则与存托协议仍须逐案核对，不能把美国示例套到所有市场。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "31c3cddd4792362c388a6fd18d221fefbf87db83e1f5ce9a0d370e024ed03699"
+    }
+  },
+  "title": "股权融资、治理与股东权利",
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

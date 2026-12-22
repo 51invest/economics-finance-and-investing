@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-RES-016-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:7_world_series_from_our_world_in_data.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/7_world_series_from_our_world_in_data.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:7 world series from our world in data.png",
+  "institution": "Wikimedia Commons",
+  "author": "Ldecola",
+  "credit": "Own work",
+  "dateCreated": "2024-05-12",
+  "description": "Six global time series were downloaded from ourworldindata.org and truncated at year 1901; then total solar irradiation (TSI) was added. All programming was done in the R environment.",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "38947c1e30135b1eaf40fe74036fc1fa9ee0f1e7391685436a5360d1e90e61b7"
+}

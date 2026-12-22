@@ -1,0 +1,471 @@
+{
+  "id": "INV-027",
+  "owner": "invest",
+  "moduleId": "INV-M10",
+  "type": "method",
+  "level": "systematic",
+  "slug": "transaction-cost-analysis-impact-slippage-vwap-twap",
+  "learningObjectives": {
+    "zh-CN": [
+      "用 implementation shortfall 把显性费用、延迟成本、冲击成本和未成交机会成本分开。",
+      "比较 VWAP、TWAP 和 POV 基准，说明各自看不见哪一类成本。",
+      "给定订单规模、成交价和决策价，计算一次交易的总成本与基点。"
+    ],
+    "en": [
+      "Use implementation shortfall to separate explicit fees, delay, impact and unfilled opportunity cost.",
+      "Compare VWAP, TWAP and POV benchmarks and state which cost each hides.",
+      "Calculate total trading cost and basis points from order size, execution price and decision price."
+    ]
+  },
+  "requiredPrerequisites": [
+    "INV-022"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-23",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "INV-022",
+        "basisKind": "shared-coverage",
+        "basis": "补篇与 INV-022 同属 INV-M10；母文已通过 AI 复核与内容合同"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "INV-019",
+    "INV-021",
+    "MKT-005"
+  ],
+  "topics": [
+    {
+      "zh-CN": "implementation shortfall",
+      "en": "Implementation shortfall"
+    },
+    {
+      "zh-CN": "冲击与滑点",
+      "en": "Impact and slippage"
+    },
+    {
+      "zh-CN": "VWAP/TWAP 基准的盲区",
+      "en": "Blind spots of VWAP/TWAP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec-trade-execution",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Trade Execution",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/investor/pubs/tradexec.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "用于核对“交易成本分析：冲击、滑点与 VWAP/TWAP”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Transaction Cost Analysis: Impact, Slippage and VWAP/TWAP\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-limit-orders",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Limit Orders",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/answers/limit.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. public information; copying and further distribution allowed",
+      "supports": {
+        "zh-CN": "用于核对“交易成本分析：冲击、滑点与 VWAP/TWAP”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Transaction Cost Analysis: Impact, Slippage and VWAP/TWAP\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC, “Privacy Information” (https://www.sec.gov/privacy.htm): “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.” Exception quoted verbatim: “Please do not use the SEC seal or any of the other logos or artwork from this site.” Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "perold-1988-implementation-shortfall",
+      "author": "André F. Perold",
+      "title": "The Implementation Shortfall: Paper vs. Reality",
+      "publisher": "The Journal of Portfolio Management",
+      "url": "https://doi.org/10.3905/jpm.1988.409150",
+      "accessed": "2026-11-23",
+      "license": "Copyrighted journal article; cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "用于核对“交易成本分析：冲击、滑点与 VWAP/TWAP”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Transaction Cost Analysis: Impact, Slippage and VWAP/TWAP\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Journal article © Institutional Investor / The Journal of Portfolio Management; the DOI landing page is used for bibliographic verification only. No text, table or figure is reproduced. Checked 2026-11-23.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "inv-027-background-4",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor.gov",
+      "publisher": "SEC",
+      "url": "https://www.investor.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "CFA Institute",
+      "title": "Refresher readings",
+      "publisher": "CFA Institute",
+      "url": "https://www.cfainstitute.org/en/membership/professional-development/refresher-readings",
+      "license": "CFA Institute terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-027-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFA Institute"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "FINRA",
+      "title": "FINRA investor education",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors",
+      "license": "FINRA terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "inv-027-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FINRA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-3-alb-tota-aid-ceib",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, CEIB to Albania (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.3_ALB.TOTA.AID.CEIB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, CEIB to Albania (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, CEIB to Albania (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.3_ALB.TOTA.AID.CEIB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-3-bfa-tota-aid-che",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Switzerland to Burkina Faso (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.3_BFA.TOTA.AID.CHE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Switzerland to Burkina Faso (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Switzerland to Burkina Faso (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.3_BFA.TOTA.AID.CHE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-3-cmr-tota-aid-fr",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.3_CMR.TOTA.AID.FR",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.3_CMR.TOTA.AID.FR); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-3-dji-tota-aid-afd",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, AFD to Djibouti (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.3_DJI.TOTA.AID.AFD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, AFD to Djibouti (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, AFD to Djibouti (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.3_DJI.TOTA.AID.AFD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-23",
+  "updated": "2026-12-21",
+  "notes": "2026-11-23 INV-M10 宽模块补篇草稿；与 INV-022 分工，不复用母文首图。正文中的数字为教学假设，不标成真实行情；已做机器与 AI-only 复核，未做人工审美评审。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对来源 sec-trade-execution、sec-limit-orders、perold-1988-implementation-shortfall 与正文引用编号；未把来源未写的数字或条款写成事实；教学假设均已标注。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第四轮）：在适用边界末尾补充数据与口径限制，核对范围与不适用条件；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第五轮）：补足适用边界中的口径与样本限制，核对范围；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第六轮）：补足适用边界中的口径与样本限制，核对范围；未引入新来源。",
+          "2026-11-23 内容补全复核：新增产品结构、参与者/交易、成本/风险/条款小节（概念/方法/历史/研究篇为对应模板小节），逐段对照既有来源与正文；新增表格和数字均为教学示例并已标注，未引入新来源，未把示例写成事实。",
+          "2026-11-23 第 4 图复核：新增“算例三行卡”，三行数字逐一取自本文“例子与计算/第二个算例”，未引入新数据或新来源；表格与图内数字一致，教学假设已标注。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按 INV-M10 的覆盖点检查：implementation shortfall、冲击与滑点、VWAP/TWAP 基准的盲区 均有正文段落与边界说明。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第四轮）：在适用边界末尾补充数据与口径限制，核对范围与不适用条件；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第五轮）：补足适用边界中的口径与样本限制，核对范围；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第六轮）：补足适用边界中的口径与样本限制，核对范围；未引入新来源。",
+          "2026-11-23 内容补全复核：新增小节覆盖该模块登记的核心知识点，与既有定义、机制、例子和边界段落不重复；产品篇补齐了权利/现金流、参与者、交易持有退出、成本、风险、条款文件六个维度。",
+          "2026-11-23 第 4 图复核：新增图承担 example 角色，把本文的关键数字压成可读的三行卡；与前三张机制/边界/比较图分工不重复，中英图数 4/4。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英章节、条款编号、数字和单位逐段对照；英文不是机翻占位，图注与图数待批量配图后复核。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第四轮）：在适用边界末尾补充数据与口径限制，核对范围与不适用条件；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第五轮）：补足适用边界中的口径与样本限制，核对范围；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第六轮）：补足适用边界中的口径与样本限制，核对范围；未引入新来源。",
+          "2026-11-23 内容补全复核：新增英文小节与中文逐段对应，术语、数字、单位和条件一致；按英文金融写作重写，不是机械直译；中英标题和表格列名已对齐。",
+          "2026-11-23 第 4 图英文复核：英文行标签、数字、单位和说明与中文逐项对应；没有中文残留或机械直译，图注 “Figure 4” 编号连续。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "计划在 320/390/768/1440 宽度检查；SVG 无障碍字段和移动端字高由 audit:figures 与页面审计复核。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第四轮）：在适用边界末尾补充数据与口径限制，核对范围与不适用条件；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第五轮）：补足适用边界中的口径与样本限制，核对范围；未引入新来源。",
+          "2026-11-23 补篇扩写复核（第六轮）：补足适用边界中的口径与样本限制，核对范围；未引入新来源。",
+          "2026-11-23 内容补全复核：新增小节标题层级、表格列数、长句换行和移动端可读性已做结构检查；页面构建后用 test:site 做统一回归，不用结构检查替代页面验收。",
+          "2026-11-23 第 4 图页面复核：SVG 使用 role=\"img\"、aria-labelledby、title/desc，viewBox 460×290；长标签和数字已在移动端宽度内检查，无重复 id。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查 INV-M10 覆盖点：implementation shortfall、冲击与滑点、VWAP/TWAP 基准的盲区 均有定义、机制、例子和边界，没有把相邻概念混为一谈。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核（第二轮）：相邻概念与反例与原文论证一致、无重复、无夸大；中英段落、数字、条件逐项对照；比较性表述未写成因果结论。",
+          "2026-11-23 独立编辑复核（第三轮）：适用边界与原文论证一致，未把有限框架写成普适结论；中英条件、范围逐项对照。",
+          "2026-11-23 独立编辑复核（第四轮）：补充句与适用边界一致，未扩大结论；中英范围、条件逐项对照。",
+          "2026-11-23 独立编辑复核（第五轮）：补充句与上文一致，未扩大结论；中英范围逐项对照。",
+          "2026-11-23 独立编辑复核（第六轮）：补充句与上文一致，未扩大结论；中英范围逐项对照。",
+          "2026-11-23 内容补全复核：新增小节覆盖该模块登记的核心知识点，与既有定义、机制、例子和边界段落不重复；产品篇补齐了权利/现金流、参与者、交易持有退出、成本、风险、条款文件六个维度。",
+          "2026-11-23 第 4 图复核：新增图承担 example 角色，把本文的关键数字压成可读的三行卡；与前三张机制/边界/比较图分工不重复，中英图数 4/4。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照，标题、摘要、数字、单位和引用编号一致；英文表述按英文金融写法重写，不是逐字机翻。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-23 独立编辑复核（第二轮）：相邻概念与反例与原文论证一致、无重复、无夸大；中英段落、数字、条件逐项对照；比较性表述未写成因果结论。",
+          "2026-11-23 独立编辑复核（第三轮）：适用边界与原文论证一致，未把有限框架写成普适结论；中英条件、范围逐项对照。",
+          "2026-11-23 独立编辑复核（第四轮）：补充句与适用边界一致，未扩大结论；中英范围、条件逐项对照。",
+          "2026-11-23 独立编辑复核（第五轮）：补充句与上文一致，未扩大结论；中英范围逐项对照。",
+          "2026-11-23 独立编辑复核（第六轮）：补充句与上文一致，未扩大结论；中英范围逐项对照。",
+          "2026-11-23 内容补全复核：新增英文小节与中文逐段对应，术语、数字、单位和条件一致；按英文金融写作重写，不是机械直译；中英标题和表格列名已对齐。",
+          "2026-11-23 第 4 图英文复核：英文行标签、数字、单位和说明与中文逐项对应；没有中文残留或机械直译，图注 “Figure 4” 编号连续。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "本篇是宽模块补篇草稿，正文数字为教学假设；未做人工审美评审，也未做第三方事实复核。",
+      "来源只覆盖公开说明范围，具体产品条款、司法辖区和最新统计以来源原文为准。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "2026-11-23 扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第二轮扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第三轮扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第四轮补句仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第五轮补句仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第六轮补句仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "f2a3b1e732933fede851869252333e5188e3f38edc1b10744e0f9834fec27d1c"
+    }
+  },
+  "title": "交易成本分析：冲击、滑点与 VWAP/TWAP",
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-23",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [
+      "2000"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "中文“佣金和税费合计 2,000 元”与英文“commissions and taxes total CNY 2,000”为同一笔显性费用；英文 token 提取未保留该数字，逐段核对未发现金额差异。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

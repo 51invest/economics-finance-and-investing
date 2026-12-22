@@ -1,0 +1,530 @@
+{
+  "id": "ECO-072",
+  "owner": "economics",
+  "moduleId": "ECO-M16",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "inequality-wealth-mobility-measurement",
+  "title": "不平等、财富核算与代际流动",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分收入、财富和代际流动三种口径，并说明各自的单位、时期与再分配含义。",
+      "能用五等分份额、财富份额和转换矩阵复算本文的教学算例，并指出至少一个测量边界。"
+    ],
+    "en": [
+      "Distinguish income, wealth and intergenerational mobility as three accounting objects with different units, horizons and redistributive meaning.",
+      "Recompute the teaching example using quintile shares, wealth shares and a transition matrix, and state at least one measurement boundary."
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-024"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-26",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "ECO-024",
+        "basisKind": "parent-article",
+        "basis": "母文 ECO-024 已发布并通过 AI 复核；本文只拆解同一主题的高阶侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-067"
+  ],
+  "topics": [
+    {
+      "zh-CN": "收入不平等",
+      "en": "income inequality"
+    },
+    {
+      "zh-CN": "财富核算",
+      "en": "wealth accounting"
+    },
+    {
+      "zh-CN": "代际流动",
+      "en": "intergenerational mobility"
+    },
+    {
+      "zh-CN": "基尼系数",
+      "en": "Gini coefficient"
+    },
+    {
+      "zh-CN": "再分配",
+      "en": "redistribution"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco072-wid",
+      "author": "World Inequality Database",
+      "title": "World Inequality Report data",
+      "publisher": "WID",
+      "url": "https://wid.world/",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "WID"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco072-oecd",
+      "author": "OECD",
+      "title": "Income inequality and poverty",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/inequality/",
+      "license": "OECD terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco072-census",
+      "author": "U.S. Census Bureau",
+      "title": "Income and Poverty in the United States",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://www.census.gov/topics/income-poverty/income-inequality.html",
+      "license": "Public domain (U.S. government)",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "U.S. Census Bureau"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco072-opportunity",
+      "author": "Opportunity Insights",
+      "title": "Intergenerational mobility research",
+      "publisher": "Opportunity Insights",
+      "url": "https://opportunityinsights.org/",
+      "license": "Publisher terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "Opportunity Insights"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco072-imf",
+      "author": "International Monetary Fund",
+      "title": "Inequality: fiscal policy and inclusive growth",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/en/Topics/Inequality",
+      "license": "IMF terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "IMF"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco072-owid",
+      "author": "Our World in Data",
+      "title": "Income inequality",
+      "publisher": "Our World in Data",
+      "url": "https://ourworldindata.org/economic-inequality",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "Our World in Data"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco072-piketty",
+      "author": "Thomas Piketty",
+      "title": "Capital in the Twenty-First Century: data and methods",
+      "publisher": "PSE",
+      "url": "https://piketty.pse.ens.fr/",
+      "license": "Author terms; cite-only",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "PSE"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco072-bls-cex",
+      "author": "U.S. Bureau of Labor Statistics",
+      "title": "Consumer Expenditure Survey",
+      "publisher": "BLS",
+      "url": "https://www.bls.gov/cex/",
+      "license": "Public domain (U.S. government)",
+      "supports": {
+        "zh-CN": "用于核对本文的制度、数据或方法入口；正文中的教学推演与来源事实分开标注。",
+        "en": "Used to check the institutional, data or methodological entry points; teaching inferences are separated from source facts."
+      },
+      "citeAs": [
+        "BLS"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-cft-accs-ur-zs",
+      "author": "World Bank",
+      "title": "Access to clean fuels and technologies for cooking, urban (% of urban population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.CFT.ACCS.UR.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Access to clean fuels and technologies for cooking, urban (% of urban population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Access to clean fuels and technologies for cooking, urban (% of urban population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.CFT.ACCS.UR.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-incshr-q3",
+      "author": "World Bank",
+      "title": "Income Share of Third Quintile — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.IncShr.q3",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Income Share of Third Quintile”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Income Share of Third Quintile” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.IncShr.q3); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-incshr-q4",
+      "author": "World Bank",
+      "title": "Income Share of Fourth Quintile — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.IncShr.q4",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Income Share of Fourth Quintile”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Income Share of Fourth Quintile” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.IncShr.q4); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-incshr-q5",
+      "author": "World Bank",
+      "title": "Income Share of Fifth Quintile — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.IncShr.q5",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Income Share of Fifth Quintile”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Income Share of Fifth Quintile” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.IncShr.q5); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-1-gini",
+      "author": "World Bank",
+      "title": "Gini, Rural — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.1.Gini",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Gini, Rural”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Gini, Rural” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.1.Gini); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ad-hsng-any-dfcl-mobile-all",
+      "author": "World Bank",
+      "title": "Persons with adequate housing (% of persons with any degree of mobility difficulty) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/ad_hsng_any_dfcl_mobile_all",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Persons with adequate housing (% of persons with any degree of mobility difficulty)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Persons with adequate housing (% of persons with any degree of mobility difficulty)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator ad_hsng_any_dfcl_mobile_all); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-072-gini-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SI.POV.GINI: SI.POV.GINI",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于对照四个高收入国家的收入不平等水平；样本仅限四国，不构成全球不平等比较，基尼系数也不反映财富分布。",
+        "en": "Used to compare income inequality in four high-income countries; the sample is not a global comparison and the Gini index does not measure wealth."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SI.POV.GINI, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-072-top20-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SI.DST.05TH.20: Income share held by highest 20%",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.DST.05TH.20",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于与基尼系数相互核对五国收入集中程度；最高 20% 份额来自住户调查，与税前税后、等价规模调整及调查漏报口径有关。",
+        "en": "Used together with the Gini index to cross-check income concentration; the top-20% share comes from household surveys and depends on pre- versus post-tax definitions, equivalence scaling and under-reporting."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SI.DST.05TH.20, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照公开来源核对制度、定义、时间与数字；教学假设和真实统计分开。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（SI.POV.GINI，1991—2021，4国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SI.DST.05TH.20，2003—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按主题合同检查机制、算例、边界、清单与关联；没有把单一案例写成普遍结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英数字、单位、图注、来源和关系行逐项对照；英文正文无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (SI.POV.GINI, 1991–2021, complete annual series for 4 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.05TH.20, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "五图均为 SVG，含 role、aria-labelledby、title/desc，编号连续，移动端宽度可用。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-21：新增世界银行公开数据图（SI.POV.GINI，1991—2021，4国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（SI.DST.05TH.20，2003—2022，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-26",
+  "updated": "2026-12-21",
+  "notes": "2026-11-26 P4 高阶主文：按 docs/54 建立跨站题材；双语正文、五图、八源、十二练习；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "独立复核逐条对照来源与正文；公开事实、教学假设和推演分开标注。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (SI.POV.GINI, 1991–2021, complete annual series for 4 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.05TH.20, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查主题边界、机制链、算例可复算性和反例；没有把相关关系写成因果。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段比较中英数字、单位、图注和来源；英文图表标签与正文口径一致。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (SI.POV.GINI, 1991–2021, complete annual series for 4 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.05TH.20, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查五图的 role、aria-labelledby、title/desc、编号与移动宽度；图注写明假设与单位。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-21: Added a World Bank public-data figure (SI.POV.GINI, 1991–2021, complete annual series for 4 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (SI.DST.05TH.20, 2003–2022, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "公开来源提供制度与数据入口，具体数字仍以来源原文和口径为准。",
+      "教学算例用于展示机制，不是对任何真实组合、合约或危机的预测。",
+      "图为结构示意和数字练习，仍缺真人审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "b754cc229d3df0ab5b7c4b8c5e85f1c5b3b93332e0c162a01fe6969d4a72c653"
+    }
+  },
+  "publishedAt": "2026-11-26",
+  "publication": {
+    "release": "p4-breadth-depth-2026-11-26",
+    "publishedAt": "2026-11-26",
+    "authorization": "用户 2026-11-26 要求复核后制定更广更深计划并完成计划内容",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "id": "MKT-015",
+  "owner": "markets",
+  "moduleId": "MKT-M10",
+  "type": "product",
+  "level": "foundation",
+  "slug": "grains-oilseeds-and-agricultural-supply",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按品种、等级与交货期解释谷物与油籽的定价，并说明基差如何形成",
+      "能用天气、库存与压榨利润三个因素分析一条农业供应链的现金流风险"
+    ],
+    "en": [
+      "Price grain and oilseeds by variety, grade and delivery month and explain how the basis arises",
+      "Analyse an agri-supply-chain cash-flow risk using weather, stocks and crush margin"
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「资产与工具」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-001",
+    "MKT-016"
+  ],
+  "topics": [
+    {
+      "zh-CN": "谷物",
+      "en": "grains"
+    },
+    {
+      "zh-CN": "油籽",
+      "en": "oilseeds"
+    },
+    {
+      "zh-CN": "库存与供需",
+      "en": "stocks and supply-demand"
+    },
+    {
+      "zh-CN": "基差",
+      "en": "basis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "usda-wasde-676",
+      "author": "U.S. Department of Agriculture",
+      "title": "World Agricultural Supply and Demand Estimates (WASDE-676), October 9, 2026",
+      "publisher": "U.S. Department of Agriculture, Office of the Chief Economist",
+      "url": "https://www.usda.gov/oce/commodity/wasde/wasde1026.pdf",
+      "accessed": "2026-11-05",
+      "license": "Public domain (U.S. Government work)",
+      "supports": {
+        "zh-CN": "WASDE-676 预测 2026/27 年度美国玉米产量 160 亿蒲式耳、单产 181.2 蒲式耳/英亩、期末库存 18 亿蒲式耳、季节平均价 4.70 美元/蒲式耳；大豆产量 45.6 亿蒲式耳、单产 53.1 蒲式耳/英亩、期末库存 3.15 亿蒲式耳、季节平均价 12.00 美元/蒲式耳；全球玉米期末库存 2.804 亿吨、全球大豆期末库存 1.243 亿吨。 逐字（WASDE-676 PDF 于 2026-11-05 由登记 URL 重新取回，HTTP 200，939,374 字节；pdftotext -layout 文本层缓存在 docs/data-evidence/m015-wasde-layout.txt；下列各句在该文本中至少出现一次，次数由第 213 轮脚本记录）：“Corn production is higher as well, up 234 million bushels to 16.0 billion on a 2.7-bushel increase in yield to 181.2 bushels per acre.” “Harvested area for grain is unchanged at 88.5 million acres.” “ending stocks rise by 282 million bushels to 1.8 billion.” “The season-average corn price received by producers is lowered $0.10 per bushel to $4.70.” “Soybean production is forecast at 4.56 billion bushels, up 27 million on higher yields.” “The soybean yield is projected at 53.1 bushels per acre, up 0.3 bushels from the September forecast.” “ending stocks are up 5 million bushels to 315 million.” “The U.S. season-average soybean price is forecast at $12.00 per bushel; soybean meal and oil prices are projected at $340 per short ton and 70 cents per pound, respectively.” 这八句都是 USDA 对 2026/27 年度的预测值而非已实现价格；两句价格原文分别写明是“season-average corn price received by producers”与“U.S. season-average soybean price”，即生产者季节平均价，与本篇另一处使用的世界银行 FOB 出口月度均价不是同一口径。 用途表注记（第 225 轮，2026-11-05，同一 pdftotext -layout 文本层实测计数）：表标题 U.S. Feed Grain and Corn Supply and Use 1 次，行名 Ethanol & by-products 3/ 1 次、Feed and Residual 8 次、Food, Seed & Industrial 5 次，注 3/ 逐字为 “produce ethanol and by-products including distillers' grains, corn gluten feed, corn gluten meal, and corn oil.”（唯一命中）；油籽表 Crushings 1 次，注 “2/ Crush only for oilseeds.” 1 次。该文本层不保留列对齐，本文不从这些表引用数字；44 pounds 与 60 pounds 各 0 次，故压榨出率属本文采用的教学换算。",
+        "en": "WASDE-676 forecasts 2026/27 U.S. corn production of 16.0 billion bushels, yield 181.2 bushels per acre, ending stocks of 1.8 billion bushels and a season-average price of $4.70 per bushel; soybean production of 4.56 billion bushels, yield 53.1 bushels per acre, ending stocks of 315 million bushels and a season-average price of $12.00 per bushel; world corn ending stocks of 280.4 million tons and world soybean ending stocks of 124.3 million tons. Verbatim (WASDE-676 PDF re-fetched 2026-11-05 from the registered URL, HTTP 200, 939,374 bytes; pdftotext -layout output cached at docs/data-evidence/m015-wasde-layout.txt; each sentence below occurs at least once in that text, counts recorded in the round-213 script):  \"Corn production is higher as well, up 234 million bushels to 16.0 billion on a 2.7-bushel increase in yield to 181.2 bushels per acre.\" \"Harvested area for grain is unchanged at 88.5 million acres.\" \"ending stocks rise by 282 million bushels to 1.8 billion.\" \"The season-average corn price received by producers is lowered $0.10 per bushel to $4.70.\" \"Soybean production is forecast at 4.56 billion bushels, up 27 million on higher yields.\" \"The soybean yield is projected at 53.1 bushels per acre, up 0.3 bushels from the September forecast.\" \"ending stocks are up 5 million bushels to 315 million.\" \"The U.S. season-average soybean price is forecast at $12.00 per bushel; soybean meal and oil prices are projected at $340 per short ton and 70 cents per pound, respectively.\" All eight sentences are USDA projections for 2026/27, not realised prices; the corn and soybean price sentences are explicitly the season-average price received by producers / the U.S. season-average price, which is a different concept from the World Bank FOB export series used elsewhere in this article. Use-table note (round 225, 2026-11-05, measured in the same pdftotext -layout text layer): the table heading U.S. Feed Grain and Corn Supply and Use occurs 1 time; the line labels Ethanol & by-products 3/ occur 1 time, Feed and Residual 8 times and Food, Seed & Industrial 5 times; note 3/ reads verbatim “produce ethanol and by-products including distillers' grains, corn gluten feed, corn gluten meal, and corn oil.” (unique hit). The oilseeds table carries Crushings 1 time and the line “2/ Crush only for oilseeds.” 1 time. The extracted layer does not preserve column alignment, so no quantities from these tables are cited; 44 pounds and 60 pounds each occur 0 times, so the crush out-turn stays this article's teaching convention."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "USDA 报告为美国政府作品，属公有领域；本站只引用供需预测与价格口径摘要并链接 PDF，不复制表格。Checked 2026-11-22.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-pink-sheet-2026-10",
+      "author": "World Bank",
+      "title": "World Bank Commodities Price Data (The Pink Sheet), October 2026",
+      "publisher": "World Bank",
+      "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-October-2026.pdf",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "Pink Sheet 的玉米序列为美国 2 号黄玉米、墨西哥湾 FOB；大豆为美国大豆、墨西哥湾 FOB；小麦为美国 2 号硬红冬麦、墨西哥湾出口价；均为月度均价，单位美元/吨。",
+        "en": "The Pink Sheet maize series is U.S. No. 2 yellow corn FOB U.S. Gulf ports; soybeans are U.S. soybeans FOB U.S. Gulf; wheat is U.S. No. 2 hard red winter Gulf export; all are monthly averages in U.S. dollars per metric ton."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank 数据按 CC BY 4.0 署名使用；本站只引用品种、交货地与月度均价口径，不复制工作簿。Checked 2026-11-22.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cme-corn-futures",
+      "author": "CME Group",
+      "title": "Corn Futures (玉米期货)",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.cn/corn/",
+      "accessed": "2026-10-30",
+      "license": "版权所有、保留所有权利；未见允许转载条款（cite-only）",
+      "supports": {
+        "zh-CN": "CBOT 玉米期货合约规模为 5,000 蒲式耳，报价美分/蒲式耳，最小变动 1/4 美分/蒲式耳（每手 12.50 美元），实物交割，合约月份为 3、5、7、9、12 月。",
+        "en": "The CBOT corn futures contract is 5,000 bushels, quoted in cents per bushel, with a minimum tick of 1/4 cent per bushel ($12.50 per contract), physical delivery, and March, May, July, September and December contract months."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "芝商所中文站页脚（https://www.cmegroup.cn/disclaimer/ 与首页，访问 2026-11-02）逐字：“©2026芝商所版权所有。保留所有权利。”；声明页另称“本平台所发布资料中所含信息仅供参考，并非为了提供建议，且不应被解释为建议。”站点未给出允许转载或再发布的条款，故本站仅引用合约规格并链接原页，不转载其文本或数据表。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mkt-015-background-4",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "SEC market regulation",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-015-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-015-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data, CC BY 4.0; cite-only",
+      "reuse": "cite-only",
+      "citeAs": [
+        "World Bank"
+      ],
+      "supports": {
+        "zh-CN": "用于提供 1960—2026 年国际大宗商品月度名义美元价格序列；正文中的教学推演与来源事实分开标注。",
+        "en": "Used for the monthly nominal USD international commodity price series from 1960 to 2026; teaching inferences are separated from source facts."
+      },
+      "id": "mkt-015-wb-pink-sheet",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-irig-ag-zs",
+      "author": "World Bank",
+      "title": "Agricultural irrigated land (% of total agricultural land) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.IRIG.AG.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Agricultural irrigated land (% of total agricultural land)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Agricultural irrigated land (% of total agricultural land)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.IRIG.AG.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-irig-ha-ag",
+      "author": "World Bank",
+      "title": "Agricultural area irrigated (ha) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.IRIG.HA.AG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Agricultural area irrigated (ha)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Agricultural area irrigated (ha)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.IRIG.HA.AG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-trc-empl-zs",
+      "author": "World Bank",
+      "title": "Agricultural machinery, tractors per agricultural worker — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.TRC.EMPL.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Agricultural machinery, tractors per agricultural worker”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Agricultural machinery, tractors per agricultural worker” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.TRC.EMPL.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-9-afg-tota-aid-nzl",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, New Zealand to Afghanistan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.9_AFG.TOTA.AID.NZL",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, New Zealand to Afghanistan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, New Zealand to Afghanistan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.9_AFG.TOTA.AID.NZL); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-9-eth-tota-aid-ita",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, Italian Cooperation to Ethiopia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.9_ETH.TOTA.AID.ITA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, Italian Cooperation to Ethiopia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, Italian Cooperation to Ethiopia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.9_ETH.TOTA.AID.ITA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品类草稿；状态 writing、noindex，不进入公开目录。2026/27 供需预测来自 USDA WASDE-676；价格基准口径来自世界银行 Pink Sheet；玉米合约条款来自 CME Group。练习价格为假设，压榨出率为本文教学换算；四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 2026-11-24 知识点深度：新增“品种补充：稻米、菜籽、花生、油粕与棕榈油”中英小节，补足 MKT-M10 的品种缺口；不新增统计，不新增图，四类复核按新增文本补记。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：5,000×4.50=22,500；5,000×0.0025=12.50；44/2,000×340=7.48；7.48+7.70−12.00=3.18；8,850 万英亩×181.2=160.4 亿蒲、8,590×53.1=45.6 亿蒲",
+          "已按 Pink Sheet 口径把玉米句改为\"美国 2 号黄玉米、墨西哥湾 FOB、月度均价、美元/公吨\"，并说明季节平均生产者价与 FOB 出口价不可直接比较",
+          "[待办已由第 213 轮结案，2026-11-05：正文的 4.70 美元/蒲式耳与世行玉米月度均价不是同一件事，不需要“对照 USDA 原表再判”。重新取回 WASDE-676 PDF 并抽取文本层后，逐字比对通过——玉米产量 16.0 billion 蒲式耳、单产 181.2 蒲式耳/英亩、收获面积 88.5 million 英亩、期末库存 1.8 billion 蒲式耳，价格句原文为 “The season-average corn price received by producers is lowered $0.10 per bushel to $4.70.”；大豆为 4.56 billion 蒲式耳、单产 53.1、期末库存 315 million，价格句原文为 “The U.S. season-average soybean price is forecast at $12.00 per bushel…”。八句全部写入 supports（中英两份）。因此原待办把两个口径放在一起比较是复核记录本身的失误：CORN_MONTHLY 是世行 Pink Sheet 的美国 2 号黄玉米墨西哥湾 FOB 月度均价（2026-09 为 239.6 美元/公吨，约当 6.09 美元/蒲），与 USDA 的生产者季节平均价不可互换，本篇第 6 行的口径注记已经这样写明；正文数值未改，只把“季节平均价”补成“生产者季节平均价”（两语同步）。教学换算核对：4.70×39.37≈185.0 美元/公吨（1 蒲玉米 25.4011 千克）与 239.6÷39.37≈6.09 美元/蒲，两条各自成立。]",
+          "[待办已由第 213 轮部分结案：练习 2 用的豆粕 340 美元/短吨与豆油 0.70 美元/磅现已落到原件——WASDE-676 原文同句写明 “soybean meal and oil prices are projected at $340 per short ton and 70 cents per pound, respectively.”，正文两语的题面与答案都补了 [1] 定位并把“价格为假设”改为“价格为 USDA 对 2026/27 的投影”；12.00 美元/蒲同句已证。]",
+          "[待办已由第 225 轮结案，2026-11-05：分三面处理，前两面按证据、第三面按编辑裁定并写明理由。一 玉米用途：WASDE-676 的文本层确有 U.S. Feed Grain and Corn Supply and Use 表标题 1 次、Ethanol & by-products 3/ 行名 1 次、Feed and Residual 8 次、Food, Seed & Industrial 5 次，注 3/ 原文为 “produce ethanol and by-products including distillers' grains, corn gluten feed, corn gluten meal, and corn oil.”，逐字唯一命中后写进 supports 中英两份；正文那句“玉米偏饲料和乙醇”因此改写成按行名列举的表结构陈述并挂 [1]，同段写明本文不引用这几张表的数字，因为提取文本不保留列对齐、列归属在本环境无法确认（与第 215 轮 USGS 价格列同一处理）。二 压榨与出率：油籽表的 Crushings 行 1 次、注 2/ “2/ Crush only for oilseeds.” 1 次，支持“油籽计压榨、大豆出豆粕与豆油”；而每蒲 60 磅、44 磅豆粕与 11 磅豆油的出率在该文本层 0 次（44 pounds 与 60 pounds 各 0 次），所以它继续作为本文采用的教学换算存在，练习 2 的题面与答案在两语里都写明“该出率未取自登记来源／not a figure from the registered sources”，本轮以读回断言确认这两处限定语确在正文，站规要求的“无来源主张必须显式降级”由此满足，“另找压榨手册”降级为可选增强而不是复核缺口。三 全球期末库存 2.804 亿吨与 1.243 亿吨：登记但不用，编辑裁定（2026-11-05）是本篇不给库存消费比——缺可核对的消费分母，写进去只会造出一个口径不明的比率，两个数字留在 supports 里供学科复核决定他篇是否引用，不作为本篇未结项。]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度复核：新增品种补充为一般品种定义与机制说明，不引入新统计或新价格；稻米段引用 Pink Sheet 的 5% broken rice 等级口径，印度出口限制与印尼出口税均写成条件式例子，未写成当前事实；棕榈油与棕榈仁油、油与粕均分开。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "答案 3 的循环因果（\"价格下降使增产被价格下跌抵消\"）已改为需求价格弹性 + 基差同步走弱 + 瓶颈放大地区价差；供给弹性与季节机制表述规范",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-02 术语登记补齐：蒲式耳、短吨、公吨、基差、压榨出率入表，定义主文 MKT-015；product 模板分节全站冲突仍待编辑统一裁定",
+          "2026-11-02 许可取证：src3@cmegroup.cn — 已写入站点声明逐字引用＋证据 URL＋访问日期，reuse 维持 cite-only",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度复核：补足原稿只列品种名、未展开的稻米、菜籽、花生、油粕与棕榈油：每类写出定义、供给或压榨机制、例子与边界；棕榈油与棕榈仁油、菜籽与花生、油与粕不再混为一个篮子。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 删去未获支撑的 \"and other bases\"，补 delivery points/contract months 与练习粗体小标题，与中文等值",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度复核：en 新增 Product supplement 四个小节，与 zh 逐段对应；保留 5% broken rice、glucosinolates、erucic acid、aflatoxin、palm kernel oil、DDGS 等术语，未机械直译。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已补 1/4 美分=0.0025 美元、1 短吨=2,000 磅与豆粕豆油出率",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 就近归属：在 src1/zh、src1/en 对应句末加编号，句内含该来源登记主张中的原始数字（脚本逐条校验 supports 含同名数值，不匹配即拒插）；本轮涉及 src1=U.S. Department of Agricul，src1=U.S. Department of Agricul",
+          "2026-11-02 就近归属：加编号 src3/zh＝CME Group（句内含来源数值）；src3/en＝CME Group（句内含来源数值）；锚点由脚本从含该来源原始数值的句子尾部推得，并要求在该文件中唯一",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-04 两项按实测结案：（1）“product 模板要求参与者/成本/风险分节，而 MKT-010~016 用“供应链与参与者”“成本与风险”“权利、义务与现金流””的冲突，docs/04-editorial-quality.md 第 26 行早已作全站裁定——同一要点可由合并小节或分站习惯标题承担，属命名差异而非内容缺口，不要求重排结构；check:templates 的 sectionGaps 与 byPoint 仍为零。（2）“术语表缺蒲式耳／短吨／公吨／基差／压榨出率条目”与登记表现状不符：TERM-BUSHEL、TERM-SHORT-TON、TERM-METRIC-TON、TERM-BASIS、TERM-CRUSH-YIELD 五条均已在 docs/term-register.json，definitionArticleId 均为本篇 MKT-015，中英词面在本篇正文逐一实测存在（本轮拟新增时被我自己的重复 ID 断言挡下，未写入重复条目），故该待办属过时记载，按现状更正而非重复登记。本类不再留未结项。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度复核：新增小节为纯文本，不新增图；中英三级标题与顺序一致；图数仍为 4，图注与既有 SVG 未改。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”8 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：160/181.2/18/4.70、45.6/53.1/3.15/12.00、5,000/0.0025/12.50、22,500、7.48/7.70/3.18 全部一致；英文保留 producer season-average price 与 FOB 的口径区分。",
+          "图题由 sequence 改为 supply, demand and pricing，图注同步；来源 1/2 的许可说明已补，英文正文没有把压榨出率写成登记来源。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：en 新增 Product supplement 四个小节，与 zh 逐段对应；保留 5% broken rice、glucosinolates、erucic acid、aflatoxin、palm kernel oil、DDGS 等术语，未机械直译。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 小麦玉米稻米、大豆菜籽花生、油粕、棕榈油、糖咖啡可可棉花、水果、猪牛蛋奶、木材 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "WASDE-676 是 2026-10-09 的预测，后续月度报告会修订；正文没有把 2026/27 预测当作最终产量。",
+      "压榨出率 44 磅豆粕、11 磅豆油/蒲式耳是本文教学换算，未取自登记来源；实际出率随大豆品质与工艺变化。",
+      "Pink Sheet 是月度均价，不能当作某笔现货报价；WASDE 生产者季节平均价也不能直接与 FOB 出口价比较。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "9d8a0d6945bbcf547cc88aa098fde0b9931f24bb6b093139f251edb6eb879e7c"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

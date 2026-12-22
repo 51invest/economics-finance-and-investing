@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-ECO-014-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Assembly_Line_(Unsplash).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Assembly_Line_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Assembly Line (Unsplash).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Samuel Zeller samuelzeller",
+  "credit": "https://unsplash.com/photos/77oXlGwwOw0 Image at the Wayback Machine Gallery at the Wayback Machine",
+  "dateCreated": "2015-04-09",
+  "description": "Samuel Zeller 2015-04-09",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "743aa303397143b0a5f1db03d47165580b44508ddaa033faa039b4bf90e9047a",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "743aa303397143b0a5f1db03d47165580b44508ddaa033faa039b4bf90e9047a",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-INV-040-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:NY stock exchange traders floor LC-U9-10548-6.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Thomas J. O'Halloran",
+  "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID ppmsca.03199 . This tag does not indi",
+  "dateCreated": "1963-09-26",
+  "description": "Photograph shows stock brokers working at the New York Stock Exchange",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "960px thumbnail",
+  "downloadedSha256": "96b63b59f0ad19bf899d3719af1a2dd991b47ac9e01adea42c57d016ac457b13",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "96b63b59f0ad19bf899d3719af1a2dd991b47ac9e01adea42c57d016ac457b13",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

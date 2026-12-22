@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-RES-010-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:LOC_Main_Reading_Room_Highsmith.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/LOC_Main_Reading_Room_Highsmith.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:LOC Main Reading Room Highsmith.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Carol M. Highsmith",
+  "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID highsm.11604 . This tag does not indi",
+  "dateCreated": "2009",
+  "description": "Main Reading Room of the Library of Congress in the Thomas Jefferson Building",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "960px thumbnail",
+  "downloadedSha256": "56e5aaedf0522a64b37abd4ca275faf56d1dc83650be6b8162cfd88695119599",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "56e5aaedf0522a64b37abd4ca275faf56d1dc83650be6b8162cfd88695119599",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

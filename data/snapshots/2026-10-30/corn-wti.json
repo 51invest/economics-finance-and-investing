@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-10-30",
+  "seriesId": "CORN_WTI",
+  "titleZh": "玉米与能源价格",
+  "titleEn": "Corn and energy prices",
+  "sources": [
+    {
+      "name": "World Bank Commodity Markets",
+      "dataset": "World Bank Commodity Price Data (The Pink Sheet), Monthly Prices, Maize and Crude Oil, WTI",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "file": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "lastUpdated": "2026-10-02",
+      "definition": "Maize and WTI crude oil monthly prices, nominal U.S. dollars per unit.",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "attribution": "World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0."
+    }
+  ],
+  "definition": "Monthly maize and WTI crude oil prices from the same Pink Sheet monthly table, each rebased to 2024-01 = 100, so the two series can be compared on one axis.",
+  "units": {
+    "CORN_MONTHLY": "USD per metric ton",
+    "WTI_MONTHLY": "USD per barrel",
+    "CORN_INDEX": "index, 2024-01 = 100",
+    "WTI_INDEX": "index, 2024-01 = 100"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "not applicable",
+  "derived": {
+    "CORN_MONTHLY": "Source monthly observation, no interpolation.",
+    "WTI_MONTHLY": "Source monthly observation, no interpolation.",
+    "CORN_INDEX": "Maize price divided by the 2024-01 maize price, times 100.",
+    "WTI_INDEX": "WTI price divided by the 2024-01 WTI price, times 100."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2026-09"
+  },
+  "retrievedAt": "2026-11-01",
+  "license": {
+    "name": "CC BY 4.0 (World Bank Data Access and Licensing)",
+    "attribution": "World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0.",
+    "note": "Both series come from one licensed source file. No endorsement is implied. This record is not a legal opinion."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/worldbank/CMO-Historical-Data-Monthly.xlsx",
+      "bytes": 586099,
+      "sha256": "ea1c350827878ea3bbe30e3cda16a13fd3bd5b409b8458940dc94a36b5a33154"
+    }
+  ],
+  "quality": {
+    "observations": 33,
+    "missingValues": 0,
+    "minDate": "2024-01",
+    "maxDate": "2026-09",
+    "cornMinimum": 170.3,
+    "cornMaximum": 239.6,
+    "wtiMinimum": 57.9,
+    "wtiMaximum": 99.1,
+    "indexMinimum": 78.3491,
+    "indexMaximum": 134.1001
+  },
+  "plotSeries": [
+    {
+      "id": "CORN_INDEX",
+      "label": "Maize",
+      "color": "#a5773b",
+      "sourceId": "CORN_MONTHLY",
+      "sourceUnit": "USD per metric ton",
+      "sourceMin": 170.3,
+      "sourceMax": 239.6
+    },
+    {
+      "id": "WTI_INDEX",
+      "label": "WTI crude oil",
+      "color": "#3b6ea5",
+      "sourceId": "WTI_MONTHLY",
+      "sourceUnit": "USD per barrel",
+      "sourceMin": 57.9,
+      "sourceMax": 99.1
+    }
+  ],
+  "observations": [
+    {
+      "month": "2024-01",
+      "CORN_MONTHLY": 198.6,
+      "WTI_MONTHLY": 73.9,
+      "CORN_INDEX": 100.0,
+      "WTI_INDEX": 100.0
+    },
+    {
+      "month": "2024-02",
+      "CORN_MONTHLY": 189.1,
+      "WTI_MONTHLY": 76.7,
+      "CORN_INDEX": 95.2165,
+      "WTI_INDEX": 103.7889
+    },
+    {
+      "month": "2024-03",
+      "CORN_MONTHLY": 190.6,
+      "WTI_MONTHLY": 80.5,
+      "CORN_INDEX": 95.9718,
+      "WTI_INDEX": 108.931
+    },
+    {
+      "month": "2024-04",
+      "CORN_MONTHLY": 191.7,
+      "WTI_MONTHLY": 84.6,
+      "CORN_INDEX": 96.5257,
+      "WTI_INDEX": 114.479
+    },
+    {
+      "month": "2024-05",
+      "CORN_MONTHLY": 197.8,
+      "WTI_MONTHLY": 78.8,
+      "CORN_INDEX": 99.5972,
+      "WTI_INDEX": 106.6306
+    },
+    {
+      "month": "2024-06",
+      "CORN_MONTHLY": 192.5,
+      "WTI_MONTHLY": 78.9,
+      "CORN_INDEX": 96.9285,
+      "WTI_INDEX": 106.7659
+    },
+    {
+      "month": "2024-07",
+      "CORN_MONTHLY": 177.4,
+      "WTI_MONTHLY": 80.5,
+      "CORN_INDEX": 89.3253,
+      "WTI_INDEX": 108.931
+    },
+    {
+      "month": "2024-08",
+      "CORN_MONTHLY": 170.3,
+      "WTI_MONTHLY": 75.6,
+      "CORN_INDEX": 85.7503,
+      "WTI_INDEX": 102.3004
+    },
+    {
+      "month": "2024-09",
+      "CORN_MONTHLY": 185.0,
+      "WTI_MONTHLY": 69.6,
+      "CORN_INDEX": 93.1521,
+      "WTI_INDEX": 94.1813
+    },
+    {
+      "month": "2024-10",
+      "CORN_MONTHLY": 190.3,
+      "WTI_MONTHLY": 71.6,
+      "CORN_INDEX": 95.8207,
+      "WTI_INDEX": 96.8877
+    },
+    {
+      "month": "2024-11",
+      "CORN_MONTHLY": 201.3,
+      "WTI_MONTHLY": 69.7,
+      "CORN_INDEX": 101.3595,
+      "WTI_INDEX": 94.3166
+    },
+    {
+      "month": "2024-12",
+      "CORN_MONTHLY": 202.6,
+      "WTI_MONTHLY": 69.8,
+      "CORN_INDEX": 102.0141,
+      "WTI_INDEX": 94.452
+    },
+    {
+      "month": "2025-01",
+      "CORN_MONTHLY": 214.4,
+      "WTI_MONTHLY": 75.1,
+      "CORN_INDEX": 107.9557,
+      "WTI_INDEX": 101.6238
+    },
+    {
+      "month": "2025-02",
+      "CORN_MONTHLY": 220.9,
+      "WTI_MONTHLY": 71.3,
+      "CORN_INDEX": 111.2286,
+      "WTI_INDEX": 96.4817
+    },
+    {
+      "month": "2025-03",
+      "CORN_MONTHLY": 207.4,
+      "WTI_MONTHLY": 67.8,
+      "CORN_INDEX": 104.431,
+      "WTI_INDEX": 91.7456
+    },
+    {
+      "month": "2025-04",
+      "CORN_MONTHLY": 215.0,
+      "WTI_MONTHLY": 63.1,
+      "CORN_INDEX": 108.2578,
+      "WTI_INDEX": 85.3857
+    },
+    {
+      "month": "2025-05",
+      "CORN_MONTHLY": 203.9,
+      "WTI_MONTHLY": 61.0,
+      "CORN_INDEX": 102.6687,
+      "WTI_INDEX": 82.544
+    },
+    {
+      "month": "2025-06",
+      "CORN_MONTHLY": 196.1,
+      "WTI_MONTHLY": 67.5,
+      "CORN_INDEX": 98.7412,
+      "WTI_INDEX": 91.3396
+    },
+    {
+      "month": "2025-07",
+      "CORN_MONTHLY": 192.0,
+      "WTI_MONTHLY": 67.4,
+      "CORN_INDEX": 96.6767,
+      "WTI_INDEX": 91.2043
+    },
+    {
+      "month": "2025-08",
+      "CORN_MONTHLY": 185.5,
+      "WTI_MONTHLY": 64.1,
+      "CORN_INDEX": 93.4038,
+      "WTI_INDEX": 86.7388
+    },
+    {
+      "month": "2025-09",
+      "CORN_MONTHLY": 197.4,
+      "WTI_MONTHLY": 63.7,
+      "CORN_INDEX": 99.3958,
+      "WTI_INDEX": 86.1976
+    },
+    {
+      "month": "2025-10",
+      "CORN_MONTHLY": 198.1,
+      "WTI_MONTHLY": 60.2,
+      "CORN_INDEX": 99.7482,
+      "WTI_INDEX": 81.4614
+    },
+    {
+      "month": "2025-11",
+      "CORN_MONTHLY": 202.0,
+      "WTI_MONTHLY": 59.6,
+      "CORN_INDEX": 101.712,
+      "WTI_INDEX": 80.6495
+    },
+    {
+      "month": "2025-12",
+      "CORN_MONTHLY": 205.7,
+      "WTI_MONTHLY": 57.9,
+      "CORN_INDEX": 103.575,
+      "WTI_INDEX": 78.3491
+    },
+    {
+      "month": "2026-01",
+      "CORN_MONTHLY": 204.5,
+      "WTI_MONTHLY": 60.3,
+      "CORN_INDEX": 102.9708,
+      "WTI_INDEX": 81.5968
+    },
+    {
+      "month": "2026-02",
+      "CORN_MONTHLY": 209.6,
+      "WTI_MONTHLY": 64.6,
+      "CORN_INDEX": 105.5388,
+      "WTI_INDEX": 87.4154
+    },
+    {
+      "month": "2026-03",
+      "CORN_MONTHLY": 212.7,
+      "WTI_MONTHLY": 91.2,
+      "CORN_INDEX": 107.0997,
+      "WTI_INDEX": 123.41
+    },
+    {
+      "month": "2026-04",
+      "CORN_MONTHLY": 214.0,
+      "WTI_MONTHLY": 98.6,
+      "CORN_INDEX": 107.7543,
+      "WTI_INDEX": 133.4235
+    },
+    {
+      "month": "2026-05",
+      "CORN_MONTHLY": 216.2,
+      "WTI_MONTHLY": 99.1,
+      "CORN_INDEX": 108.862,
+      "WTI_INDEX": 134.1001
+    },
+    {
+      "month": "2026-06",
+      "CORN_MONTHLY": 197.1,
+      "WTI_MONTHLY": 81.9,
+      "CORN_INDEX": 99.2447,
+      "WTI_INDEX": 110.8254
+    },
+    {
+      "month": "2026-07",
+      "CORN_MONTHLY": 213.4,
+      "WTI_MONTHLY": 79.4,
+      "CORN_INDEX": 107.4522,
+      "WTI_INDEX": 107.4425
+    },
+    {
+      "month": "2026-08",
+      "CORN_MONTHLY": 224.0,
+      "WTI_MONTHLY": 82.7,
+      "CORN_INDEX": 112.7895,
+      "WTI_INDEX": 111.908
+    },
+    {
+      "month": "2026-09",
+      "CORN_MONTHLY": 239.6,
+      "WTI_MONTHLY": 96.9,
+      "CORN_INDEX": 120.6445,
+      "WTI_INDEX": 131.1231
+    }
+  ]
+}

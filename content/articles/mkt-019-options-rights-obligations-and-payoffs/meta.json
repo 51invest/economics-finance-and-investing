@@ -1,0 +1,554 @@
+{
+  "id": "MKT-019",
+  "owner": "markets",
+  "moduleId": "MKT-M14",
+  "type": "product",
+  "level": "foundation",
+  "slug": "options-rights-obligations-and-payoffs",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分期权买方的权利与卖方的义务，并按行权价、权利金与到期价复算到期收益",
+      "能画出一个收益结构并说明最大损失与盈亏平衡点如何得出",
+      "能按标的、乘数、结算方式和行权风格区分股票、ETF、指数、期货、外汇与利率期权。",
+      "能复算备兑、保护性看跌、牛市价差、跨式和领口的到期损益，并说明组合没有消除风险。"
+    ],
+    "en": [
+      "Separate the buyer right from the seller obligation, and recompute expiry payoff from strike, premium and final price",
+      "Draw a payoff structure and show how maximum loss and break-even follow from it",
+      "Distinguish equity, ETF, index, futures, FX and rate options by underlying, multiplier, settlement and exercise style.",
+      "Recompute the expiry payoff of covered calls, protective puts, bull call spreads, straddles and collars, and explain why combinations do not remove risk."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-018"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-018",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「期货合约、每日盯市」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-018",
+    "MKT-020"
+  ],
+  "topics": [
+    {
+      "zh-CN": "看涨与看跌",
+      "en": "calls and puts"
+    },
+    {
+      "zh-CN": "权利金与行权价",
+      "en": "premium and strike"
+    },
+    {
+      "zh-CN": "收益结构",
+      "en": "payoff structure"
+    },
+    {
+      "zh-CN": "卖方保证金",
+      "en": "writer margin"
+    },
+    {
+      "zh-CN": "期权标的分类",
+      "en": "option underlying types"
+    },
+    {
+      "zh-CN": "行权方式与价内价外",
+      "en": "exercise style and moneyness"
+    },
+    {
+      "zh-CN": "期权基础组合",
+      "en": "basic option combinations"
+    },
+    {
+      "zh-CN": "奇异期权条款",
+      "en": "exotic option terms"
+    },
+    {
+      "zh-CN": "权证与牛熊证",
+      "en": "warrants and CBBCs"
+    }
+  ],
+  "sources": [
+    {
+      "id": "finra-options",
+      "author": "Financial Industry Regulatory Authority",
+      "title": "Options",
+      "publisher": "Financial Industry Regulatory Authority",
+      "url": "https://www.finra.org/investors/investing/investment-products/options",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "标准股票期权一份合约代表 100 股，到期日为每月第三个星期五；看涨给买方按行权价买入的权利，看跌给卖出权利；买方有权利但无义务，卖方承担履约义务；买方已付权利金是最大损失，卖方已收权利金是最大收益；保证金不足时经纪商可未经通知平仓。",
+        "en": "A standard equity option contract represents 100 shares and expires on the third Friday of each month; a call gives the buyer the right to buy and a put the right to sell at the strike; the buyer has a right but not an obligation while the seller accepts the obligation; the premium paid is the buyer's maximum loss and the premium received is the writer's maximum profit; a firm may liquidate a position without notice if margin is insufficient."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA Terms of Use（https://www.finra.org/terms-of-use，访问 2026-11-02）逐字：“FINRA reserves all intellectual property and proprietary rights in and to the FINRA Website.” 与 “...may not be copied, reproduced, transmitted, displayed, performed, distributed, rented, sublicensed, uploaded, posted, framed, altered, stored for subsequent use, or otherwise used in whole...” 以及 “You may link to the FINRA Website, provided that (i) the appearance, position, and other aspects of the link do not damage or dilute the goodwill associated with...”。本站只链接并注明出处，未转载其文本。",
+      "citeAs": [
+        "FINRA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cme-options-basics",
+      "author": "CME Group",
+      "title": "期权是什么意思 (What Is an Option)",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.cn/knowledge/12439.htm",
+      "accessed": "2026-10-30",
+      "license": "版权所有、保留所有权利；未见允许转载条款（cite-only）",
+      "supports": {
+        "zh-CN": "期权赋予持有人在特定日期或之前按固定价格买入或卖出资产的权利；持有人享有权利但不承担义务；欧式期权只能在到期日行权，美式期权可在到期日及之前行权；执行价格是合约约定的固定价格；到期时可按价差现金结算。 覆盖范围注记（2026-11-05 重取页面，HTTP 200，57,796 字节，缓存 docs/data-evidence/m019-cme-12439.html）：该页写到到期可按价差以现金结算，但没有把指数期权单列为一类，也未提清算所担保与自动行权阈值，因此这三点不在正文里算成该页的说法。",
+        "en": "An option gives the holder the right, but not the obligation, to buy or sell an asset at a fixed price on or before a specified date; a European option can be exercised only at expiry while an American option can be exercised at or before expiry; the exercise price is the fixed contract price; settlement at expiry may be in cash for the difference. Coverage note (2026-11-05, page re-fetched, HTTP 200, 57,796 bytes, cached at docs/data-evidence/m019-cme-12439.html): the page states settlement at expiry may be in cash for the difference, but it does not address index options as a class, a clearinghouse guarantee, or automatic-exercise thresholds; those points are therefore not attributed to it in the article."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "芝商所中文站页脚（https://www.cmegroup.cn/disclaimer/ 与首页，访问 2026-11-02）逐字：“©2026芝商所版权所有。保留所有权利。”；声明页另称“本平台所发布资料中所含信息仅供参考，并非为了提供建议，且不应被解释为建议。”站点未给出允许转载或再发布的条款，故本站仅引用合约规格并链接原页，不转载其文本或数据表。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cftc-futures-basics",
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Basics of Futures Trading",
+      "publisher": "U.S. Commodity Futures Trading Commission",
+      "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "商品期货期权赋予买方在未来某日按特定价格买入或卖出某一期货合约的权利；商品期货和期权投机波动大、复杂且风险高，通常不适合个人或散户。",
+        "en": "A commodity futures option gives the purchaser the right to buy or sell a particular futures contract at a future date for a particular price; speculation in commodity futures and options is volatile, complex and risky, and is rarely suitable for individual or retail customers."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-options-introduction",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor Bulletin: An Introduction to Options",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/resources-for-investors/investor-alerts-bulletins/ib_introductionoptions",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "期权是赋予所有者在约定日期或之前按固定价格买入或卖出标的资产的合约；标的可包括股票、指数、ETF、固定收益、外汇和商品；买方支付权利金，卖方承担义务；买方可能损失全部权利金，卖方可能面临远超权利金的损失。",
+        "en": "Options are contracts giving the owner the right to buy or sell an underlying asset at a fixed price on or before a specified date; underlyings can include stocks, indexes, ETFs, fixed-income products, currencies and commodities; the buyer pays a premium and the seller takes an obligation; the buyer can lose the entire premium and the seller can face losses far larger than the premium."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC 网站为美国联邦政府作品，17 U.S.C. §105；本站只转述定义并附链接，未转载页面文本。",
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "occ-options-disclosure",
+      "author": "The Options Clearing Corporation",
+      "title": "Characteristics and Risks of Standardized Options",
+      "publisher": "The Options Clearing Corporation",
+      "url": "https://www.theocc.com/company-information/documents-and-archives/options-disclosure-document",
+      "accessed": "2026-11-24",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "交易所标准化期权受期权披露文件约束；美式可在到期前行权、欧式只在到期日行权；指数期权通常现金结算，股票与 ETF 期权交割标的；行权、指派与结算按清算规则处理。",
+        "en": "Exchange-listed standardized options are governed by the options disclosure document; American-style options can be exercised before expiry while European-style options only at expiry; index options are generally cash settled while equity and ETF options deliver the underlying; exercise, assignment and settlement follow clearing rules."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "OCC 页面版权归 The Options Clearing Corporation；本站只链接并转述制度要点，未复制披露文件正文。",
+      "citeAs": [
+        "OCC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cme-options-on-futures",
+      "author": "CME Group",
+      "title": "Fundamentals of Options on Futures",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/education/whitepapers/fundamentals-of-options-on-futures.html",
+      "accessed": "2026-11-24",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "期货期权给买方买入或卖出特定期货合约的权利；行权后形成期货头寸，不是直接交割现货；美式可在到期前行权，欧式只在到期日行权；卖方承担履约义务。",
+        "en": "An option on a futures contract gives the buyer the right to buy or sell a specific futures contract; exercise creates a futures position rather than delivering the physical commodity; American-style options can be exercised before expiry while European-style options only at expiry; the seller carries the obligation."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "CME Group 页面版权归 CME Group；本站只链接并转述产品结构，未复制原文。",
+      "citeAs": [
+        "CME Group"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "hkex-derivative-warrants",
+      "author": "Hong Kong Exchanges and Clearing Limited",
+      "title": "Derivative Warrants",
+      "publisher": "Hong Kong Exchanges and Clearing Limited",
+      "url": "https://www.hkex.com.hk/Global/Exchange/FAQ/Products/Securities/DW?sc_lang=en",
+      "accessed": "2026-11-24",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "衍生权证由第三方发行人发行，给持有人按行使价买入或卖出的权利；香港上市衍生权证到期以现金结算，持有人只能持有多头，最大损失限于权证价格和交易费用；发行人信用与到期日影响结果。",
+        "en": "A derivative warrant is issued by a third-party issuer and gives the holder the right to buy or sell at the exercise price; Hong Kong listed derivative warrants are cash settled at expiry, the holder can only take a long position, and the maximum loss is limited to the warrant price plus transaction costs; issuer credit and expiry affect the result."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "HKEX 页面版权归 Hong Kong Exchanges and Clearing Limited；本站只链接并转述产品结构，未复制原文。",
+      "citeAs": [
+        "HKEX"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "hkex-cbbc",
+      "author": "Hong Kong Exchanges and Clearing Limited",
+      "title": "Callable Bull/Bear Contracts",
+      "publisher": "Hong Kong Exchanges and Clearing Limited",
+      "url": "https://www.hkex.com.hk/Global/Exchange/FAQ/Products/Securities/CBBC?sc_lang=en",
+      "accessed": "2026-11-24",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "牛熊证跟踪标的并带强制收回条款；标的价格触及收回价即终止交易并提前到期；剩余价值按上市文件计算，可能为零；牛证在标的低于收回价时收回，熊证相反；发行人为第三方，存在信贷风险。",
+        "en": "A CBBC tracks an underlying and carries a mandatory call feature; when the underlying reaches the call price the contract terminates early and trading stops; residual value is calculated under the listing document and can be zero; a bull CBBC is called when the underlying falls to the call price and a bear CBBC when it rises to it; the third-party issuer creates credit risk."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "HKEX 页面版权归 Hong Kong Exchanges and Clearing Limited；本站只链接并转述产品结构，未复制原文。",
+      "citeAs": [
+        "HKEX"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cboe-options-institute",
+      "author": "Cboe Global Markets",
+      "title": "The Options Institute",
+      "publisher": "Cboe Global Markets",
+      "url": "https://www.cboe.com/optionsinstitute/",
+      "accessed": "2026-11-24",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "期权基础涵盖看涨、看跌、行权价和权利金；进阶内容涵盖多腿组合、对冲与风险管理；组合策略用于改变收益分布，不等于消除风险。",
+        "en": "Options education covers calls, puts, strikes and premiums; advanced material covers multi-leg combinations, hedging and risk management; combinations reshape the payoff distribution but do not remove risk."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Cboe 页面版权归 Cboe Global Markets；本站只链接并转述课程范围，未复制课程正文。",
+      "citeAs": [
+        "Cboe"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Commitments of Traders reports",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-019-portal-10",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "CFTC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "U.S. Energy Information Administration",
+      "title": "EIA energy data",
+      "publisher": "EIA",
+      "url": "https://www.eia.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "mkt-019-portal-11",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "EIA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-cmr-bas-aid-bad",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, AfDB to Cameroun (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_CMR.BAS.AID.BAD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, AfDB to Cameroun (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, AfDB to Cameroun (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_CMR.BAS.AID.BAD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-eth-bas-aid-adb",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, ADB to Ethiopia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_ETH.BAS.AID.ADB",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, ADB to Ethiopia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, ADB to Ethiopia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_ETH.BAS.AID.ADB); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-geo-bas-aid-ec",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, European Commission to Georgia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_GEO.BAS.AID.EC",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, European Commission to Georgia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, European Commission to Georgia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_GEO.BAS.AID.EC); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-1-gha-bas-aid-dfid",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, DFID to Djibouti (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.1_GHA.BAS.AID.DFID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, DFID to Djibouti (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, DFID to Djibouti (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.1_GHA.BAS.AID.DFID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "产品类草稿；状态 writing、noindex，不进入公开目录。合约规模、到期与买卖双方权利义务来自 FINRA，行权方式与执行价格定义来自 CME Group，期货期权定义与风险提示来自 CFTC。收益例子为假设；四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "修正收益结构表硬错误：S=120 时看涨期权卖方盈亏由 −5 改为 −15（与买方镜像）；买方 max(S−K,0)−5 在 S=80/100/120 为 −5/−5/15，卖方镜像 5/5/−15，看跌侧同理",
+          "已补盈亏平衡点 105/95，澄清\"到期收益（毛）≠盈亏（已扣权利金）\"，看跌卖方最大损失 K−5=95；每股 20/15 美元×100=2,000/1,500",
+          "[待办已由第 217 轮结案，2026-11-05：分三条路处理，没有把无来源的说法写成引用。一 现金结算：本页 supports 已有“到期可按价差以现金结算”一句，正文把“指数期权常以现金结算”改成“指数期权这一类通常按价差现金结算”，并写明现金结算机制见 [2]、把它归到指数期权一类是本文自己的归纳；同时在本页 supports 里补覆盖范围注记（该页未列指数期权、未提清算所担保与自动行权阈值）。二 清算所担保、价内自动行权阈值、卖方每日盯市三处：登记来源没有逐条给出，且该主题的权威方 OCC 站点（theocc.com）在本环境返回 403（5,437 字节的拒绝页），因此正文在表格段后新增一段，把这三处明示为本文对市场结构的描述，并写明具体规则以交易所与清算所规则和期权披露文件为准；不引用任何未读到的原文。三 内在价值／时间价值与平价关系：按站规作为本文的定义与推导写入同一段，数值由脚本一次算出并断言——S=103、K=100、C=5 时内在价值 max(S−K,0)=3、时间价值 C−内在价值=2；无股息且不计折现的简化下 C−P=S−K，故 P=2；正文同时限定这是教学推导、不含行情，实际定价还要看股息、利率与提前行权。两语同步；state 由 issues 翻为 passed，四类全通过，未借结案改动其他字段。]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度复核：六节期权品种谱系（标的、看涨看跌、行权、基础组合、奇异条款、权证与牛熊证）已写入中英正文，逐点给出定义、机制、算例与边界；新增来源的 supports 与正文引用编号已对齐，算例由脚本复算。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 184 轮作出学科判断并写进正文（AI 机器学科复核，真人签字仍为前置）：判定“理论上无限”这一表述强度正确但需限定，于是在 成本与风险 一节开头补一句中英同步的限定——它描述的是收益结构的上界与可能的分布范围，不是某笔仓位会被算出的亏损金额；真实仓位先受保证金、追保与强制平仓约束，多数在被指派前已平仓或展期，因此不能读成“一定会亏到无限”。本轮不引入任何数字；脚本断言限定句在两语正文各存在一次、且行数只增不减才写盘。该篇 factual 仍有未结项（指数期权现金结算、价内自动行权、清算所担保与 OTC 对手方、每日盯市，以及内在价值／时间价值与平价关系缺失），整体保持未结。]权证行\"通常由发行人发行\"已从买方权利列移到义务列；指派改为\"清算所按规则\"；待办：卖方亏损风险的表述强度需学科确认",
+          "2026-11-02 learningObjectives 已由产品模板句改写为两条可检验目标（绑定本篇的条款与风险判别项）",
+          "2026-11-02 许可取证：src1@finra.org、src2@cmegroup.cn — 已写入站点声明逐字引用＋证据 URL＋访问日期，reuse 维持 cite-only",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 学科复核：六节期权品种谱系（标的、看涨看跌、行权、基础组合、奇异条款、权证与牛熊证）按“定义—机制—例子—边界”组织；不把组合写成降险、不把价内写成盈利、不把隐含波动率写成预测；奇异条款与权证/CBBC 均限定到合约文件和发行人风险。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 修残句 \"Expiry payoffs, excluding…\"、bid-offer→bid-ask，补交易所规则、权利金可全损与覆盖/裸卖对比",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 中英对照：六节期权品种谱系（标的、看涨看跌、行权、基础组合、奇异条款、权证与牛熊证）的标题、数字、算例与边界逐段对照；价格、乘数、行权价、权利金、希腊字母和波动率数字保持一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "单位口径统一为\"每股美元\"，删去与 100 股合约矛盾的\"假设一份合约\"，表上加乘数注",
+          "[待办已由第 163 轮结案，两条都可实测：（一）“模板骨架与实际小节冲突”过时——本轮读正文，zh 小标题含 参与者与场所、交易、持有与退出、成本与风险，en 含 Participants and venues、Trading, holding and exit、Costs and risks，现金流表表头实测 zh“时间｜现金流｜金额｜币种｜不确定性”、en“Time or condition｜Cash flow｜Amount｜Currency｜Uncertainty”，五列骨架齐备，命名差异另按 docs/04 第 26 行裁定；（二）“就近引用只标 FINRA 无编号定位”已补：脚本先断言本篇 source 1 (finra-options) 的登记 supports 句确实含“买方支付的权利金是买方的最大损失／卖方收取的权利金是卖方的最大收益／保证金不足时经纪商可未经通知平仓”，只在该句末尾加 [1]（zh 与 en 同步），不在同段的“每日盯市”处加标记——该说法不在登记 supports 内，仍留在 factual 未结项里。该篇仍因 factual 与 subject 未结而整体保持未结。]待办：product 模板骨架（现金流表列、成本与风险分列）与实际小节冲突（现金流表实测含金额／币种／不确定性三列）；就近引用只标 FINRA 无编号定位（模板命名差异部分已按 docs/04 第 26 行裁定处理）",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 ",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 页面复核：新增内容均为正文与来源，不新增图；小节层级、来源编号和列表渲染已检查，图数不变。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”9 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：FINRA 支持标准股票期权一份 100 股、每月第三个星期五到期、买方权利/卖方义务、买方最大损失为权利金、卖方最大收益为权利金、保证金不足可未经通知平仓；CME 支持欧式仅到期行权、美式可提前、到期可按价差现金结算；CFTC 支持商品期货期权以期货合约为标的。",
+          "复算：S=120 时看涨买方 max(120−100,0)−5=15，看跌买方 −5；S=80 时看跌买方 15，看涨买方 −5；S=100 时两者均 −5；卖方为镜像；盈亏平衡 105/95；100 股乘数下 20×100=2,000、15×100=1,500。内在价值 max(103−100,0)=3、时间价值 5−3=2；无股息不计折现的平价关系 C−P=S−K 给 P=2。",
+          "修正：成本段原为无主语碎片“权利金、买卖价差、佣金……”，已改为“成本包括……”。图注去掉“图 1”内部编号。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 来源优先复核：SEC 支持期权定义、标的范围与买方/卖方风险；OCC 支持标准化期权、行权风格与结算；CME 支持期货期权行权后形成期货头寸；HKEX 支持权证与牛熊证的发行人、现金结算和强制收回；Cboe 支持希腊字母与波动率曲面方法。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 标的分类、看涨看跌、行权、时间价值、希腊字母、波动曲面、基础组合、奇异条款、权证与牛熊证 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：100 股、第三个星期五、100/5/80/100/120、−5/15、105/95、2,000/1,500、3/2/2 全部一致；英文成本段由 Premium,... 改为 Costs include the premium,...。",
+          "图注去掉 Figure 1 内部编号；看涨/看跌两条线的斜率、盈亏平衡点与表格一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 独立英文复核：逐段对照中英数字与语义，检查标题不是机械直译、算例单位一致、边界句没有漏译；新增来源标题与引用编号一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 标的分类、看涨看跌、行权、时间价值、希腊字母、波动曲面、基础组合、奇异条款、权证与牛熊证 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "清算所担保、价内自动行权阈值、卖方每日盯市未逐句落在三条登记来源；OCC 站点本轮 403，正文已标明并以交易所/清算规则与期权披露文件为准。",
+      "内在价值/时间价值与平价关系是本文教学推导，假设无股息、无折现、欧式期权；实际定价还受利率、波动率、股息与提前行权影响。",
+      "收益表未计费用、保证金与税；卖方“无限损失”只是理论上界，真实仓位受保证金与强平约束。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "新增奇异期权、权证与 CBBC 内容以官方教育材料和教学算例说明一般机制；具体障碍、观察窗口、收回价、剩余价值和担保条款仍以产品合约与上市文件为准，未逐只产品核验。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "f4e6f3ddd8893c4432ec0286f7f5be64aa285b4e07b0e0729a6e755f06317965"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

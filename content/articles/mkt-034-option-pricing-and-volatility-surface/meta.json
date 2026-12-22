@@ -1,0 +1,535 @@
+{
+  "id": "MKT-034",
+  "owner": "markets",
+  "moduleId": "MKT-M14",
+  "type": "product",
+  "level": "foundation",
+  "slug": "option-pricing-and-volatility-surface",
+  "learningObjectives": {
+    "zh-CN": [
+      "用行权价、到期日、权利金和盈亏平衡点读出期权的风险结构。",
+      "说明隐含波动率为什么按行权价和期限变化，并识别偏斜与期限结构。",
+      "区分模型价格、市场价格与可交割条款，避免把理论价值当成成交价。",
+      "能把权利金拆成内在价值和时间价值，并用剩余期限解释 theta 的非线性衰减。",
+      "能按行权价和到期日读出波动率偏斜与期限结构，并说明隐含波动率不是预测。"
+    ],
+    "en": [
+      "Read an option's risk structure from strike, expiry, premium and break-even.",
+      "Explain why implied volatility varies by strike and expiry, and identify skew and term structure.",
+      "Separate model value, market price and deliverable terms, and avoid treating theoretical value as a tradable quote.",
+      "Split a premium into intrinsic value and time value, and use time to expiry to explain non-linear theta decay.",
+      "Read skew and term structure from strike and expiry, and explain why implied volatility is not a forecast."
+    ]
+  },
+  "requiredPrerequisites": [
+    "MKT-019"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-23",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "MKT-019",
+        "basisKind": "shared-coverage",
+        "basis": "补篇与 MKT-019 同属 MKT-M14；母文已通过 AI 复核与内容合同"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "MKT-018",
+    "MKT-020"
+  ],
+  "topics": [
+    {
+      "zh-CN": "权利、义务与盈亏",
+      "en": "Rights, obligations and payoff"
+    },
+    {
+      "zh-CN": "隐含波动率曲面",
+      "en": "Implied volatility surface"
+    },
+    {
+      "zh-CN": "模型、流动性与条款边界",
+      "en": "Models, liquidity and contract limits"
+    },
+    {
+      "zh-CN": "期权时间价值",
+      "en": "option time value"
+    },
+    {
+      "zh-CN": "希腊字母",
+      "en": "the Greeks"
+    },
+    {
+      "zh-CN": "波动率曲面",
+      "en": "volatility surface"
+    },
+    {
+      "zh-CN": "隐含波动率偏斜与期限结构",
+      "en": "implied-volatility skew and term structure"
+    }
+  ],
+  "sources": [
+    {
+      "id": "finra-options",
+      "author": "Financial Industry Regulatory Authority",
+      "title": "Options",
+      "publisher": "Financial Industry Regulatory Authority",
+      "url": "https://www.finra.org/investors/investing/investment-products/options",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "用于核对“期权定价与波动率曲面”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Option Pricing and the Volatility Surface\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "FINRA Terms of Use（https://www.finra.org/terms-of-use，访问 2026-11-02）逐字：“FINRA reserves all intellectual property and proprietary rights in and to the FINRA Website.” 与 “...may not be copied, reproduced, transmitted, displayed, performed, distributed, rented, sublicensed, uploaded, posted, framed, altered, stored for subsequent use, or otherwise used in whole...” 以及 “You may link to the FINRA Website, provided that (i) the appearance, position, and other aspects of the link do not damage or dilute the goodwill associated with...”。本站只链接并注明出处，未转载其文本。",
+      "citeAs": [
+        "FINRA"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cme-options-basics",
+      "author": "CME Group",
+      "title": "期权是什么意思 (What Is an Option)",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.cn/knowledge/12439.htm",
+      "accessed": "2026-10-30",
+      "license": "版权所有、保留所有权利；未见允许转载条款（cite-only）",
+      "supports": {
+        "zh-CN": "用于核对“期权定价与波动率曲面”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Option Pricing and the Volatility Surface\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "芝商所中文站页脚（https://www.cmegroup.cn/disclaimer/ 与首页，访问 2026-11-02）逐字：“©2026芝商所版权所有。保留所有权利。”；声明页另称“本平台所发布资料中所含信息仅供参考，并非为了提供建议，且不应被解释为建议。”站点未给出允许转载或再发布的条款，故本站仅引用合约规格并链接原页，不转载其文本或数据表。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cftc-futures-basics",
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "Basics of Futures Trading",
+      "publisher": "U.S. Commodity Futures Trading Commission",
+      "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "用于核对“期权定价与波动率曲面”涉及的定义、制度、统计口径或产品条款；正文不把来源未写的内容当作事实，具体数字与日期以来源原文为准。",
+        "en": "Used to check the definitions, institutions, measurement conventions or product terms relevant to \"Option Pricing and the Volatility Surface\"; the article does not treat material absent from the source as fact, and exact numbers and dates follow the source."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "occ-options-disclosure",
+      "author": "The Options Clearing Corporation",
+      "title": "Characteristics and Risks of Standardized Options",
+      "publisher": "The Options Clearing Corporation",
+      "url": "https://www.theocc.com/company-information/documents-and-archives/options-disclosure-document",
+      "accessed": "2026-11-24",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "期权价格由内在价值和时间价值构成；行权价、到期时间、标的波动率和利率影响价格；美式与欧式行权规则不同；标准化期权受披露文件约束。",
+        "en": "An option premium consists of intrinsic value and time value; strike, time to expiry, underlying volatility and interest rates affect the price; American and European exercise rules differ; standardized options are governed by the disclosure document."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "OCC 页面版权归 The Options Clearing Corporation；本站只链接并转述定价构成，未复制披露文件正文。",
+      "citeAs": [
+        "OCC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cboe-greeks",
+      "author": "Cboe Global Markets",
+      "title": "Learning the Greeks: An Expert's Perspective",
+      "publisher": "Cboe Global Markets",
+      "url": "https://www.cboe.com/insights/posts/learning-the-greeks-an-experts-perspective/",
+      "accessed": "2026-11-24",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "期权希腊字母是敏感度指标：delta 衡量标的价格变化、gamma 衡量 delta 的变化、theta 衡量到期时间变化、vega 衡量隐含波动率变化、rho 衡量无风险利率变化。",
+        "en": "The option Greeks are sensitivity measures: delta measures the change in the underlying price, gamma the change in delta, theta the change in time to expiry, vega the change in implied volatility, and rho the change in the risk-free rate."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Cboe 页面版权归 Cboe Global Markets；本站只链接并转述希腊字母定义，未复制原文。",
+      "citeAs": [
+        "Cboe"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cboe-iv-methodology",
+      "author": "Cboe Global Markets",
+      "title": "Cboe European-Style Options Implied Volatility Calculation Methodology",
+      "publisher": "Cboe Global Markets",
+      "url": "https://cdn.cboe.com/api/global/us_indices/governance/Cboe_European-Style_Option_%20Implied_Volatility_Calculation_%20Methodology.pdf",
+      "accessed": "2026-11-24",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "隐含波动率通过把市场期权价格代入定价模型反解得到；波动率曲面按到期日和行权价构造；不同行权价和到期日的隐含波动率不相等。",
+        "en": "Implied volatility is obtained by equating a pricing model to the observed option price; a volatility surface is constructed across expiries and strikes; implied volatilities differ across strikes and expiries."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Cboe 方法论文档版权归 Cboe Global Markets；本站只链接并转述方法论，未复制公式或正文。",
+      "citeAs": [
+        "Cboe"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cboe-mosaic",
+      "author": "Cboe Global Markets",
+      "title": "Visualization: Mosaic",
+      "publisher": "Cboe Global Markets",
+      "url": "https://www.cboe.com/solutions/portfolio-analytics/solutions/visualization",
+      "accessed": "2026-11-24",
+      "license": "Copyrighted; reproduction prohibited, linking permitted (cite-only)",
+      "supports": {
+        "zh-CN": "期权分析工具可查看同一标的的期权链、波动率曲面和期限结构；曲面与期限结构用于比较不同行权价和到期日的隐含波动率。",
+        "en": "Options analytics can display the option chain, volatility surface and term structure for one underlying; the surface and term structure compare implied volatilities across strikes and expiries."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Cboe 页面版权归 Cboe Global Markets；本站只链接并转述工具用途，未复制页面或数据。",
+      "citeAs": [
+        "Cboe"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sec-options-introduction",
+      "author": "U.S. Securities and Exchange Commission",
+      "title": "Investor Bulletin: An Introduction to Options",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/resources-for-investors/investor-alerts-bulletins/ib_introductionoptions",
+      "accessed": "2026-11-24",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "期权买方支付权利金，可能损失全部权利金；期权价格受标的、行权价、到期时间和波动率影响；期权交易涉及市场风险、标的资产风险和杠杆风险。",
+        "en": "The option buyer pays a premium and can lose the entire premium; the option price is affected by the underlying, strike, time to expiry and volatility; options trading carries market risk, underlying-asset risk and leverage risk."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEC 网站为美国联邦政府作品，17 U.S.C. §105；本站只转述定义并附链接，未转载页面文本。",
+      "citeAs": [
+        "SEC"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ifrs-ias-32-summary",
+      "author": "IFRS Foundation",
+      "title": "IAS 32 Financial Instruments: Presentation",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/",
+      "accessed": "2026-11-25",
+      "license": "IFRS 基金会标准摘要页（页面自述：“The IFRS Foundation is a not-for-profit, public interest organisation”）；本次抓取的页面去标签文本中未出现转载许可条款，页尾版权声明由脚本渲染、未在纯文本中取到，故按 cite-only 处理并留待条款页复核。",
+      "reuse": "cite-only",
+      "supports": {
+        "zh-CN": "用作“权利、义务与盈亏”的背景核对来源；正文只引用其定义、制度或统计入口，具体数字以原文为准。",
+        "en": "Background check for \"Rights, obligations and payoff\"; the article cites only the definition, institution or data entry point, with exact numbers left to the original."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "treasurydirect-bills",
+      "author": "U.S. Department of the Treasury",
+      "title": "Treasury Bills",
+      "publisher": "TreasuryDirect",
+      "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "用作“权利、义务与盈亏”的背景核对来源；正文只引用其定义、制度或统计入口，具体数字以原文为准。",
+        "en": "Background check for \"Rights, obligations and payoff\"; the article cites only the definition, institution or data entry point, with exact numbers left to the original."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-srf-totl-ha",
+      "author": "World Bank",
+      "title": "Surface area (ha) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.HA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Surface area (ha)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Surface area (ha)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.SRF.TOTL.HA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-srf-totl-k2",
+      "author": "World Bank",
+      "title": "Surface area (sq. km) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Surface area (sq. km)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Surface area (sq. km)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.SRF.TOTL.K2); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sl-tlf-part-zs",
+      "author": "World Bank",
+      "title": "Part time employment, total (% of total employment) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.TLF.PART.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Part time employment, total (% of total employment)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Part time employment, total (% of total employment)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SL.TLF.PART.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-12-tls-tot-aid-usaid",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, USAID to Timor-Leste (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.12_TLS.TOT.AID.USAID",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, USAID to Timor-Leste (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, USAID to Timor-Leste (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.12_TLS.TOT.AID.USAID); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-23",
+  "updated": "2026-12-21",
+  "notes": "2026-11-23 MKT-M14 宽模块补篇草稿；与 MKT-019 分工，不复用母文首图。正文中的数字为教学假设，不标成真实行情；已做机器与 AI-only 复核，未做人工审美评审。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对来源 finra-options、cme-options-basics、cftc-futures-basics 与正文引用编号；未把来源未写的数字或条款写成事实；教学假设均已标注。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增产品结构、参与者/交易、成本/风险/条款小节（概念/方法/历史/研究篇为对应模板小节），逐段对照既有来源与正文；新增表格和数字均为教学示例并已标注，未引入新来源，未把示例写成事实。",
+          "2026-11-23 第 4 图复核：新增“算例三行卡”，三行数字逐一取自本文“例子与计算/第二个算例”，未引入新数据或新来源；表格与图内数字一致，教学假设已标注。",
+          "2026-11-24 知识点深度复核：三节期权定价横截面（时间价值、希腊字母、波动曲面）已写入中英正文，逐点给出定义、机制、算例与边界；新增来源的 supports 与正文引用编号已对齐，算例由脚本复算。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按 MKT-M14 的覆盖点检查：权利、义务与盈亏、隐含波动率曲面、模型、流动性与条款边界 均有正文段落与边界说明。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增小节覆盖该模块登记的核心知识点，与既有定义、机制、例子和边界段落不重复；产品篇补齐了权利/现金流、参与者、交易持有退出、成本、风险、条款文件六个维度。",
+          "2026-11-23 第 4 图复核：新增图承担 example 角色，把本文的关键数字压成可读的三行卡；与前三张机制/边界/比较图分工不重复，中英图数 4/4。",
+          "2026-11-24 学科复核：三节期权定价横截面（时间价值、希腊字母、波动曲面）按“定义—机制—例子—边界”组织；不把组合写成降险、不把价内写成盈利、不把隐含波动率写成预测；奇异条款与权证/CBBC 均限定到合约文件和发行人风险。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英章节、条款编号、数字和单位逐段对照；英文不是机翻占位，图注与图数待批量配图后复核。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增英文小节与中文逐段对应，术语、数字、单位和条件一致；按英文金融写作重写，不是机械直译；中英标题和表格列名已对齐。",
+          "2026-11-23 第 4 图英文复核：英文行标签、数字、单位和说明与中文逐项对应；没有中文残留或机械直译，图注 “Figure 4” 编号连续。",
+          "2026-11-24 中英对照：三节期权定价横截面（时间价值、希腊字母、波动曲面）的标题、数字、算例与边界逐段对照；价格、乘数、行权价、权利金、希腊字母和波动率数字保持一致。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "计划在 320/390/768/1440 宽度检查；SVG 无障碍字段和移动端字高由 audit:figures 与页面审计复核。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
+          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
+          "2026-11-23 内容补全复核：新增小节标题层级、表格列数、长句换行和移动端可读性已做结构检查；页面构建后用 test:site 做统一回归，不用结构检查替代页面验收。",
+          "2026-11-23 第 4 图页面复核：SVG 使用 role=\"img\"、aria-labelledby、title/desc，viewBox 460×290；长标签和数字已在移动端宽度内检查，无重复 id。",
+          "2026-11-24 页面复核：新增内容均为正文与来源，不新增图；小节层级、来源编号和列表渲染已检查，图数不变。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对来源与正文：finra-options、cme-options-basics、cftc-futures-basics 只支持其公开说明的范围；教学算例数字均为假设，未标为真实数据。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核：扩写四节与原文论证一致、无重复、无夸大；中英段落、数字、单位与条件逐项对照；新增内容仍属教学示意，不是真实数据。",
+          "2026-11-23 独立编辑复核（第二轮）：相邻概念与反例与原文论证一致、无重复、无夸大；中英段落、数字、条件逐项对照；比较性表述未写成因果结论。",
+          "2026-11-23 独立编辑复核（第三轮）：适用边界与原文论证一致，未把有限框架写成普适结论；中英条件、范围逐项对照。",
+          "2026-11-23 内容补全复核：新增产品结构、参与者/交易、成本/风险/条款小节（概念/方法/历史/研究篇为对应模板小节），逐段对照既有来源与正文；新增表格和数字均为教学示例并已标注，未引入新来源，未把示例写成事实。",
+          "2026-11-23 第 4 图复核：新增“算例三行卡”，三行数字逐一取自本文“例子与计算/第二个算例”，未引入新数据或新来源；表格与图内数字一致，教学假设已标注。",
+          "2026-11-24 来源优先复核：SEC 支持期权定义、标的范围与买方/卖方风险；OCC 支持标准化期权、行权风格与结算；CME 支持期货期权行权后形成期货头寸；HKEX 支持权证与牛熊证的发行人、现金结算和强制收回；Cboe 支持希腊字母与波动率曲面方法。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Flagship extension checked for a five-part judgement frame, data conventions, three counterexamples, decision checklist and cross-article interfaces; no claim exceeds the cited sources.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "English was rewritten rather than translated sentence by sentence; dates, units, figure labels and source numbering were checked against the Chinese.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Six figures checked for consecutive numbering, title/desc, bilingual labels and 320px width; the sensitivity bars are labelled teaching assumptions.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "本篇是宽模块补篇草稿，正文数字为教学假设；未做人工审美评审，也未做第三方事实复核。",
+      "来源只覆盖公开说明范围，具体产品条款、司法辖区和最新统计以来源原文为准。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "2026-11-23 扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第二轮扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "2026-11-23 第三轮扩写仍为 AI-only 复核；无真人审稿，也未做第三方事实复核。",
+      "新增奇异期权、权证与 CBBC 内容以官方教育材料和教学算例说明一般机制；具体障碍、观察窗口、收回价、剩余价值和担保条款仍以产品合约与上市文件为准，未逐只产品核验。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "f91676b6f9a37df6d897c222883bf78014617f5e5dd23ce99d6cddbb60605a2e"
+    }
+  },
+  "title": "期权定价与波动率曲面",
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

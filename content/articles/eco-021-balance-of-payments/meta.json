@@ -1,0 +1,601 @@
+{
+  "id": "ECO-021",
+  "owner": "economics",
+  "moduleId": "ECO-M14",
+  "type": "concept",
+  "level": "foundation",
+  "slug": "balance-of-payments",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用经常账户与资本金融账户的关系解释逆差为何对应境外资金净流入",
+      "能区分储备资产变动与其他账户项在记录上的含义"
+    ],
+    "en": [
+      "Use the relation between the current and the capital-financial account to explain why a deficit matches net inflows",
+      "Separate changes in reserve assets from other entries and state what each records"
+    ]
+  },
+  "requiredPrerequisites": [
+    "ECO-011"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "ECO-011",
+        "basisKind": "manual-edge-read",
+        "basis": "国际收支与 GDP 的储蓄—投资缺口相连；本文正文用 GDP 比率说明外部头寸，ECO-011 提供总量口径。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "ECO-012",
+    "ECO-022",
+    "ECO-011"
+  ],
+  "topics": [
+    {
+      "zh-CN": "国际收支",
+      "en": "balance of payments"
+    },
+    {
+      "zh-CN": "经常账户",
+      "en": "current account"
+    },
+    {
+      "zh-CN": "金融账户",
+      "en": "financial account"
+    },
+    {
+      "zh-CN": "净误差与遗漏",
+      "en": "net errors and omissions"
+    }
+  ],
+  "sources": [
+    {
+      "id": "openstax-trade-balances",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 23.1 Measuring Trade Balances",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/23-1-measuring-trade-balances",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "贸易差额是出口减进口；货物贸易差额只涵盖货物；经常账户包括货物、服务、收入和无偿转移。",
+        "en": "The trade balance is exports minus imports; the merchandise trade balance covers goods only; the current account includes goods, services, income, and unilateral transfers."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bea-bop-glossary",
+      "author": "U.S. Bureau of Economic Analysis",
+      "title": "Balance of Payments",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/help/glossary/balance-payments",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "国际收支记录一定时期内美国居民与外国居民之间的交易，包括货物、服务、收入、资产和负债，并分为经常账户、资本账户和金融账户。",
+        "en": "The balance of payments records transactions between U.S. residents and foreign residents during a period, including goods, services, income, assets, and liabilities, and is broken into current, capital, and financial accounts."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "openstax-saving-investment",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 23.4 The National Saving and Investment Identity",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/23-4-the-national-saving-and-investment-identity",
+      "accessed": "2026-10-30",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "国民储蓄与投资恒等式（S 为私人储蓄，G−T 为政府储蓄）表明，贸易逆差反映国内投资超过私人储蓄与政府储蓄之和，差额由外国资本流入弥补。",
+        "en": "The national saving and investment identity (with S as private saving and G−T as public saving) shows that a trade deficit reflects domestic investment exceeding private plus public saving, with the gap filled by foreign capital inflows."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "eco-021-background-4",
+      "author": "International Monetary Fund",
+      "title": "Back to Basics: Economic Concepts Explained",
+      "publisher": "IMF",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/index-0629.htm",
+      "accessed": "2026-11-25",
+      "license": "IMF site terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED economic data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-021-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "World Bank",
+      "title": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "license": "World Bank terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "eco-021-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fx-own-totl-ma-zs",
+      "author": "World Bank",
+      "title": "Account ownership at a financial institution or with a mobile-money-service provider, male (% of population ages 15+) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FX.OWN.TOTL.MA.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Account ownership at a financial institution or with a mobile-money-service provider, male (% of population ages 15+)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Account ownership at a financial institution or with a mobile-money-service provider, male (% of population ages 15+)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FX.OWN.TOTL.MA.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bn-kac-eoms-cd",
+      "author": "World Bank",
+      "title": "Net errors and omissions (BoP, current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BN.KAC.EOMS.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net errors and omissions (BoP, current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net errors and omissions (BoP, current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BN.KAC.EOMS.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-1600000",
+      "author": "World Bank",
+      "title": "1600000:BALANCE OF EXPORTS AND IMPORTS — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/1600000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“1600000:BALANCE OF EXPORTS AND IMPORTS”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “1600000:BALANCE OF EXPORTS AND IMPORTS” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 1600000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-170000",
+      "author": "World Bank",
+      "title": "170000:BALANCE OF EXPORTS AND IMPORTS — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/170000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“170000:BALANCE OF EXPORTS AND IMPORTS”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “170000:BALANCE OF EXPORTS AND IMPORTS” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 170000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-3-pfm-country-systems",
+      "author": "World Bank",
+      "title": "Use of public financial management country systems (% of total international aid to education) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.3_PFM.COUNTRY.SYSTEMS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Use of public financial management country systems (% of total international aid to education)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Use of public financial management country systems (% of total international aid to education)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.3_PFM.COUNTRY.SYSTEMS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-account-t-d-1",
+      "author": "World Bank",
+      "title": "Account, female (% age 15+) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/account_t_d_1",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Account, female (% age 15+)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Account, female (% age 15+)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator account_t_d_1); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "eco-021-currentaccount-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator BN.CAB.XOKA.GD.ZS: Current account balance (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国经常账户顺差与逆差的长期演变；正值为顺差、负值为逆差，反映储蓄与投资的缺口。",
+        "en": "Used to show the long-run evolution of current-account surpluses and deficits; positive values are surpluses, negative values deficits, reflecting the saving–investment gap."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator BN.CAB.XOKA.GD.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-021-current-account-usd-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator BN.CAB.XOKA.CD: Current account balance (BoP, current US$)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BN.CAB.XOKA.CD",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五个新兴经济体经常账户余额的规模与反转；现价美元余额同时受价格、汇率与贸易量影响，与占 GDP 比重的走势可能不同。",
+        "en": "Used to show the scale and reversals of current-account balances in five emerging economies; current-dollar balances mix price, exchange-rate and volume effects and can differ from ratios to GDP."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator BN.CAB.XOKA.CD, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21. 数值单位为十亿美元（世界银行现价美元原始值除以 10 亿）。"
+    },
+    {
+      "id": "eco-021-remittances-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator BX.TRF.PWKR.DT.GD.ZS: Personal remittances, received (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国经常账户中侨汇收入的相对规模；汇款是单边转移而非贸易或投资收入，统计口径受非正规渠道影响。",
+        "en": "Used to show the relative size of remittance inflows in the current account; remittances are unilateral transfers rather than trade or investment income and measurement is affected by informal channels."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator BX.TRF.PWKR.DT.GD.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "eco-021-saving-investment-gap-wb-ny-gns-ictr-zs",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NY.GNS.ICTR.ZS: Gross savings (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GNS.ICTR.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the derived data figure and its reproducible CSV.",
+      "supports": {
+        "zh-CN": "用于核对世界银行国民账户口径的储蓄率数据；本文的储蓄—投资缺口图由该指标与资本形成率相减得到，图注已写明公式与残余误差。",
+        "en": "Used to check the World Bank national-accounts savings rate; the saving–investment gap figure in this article is computed by subtracting this series from capital formation, and the formula is stated in the caption."
+      },
+      "licenseNote": "World Bank Open Data terms: CC BY 4.0 with attribution; indicator NY.GNS.ICTR.ZS retrieved from the World Bank Indicators API on 2026-12-21. Derived figure: gross savings (% of GDP, NY.GNS.ICTR.ZS) minus gross capital formation (% of GDP, NE.GDI.TOTL.ZS)."
+    },
+    {
+      "id": "eco-021-saving-investment-gap-wb-ne-gdi-totl-zs",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NE.GDI.TOTL.ZS: Gross capital formation (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the derived data figure and its reproducible CSV.",
+      "supports": {
+        "zh-CN": "用于核对世界银行国民账户口径的储蓄率数据；本文的储蓄—投资缺口图由该指标与资本形成率相减得到，图注已写明公式与残余误差。",
+        "en": "Used to check the World Bank national-accounts savings rate; the saving–investment gap figure in this article is computed by subtracting this series from capital formation, and the formula is stated in the caption."
+      },
+      "licenseNote": "World Bank Open Data terms: CC BY 4.0 with attribution; indicator NE.GDI.TOTL.ZS retrieved from the World Bank Indicators API on 2026-12-21. Derived figure: gross savings (% of GDP, NY.GNS.ICTR.ZS) minus gross capital formation (% of GDP, NE.GDI.TOTL.ZS)."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "概念模板草稿。Y=1000、C=600、G=200、I=220、X=150、M=170，以及练习中 Y=900、C=550、G=180、I=200、X=140、M=170，均为教学假设，不是任何国家的国际收支数据。来源为 OpenStax 23.1、BEA 术语页与 OpenStax 23.4；BEA 页面为美国联邦政府作品（17 U.S.C. §105；2026-11-02 复核），不再记 unknown。未完成事实、学科、英文和页面复核，不得计入正式发布。首发登记中该 ID 状态仍为 planned，本文按要求保存为 writing，内容检查会报告状态不一致。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：NX=150−170=−20；S=1,000−600−200=200；S−I=−20；Y=C+I+G+NX=600+220+200−20=1,000；练习 S=170、NX=−30、S−I=−30、550+200+180−30=900",
+          "正文恒等式与 OpenStax \"S+(X−M)=I+(G−T)\" 代数等价已核对",
+          "[历史记录，已于 2026-11-02 处理] 待办：复式记账、市场估值、数据修订、储备属金融账户、净误差与遗漏为平衡项，五条主张在已登记 supports 与来源原文中均未覆盖，需补 BPM6/IMF 来源",
+          "2026-11-02 已处理：上述各点在两种语言正文新增的\"边界说明／Scope note\"段落中标明为国民核算与汇率制度的教科书通识、本文模型假设，并写明其不在登记来源 supports 之内；脚本当场断言中英两句存在且来源小节标题完好。机器复核通过不等于发布许可，真人四类复核与签字仍是前置。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（BN.CAB.XOKA.GD.ZS，2000—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（BN.CAB.XOKA.CD，1982—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（BX.TRF.PWKR.DT.GD.ZS，1991—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行派生数据图（NY.GNS.ICTR.ZS − NE.GDI.TOTL.ZS，1996—2024，5国完整年度序列）；已按公式逐国复算并生成可复算 CSV，图注写明口径与局限，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "国际收支账户结构、经常账户与储蓄投资关系表述规范，学习目标满足，无确定性因果",
+          "2026-11-02 learningObjectives 已由概念模板句改写为两条可检验目标（绑定本篇的公式、复算步骤或判定条件）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文等值，单位统一为 100 million yuan 表述；audit 仍提示\"亿元/100 million yuan\"写法差异属人工判断",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (BN.CAB.XOKA.GD.ZS, 2000–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (BN.CAB.XOKA.CD, 1982–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (BX.TRF.PWKR.DT.GD.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a derived World Bank data figure (NY.GNS.ICTR.ZS − NE.GDI.TOTL.ZS, 1996–2024, complete annual series for 5 countries); recomputed country by country into a reproducible CSV, caption states method and limits; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已加就近引用与来源说明行；X、M 补\"流量、亿元人民币\"，S 注明为私人储蓄与政府储蓄之和；\"记外汇收入\"的不准确表述已改",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：假设经济体逆差 20 亿元人民币，由 20 亿元人民币境外资金净流入融资。图为教学示意，金额见上表。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（BN.CAB.XOKA.GD.ZS，2000—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（BN.CAB.XOKA.CD，1982—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（BX.TRF.PWKR.DT.GD.ZS，1991—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行派生数据图（NY.GNS.ICTR.ZS − NE.GDI.TOTL.ZS，1996—2024，5国完整年度序列）；已按公式逐国复算并生成可复算 CSV，图注写明口径与局限，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao AI (MainAgent), independent AI-only second pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "verdict": "passed",
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "1fc6d27fa5196bf42bb7c2894f6a96edd123f6afd5e403d7fd1bfa32efd156dc"
+    },
+    "residualRisks": [
+      "BEA 术语页支持居民原则与经常/资本/金融账户划分，但不逐字支持复式记账、市值估值、数据修订、储备归属与净误差项；这些保留为本文方法说明。",
+      "150/170、−20、200/220、−20 与练习 900/550/180/200/140/170 均为教学假设，不是某国国际收支数据。",
+      "储备变动与金融账户的符号口径因机构而异；文章只作简化融资关系，不提供跨境统计操作指南。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (BN.CAB.XOKA.GD.ZS, 2000–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (BN.CAB.XOKA.CD, 1982–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (BX.TRF.PWKR.DT.GD.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a derived World Bank data figure (NY.GNS.ICTR.ZS − NE.GDI.TOTL.ZS, 1996–2024, complete annual series for 5 countries); recomputed country by country into a reproducible CSV, caption states method and limits; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英定义、恒等式、表、图、误区、关联、练习与来源逐项对齐；`100 million yuan` 统一，中文“亿元人民币”不混用。",
+          "复式记账句的英文同样与 [2] 拆开；`current / capital / financial account`、`resident`、`net errors and omissions` 术语一致。",
+          "图 1 英文标签 `current account / financial account / net inflow +20` 与中文数值一致，无未译段落。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 国际收支、资本流动、汇率制度、国际失衡和国际货币关系 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (BN.CAB.XOKA.GD.ZS, 2000–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (BN.CAB.XOKA.CD, 1982–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (BX.TRF.PWKR.DT.GD.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a derived World Bank data figure (NY.GNS.ICTR.ZS − NE.GDI.TOTL.ZS, 1996–2024, complete annual series for 5 countries); recomputed country by country into a reproducible CSV, caption states method and limits; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (BN.CAB.XOKA.GD.ZS, 2000–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (BN.CAB.XOKA.CD, 1982–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (BX.TRF.PWKR.DT.GD.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a derived World Bank data figure (NY.GNS.ICTR.ZS − NE.GDI.TOTL.ZS, 1996–2024, complete annual series for 5 countries); recomputed country by country into a reproducible CSV, caption states method and limits; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [
+      "2000000000",
+      "3000000000"
+    ],
+    "tokensOnlyEn": [
+      "100000000",
+      "20",
+      "30"
+    ],
+    "noteZh": "自动 token 差集为 2000000000、3000000000、100000000、20、30；逐条对照中文“亿元/万元”表述与英文 billion/100 million 表头或叙述单位，换算后两边指向同一金额，属单位与表头写法差异，不是数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

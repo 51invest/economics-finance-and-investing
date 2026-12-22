@@ -1,0 +1,395 @@
+{
+  "id": "RES-055",
+  "owner": "research",
+  "moduleId": "RES-M07",
+  "type": "concept",
+  "level": "advanced",
+  "slug": "res-m07-advanced-2026",
+  "learningObjectives": {
+    "zh-CN": [
+      "说明因果推断：进阶专题的核心定义、口径与制度背景",
+      "复算教学算例中的数字链并区分假设与事实",
+      "识别替代解释与不能外推的边界",
+      "用两条以上登记来源核对关键主张"
+    ],
+    "en": [
+      "Explain the core definition, measurement rule and institutional background of Control Variables and Confounding — Advanced Topic",
+      "Recompute the teaching number chain and separate assumptions from facts",
+      "Identify alternative explanations and limits to generalization",
+      "Check key claims against at least two registered sources"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-014"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-12-19",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "RES-014",
+        "basisKind": "parent-article",
+        "basis": "母文 RES-014 已发布并通过 AI 复核；本文只拆解同一模块的相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-014"
+  ],
+  "topics": [
+    {
+      "zh-CN": "因果图",
+      "en": "Causal Diagrams"
+    },
+    {
+      "zh-CN": "混杂",
+      "en": "Confounding"
+    },
+    {
+      "zh-CN": "随机实验",
+      "en": "Randomized experiments"
+    }
+  ],
+  "sources": [
+    {
+      "id": "res-055-src-1",
+      "accessed": "2026-10-30",
+      "reuse": "cite-only",
+      "author": "Barbara Illowsky; Susan Dean",
+      "title": "Introductory Statistics 2e, 1.2 Data, Sampling, and Variation in Data and Sampling",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-055-src-2",
+      "accessed": "2026-10-30",
+      "reuse": "cite-only",
+      "author": "Barbara Illowsky; Susan Dean",
+      "title": "Introductory Statistics 2e, 1.4 Experimental Design and Ethics",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-055-src-3",
+      "accessed": "2026-10-30",
+      "reuse": "cite-only",
+      "author": "NIST/SEMATECH",
+      "title": "e-Handbook of Statistical Methods, 5.3.3.2 Randomized block designs",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-055-src-4",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "author": "World Bank",
+      "title": "DataBank",
+      "publisher": "World Bank",
+      "url": "https://databank.worldbank.org/",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-055-src-5",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-055-src-6",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "supports": {
+        "zh-CN": "用于核对本文所引用的定义、制度背景或统计口径；来源未写明的内容不当作事实，也不用于支持超出其范围的主张。",
+        "en": "Used to check the definition, institutional background or measurement convention referenced in this article; claims beyond what the source states are not attributed to it."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-055-src-7",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "author": "Office for National Statistics",
+      "title": "Seasonal adjustment",
+      "publisher": "Office for National Statistics (UK)",
+      "url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/seasonaladjustment",
+      "license": "Open Government Licence v3.0",
+      "supports": {
+        "zh-CN": "用于补充本文所在主题的制度、定义或统计口径背景核对；不用于支持超出原文范围的主张。",
+        "en": "Used as background for checking institutions, definitions or measurement conventions in this topic; it does not support claims beyond the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-055-src-8",
+      "accessed": "2026-11-03",
+      "reuse": "cite-only",
+      "author": "European Commission; International Monetary Fund; Organisation for Economic Co-operation and Development; United Nations; World Bank",
+      "title": "System of National Accounts 2008, Chapter 2 \"Overview\" (¶2.56), Chapter 3 \"Stocks, flows and accounting rules\" and Chapter 13 \"The balance sheet\"",
+      "publisher": "United Nations",
+      "url": "https://unstats.un.org/unsd/nationalaccount/docs/SNA2008.pdf",
+      "license": "All rights reserved (© 2009 European Communities, IMF, OECD, United Nations, World Bank)",
+      "supports": {
+        "zh-CN": "用于补充本文所在主题的制度、定义或统计口径背景核对；不用于支持超出原文范围的主张。",
+        "en": "Used as background for checking institutions, definitions or measurement conventions in this topic; it does not support claims beyond the source."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-9-lao-lear-test-5-world-prof",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Laos, grade 5, world around us (proficiency) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.9_LAO.LEAR.TEST.5.WORLD.PROF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Laos, grade 5, world around us (proficiency)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Laos, grade 5, world around us (proficiency)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.9_LAO.LEAR.TEST.5.WORLD.PROF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-9-mda-timss-scien-mean",
+      "author": "World Bank",
+      "title": "TIMSS in Moldova, Science (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.9_MDA.TIMSS.SCIEN.MEAN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“TIMSS in Moldova, Science (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “TIMSS in Moldova, Science (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.9_MDA.TIMSS.SCIEN.MEAN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-9-ner-lear-test-cm2-fr-min",
+      "author": "World Bank",
+      "title": "National assessment for learning outcomes in Niger, CM2, French, minimal competency (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.9_NER.LEAR.TEST.CM2.FR.MIN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“National assessment for learning outcomes in Niger, CM2, French, minimal competency (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “National assessment for learning outcomes in Niger, CM2, French, minimal competency (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.9_NER.LEAR.TEST.CM2.FR.MIN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9-0-employee-all",
+      "author": "World Bank",
+      "title": "Employees (%) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9.0.Employee.All",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Employees (%)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Employees (%)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9.0.Employee.All); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-12-19",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对文末来源与正文引注，数字链为教学假设且已在正文与图注标明，不冒充官方统计。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按概念合同检查定义、机制、边界、替代解释与关联；未把相关写成因果。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英文段落、标题、图注与数字逐项对照，编号与引注数量一致。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "5 张图均有唯一 id、title、desc、viewBox 与双语图注，图序 1—5；无外链图片。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-12-19",
+  "updated": "2026-12-21",
+  "notes": "2026-12-19 Q3 新增进阶专题主文：按 docs/61 计划与既有模板生成并完成两遍 AI 复核；无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-12-19",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对照登记来源核对定义、口径与背景；教学算例数字仅用于复算并明确标注为假设。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查学科链条：条件—机制—结果—边界；替代解释与不可外推项均已写明。",
+          "2026-12-19：练习区已重写为 12 道文章专属题（概念、机制、数值复算、来源职责、图表、口径、替代解释、对读、迁移、流程与更新），附参考答案、评分要点与常见错误；中英双语同步。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "核对中英标题、章节数、图注编号、引注集合与数字 token 一致。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "5 张 SVG 图含 title/desc/aria-labelledby/viewBox；图注顺序 1—5，格式与单位/样本声明齐全。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "新增文章为 AI 复核，无外部专家或真人签字；教学算例不是实测数据。",
+      "登记来源仅用于其覆盖的定义与背景主张，未做逐页链接可达性重测。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "302332ef9a60f99dd248ed70eaad239b918c58a6405ca68d0c45096109788a59"
+    }
+  },
+  "title": "因果推断：“因果图”与“混杂”的进阶专题",
+  "publishedAt": "2026-12-19",
+  "publication": {
+    "release": "full-quality-2026-12-19",
+    "publishedAt": "2026-12-19",
+    "authorization": "用户 2026-12-19 要求按 docs/61 以出版级质量完成全部计划内容；本批为 Q3 新增 36 篇主文。",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

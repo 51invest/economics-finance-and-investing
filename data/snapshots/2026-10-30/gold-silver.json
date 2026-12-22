@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-10-30",
+  "seriesId": "GOLD_SILVER",
+  "titleZh": "黄金白银相对变化",
+  "titleEn": "Gold and silver relative change",
+  "sources": [
+    {
+      "name": "World Bank Commodity Markets",
+      "dataset": "World Bank Commodity Price Data (The Pink Sheet), Monthly Prices, Gold and Silver",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "file": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "lastUpdated": "2026-10-02",
+      "definition": "Gold and silver monthly prices, nominal U.S. dollars per troy ounce.",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "attribution": "World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0."
+    }
+  ],
+  "definition": "Monthly gold and silver prices in nominal U.S. dollars per troy ounce from the same Pink Sheet monthly table, each indexed to 2024-01 = 100, plus the ratio of the two prices.",
+  "units": {
+    "GOLD_MONTHLY": "USD per troy ounce",
+    "SILVER_MONTHLY": "USD per troy ounce",
+    "GOLD_INDEX": "index, 2024-01 = 100",
+    "SILVER_INDEX": "index, 2024-01 = 100",
+    "GOLD_SILVER_RATIO": "troy ounces of silver per troy ounce of gold"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "not applicable",
+  "derived": {
+    "GOLD_MONTHLY": "Source monthly observation, no interpolation.",
+    "SILVER_MONTHLY": "Source monthly observation, no interpolation.",
+    "GOLD_INDEX": "Gold price divided by the 2024-01 gold price, times 100.",
+    "SILVER_INDEX": "Silver price divided by the 2024-01 silver price, times 100.",
+    "GOLD_SILVER_RATIO": "Gold price divided by the silver price for the same month; both are nominal USD per troy ounce."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2026-09"
+  },
+  "retrievedAt": "2026-11-01",
+  "license": {
+    "name": "CC BY 4.0 (World Bank Data Access and Licensing)",
+    "attribution": "World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0.",
+    "note": "Both series come from one licensed source file. No endorsement is implied. This record is not a legal opinion."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/worldbank/CMO-Historical-Data-Monthly.xlsx",
+      "bytes": 586099,
+      "sha256": "ea1c350827878ea3bbe30e3cda16a13fd3bd5b409b8458940dc94a36b5a33154"
+    }
+  ],
+  "quality": {
+    "observations": 33,
+    "missingValues": 0,
+    "minDate": "2024-01",
+    "maxDate": "2026-09",
+    "goldMinimum": 2023.0,
+    "goldMaximum": 5020.0,
+    "silverMinimum": 22.7,
+    "silverMaximum": 92.1,
+    "indexMinimum": 99.1266,
+    "indexMaximum": 402.1834,
+    "ratioMinimum": 51.6069,
+    "ratioMaximum": 100.8841
+  },
+  "observations": [
+    {
+      "month": "2024-01",
+      "GOLD_MONTHLY": 2034.0,
+      "SILVER_MONTHLY": 22.9,
+      "GOLD_INDEX": 100.0,
+      "SILVER_INDEX": 100.0,
+      "GOLD_SILVER_RATIO": 88.821
+    },
+    {
+      "month": "2024-02",
+      "GOLD_MONTHLY": 2023.0,
+      "SILVER_MONTHLY": 22.7,
+      "GOLD_INDEX": 99.4592,
+      "SILVER_INDEX": 99.1266,
+      "GOLD_SILVER_RATIO": 89.1189
+    },
+    {
+      "month": "2024-03",
+      "GOLD_MONTHLY": 2158.0,
+      "SILVER_MONTHLY": 24.5,
+      "GOLD_INDEX": 106.0964,
+      "SILVER_INDEX": 106.9869,
+      "GOLD_SILVER_RATIO": 88.0816
+    },
+    {
+      "month": "2024-04",
+      "GOLD_MONTHLY": 2331.0,
+      "SILVER_MONTHLY": 27.5,
+      "GOLD_INDEX": 114.6018,
+      "SILVER_INDEX": 120.0873,
+      "GOLD_SILVER_RATIO": 84.7636
+    },
+    {
+      "month": "2024-05",
+      "GOLD_MONTHLY": 2351.0,
+      "SILVER_MONTHLY": 29.4,
+      "GOLD_INDEX": 115.5851,
+      "SILVER_INDEX": 128.3843,
+      "GOLD_SILVER_RATIO": 79.966
+    },
+    {
+      "month": "2024-06",
+      "GOLD_MONTHLY": 2326.0,
+      "SILVER_MONTHLY": 29.6,
+      "GOLD_INDEX": 114.3559,
+      "SILVER_INDEX": 129.2576,
+      "GOLD_SILVER_RATIO": 78.5811
+    },
+    {
+      "month": "2024-07",
+      "GOLD_MONTHLY": 2398.0,
+      "SILVER_MONTHLY": 29.8,
+      "GOLD_INDEX": 117.8958,
+      "SILVER_INDEX": 130.131,
+      "GOLD_SILVER_RATIO": 80.4698
+    },
+    {
+      "month": "2024-08",
+      "GOLD_MONTHLY": 2470.0,
+      "SILVER_MONTHLY": 28.5,
+      "GOLD_INDEX": 121.4356,
+      "SILVER_INDEX": 124.4541,
+      "GOLD_SILVER_RATIO": 86.6667
+    },
+    {
+      "month": "2024-09",
+      "GOLD_MONTHLY": 2571.0,
+      "SILVER_MONTHLY": 30.1,
+      "GOLD_INDEX": 126.4012,
+      "SILVER_INDEX": 131.441,
+      "GOLD_SILVER_RATIO": 85.4153
+    },
+    {
+      "month": "2024-10",
+      "GOLD_MONTHLY": 2690.0,
+      "SILVER_MONTHLY": 32.4,
+      "GOLD_INDEX": 132.2517,
+      "SILVER_INDEX": 141.4847,
+      "GOLD_SILVER_RATIO": 83.0247
+    },
+    {
+      "month": "2024-11",
+      "GOLD_MONTHLY": 2651.0,
+      "SILVER_MONTHLY": 31.1,
+      "GOLD_INDEX": 130.3343,
+      "SILVER_INDEX": 135.8079,
+      "GOLD_SILVER_RATIO": 85.2412
+    },
+    {
+      "month": "2024-12",
+      "GOLD_MONTHLY": 2648.0,
+      "SILVER_MONTHLY": 30.8,
+      "GOLD_INDEX": 130.1868,
+      "SILVER_INDEX": 134.4978,
+      "GOLD_SILVER_RATIO": 85.974
+    },
+    {
+      "month": "2025-01",
+      "GOLD_MONTHLY": 2710.0,
+      "SILVER_MONTHLY": 30.4,
+      "GOLD_INDEX": 133.235,
+      "SILVER_INDEX": 132.7511,
+      "GOLD_SILVER_RATIO": 89.1447
+    },
+    {
+      "month": "2025-02",
+      "GOLD_MONTHLY": 2895.0,
+      "SILVER_MONTHLY": 32.2,
+      "GOLD_INDEX": 142.3304,
+      "SILVER_INDEX": 140.6114,
+      "GOLD_SILVER_RATIO": 89.9068
+    },
+    {
+      "month": "2025-03",
+      "GOLD_MONTHLY": 2983.0,
+      "SILVER_MONTHLY": 33.2,
+      "GOLD_INDEX": 146.6568,
+      "SILVER_INDEX": 144.9782,
+      "GOLD_SILVER_RATIO": 89.8494
+    },
+    {
+      "month": "2025-04",
+      "GOLD_MONTHLY": 3218.0,
+      "SILVER_MONTHLY": 32.2,
+      "GOLD_INDEX": 158.2104,
+      "SILVER_INDEX": 140.6114,
+      "GOLD_SILVER_RATIO": 99.9379
+    },
+    {
+      "month": "2025-05",
+      "GOLD_MONTHLY": 3309.0,
+      "SILVER_MONTHLY": 32.8,
+      "GOLD_INDEX": 162.6844,
+      "SILVER_INDEX": 143.2314,
+      "GOLD_SILVER_RATIO": 100.8841
+    },
+    {
+      "month": "2025-06",
+      "GOLD_MONTHLY": 3353.0,
+      "SILVER_MONTHLY": 36.0,
+      "GOLD_INDEX": 164.8476,
+      "SILVER_INDEX": 157.2052,
+      "GOLD_SILVER_RATIO": 93.1389
+    },
+    {
+      "month": "2025-07",
+      "GOLD_MONTHLY": 3340.0,
+      "SILVER_MONTHLY": 37.7,
+      "GOLD_INDEX": 164.2085,
+      "SILVER_INDEX": 164.6288,
+      "GOLD_SILVER_RATIO": 88.5942
+    },
+    {
+      "month": "2025-08",
+      "GOLD_MONTHLY": 3368.0,
+      "SILVER_MONTHLY": 38.2,
+      "GOLD_INDEX": 165.5851,
+      "SILVER_INDEX": 166.8122,
+      "GOLD_SILVER_RATIO": 88.1675
+    },
+    {
+      "month": "2025-09",
+      "GOLD_MONTHLY": 3668.0,
+      "SILVER_MONTHLY": 42.8,
+      "GOLD_INDEX": 180.3343,
+      "SILVER_INDEX": 186.8996,
+      "GOLD_SILVER_RATIO": 85.7009
+    },
+    {
+      "month": "2025-10",
+      "GOLD_MONTHLY": 4058.0,
+      "SILVER_MONTHLY": 49.4,
+      "GOLD_INDEX": 199.5084,
+      "SILVER_INDEX": 215.7205,
+      "GOLD_SILVER_RATIO": 82.1457
+    },
+    {
+      "month": "2025-11",
+      "GOLD_MONTHLY": 4087.0,
+      "SILVER_MONTHLY": 50.4,
+      "GOLD_INDEX": 200.9341,
+      "SILVER_INDEX": 220.0873,
+      "GOLD_SILVER_RATIO": 81.0913
+    },
+    {
+      "month": "2025-12",
+      "GOLD_MONTHLY": 4309.0,
+      "SILVER_MONTHLY": 62.3,
+      "GOLD_INDEX": 211.8486,
+      "SILVER_INDEX": 272.0524,
+      "GOLD_SILVER_RATIO": 69.1653
+    },
+    {
+      "month": "2026-01",
+      "GOLD_MONTHLY": 4753.0,
+      "SILVER_MONTHLY": 92.1,
+      "GOLD_INDEX": 233.6775,
+      "SILVER_INDEX": 402.1834,
+      "GOLD_SILVER_RATIO": 51.6069
+    },
+    {
+      "month": "2026-02",
+      "GOLD_MONTHLY": 5020.0,
+      "SILVER_MONTHLY": 81.9,
+      "GOLD_INDEX": 246.8043,
+      "SILVER_INDEX": 357.6419,
+      "GOLD_SILVER_RATIO": 61.2943
+    },
+    {
+      "month": "2026-03",
+      "GOLD_MONTHLY": 4856.0,
+      "SILVER_MONTHLY": 77.9,
+      "GOLD_INDEX": 238.7414,
+      "SILVER_INDEX": 340.1747,
+      "GOLD_SILVER_RATIO": 62.3363
+    },
+    {
+      "month": "2026-04",
+      "GOLD_MONTHLY": 4721.0,
+      "SILVER_MONTHLY": 75.9,
+      "GOLD_INDEX": 232.1042,
+      "SILVER_INDEX": 331.441,
+      "GOLD_SILVER_RATIO": 62.2003
+    },
+    {
+      "month": "2026-05",
+      "GOLD_MONTHLY": 4587.0,
+      "SILVER_MONTHLY": 78.0,
+      "GOLD_INDEX": 225.5162,
+      "SILVER_INDEX": 340.6114,
+      "GOLD_SILVER_RATIO": 58.8077
+    },
+    {
+      "month": "2026-06",
+      "GOLD_MONTHLY": 4228.0,
+      "SILVER_MONTHLY": 66.7,
+      "GOLD_INDEX": 207.8663,
+      "SILVER_INDEX": 291.2664,
+      "GOLD_SILVER_RATIO": 63.3883
+    },
+    {
+      "month": "2026-07",
+      "GOLD_MONTHLY": 4073.0,
+      "SILVER_MONTHLY": 58.8,
+      "GOLD_INDEX": 200.2458,
+      "SILVER_INDEX": 256.7686,
+      "GOLD_SILVER_RATIO": 69.2687
+    },
+    {
+      "month": "2026-08",
+      "GOLD_MONTHLY": 4411.0,
+      "SILVER_MONTHLY": 65.4,
+      "GOLD_INDEX": 216.8633,
+      "SILVER_INDEX": 285.5895,
+      "GOLD_SILVER_RATIO": 67.4465
+    },
+    {
+      "month": "2026-09",
+      "GOLD_MONTHLY": 4319.0,
+      "SILVER_MONTHLY": 64.6,
+      "GOLD_INDEX": 212.3402,
+      "SILVER_INDEX": 282.0961,
+      "GOLD_SILVER_RATIO": 66.8576
+    }
+  ]
+}

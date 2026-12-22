@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-RES-042-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:KoernerComputerLab.JPG",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/KoernerComputerLab.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:KoernerComputerLab.JPG",
+  "institution": "Wikimedia Commons",
+  "author": "James JA Kruk",
+  "credit": "Own work",
+  "dateCreated": "2012-02-04",
+  "description": "One of several small computer labs, with attached study rooms, in the Walter C. Koerner Library at the University of British Columbia (UBC), Vancouver",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "0c5cffafe826ae16b8f5fdf0f5dcbcfeff8e9a547d526855c0e32e5867faac76"
+}

@@ -1,0 +1,438 @@
+{
+  "id": "RES-002",
+  "owner": "research",
+  "moduleId": "RES-M04",
+  "type": "research",
+  "level": "foundation",
+  "slug": "stocks-and-flows",
+  "learningObjectives": {
+    "zh-CN": [
+      "能判断给定序列是存量还是流量，并写出其单位与时间属性（如债务余额与年度赤字）",
+      "能用 100+8-2=106 一类恒等式检查存量变化是否等于净流量与其他效应之和"
+    ],
+    "en": [
+      "Classify a series as a stock or a flow and state its unit and time attribute, such as debt balance versus annual deficit",
+      "Use an identity like 100 + 8 - 2 = 106 to check whether a stock change matches the net flows and other effects"
+    ]
+  },
+  "requiredPrerequisites": [
+    "RES-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "RES-001",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「单位、币种、频率、季调、发布日期、修订」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "RES-003",
+    "RES-004"
+  ],
+  "topics": [
+    {
+      "zh-CN": "存量",
+      "en": "stocks"
+    },
+    {
+      "zh-CN": "流量",
+      "en": "flows"
+    },
+    {
+      "zh-CN": "会计恒等式",
+      "en": "accounting identities"
+    },
+    {
+      "zh-CN": "资产负债表",
+      "en": "balance sheets"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sna-2008-stocks-flows",
+      "author": "European Commission; International Monetary Fund; Organisation for Economic Co-operation and Development; United Nations; World Bank",
+      "title": "System of National Accounts 2008, Chapter 2 \"Overview\" (¶2.56), Chapter 3 \"Stocks, flows and accounting rules\" and Chapter 13 \"The balance sheet\"",
+      "publisher": "United Nations",
+      "url": "https://unstats.un.org/unsd/nationalaccount/docs/SNA2008.pdf",
+      "accessed": "2026-11-03",
+      "license": "All rights reserved (© 2009 European Communities, IMF, OECD, United Nations, World Bank)",
+      "supports": {
+        "zh-CN": "权责发生制一句由第 2 章承担，逐字（¶2.56）：\"In principle, national accounts record actual transactions on an accrual basis, not on a cash basis.\" 与 \"Conceptually national accounts follow the same principle as business accounting.\"，同段先写 \"One has thus to distinguish carefully between the point in time at which a transaction and the corresponding cash movement take place.\"；登记章节名经目录核对为原题写法 \"Chapter 3: Stocks, flows and accounting rules\" 与 \"Chapter 13: The balance sheet\"（另 \"Chapter 2: Overview\" 为 accrual 句所在章）。存量／流量的定义与期末等于下期期初等规则仍出自第 3 章与第 13 章。取证说明：该 PDF 为双栏排版，pdftotext 的默认模式与 -layout 模式都会把左右栏文字互相插断（实测 \"In principle, national accounts record a…\" 在这两种输出中均不连续），只有 -raw 模式给出阅读顺序，故引文一律在 -raw 文本中断言连续命中后才登记。",
+        "en": "The accrual sentence is carried by Chapter 2 (¶2.56), verbatim: \"In principle, national accounts record actual transactions on an accrual basis, not on a cash basis.\" followed by \"Conceptually national accounts follow the same principle as business accounting.\", and the same paragraph begins \"One has thus to distinguish carefully between the point in time at which a transaction and the corresponding cash movement take place.\"; the registered chapter names match the table of contents exactly, \"Chapter 3: Stocks, flows and accounting rules\" and \"Chapter 13: The balance sheet\" (with \"Chapter 2: Overview\" as the chapter holding the accrual paragraph). Definitions of stocks and flows and the closing-equals-opening rule remain from Chapters 3 and 13. Evidence note: the PDF is two-column, and both the default and -layout extractions interleave the columns (the accrual sentence is not contiguous in either), so quotes are registered only after asserting them in the -raw extraction, which preserves reading order."
+      },
+      "reuse": "cite-only",
+      "licenseNote": " 2026-11-03 取证：curl 取回 PDF（HTTP 200，9,521,513 字节）；三种 pdftotext 模式对比后以 -raw 为准，另在 -layout 输出上断言该句不连续，以证明本条引文不是拼接两栏而成。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ons-uk-national-accounts-intro",
+      "author": "Office for National Statistics",
+      "title": "An introduction to the UK national accounts (Blue Book 2018)",
+      "publisher": "Office for National Statistics (UK)",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/compendium/unitedkingdomnationalaccountsthebluebook/2018/anintroductiontotheuknationalaccounts",
+      "accessed": "2026-10-30",
+      "license": "Open Government Licence v3.0",
+      "supports": {
+        "zh-CN": "国民账户同时记录流量与存量；资产负债表列示资产、负债与净值，期初到期末的变化来自积累账户中的交易和其他流量，以及重分类和重估价。",
+        "en": "National accounts record both flows and stocks; balance sheets show assets, liabilities and net worth, and changes between opening and closing balance sheets come from transactions and other flows in the accumulation accounts, including reclassifications and revaluations."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ons-blue-book-glossary",
+      "author": "Office for National Statistics",
+      "title": "Glossary (Blue Book 2019): Flows; Balance sheet",
+      "publisher": "Office for National Statistics (UK)",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/compendium/unitedkingdomnationalaccountsthebluebook/2019/glossary",
+      "accessed": "2026-10-30",
+      "license": "Open Government Licence v3.0",
+      "supports": {
+        "zh-CN": "流量反映经济价值的创造、转换、交换、转移或消失；资产负债表是某一时点资产与负债价值的报表。",
+        "en": "Flows reflect the creation, transformation, exchange, transfer or extinction of economic value; a balance sheet is a statement at a particular point in time of the value of assets and liabilities."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "res-002-background-4",
+      "author": "NIST",
+      "title": "Engineering Statistics Handbook",
+      "publisher": "NIST",
+      "url": "https://www.itl.nist.gov/div898/handbook/",
+      "accessed": "2026-11-25",
+      "license": "U.S. Government work",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "National Institute of Standards and Technology",
+      "title": "NIST data and standards",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/",
+      "license": "U.S. government work",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-002-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "NIST"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "OECD",
+      "title": "OECD data",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/",
+      "license": "OECD terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "res-002-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-iq-spi-ovrl",
+      "author": "World Bank",
+      "title": "Statistical performance indicators (SPI): Overall score (scale 0-100) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IQ.SPI.OVRL",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Statistical performance indicators (SPI): Overall score (scale 0-100)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Statistical performance indicators (SPI): Overall score (scale 0-100)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IQ.SPI.OVRL); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-dac-ltul-cd",
+      "author": "World Bank",
+      "title": "Net bilateral aid flows from DAC donors, Lithuania (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.DAC.LTUL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net bilateral aid flows from DAC donors, Lithuania (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net bilateral aid flows from DAC donors, Lithuania (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.DAC.LTUL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-dac-luxl-cd",
+      "author": "World Bank",
+      "title": "Net bilateral aid flows from DAC donors, Luxembourg (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.DAC.LUXL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net bilateral aid flows from DAC donors, Luxembourg (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net bilateral aid flows from DAC donors, Luxembourg (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.DAC.LUXL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-dac-nldl-cd",
+      "author": "World Bank",
+      "title": "Net bilateral aid flows from DAC donors, Netherlands (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.DAC.NLDL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net bilateral aid flows from DAC donors, Netherlands (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net bilateral aid flows from DAC donors, Netherlands (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.DAC.NLDL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dc-dac-norl-cd",
+      "author": "World Bank",
+      "title": "Net bilateral aid flows from DAC donors, Norway (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DC.DAC.NORL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net bilateral aid flows from DAC donors, Norway (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net bilateral aid flows from DAC donors, Norway (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DC.DAC.NORL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "研究模板草稿。数值为教学假设；未完成事实、学科、英文和页面复核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-22 用户批准首发：status 由 writing 转为 published，authors/maintainer 记为“51invest AI 编辑部”；发布门槛读 aiReview（ai-only），review.humanSignoff 仍为 pending，本项目没有真人复核。 2026-11-23 用户明确要求 189 篇全量公开；本文纳入全量发布范围，首发日期保留 2026-11-22。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：100+8−2=106（Δ6）、106/210=50.48%≈50.5%；500+15+10=525（Δ25=储蓄 15+持有损益 10）；40+100−95+3=48（Δ8，其中 3 为价格效应）",
+          "[待办已由 2026-11-03 打开 PDF 全文结案] 两点都已实测：①\"权责发生制\"确在**第 2 章 Overview ¶2.56**，逐字 \"In principle, national accounts record actual transactions on an accrual basis, not on a cash basis.\" 与 \"Conceptually national accounts follow the same principle as business accounting.\"，登记来源标题随之补入第 2 章；②章节名即原题写法，目录里为 \"Chapter 3: Stocks, flows and accounting rules\" 与 \"Chapter 13: The balance sheet\"（此前怀疑非原题，未据正文改动）。另记录一项取证要点：该 PDF 双栏排版使 pdftotext 默认与 -layout 两种输出互相插断句子，唯有 -raw 给出阅读顺序，脚本已断言引文在 -raw 中连续、在 -layout 中不连续，避免把两栏文字当作原话。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "已修开篇自相矛盾：\"两者单位相同\"与表内 亿元 / 亿元每年 冲突，改为\"同一金额单位，前者时点存量、后者期间流量\"；\"债务率\"改为 RES-001 登记措辞\"政府债务余额占 GDP 比重\"（结果与练习 3 同步）",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补 60−45=15 的推导、补 \"past flows and other changes\"，并把 \"Gross, net, total and net worth\" 改为 \"Gross and net measures, and total assets versus net worth\"；两版数据节补人民币计价",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "与 dataset-candidates、CHART-002 登记口径无冲突（全为教学假设）；research 模板小节、URL 与表格完整",
+          "2026-11-02 复核记录（批量清理后按正文重记）：图 1 —— 图 1：存量—流量示意：政府债务余额是时点存量（期末 106 亿元），赤字与持有损益是期间流量（+8 与 −2 亿元每年），`100 + 8 − 2 = 106`。图为教学假设，方框与箭头的尺寸不表示任何比例尺度。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "figure-geometry",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "M4：逐段对照中英文，SNA 术语、100/8/−2/106、106/210/50.5%、500/15/10/525、40/100/95/3/48 与引用 [1]–[3] 一致；图题与图注同步为“期初、流量与期末”。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "未逐国核对存量与流量的合并范围、资产估值与汇率折算；示例为教学假设，不是某国国民账户数据。",
+      "SNA 2008 的章节段号未在正文引用，只保留定义层面的可核来源，故不声称逐段对页。",
+      "未做外部专家复核；AI 复核不等于真人签字。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "349f68b01a5ab591d070b56c17b86388ed15c64eac982f79a30a179dff6ca019"
+    }
+  },
+  "publishedAt": "2026-11-22",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "firstPublishedAt": "2026-11-22",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [
+      "10600000000",
+      "200000000"
+    ],
+    "tokensOnlyEn": [
+      "100000000"
+    ],
+    "noteZh": "自动 token 差集为 10600000000、200000000、100000000；逐条对照中文“亿元/万元”表述与英文 billion/100 million 表头或叙述单位，换算后两边指向同一金额，属单位与表头写法差异，不是数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

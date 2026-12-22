@@ -1,0 +1,4316 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-10-30",
+  "seriesId": "US_TREASURY_YIELD_CURVE",
+  "titleZh": "美国国债期限结构",
+  "titleEn": "U.S. Treasury yield curve",
+  "source": {
+    "name": "U.S. Department of the Treasury",
+    "dataset": "Daily Treasury Par Yield Curve Rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "csvPattern": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={year}&page&_format=csv",
+    "official": true
+  },
+  "definition": "Par yield curve rates for U.S. Treasury securities at constant maturities, published daily by the U.S. Department of the Treasury. Rates are expressed as percent per annum.",
+  "units": "percent per annum",
+  "frequency": "daily (business days)",
+  "seasonalAdjustment": "not applicable",
+  "observationPeriod": {
+    "start": "2024-01-02",
+    "end": "2026-10-29"
+  },
+  "retrievedAt": "2026-11-05T00:04:23.802Z",
+  "license": {
+    "name": "U.S. Government work (public domain)",
+    "basis": "17 U.S.C. §105",
+    "evidence": "https://www.copyright.gov/title17/92chap1.html",
+    "note": "Treasury data are published by the U.S. federal government. No endorsement by Treasury is implied. This record is not a legal opinion."
+  },
+  "series": [
+    {
+      "id": "US_TREASURY_3M",
+      "field": "3 Mo",
+      "unit": "percent per annum"
+    },
+    {
+      "id": "US_TREASURY_2Y",
+      "field": "2 Yr",
+      "unit": "percent per annum"
+    },
+    {
+      "id": "US_TREASURY_10Y",
+      "field": "10 Yr",
+      "unit": "percent per annum"
+    }
+  ],
+  "rawFiles": [
+    {
+      "file": "data/raw/treasury-yield-curve/2024.csv",
+      "bytes": 19098,
+      "sha256": "6775840b76cd7fd41121f61d6f6c60184eca6b2ba49954ec7372c463cbeef34d"
+    },
+    {
+      "file": "data/raw/treasury-yield-curve/2025.csv",
+      "bytes": 20155,
+      "sha256": "cf2fa3da7f160384b63d2ead698532b1d76cd9f789ce4911e2304db85b14e6d5"
+    },
+    {
+      "file": "data/raw/treasury-yield-curve/2026.csv",
+      "bytes": 16958,
+      "sha256": "04ff6da859cf8d7a98c239b67d462ab213f47e7fca657ded34319c383c5b41c3"
+    }
+  ],
+  "quality": {
+    "observations": 707,
+    "missingValues": 0,
+    "minDate": "2024-01-02",
+    "maxDate": "2026-10-29",
+    "minimum": 3.38,
+    "maximum": 5.52,
+    "gapsOverTenDays": 0
+  },
+  "observations": [
+    {
+      "date": "2024-01-02",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.33,
+      "US_TREASURY_10Y": 3.95
+    },
+    {
+      "date": "2024-01-03",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.33,
+      "US_TREASURY_10Y": 3.91
+    },
+    {
+      "date": "2024-01-04",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.38,
+      "US_TREASURY_10Y": 3.99
+    },
+    {
+      "date": "2024-01-05",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.4,
+      "US_TREASURY_10Y": 4.05
+    },
+    {
+      "date": "2024-01-08",
+      "US_TREASURY_3M": 5.49,
+      "US_TREASURY_2Y": 4.36,
+      "US_TREASURY_10Y": 4.01
+    },
+    {
+      "date": "2024-01-09",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.36,
+      "US_TREASURY_10Y": 4.02
+    },
+    {
+      "date": "2024-01-10",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.37,
+      "US_TREASURY_10Y": 4.04
+    },
+    {
+      "date": "2024-01-11",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.26,
+      "US_TREASURY_10Y": 3.98
+    },
+    {
+      "date": "2024-01-12",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.14,
+      "US_TREASURY_10Y": 3.96
+    },
+    {
+      "date": "2024-01-16",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.22,
+      "US_TREASURY_10Y": 4.07
+    },
+    {
+      "date": "2024-01-17",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.34,
+      "US_TREASURY_10Y": 4.1
+    },
+    {
+      "date": "2024-01-18",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.34,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2024-01-19",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.39,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2024-01-22",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.37,
+      "US_TREASURY_10Y": 4.11
+    },
+    {
+      "date": "2024-01-23",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.31,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2024-01-24",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.34,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2024-01-25",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.28,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2024-01-26",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.34,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2024-01-29",
+      "US_TREASURY_3M": 5.42,
+      "US_TREASURY_2Y": 4.29,
+      "US_TREASURY_10Y": 4.08
+    },
+    {
+      "date": "2024-01-30",
+      "US_TREASURY_3M": 5.42,
+      "US_TREASURY_2Y": 4.36,
+      "US_TREASURY_10Y": 4.06
+    },
+    {
+      "date": "2024-01-31",
+      "US_TREASURY_3M": 5.42,
+      "US_TREASURY_2Y": 4.27,
+      "US_TREASURY_10Y": 3.99
+    },
+    {
+      "date": "2024-02-01",
+      "US_TREASURY_3M": 5.42,
+      "US_TREASURY_2Y": 4.2,
+      "US_TREASURY_10Y": 3.87
+    },
+    {
+      "date": "2024-02-02",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.36,
+      "US_TREASURY_10Y": 4.03
+    },
+    {
+      "date": "2024-02-05",
+      "US_TREASURY_3M": 5.42,
+      "US_TREASURY_2Y": 4.46,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2024-02-06",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.39,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2024-02-07",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.41,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2024-02-08",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.46,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2024-02-09",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.48,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2024-02-12",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.46,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2024-02-13",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.64,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2024-02-14",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.56,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2024-02-15",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.56,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2024-02-16",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.64,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2024-02-20",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.59,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2024-02-21",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.64,
+      "US_TREASURY_10Y": 4.32
+    },
+    {
+      "date": "2024-02-22",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.69,
+      "US_TREASURY_10Y": 4.33
+    },
+    {
+      "date": "2024-02-23",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.67,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2024-02-26",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.69,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2024-02-27",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.7,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2024-02-28",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.64,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2024-02-29",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.64,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2024-03-01",
+      "US_TREASURY_3M": 5.42,
+      "US_TREASURY_2Y": 4.54,
+      "US_TREASURY_10Y": 4.19
+    },
+    {
+      "date": "2024-03-04",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.61,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2024-03-05",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.54,
+      "US_TREASURY_10Y": 4.13
+    },
+    {
+      "date": "2024-03-06",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.55,
+      "US_TREASURY_10Y": 4.11
+    },
+    {
+      "date": "2024-03-07",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.5,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2024-03-08",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.48,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2024-03-11",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.51,
+      "US_TREASURY_10Y": 4.1
+    },
+    {
+      "date": "2024-03-12",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.58,
+      "US_TREASURY_10Y": 4.16
+    },
+    {
+      "date": "2024-03-13",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.61,
+      "US_TREASURY_10Y": 4.19
+    },
+    {
+      "date": "2024-03-14",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.68,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2024-03-15",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.72,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2024-03-18",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.73,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2024-03-19",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.68,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2024-03-20",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.59,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2024-03-21",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.62,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2024-03-22",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.59,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2024-03-25",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.54,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2024-03-26",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.56,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2024-03-27",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.54,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2024-03-28",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.59,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2024-04-01",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.72,
+      "US_TREASURY_10Y": 4.33
+    },
+    {
+      "date": "2024-04-02",
+      "US_TREASURY_3M": 5.42,
+      "US_TREASURY_2Y": 4.7,
+      "US_TREASURY_10Y": 4.36
+    },
+    {
+      "date": "2024-04-03",
+      "US_TREASURY_3M": 5.42,
+      "US_TREASURY_2Y": 4.68,
+      "US_TREASURY_10Y": 4.36
+    },
+    {
+      "date": "2024-04-04",
+      "US_TREASURY_3M": 5.41,
+      "US_TREASURY_2Y": 4.65,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2024-04-05",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.73,
+      "US_TREASURY_10Y": 4.39
+    },
+    {
+      "date": "2024-04-08",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.78,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2024-04-09",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.74,
+      "US_TREASURY_10Y": 4.36
+    },
+    {
+      "date": "2024-04-10",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.97,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2024-04-11",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.93,
+      "US_TREASURY_10Y": 4.56
+    },
+    {
+      "date": "2024-04-12",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.88,
+      "US_TREASURY_10Y": 4.5
+    },
+    {
+      "date": "2024-04-15",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.93,
+      "US_TREASURY_10Y": 4.63
+    },
+    {
+      "date": "2024-04-16",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.97,
+      "US_TREASURY_10Y": 4.67
+    },
+    {
+      "date": "2024-04-17",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.93,
+      "US_TREASURY_10Y": 4.59
+    },
+    {
+      "date": "2024-04-18",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.98,
+      "US_TREASURY_10Y": 4.64
+    },
+    {
+      "date": "2024-04-19",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.97,
+      "US_TREASURY_10Y": 4.62
+    },
+    {
+      "date": "2024-04-22",
+      "US_TREASURY_3M": 5.42,
+      "US_TREASURY_2Y": 4.97,
+      "US_TREASURY_10Y": 4.62
+    },
+    {
+      "date": "2024-04-23",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.86,
+      "US_TREASURY_10Y": 4.61
+    },
+    {
+      "date": "2024-04-24",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.89,
+      "US_TREASURY_10Y": 4.65
+    },
+    {
+      "date": "2024-04-25",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.96,
+      "US_TREASURY_10Y": 4.7
+    },
+    {
+      "date": "2024-04-26",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.96,
+      "US_TREASURY_10Y": 4.67
+    },
+    {
+      "date": "2024-04-29",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.97,
+      "US_TREASURY_10Y": 4.63
+    },
+    {
+      "date": "2024-04-30",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 5.04,
+      "US_TREASURY_10Y": 4.69
+    },
+    {
+      "date": "2024-05-01",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.96,
+      "US_TREASURY_10Y": 4.63
+    },
+    {
+      "date": "2024-05-02",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.87,
+      "US_TREASURY_10Y": 4.58
+    },
+    {
+      "date": "2024-05-03",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.81,
+      "US_TREASURY_10Y": 4.5
+    },
+    {
+      "date": "2024-05-06",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.82,
+      "US_TREASURY_10Y": 4.49
+    },
+    {
+      "date": "2024-05-07",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.82,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2024-05-08",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.84,
+      "US_TREASURY_10Y": 4.48
+    },
+    {
+      "date": "2024-05-09",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.8,
+      "US_TREASURY_10Y": 4.45
+    },
+    {
+      "date": "2024-05-10",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.87,
+      "US_TREASURY_10Y": 4.5
+    },
+    {
+      "date": "2024-05-13",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.85,
+      "US_TREASURY_10Y": 4.48
+    },
+    {
+      "date": "2024-05-14",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.81,
+      "US_TREASURY_10Y": 4.45
+    },
+    {
+      "date": "2024-05-15",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.73,
+      "US_TREASURY_10Y": 4.36
+    },
+    {
+      "date": "2024-05-16",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.78,
+      "US_TREASURY_10Y": 4.38
+    },
+    {
+      "date": "2024-05-17",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.83,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2024-05-20",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.82,
+      "US_TREASURY_10Y": 4.44
+    },
+    {
+      "date": "2024-05-21",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.82,
+      "US_TREASURY_10Y": 4.41
+    },
+    {
+      "date": "2024-05-22",
+      "US_TREASURY_3M": 5.45,
+      "US_TREASURY_2Y": 4.86,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2024-05-23",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.91,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2024-05-24",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.93,
+      "US_TREASURY_10Y": 4.46
+    },
+    {
+      "date": "2024-05-28",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.94,
+      "US_TREASURY_10Y": 4.54
+    },
+    {
+      "date": "2024-05-29",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.96,
+      "US_TREASURY_10Y": 4.61
+    },
+    {
+      "date": "2024-05-30",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.92,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2024-05-31",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.89,
+      "US_TREASURY_10Y": 4.51
+    },
+    {
+      "date": "2024-06-03",
+      "US_TREASURY_3M": 5.52,
+      "US_TREASURY_2Y": 4.82,
+      "US_TREASURY_10Y": 4.41
+    },
+    {
+      "date": "2024-06-04",
+      "US_TREASURY_3M": 5.52,
+      "US_TREASURY_2Y": 4.77,
+      "US_TREASURY_10Y": 4.33
+    },
+    {
+      "date": "2024-06-05",
+      "US_TREASURY_3M": 5.51,
+      "US_TREASURY_2Y": 4.72,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2024-06-06",
+      "US_TREASURY_3M": 5.51,
+      "US_TREASURY_2Y": 4.72,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2024-06-07",
+      "US_TREASURY_3M": 5.52,
+      "US_TREASURY_2Y": 4.87,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2024-06-10",
+      "US_TREASURY_3M": 5.52,
+      "US_TREASURY_2Y": 4.87,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2024-06-11",
+      "US_TREASURY_3M": 5.52,
+      "US_TREASURY_2Y": 4.81,
+      "US_TREASURY_10Y": 4.39
+    },
+    {
+      "date": "2024-06-12",
+      "US_TREASURY_3M": 5.51,
+      "US_TREASURY_2Y": 4.75,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2024-06-13",
+      "US_TREASURY_3M": 5.51,
+      "US_TREASURY_2Y": 4.68,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2024-06-14",
+      "US_TREASURY_3M": 5.51,
+      "US_TREASURY_2Y": 4.67,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2024-06-17",
+      "US_TREASURY_3M": 5.52,
+      "US_TREASURY_2Y": 4.75,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2024-06-18",
+      "US_TREASURY_3M": 5.5,
+      "US_TREASURY_2Y": 4.69,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2024-06-20",
+      "US_TREASURY_3M": 5.5,
+      "US_TREASURY_2Y": 4.7,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2024-06-21",
+      "US_TREASURY_3M": 5.49,
+      "US_TREASURY_2Y": 4.7,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2024-06-24",
+      "US_TREASURY_3M": 5.5,
+      "US_TREASURY_2Y": 4.71,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2024-06-25",
+      "US_TREASURY_3M": 5.49,
+      "US_TREASURY_2Y": 4.65,
+      "US_TREASURY_10Y": 4.23
+    },
+    {
+      "date": "2024-06-26",
+      "US_TREASURY_3M": 5.5,
+      "US_TREASURY_2Y": 4.71,
+      "US_TREASURY_10Y": 4.32
+    },
+    {
+      "date": "2024-06-27",
+      "US_TREASURY_3M": 5.49,
+      "US_TREASURY_2Y": 4.7,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2024-06-28",
+      "US_TREASURY_3M": 5.48,
+      "US_TREASURY_2Y": 4.71,
+      "US_TREASURY_10Y": 4.36
+    },
+    {
+      "date": "2024-07-01",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.77,
+      "US_TREASURY_10Y": 4.48
+    },
+    {
+      "date": "2024-07-02",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.74,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2024-07-03",
+      "US_TREASURY_3M": 5.47,
+      "US_TREASURY_2Y": 4.71,
+      "US_TREASURY_10Y": 4.36
+    },
+    {
+      "date": "2024-07-05",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.6,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2024-07-08",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.62,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2024-07-09",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.62,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2024-07-10",
+      "US_TREASURY_3M": 5.46,
+      "US_TREASURY_2Y": 4.62,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2024-07-11",
+      "US_TREASURY_3M": 5.44,
+      "US_TREASURY_2Y": 4.5,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2024-07-12",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.45,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2024-07-15",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.44,
+      "US_TREASURY_10Y": 4.23
+    },
+    {
+      "date": "2024-07-16",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.43,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2024-07-17",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.42,
+      "US_TREASURY_10Y": 4.16
+    },
+    {
+      "date": "2024-07-18",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.46,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2024-07-19",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.49,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2024-07-22",
+      "US_TREASURY_3M": 5.43,
+      "US_TREASURY_2Y": 4.5,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2024-07-23",
+      "US_TREASURY_3M": 5.41,
+      "US_TREASURY_2Y": 4.4,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2024-07-24",
+      "US_TREASURY_3M": 5.4,
+      "US_TREASURY_2Y": 4.37,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2024-07-25",
+      "US_TREASURY_3M": 5.39,
+      "US_TREASURY_2Y": 4.41,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2024-07-26",
+      "US_TREASURY_3M": 5.38,
+      "US_TREASURY_2Y": 4.36,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2024-07-29",
+      "US_TREASURY_3M": 5.41,
+      "US_TREASURY_2Y": 4.36,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2024-07-30",
+      "US_TREASURY_3M": 5.4,
+      "US_TREASURY_2Y": 4.35,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2024-07-31",
+      "US_TREASURY_3M": 5.41,
+      "US_TREASURY_2Y": 4.29,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2024-08-01",
+      "US_TREASURY_3M": 5.37,
+      "US_TREASURY_2Y": 4.16,
+      "US_TREASURY_10Y": 3.99
+    },
+    {
+      "date": "2024-08-02",
+      "US_TREASURY_3M": 5.29,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 3.8
+    },
+    {
+      "date": "2024-08-05",
+      "US_TREASURY_3M": 5.35,
+      "US_TREASURY_2Y": 3.89,
+      "US_TREASURY_10Y": 3.78
+    },
+    {
+      "date": "2024-08-06",
+      "US_TREASURY_3M": 5.34,
+      "US_TREASURY_2Y": 3.99,
+      "US_TREASURY_10Y": 3.9
+    },
+    {
+      "date": "2024-08-07",
+      "US_TREASURY_3M": 5.34,
+      "US_TREASURY_2Y": 4,
+      "US_TREASURY_10Y": 3.96
+    },
+    {
+      "date": "2024-08-08",
+      "US_TREASURY_3M": 5.34,
+      "US_TREASURY_2Y": 4.04,
+      "US_TREASURY_10Y": 3.99
+    },
+    {
+      "date": "2024-08-09",
+      "US_TREASURY_3M": 5.33,
+      "US_TREASURY_2Y": 4.05,
+      "US_TREASURY_10Y": 3.94
+    },
+    {
+      "date": "2024-08-12",
+      "US_TREASURY_3M": 5.33,
+      "US_TREASURY_2Y": 4.01,
+      "US_TREASURY_10Y": 3.9
+    },
+    {
+      "date": "2024-08-13",
+      "US_TREASURY_3M": 5.32,
+      "US_TREASURY_2Y": 3.93,
+      "US_TREASURY_10Y": 3.85
+    },
+    {
+      "date": "2024-08-14",
+      "US_TREASURY_3M": 5.32,
+      "US_TREASURY_2Y": 3.94,
+      "US_TREASURY_10Y": 3.83
+    },
+    {
+      "date": "2024-08-15",
+      "US_TREASURY_3M": 5.34,
+      "US_TREASURY_2Y": 4.08,
+      "US_TREASURY_10Y": 3.92
+    },
+    {
+      "date": "2024-08-16",
+      "US_TREASURY_3M": 5.33,
+      "US_TREASURY_2Y": 4.06,
+      "US_TREASURY_10Y": 3.89
+    },
+    {
+      "date": "2024-08-19",
+      "US_TREASURY_3M": 5.31,
+      "US_TREASURY_2Y": 4.06,
+      "US_TREASURY_10Y": 3.86
+    },
+    {
+      "date": "2024-08-20",
+      "US_TREASURY_3M": 5.29,
+      "US_TREASURY_2Y": 3.99,
+      "US_TREASURY_10Y": 3.82
+    },
+    {
+      "date": "2024-08-21",
+      "US_TREASURY_3M": 5.26,
+      "US_TREASURY_2Y": 3.92,
+      "US_TREASURY_10Y": 3.79
+    },
+    {
+      "date": "2024-08-22",
+      "US_TREASURY_3M": 5.28,
+      "US_TREASURY_2Y": 3.99,
+      "US_TREASURY_10Y": 3.86
+    },
+    {
+      "date": "2024-08-23",
+      "US_TREASURY_3M": 5.25,
+      "US_TREASURY_2Y": 3.9,
+      "US_TREASURY_10Y": 3.81
+    },
+    {
+      "date": "2024-08-26",
+      "US_TREASURY_3M": 5.24,
+      "US_TREASURY_2Y": 3.91,
+      "US_TREASURY_10Y": 3.82
+    },
+    {
+      "date": "2024-08-27",
+      "US_TREASURY_3M": 5.23,
+      "US_TREASURY_2Y": 3.83,
+      "US_TREASURY_10Y": 3.83
+    },
+    {
+      "date": "2024-08-28",
+      "US_TREASURY_3M": 5.21,
+      "US_TREASURY_2Y": 3.83,
+      "US_TREASURY_10Y": 3.84
+    },
+    {
+      "date": "2024-08-29",
+      "US_TREASURY_3M": 5.22,
+      "US_TREASURY_2Y": 3.87,
+      "US_TREASURY_10Y": 3.87
+    },
+    {
+      "date": "2024-08-30",
+      "US_TREASURY_3M": 5.21,
+      "US_TREASURY_2Y": 3.91,
+      "US_TREASURY_10Y": 3.91
+    },
+    {
+      "date": "2024-09-03",
+      "US_TREASURY_3M": 5.19,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 3.84
+    },
+    {
+      "date": "2024-09-04",
+      "US_TREASURY_3M": 5.18,
+      "US_TREASURY_2Y": 3.76,
+      "US_TREASURY_10Y": 3.77
+    },
+    {
+      "date": "2024-09-05",
+      "US_TREASURY_3M": 5.15,
+      "US_TREASURY_2Y": 3.75,
+      "US_TREASURY_10Y": 3.73
+    },
+    {
+      "date": "2024-09-06",
+      "US_TREASURY_3M": 5.13,
+      "US_TREASURY_2Y": 3.66,
+      "US_TREASURY_10Y": 3.72
+    },
+    {
+      "date": "2024-09-09",
+      "US_TREASURY_3M": 5.11,
+      "US_TREASURY_2Y": 3.68,
+      "US_TREASURY_10Y": 3.7
+    },
+    {
+      "date": "2024-09-10",
+      "US_TREASURY_3M": 5.06,
+      "US_TREASURY_2Y": 3.59,
+      "US_TREASURY_10Y": 3.65
+    },
+    {
+      "date": "2024-09-11",
+      "US_TREASURY_3M": 5.1,
+      "US_TREASURY_2Y": 3.62,
+      "US_TREASURY_10Y": 3.65
+    },
+    {
+      "date": "2024-09-12",
+      "US_TREASURY_3M": 5.06,
+      "US_TREASURY_2Y": 3.64,
+      "US_TREASURY_10Y": 3.68
+    },
+    {
+      "date": "2024-09-13",
+      "US_TREASURY_3M": 4.97,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 3.66
+    },
+    {
+      "date": "2024-09-16",
+      "US_TREASURY_3M": 4.96,
+      "US_TREASURY_2Y": 3.56,
+      "US_TREASURY_10Y": 3.63
+    },
+    {
+      "date": "2024-09-17",
+      "US_TREASURY_3M": 4.95,
+      "US_TREASURY_2Y": 3.59,
+      "US_TREASURY_10Y": 3.65
+    },
+    {
+      "date": "2024-09-18",
+      "US_TREASURY_3M": 4.84,
+      "US_TREASURY_2Y": 3.61,
+      "US_TREASURY_10Y": 3.7
+    },
+    {
+      "date": "2024-09-19",
+      "US_TREASURY_3M": 4.8,
+      "US_TREASURY_2Y": 3.59,
+      "US_TREASURY_10Y": 3.73
+    },
+    {
+      "date": "2024-09-20",
+      "US_TREASURY_3M": 4.75,
+      "US_TREASURY_2Y": 3.55,
+      "US_TREASURY_10Y": 3.73
+    },
+    {
+      "date": "2024-09-23",
+      "US_TREASURY_3M": 4.72,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 3.75
+    },
+    {
+      "date": "2024-09-24",
+      "US_TREASURY_3M": 4.69,
+      "US_TREASURY_2Y": 3.49,
+      "US_TREASURY_10Y": 3.74
+    },
+    {
+      "date": "2024-09-25",
+      "US_TREASURY_3M": 4.69,
+      "US_TREASURY_2Y": 3.53,
+      "US_TREASURY_10Y": 3.79
+    },
+    {
+      "date": "2024-09-26",
+      "US_TREASURY_3M": 4.68,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 3.79
+    },
+    {
+      "date": "2024-09-27",
+      "US_TREASURY_3M": 4.68,
+      "US_TREASURY_2Y": 3.55,
+      "US_TREASURY_10Y": 3.75
+    },
+    {
+      "date": "2024-09-30",
+      "US_TREASURY_3M": 4.73,
+      "US_TREASURY_2Y": 3.66,
+      "US_TREASURY_10Y": 3.81
+    },
+    {
+      "date": "2024-10-01",
+      "US_TREASURY_3M": 4.71,
+      "US_TREASURY_2Y": 3.61,
+      "US_TREASURY_10Y": 3.74
+    },
+    {
+      "date": "2024-10-02",
+      "US_TREASURY_3M": 4.69,
+      "US_TREASURY_2Y": 3.63,
+      "US_TREASURY_10Y": 3.79
+    },
+    {
+      "date": "2024-10-03",
+      "US_TREASURY_3M": 4.68,
+      "US_TREASURY_2Y": 3.7,
+      "US_TREASURY_10Y": 3.85
+    },
+    {
+      "date": "2024-10-04",
+      "US_TREASURY_3M": 4.73,
+      "US_TREASURY_2Y": 3.93,
+      "US_TREASURY_10Y": 3.98
+    },
+    {
+      "date": "2024-10-07",
+      "US_TREASURY_3M": 4.77,
+      "US_TREASURY_2Y": 3.99,
+      "US_TREASURY_10Y": 4.03
+    },
+    {
+      "date": "2024-10-08",
+      "US_TREASURY_3M": 4.75,
+      "US_TREASURY_2Y": 3.98,
+      "US_TREASURY_10Y": 4.04
+    },
+    {
+      "date": "2024-10-09",
+      "US_TREASURY_3M": 4.75,
+      "US_TREASURY_2Y": 3.99,
+      "US_TREASURY_10Y": 4.06
+    },
+    {
+      "date": "2024-10-10",
+      "US_TREASURY_3M": 4.75,
+      "US_TREASURY_2Y": 3.98,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2024-10-11",
+      "US_TREASURY_3M": 4.73,
+      "US_TREASURY_2Y": 3.95,
+      "US_TREASURY_10Y": 4.08
+    },
+    {
+      "date": "2024-10-15",
+      "US_TREASURY_3M": 4.73,
+      "US_TREASURY_2Y": 3.95,
+      "US_TREASURY_10Y": 4.03
+    },
+    {
+      "date": "2024-10-16",
+      "US_TREASURY_3M": 4.72,
+      "US_TREASURY_2Y": 3.93,
+      "US_TREASURY_10Y": 4.02
+    },
+    {
+      "date": "2024-10-17",
+      "US_TREASURY_3M": 4.74,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2024-10-18",
+      "US_TREASURY_3M": 4.73,
+      "US_TREASURY_2Y": 3.95,
+      "US_TREASURY_10Y": 4.08
+    },
+    {
+      "date": "2024-10-21",
+      "US_TREASURY_3M": 4.73,
+      "US_TREASURY_2Y": 4.02,
+      "US_TREASURY_10Y": 4.19
+    },
+    {
+      "date": "2024-10-22",
+      "US_TREASURY_3M": 4.72,
+      "US_TREASURY_2Y": 4.03,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2024-10-23",
+      "US_TREASURY_3M": 4.73,
+      "US_TREASURY_2Y": 4.07,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2024-10-24",
+      "US_TREASURY_3M": 4.7,
+      "US_TREASURY_2Y": 4.07,
+      "US_TREASURY_10Y": 4.21
+    },
+    {
+      "date": "2024-10-25",
+      "US_TREASURY_3M": 4.73,
+      "US_TREASURY_2Y": 4.11,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2024-10-28",
+      "US_TREASURY_3M": 4.7,
+      "US_TREASURY_2Y": 4.12,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2024-10-29",
+      "US_TREASURY_3M": 4.7,
+      "US_TREASURY_2Y": 4.11,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2024-10-30",
+      "US_TREASURY_3M": 4.67,
+      "US_TREASURY_2Y": 4.15,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2024-10-31",
+      "US_TREASURY_3M": 4.64,
+      "US_TREASURY_2Y": 4.16,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2024-11-01",
+      "US_TREASURY_3M": 4.61,
+      "US_TREASURY_2Y": 4.21,
+      "US_TREASURY_10Y": 4.37
+    },
+    {
+      "date": "2024-11-04",
+      "US_TREASURY_3M": 4.65,
+      "US_TREASURY_2Y": 4.17,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2024-11-05",
+      "US_TREASURY_3M": 4.64,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2024-11-06",
+      "US_TREASURY_3M": 4.64,
+      "US_TREASURY_2Y": 4.27,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2024-11-07",
+      "US_TREASURY_3M": 4.63,
+      "US_TREASURY_2Y": 4.21,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2024-11-08",
+      "US_TREASURY_3M": 4.63,
+      "US_TREASURY_2Y": 4.26,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2024-11-12",
+      "US_TREASURY_3M": 4.63,
+      "US_TREASURY_2Y": 4.34,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2024-11-13",
+      "US_TREASURY_3M": 4.6,
+      "US_TREASURY_2Y": 4.27,
+      "US_TREASURY_10Y": 4.44
+    },
+    {
+      "date": "2024-11-14",
+      "US_TREASURY_3M": 4.61,
+      "US_TREASURY_2Y": 4.34,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2024-11-15",
+      "US_TREASURY_3M": 4.6,
+      "US_TREASURY_2Y": 4.31,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2024-11-18",
+      "US_TREASURY_3M": 4.63,
+      "US_TREASURY_2Y": 4.29,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2024-11-19",
+      "US_TREASURY_3M": 4.62,
+      "US_TREASURY_2Y": 4.27,
+      "US_TREASURY_10Y": 4.39
+    },
+    {
+      "date": "2024-11-20",
+      "US_TREASURY_3M": 4.62,
+      "US_TREASURY_2Y": 4.31,
+      "US_TREASURY_10Y": 4.41
+    },
+    {
+      "date": "2024-11-21",
+      "US_TREASURY_3M": 4.63,
+      "US_TREASURY_2Y": 4.34,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2024-11-22",
+      "US_TREASURY_3M": 4.63,
+      "US_TREASURY_2Y": 4.37,
+      "US_TREASURY_10Y": 4.41
+    },
+    {
+      "date": "2024-11-25",
+      "US_TREASURY_3M": 4.62,
+      "US_TREASURY_2Y": 4.21,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2024-11-26",
+      "US_TREASURY_3M": 4.61,
+      "US_TREASURY_2Y": 4.21,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2024-11-27",
+      "US_TREASURY_3M": 4.6,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2024-11-29",
+      "US_TREASURY_3M": 4.58,
+      "US_TREASURY_2Y": 4.13,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2024-12-02",
+      "US_TREASURY_3M": 4.51,
+      "US_TREASURY_2Y": 4.17,
+      "US_TREASURY_10Y": 4.19
+    },
+    {
+      "date": "2024-12-03",
+      "US_TREASURY_3M": 4.49,
+      "US_TREASURY_2Y": 4.17,
+      "US_TREASURY_10Y": 4.23
+    },
+    {
+      "date": "2024-12-04",
+      "US_TREASURY_3M": 4.47,
+      "US_TREASURY_2Y": 4.13,
+      "US_TREASURY_10Y": 4.19
+    },
+    {
+      "date": "2024-12-05",
+      "US_TREASURY_3M": 4.46,
+      "US_TREASURY_2Y": 4.15,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2024-12-06",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 4.1,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2024-12-09",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 4.13,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2024-12-10",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 4.15,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2024-12-11",
+      "US_TREASURY_3M": 4.38,
+      "US_TREASURY_2Y": 4.15,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2024-12-12",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.18,
+      "US_TREASURY_10Y": 4.32
+    },
+    {
+      "date": "2024-12-13",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.25,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2024-12-16",
+      "US_TREASURY_3M": 4.37,
+      "US_TREASURY_2Y": 4.25,
+      "US_TREASURY_10Y": 4.39
+    },
+    {
+      "date": "2024-12-17",
+      "US_TREASURY_3M": 4.38,
+      "US_TREASURY_2Y": 4.25,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2024-12-18",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 4.35,
+      "US_TREASURY_10Y": 4.5
+    },
+    {
+      "date": "2024-12-19",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.32,
+      "US_TREASURY_10Y": 4.57
+    },
+    {
+      "date": "2024-12-20",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.3,
+      "US_TREASURY_10Y": 4.52
+    },
+    {
+      "date": "2024-12-23",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 4.3,
+      "US_TREASURY_10Y": 4.59
+    },
+    {
+      "date": "2024-12-24",
+      "US_TREASURY_3M": 4.4,
+      "US_TREASURY_2Y": 4.29,
+      "US_TREASURY_10Y": 4.59
+    },
+    {
+      "date": "2024-12-26",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.3,
+      "US_TREASURY_10Y": 4.58
+    },
+    {
+      "date": "2024-12-27",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 4.31,
+      "US_TREASURY_10Y": 4.62
+    },
+    {
+      "date": "2024-12-30",
+      "US_TREASURY_3M": 4.37,
+      "US_TREASURY_2Y": 4.24,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2024-12-31",
+      "US_TREASURY_3M": 4.37,
+      "US_TREASURY_2Y": 4.25,
+      "US_TREASURY_10Y": 4.58
+    },
+    {
+      "date": "2025-01-02",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 4.25,
+      "US_TREASURY_10Y": 4.57
+    },
+    {
+      "date": "2025-01-03",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.28,
+      "US_TREASURY_10Y": 4.6
+    },
+    {
+      "date": "2025-01-06",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.28,
+      "US_TREASURY_10Y": 4.62
+    },
+    {
+      "date": "2025-01-07",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.3,
+      "US_TREASURY_10Y": 4.67
+    },
+    {
+      "date": "2025-01-08",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.28,
+      "US_TREASURY_10Y": 4.67
+    },
+    {
+      "date": "2025-01-09",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.27,
+      "US_TREASURY_10Y": 4.68
+    },
+    {
+      "date": "2025-01-10",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 4.4,
+      "US_TREASURY_10Y": 4.77
+    },
+    {
+      "date": "2025-01-13",
+      "US_TREASURY_3M": 4.37,
+      "US_TREASURY_2Y": 4.4,
+      "US_TREASURY_10Y": 4.79
+    },
+    {
+      "date": "2025-01-14",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 4.37,
+      "US_TREASURY_10Y": 4.78
+    },
+    {
+      "date": "2025-01-15",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.27,
+      "US_TREASURY_10Y": 4.66
+    },
+    {
+      "date": "2025-01-16",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.23,
+      "US_TREASURY_10Y": 4.61
+    },
+    {
+      "date": "2025-01-17",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.27,
+      "US_TREASURY_10Y": 4.61
+    },
+    {
+      "date": "2025-01-21",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 4.29,
+      "US_TREASURY_10Y": 4.57
+    },
+    {
+      "date": "2025-01-22",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 4.29,
+      "US_TREASURY_10Y": 4.6
+    },
+    {
+      "date": "2025-01-23",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 4.29,
+      "US_TREASURY_10Y": 4.65
+    },
+    {
+      "date": "2025-01-24",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.27,
+      "US_TREASURY_10Y": 4.63
+    },
+    {
+      "date": "2025-01-27",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 4.17,
+      "US_TREASURY_10Y": 4.53
+    },
+    {
+      "date": "2025-01-28",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2025-01-29",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 4.21,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2025-01-30",
+      "US_TREASURY_3M": 4.3,
+      "US_TREASURY_2Y": 4.18,
+      "US_TREASURY_10Y": 4.52
+    },
+    {
+      "date": "2025-01-31",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 4.22,
+      "US_TREASURY_10Y": 4.58
+    },
+    {
+      "date": "2025-02-03",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.26,
+      "US_TREASURY_10Y": 4.54
+    },
+    {
+      "date": "2025-02-04",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 4.21,
+      "US_TREASURY_10Y": 4.52
+    },
+    {
+      "date": "2025-02-05",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 4.17,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2025-02-06",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.21,
+      "US_TREASURY_10Y": 4.45
+    },
+    {
+      "date": "2025-02-07",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.29,
+      "US_TREASURY_10Y": 4.49
+    },
+    {
+      "date": "2025-02-10",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.28,
+      "US_TREASURY_10Y": 4.51
+    },
+    {
+      "date": "2025-02-11",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.29,
+      "US_TREASURY_10Y": 4.54
+    },
+    {
+      "date": "2025-02-12",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.36,
+      "US_TREASURY_10Y": 4.62
+    },
+    {
+      "date": "2025-02-13",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.31,
+      "US_TREASURY_10Y": 4.52
+    },
+    {
+      "date": "2025-02-14",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.26,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2025-02-18",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.29,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2025-02-19",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.28,
+      "US_TREASURY_10Y": 4.53
+    },
+    {
+      "date": "2025-02-20",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 4.28,
+      "US_TREASURY_10Y": 4.5
+    },
+    {
+      "date": "2025-02-21",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2025-02-24",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 4.13,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2025-02-25",
+      "US_TREASURY_3M": 4.3,
+      "US_TREASURY_2Y": 4.07,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2025-02-26",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 4.05,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2025-02-27",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 4.07,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2025-02-28",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.99,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2025-03-03",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.16
+    },
+    {
+      "date": "2025-03-04",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2025-03-05",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 3.99,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2025-03-06",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2025-03-07",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.99,
+      "US_TREASURY_10Y": 4.32
+    },
+    {
+      "date": "2025-03-10",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.89,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2025-03-11",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.94,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2025-03-12",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 4.01,
+      "US_TREASURY_10Y": 4.32
+    },
+    {
+      "date": "2025-03-13",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.94,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2025-03-14",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 4.02,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2025-03-17",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.06,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2025-03-18",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 4.04,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2025-03-19",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.99,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2025-03-20",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.95,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2025-03-21",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.94,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2025-03-24",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 4.04,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2025-03-25",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2025-03-26",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.98,
+      "US_TREASURY_10Y": 4.35
+    },
+    {
+      "date": "2025-03-27",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.97,
+      "US_TREASURY_10Y": 4.38
+    },
+    {
+      "date": "2025-03-28",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.89,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2025-03-31",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.89,
+      "US_TREASURY_10Y": 4.23
+    },
+    {
+      "date": "2025-04-01",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.87,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2025-04-02",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.91,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2025-04-03",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 3.71,
+      "US_TREASURY_10Y": 4.06
+    },
+    {
+      "date": "2025-04-04",
+      "US_TREASURY_3M": 4.28,
+      "US_TREASURY_2Y": 3.68,
+      "US_TREASURY_10Y": 4.01
+    },
+    {
+      "date": "2025-04-07",
+      "US_TREASURY_3M": 4.29,
+      "US_TREASURY_2Y": 3.73,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2025-04-08",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 3.71,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2025-04-09",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 3.91,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2025-04-10",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.84,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2025-04-11",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.48
+    },
+    {
+      "date": "2025-04-14",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.84,
+      "US_TREASURY_10Y": 4.38
+    },
+    {
+      "date": "2025-04-15",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.84,
+      "US_TREASURY_10Y": 4.35
+    },
+    {
+      "date": "2025-04-16",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.77,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2025-04-17",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.81,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2025-04-21",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.75,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2025-04-22",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.76,
+      "US_TREASURY_10Y": 4.41
+    },
+    {
+      "date": "2025-04-23",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.81,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2025-04-24",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.77,
+      "US_TREASURY_10Y": 4.32
+    },
+    {
+      "date": "2025-04-25",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.74,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2025-04-28",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.67,
+      "US_TREASURY_10Y": 4.23
+    },
+    {
+      "date": "2025-04-29",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 3.65,
+      "US_TREASURY_10Y": 4.19
+    },
+    {
+      "date": "2025-04-30",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2025-05-01",
+      "US_TREASURY_3M": 4.31,
+      "US_TREASURY_2Y": 3.7,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2025-05-02",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.83,
+      "US_TREASURY_10Y": 4.33
+    },
+    {
+      "date": "2025-05-05",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.83,
+      "US_TREASURY_10Y": 4.36
+    },
+    {
+      "date": "2025-05-06",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.78,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2025-05-07",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.78,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2025-05-08",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.9,
+      "US_TREASURY_10Y": 4.37
+    },
+    {
+      "date": "2025-05-09",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 4.37
+    },
+    {
+      "date": "2025-05-12",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.98,
+      "US_TREASURY_10Y": 4.45
+    },
+    {
+      "date": "2025-05-13",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 4.02,
+      "US_TREASURY_10Y": 4.49
+    },
+    {
+      "date": "2025-05-14",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 4.05,
+      "US_TREASURY_10Y": 4.53
+    },
+    {
+      "date": "2025-05-15",
+      "US_TREASURY_3M": 4.38,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.45
+    },
+    {
+      "date": "2025-05-16",
+      "US_TREASURY_3M": 4.37,
+      "US_TREASURY_2Y": 3.98,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2025-05-19",
+      "US_TREASURY_3M": 4.39,
+      "US_TREASURY_2Y": 3.97,
+      "US_TREASURY_10Y": 4.46
+    },
+    {
+      "date": "2025-05-20",
+      "US_TREASURY_3M": 4.38,
+      "US_TREASURY_2Y": 3.97,
+      "US_TREASURY_10Y": 4.48
+    },
+    {
+      "date": "2025-05-21",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 4,
+      "US_TREASURY_10Y": 4.58
+    },
+    {
+      "date": "2025-05-22",
+      "US_TREASURY_3M": 4.37,
+      "US_TREASURY_2Y": 4,
+      "US_TREASURY_10Y": 4.54
+    },
+    {
+      "date": "2025-05-23",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 4,
+      "US_TREASURY_10Y": 4.51
+    },
+    {
+      "date": "2025-05-27",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 3.92,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2025-05-28",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2025-05-29",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 3.92,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2025-05-30",
+      "US_TREASURY_3M": 4.36,
+      "US_TREASURY_2Y": 3.89,
+      "US_TREASURY_10Y": 4.41
+    },
+    {
+      "date": "2025-06-02",
+      "US_TREASURY_3M": 4.44,
+      "US_TREASURY_2Y": 3.94,
+      "US_TREASURY_10Y": 4.46
+    },
+    {
+      "date": "2025-06-03",
+      "US_TREASURY_3M": 4.43,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.46
+    },
+    {
+      "date": "2025-06-04",
+      "US_TREASURY_3M": 4.44,
+      "US_TREASURY_2Y": 3.87,
+      "US_TREASURY_10Y": 4.37
+    },
+    {
+      "date": "2025-06-05",
+      "US_TREASURY_3M": 4.44,
+      "US_TREASURY_2Y": 3.92,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2025-06-06",
+      "US_TREASURY_3M": 4.43,
+      "US_TREASURY_2Y": 4.04,
+      "US_TREASURY_10Y": 4.51
+    },
+    {
+      "date": "2025-06-09",
+      "US_TREASURY_3M": 4.44,
+      "US_TREASURY_2Y": 4.01,
+      "US_TREASURY_10Y": 4.49
+    },
+    {
+      "date": "2025-06-10",
+      "US_TREASURY_3M": 4.45,
+      "US_TREASURY_2Y": 4.01,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2025-06-11",
+      "US_TREASURY_3M": 4.45,
+      "US_TREASURY_2Y": 3.94,
+      "US_TREASURY_10Y": 4.41
+    },
+    {
+      "date": "2025-06-12",
+      "US_TREASURY_3M": 4.46,
+      "US_TREASURY_2Y": 3.9,
+      "US_TREASURY_10Y": 4.36
+    },
+    {
+      "date": "2025-06-13",
+      "US_TREASURY_3M": 4.45,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.41
+    },
+    {
+      "date": "2025-06-16",
+      "US_TREASURY_3M": 4.43,
+      "US_TREASURY_2Y": 3.97,
+      "US_TREASURY_10Y": 4.46
+    },
+    {
+      "date": "2025-06-17",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.94,
+      "US_TREASURY_10Y": 4.39
+    },
+    {
+      "date": "2025-06-18",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.94,
+      "US_TREASURY_10Y": 4.38
+    },
+    {
+      "date": "2025-06-20",
+      "US_TREASURY_3M": 4.39,
+      "US_TREASURY_2Y": 3.9,
+      "US_TREASURY_10Y": 4.38
+    },
+    {
+      "date": "2025-06-23",
+      "US_TREASURY_3M": 4.38,
+      "US_TREASURY_2Y": 3.84,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2025-06-24",
+      "US_TREASURY_3M": 4.38,
+      "US_TREASURY_2Y": 3.75,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2025-06-25",
+      "US_TREASURY_3M": 4.38,
+      "US_TREASURY_2Y": 3.74,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2025-06-26",
+      "US_TREASURY_3M": 4.39,
+      "US_TREASURY_2Y": 3.7,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2025-06-27",
+      "US_TREASURY_3M": 4.39,
+      "US_TREASURY_2Y": 3.73,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2025-06-30",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 3.72,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2025-07-01",
+      "US_TREASURY_3M": 4.4,
+      "US_TREASURY_2Y": 3.78,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2025-07-02",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 3.78,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2025-07-03",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 4.35
+    },
+    {
+      "date": "2025-07-07",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.9,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2025-07-08",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.9,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2025-07-09",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.86,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2025-07-10",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.86,
+      "US_TREASURY_10Y": 4.35
+    },
+    {
+      "date": "2025-07-11",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 3.9,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2025-07-14",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.9,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2025-07-15",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.95,
+      "US_TREASURY_10Y": 4.5
+    },
+    {
+      "date": "2025-07-16",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 4.46
+    },
+    {
+      "date": "2025-07-17",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 3.91,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2025-07-18",
+      "US_TREASURY_3M": 4.4,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 4.44
+    },
+    {
+      "date": "2025-07-21",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 3.85,
+      "US_TREASURY_10Y": 4.38
+    },
+    {
+      "date": "2025-07-22",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 3.83,
+      "US_TREASURY_10Y": 4.35
+    },
+    {
+      "date": "2025-07-23",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2025-07-24",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.91,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2025-07-25",
+      "US_TREASURY_3M": 4.42,
+      "US_TREASURY_2Y": 3.91,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2025-07-28",
+      "US_TREASURY_3M": 4.4,
+      "US_TREASURY_2Y": 3.91,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2025-07-29",
+      "US_TREASURY_3M": 4.4,
+      "US_TREASURY_2Y": 3.86,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2025-07-30",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 3.94,
+      "US_TREASURY_10Y": 4.38
+    },
+    {
+      "date": "2025-07-31",
+      "US_TREASURY_3M": 4.41,
+      "US_TREASURY_2Y": 3.94,
+      "US_TREASURY_10Y": 4.37
+    },
+    {
+      "date": "2025-08-01",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 3.69,
+      "US_TREASURY_10Y": 4.23
+    },
+    {
+      "date": "2025-08-04",
+      "US_TREASURY_3M": 4.35,
+      "US_TREASURY_2Y": 3.69,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2025-08-05",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.72,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2025-08-06",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.69,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2025-08-07",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.72,
+      "US_TREASURY_10Y": 4.23
+    },
+    {
+      "date": "2025-08-08",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.76,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2025-08-11",
+      "US_TREASURY_3M": 4.34,
+      "US_TREASURY_2Y": 3.76,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2025-08-12",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.72,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2025-08-13",
+      "US_TREASURY_3M": 4.29,
+      "US_TREASURY_2Y": 3.67,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2025-08-14",
+      "US_TREASURY_3M": 4.3,
+      "US_TREASURY_2Y": 3.74,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2025-08-15",
+      "US_TREASURY_3M": 4.3,
+      "US_TREASURY_2Y": 3.75,
+      "US_TREASURY_10Y": 4.33
+    },
+    {
+      "date": "2025-08-18",
+      "US_TREASURY_3M": 4.33,
+      "US_TREASURY_2Y": 3.77,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2025-08-19",
+      "US_TREASURY_3M": 4.3,
+      "US_TREASURY_2Y": 3.75,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2025-08-20",
+      "US_TREASURY_3M": 4.3,
+      "US_TREASURY_2Y": 3.74,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2025-08-21",
+      "US_TREASURY_3M": 4.32,
+      "US_TREASURY_2Y": 3.79,
+      "US_TREASURY_10Y": 4.33
+    },
+    {
+      "date": "2025-08-22",
+      "US_TREASURY_3M": 4.27,
+      "US_TREASURY_2Y": 3.68,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2025-08-25",
+      "US_TREASURY_3M": 4.29,
+      "US_TREASURY_2Y": 3.73,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2025-08-26",
+      "US_TREASURY_3M": 4.28,
+      "US_TREASURY_2Y": 3.61,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2025-08-27",
+      "US_TREASURY_3M": 4.26,
+      "US_TREASURY_2Y": 3.59,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2025-08-28",
+      "US_TREASURY_3M": 4.26,
+      "US_TREASURY_2Y": 3.62,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2025-08-29",
+      "US_TREASURY_3M": 4.23,
+      "US_TREASURY_2Y": 3.59,
+      "US_TREASURY_10Y": 4.23
+    },
+    {
+      "date": "2025-09-02",
+      "US_TREASURY_3M": 4.2,
+      "US_TREASURY_2Y": 3.66,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2025-09-03",
+      "US_TREASURY_3M": 4.18,
+      "US_TREASURY_2Y": 3.61,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2025-09-04",
+      "US_TREASURY_3M": 4.16,
+      "US_TREASURY_2Y": 3.59,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2025-09-05",
+      "US_TREASURY_3M": 4.07,
+      "US_TREASURY_2Y": 3.51,
+      "US_TREASURY_10Y": 4.1
+    },
+    {
+      "date": "2025-09-08",
+      "US_TREASURY_3M": 4.1,
+      "US_TREASURY_2Y": 3.49,
+      "US_TREASURY_10Y": 4.05
+    },
+    {
+      "date": "2025-09-09",
+      "US_TREASURY_3M": 4.1,
+      "US_TREASURY_2Y": 3.54,
+      "US_TREASURY_10Y": 4.08
+    },
+    {
+      "date": "2025-09-10",
+      "US_TREASURY_3M": 4.09,
+      "US_TREASURY_2Y": 3.54,
+      "US_TREASURY_10Y": 4.04
+    },
+    {
+      "date": "2025-09-11",
+      "US_TREASURY_3M": 4.08,
+      "US_TREASURY_2Y": 3.52,
+      "US_TREASURY_10Y": 4.01
+    },
+    {
+      "date": "2025-09-12",
+      "US_TREASURY_3M": 4.08,
+      "US_TREASURY_2Y": 3.56,
+      "US_TREASURY_10Y": 4.06
+    },
+    {
+      "date": "2025-09-15",
+      "US_TREASURY_3M": 4.06,
+      "US_TREASURY_2Y": 3.54,
+      "US_TREASURY_10Y": 4.05
+    },
+    {
+      "date": "2025-09-16",
+      "US_TREASURY_3M": 4.04,
+      "US_TREASURY_2Y": 3.51,
+      "US_TREASURY_10Y": 4.04
+    },
+    {
+      "date": "2025-09-17",
+      "US_TREASURY_3M": 4.02,
+      "US_TREASURY_2Y": 3.52,
+      "US_TREASURY_10Y": 4.06
+    },
+    {
+      "date": "2025-09-18",
+      "US_TREASURY_3M": 4.03,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.11
+    },
+    {
+      "date": "2025-09-19",
+      "US_TREASURY_3M": 4.03,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2025-09-22",
+      "US_TREASURY_3M": 4,
+      "US_TREASURY_2Y": 3.61,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2025-09-23",
+      "US_TREASURY_3M": 4,
+      "US_TREASURY_2Y": 3.53,
+      "US_TREASURY_10Y": 4.12
+    },
+    {
+      "date": "2025-09-24",
+      "US_TREASURY_3M": 4.02,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.16
+    },
+    {
+      "date": "2025-09-25",
+      "US_TREASURY_3M": 4.04,
+      "US_TREASURY_2Y": 3.64,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2025-09-26",
+      "US_TREASURY_3M": 4.02,
+      "US_TREASURY_2Y": 3.63,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2025-09-29",
+      "US_TREASURY_3M": 4.04,
+      "US_TREASURY_2Y": 3.63,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2025-09-30",
+      "US_TREASURY_3M": 4.02,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 4.16
+    },
+    {
+      "date": "2025-10-01",
+      "US_TREASURY_3M": 4.01,
+      "US_TREASURY_2Y": 3.55,
+      "US_TREASURY_10Y": 4.12
+    },
+    {
+      "date": "2025-10-02",
+      "US_TREASURY_3M": 4.02,
+      "US_TREASURY_2Y": 3.55,
+      "US_TREASURY_10Y": 4.1
+    },
+    {
+      "date": "2025-10-03",
+      "US_TREASURY_3M": 4.03,
+      "US_TREASURY_2Y": 3.58,
+      "US_TREASURY_10Y": 4.13
+    },
+    {
+      "date": "2025-10-06",
+      "US_TREASURY_3M": 4.02,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2025-10-07",
+      "US_TREASURY_3M": 4.01,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2025-10-08",
+      "US_TREASURY_3M": 4.01,
+      "US_TREASURY_2Y": 3.58,
+      "US_TREASURY_10Y": 4.13
+    },
+    {
+      "date": "2025-10-09",
+      "US_TREASURY_3M": 4.03,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2025-10-10",
+      "US_TREASURY_3M": 4.02,
+      "US_TREASURY_2Y": 3.52,
+      "US_TREASURY_10Y": 4.05
+    },
+    {
+      "date": "2025-10-14",
+      "US_TREASURY_3M": 4.02,
+      "US_TREASURY_2Y": 3.48,
+      "US_TREASURY_10Y": 4.03
+    },
+    {
+      "date": "2025-10-15",
+      "US_TREASURY_3M": 4.03,
+      "US_TREASURY_2Y": 3.5,
+      "US_TREASURY_10Y": 4.05
+    },
+    {
+      "date": "2025-10-16",
+      "US_TREASURY_3M": 4.02,
+      "US_TREASURY_2Y": 3.41,
+      "US_TREASURY_10Y": 3.99
+    },
+    {
+      "date": "2025-10-17",
+      "US_TREASURY_3M": 4,
+      "US_TREASURY_2Y": 3.46,
+      "US_TREASURY_10Y": 4.02
+    },
+    {
+      "date": "2025-10-20",
+      "US_TREASURY_3M": 3.97,
+      "US_TREASURY_2Y": 3.46,
+      "US_TREASURY_10Y": 4
+    },
+    {
+      "date": "2025-10-21",
+      "US_TREASURY_3M": 3.96,
+      "US_TREASURY_2Y": 3.45,
+      "US_TREASURY_10Y": 3.98
+    },
+    {
+      "date": "2025-10-22",
+      "US_TREASURY_3M": 3.96,
+      "US_TREASURY_2Y": 3.45,
+      "US_TREASURY_10Y": 3.97
+    },
+    {
+      "date": "2025-10-23",
+      "US_TREASURY_3M": 3.95,
+      "US_TREASURY_2Y": 3.48,
+      "US_TREASURY_10Y": 4.01
+    },
+    {
+      "date": "2025-10-24",
+      "US_TREASURY_3M": 3.93,
+      "US_TREASURY_2Y": 3.48,
+      "US_TREASURY_10Y": 4.02
+    },
+    {
+      "date": "2025-10-27",
+      "US_TREASURY_3M": 3.89,
+      "US_TREASURY_2Y": 3.48,
+      "US_TREASURY_10Y": 4.01
+    },
+    {
+      "date": "2025-10-28",
+      "US_TREASURY_3M": 3.89,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 3.99
+    },
+    {
+      "date": "2025-10-29",
+      "US_TREASURY_3M": 3.93,
+      "US_TREASURY_2Y": 3.59,
+      "US_TREASURY_10Y": 4.08
+    },
+    {
+      "date": "2025-10-30",
+      "US_TREASURY_3M": 3.92,
+      "US_TREASURY_2Y": 3.61,
+      "US_TREASURY_10Y": 4.11
+    },
+    {
+      "date": "2025-10-31",
+      "US_TREASURY_3M": 3.89,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 4.11
+    },
+    {
+      "date": "2025-11-03",
+      "US_TREASURY_3M": 3.98,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 4.13
+    },
+    {
+      "date": "2025-11-04",
+      "US_TREASURY_3M": 3.96,
+      "US_TREASURY_2Y": 3.58,
+      "US_TREASURY_10Y": 4.1
+    },
+    {
+      "date": "2025-11-05",
+      "US_TREASURY_3M": 3.96,
+      "US_TREASURY_2Y": 3.63,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2025-11-06",
+      "US_TREASURY_3M": 3.93,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.11
+    },
+    {
+      "date": "2025-11-07",
+      "US_TREASURY_3M": 3.92,
+      "US_TREASURY_2Y": 3.55,
+      "US_TREASURY_10Y": 4.11
+    },
+    {
+      "date": "2025-11-10",
+      "US_TREASURY_3M": 3.95,
+      "US_TREASURY_2Y": 3.58,
+      "US_TREASURY_10Y": 4.13
+    },
+    {
+      "date": "2025-11-12",
+      "US_TREASURY_3M": 3.95,
+      "US_TREASURY_2Y": 3.56,
+      "US_TREASURY_10Y": 4.08
+    },
+    {
+      "date": "2025-11-13",
+      "US_TREASURY_3M": 3.96,
+      "US_TREASURY_2Y": 3.58,
+      "US_TREASURY_10Y": 4.11
+    },
+    {
+      "date": "2025-11-14",
+      "US_TREASURY_3M": 3.95,
+      "US_TREASURY_2Y": 3.62,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2025-11-17",
+      "US_TREASURY_3M": 3.97,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 4.13
+    },
+    {
+      "date": "2025-11-18",
+      "US_TREASURY_3M": 3.94,
+      "US_TREASURY_2Y": 3.58,
+      "US_TREASURY_10Y": 4.12
+    },
+    {
+      "date": "2025-11-19",
+      "US_TREASURY_3M": 3.95,
+      "US_TREASURY_2Y": 3.58,
+      "US_TREASURY_10Y": 4.13
+    },
+    {
+      "date": "2025-11-20",
+      "US_TREASURY_3M": 3.94,
+      "US_TREASURY_2Y": 3.55,
+      "US_TREASURY_10Y": 4.1
+    },
+    {
+      "date": "2025-11-21",
+      "US_TREASURY_3M": 3.9,
+      "US_TREASURY_2Y": 3.51,
+      "US_TREASURY_10Y": 4.06
+    },
+    {
+      "date": "2025-11-24",
+      "US_TREASURY_3M": 3.91,
+      "US_TREASURY_2Y": 3.46,
+      "US_TREASURY_10Y": 4.04
+    },
+    {
+      "date": "2025-11-25",
+      "US_TREASURY_3M": 3.9,
+      "US_TREASURY_2Y": 3.43,
+      "US_TREASURY_10Y": 4.01
+    },
+    {
+      "date": "2025-11-26",
+      "US_TREASURY_3M": 3.92,
+      "US_TREASURY_2Y": 3.45,
+      "US_TREASURY_10Y": 4
+    },
+    {
+      "date": "2025-11-28",
+      "US_TREASURY_3M": 3.88,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.02
+    },
+    {
+      "date": "2025-12-01",
+      "US_TREASURY_3M": 3.81,
+      "US_TREASURY_2Y": 3.54,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2025-12-02",
+      "US_TREASURY_3M": 3.77,
+      "US_TREASURY_2Y": 3.51,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2025-12-03",
+      "US_TREASURY_3M": 3.72,
+      "US_TREASURY_2Y": 3.49,
+      "US_TREASURY_10Y": 4.06
+    },
+    {
+      "date": "2025-12-04",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.52,
+      "US_TREASURY_10Y": 4.11
+    },
+    {
+      "date": "2025-12-05",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.56,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2025-12-08",
+      "US_TREASURY_3M": 3.73,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2025-12-09",
+      "US_TREASURY_3M": 3.73,
+      "US_TREASURY_2Y": 3.61,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2025-12-10",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.54,
+      "US_TREASURY_10Y": 4.13
+    },
+    {
+      "date": "2025-12-11",
+      "US_TREASURY_3M": 3.66,
+      "US_TREASURY_2Y": 3.52,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2025-12-12",
+      "US_TREASURY_3M": 3.63,
+      "US_TREASURY_2Y": 3.52,
+      "US_TREASURY_10Y": 4.19
+    },
+    {
+      "date": "2025-12-15",
+      "US_TREASURY_3M": 3.65,
+      "US_TREASURY_2Y": 3.51,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2025-12-16",
+      "US_TREASURY_3M": 3.64,
+      "US_TREASURY_2Y": 3.48,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2025-12-17",
+      "US_TREASURY_3M": 3.64,
+      "US_TREASURY_2Y": 3.49,
+      "US_TREASURY_10Y": 4.16
+    },
+    {
+      "date": "2025-12-18",
+      "US_TREASURY_3M": 3.62,
+      "US_TREASURY_2Y": 3.46,
+      "US_TREASURY_10Y": 4.12
+    },
+    {
+      "date": "2025-12-19",
+      "US_TREASURY_3M": 3.62,
+      "US_TREASURY_2Y": 3.48,
+      "US_TREASURY_10Y": 4.16
+    },
+    {
+      "date": "2025-12-22",
+      "US_TREASURY_3M": 3.64,
+      "US_TREASURY_2Y": 3.44,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2025-12-23",
+      "US_TREASURY_3M": 3.65,
+      "US_TREASURY_2Y": 3.48,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2025-12-24",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2025-12-26",
+      "US_TREASURY_3M": 3.64,
+      "US_TREASURY_2Y": 3.46,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2025-12-29",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.45,
+      "US_TREASURY_10Y": 4.12
+    },
+    {
+      "date": "2025-12-30",
+      "US_TREASURY_3M": 3.65,
+      "US_TREASURY_2Y": 3.45,
+      "US_TREASURY_10Y": 4.14
+    },
+    {
+      "date": "2025-12-31",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2026-01-02",
+      "US_TREASURY_3M": 3.65,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.19
+    },
+    {
+      "date": "2026-01-05",
+      "US_TREASURY_3M": 3.64,
+      "US_TREASURY_2Y": 3.46,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2026-01-06",
+      "US_TREASURY_3M": 3.63,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2026-01-07",
+      "US_TREASURY_3M": 3.62,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2026-01-08",
+      "US_TREASURY_3M": 3.62,
+      "US_TREASURY_2Y": 3.49,
+      "US_TREASURY_10Y": 4.19
+    },
+    {
+      "date": "2026-01-09",
+      "US_TREASURY_3M": 3.62,
+      "US_TREASURY_2Y": 3.54,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2026-01-12",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.54,
+      "US_TREASURY_10Y": 4.19
+    },
+    {
+      "date": "2026-01-13",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.53,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2026-01-14",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.51,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2026-01-15",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.56,
+      "US_TREASURY_10Y": 4.17
+    },
+    {
+      "date": "2026-01-16",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.59,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2026-01-20",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2026-01-21",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2026-01-22",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.61,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2026-01-23",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.6,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2026-01-26",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.56,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2026-01-27",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.53,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2026-01-28",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.56,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2026-01-29",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.53,
+      "US_TREASURY_10Y": 4.24
+    },
+    {
+      "date": "2026-01-30",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.52,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2026-02-02",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2026-02-03",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2026-02-04",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2026-02-05",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.21
+    },
+    {
+      "date": "2026-02-06",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.5,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2026-02-09",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.48,
+      "US_TREASURY_10Y": 4.22
+    },
+    {
+      "date": "2026-02-10",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.45,
+      "US_TREASURY_10Y": 4.16
+    },
+    {
+      "date": "2026-02-11",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.52,
+      "US_TREASURY_10Y": 4.18
+    },
+    {
+      "date": "2026-02-12",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2026-02-13",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.4,
+      "US_TREASURY_10Y": 4.04
+    },
+    {
+      "date": "2026-02-17",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.43,
+      "US_TREASURY_10Y": 4.05
+    },
+    {
+      "date": "2026-02-18",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2026-02-19",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.08
+    },
+    {
+      "date": "2026-02-20",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.48,
+      "US_TREASURY_10Y": 4.08
+    },
+    {
+      "date": "2026-02-23",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.43,
+      "US_TREASURY_10Y": 4.03
+    },
+    {
+      "date": "2026-02-24",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.43,
+      "US_TREASURY_10Y": 4.04
+    },
+    {
+      "date": "2026-02-25",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.45,
+      "US_TREASURY_10Y": 4.05
+    },
+    {
+      "date": "2026-02-26",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.42,
+      "US_TREASURY_10Y": 4.02
+    },
+    {
+      "date": "2026-02-27",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 3.38,
+      "US_TREASURY_10Y": 3.97
+    },
+    {
+      "date": "2026-03-02",
+      "US_TREASURY_3M": 3.72,
+      "US_TREASURY_2Y": 3.47,
+      "US_TREASURY_10Y": 4.05
+    },
+    {
+      "date": "2026-03-03",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.51,
+      "US_TREASURY_10Y": 4.06
+    },
+    {
+      "date": "2026-03-04",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.54,
+      "US_TREASURY_10Y": 4.09
+    },
+    {
+      "date": "2026-03-05",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.13
+    },
+    {
+      "date": "2026-03-06",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.56,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2026-03-09",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.56,
+      "US_TREASURY_10Y": 4.12
+    },
+    {
+      "date": "2026-03-10",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.57,
+      "US_TREASURY_10Y": 4.15
+    },
+    {
+      "date": "2026-03-11",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.64,
+      "US_TREASURY_10Y": 4.21
+    },
+    {
+      "date": "2026-03-12",
+      "US_TREASURY_3M": 3.72,
+      "US_TREASURY_2Y": 3.76,
+      "US_TREASURY_10Y": 4.27
+    },
+    {
+      "date": "2026-03-13",
+      "US_TREASURY_3M": 3.72,
+      "US_TREASURY_2Y": 3.73,
+      "US_TREASURY_10Y": 4.28
+    },
+    {
+      "date": "2026-03-16",
+      "US_TREASURY_3M": 3.72,
+      "US_TREASURY_2Y": 3.68,
+      "US_TREASURY_10Y": 4.23
+    },
+    {
+      "date": "2026-03-17",
+      "US_TREASURY_3M": 3.72,
+      "US_TREASURY_2Y": 3.68,
+      "US_TREASURY_10Y": 4.2
+    },
+    {
+      "date": "2026-03-18",
+      "US_TREASURY_3M": 3.73,
+      "US_TREASURY_2Y": 3.76,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2026-03-19",
+      "US_TREASURY_3M": 3.73,
+      "US_TREASURY_2Y": 3.79,
+      "US_TREASURY_10Y": 4.25
+    },
+    {
+      "date": "2026-03-20",
+      "US_TREASURY_3M": 3.74,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 4.39
+    },
+    {
+      "date": "2026-03-23",
+      "US_TREASURY_3M": 3.74,
+      "US_TREASURY_2Y": 3.83,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2026-03-24",
+      "US_TREASURY_3M": 3.74,
+      "US_TREASURY_2Y": 3.9,
+      "US_TREASURY_10Y": 4.39
+    },
+    {
+      "date": "2026-03-25",
+      "US_TREASURY_3M": 3.73,
+      "US_TREASURY_2Y": 3.84,
+      "US_TREASURY_10Y": 4.33
+    },
+    {
+      "date": "2026-03-26",
+      "US_TREASURY_3M": 3.73,
+      "US_TREASURY_2Y": 3.96,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2026-03-27",
+      "US_TREASURY_3M": 3.73,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 4.44
+    },
+    {
+      "date": "2026-03-30",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.82,
+      "US_TREASURY_10Y": 4.35
+    },
+    {
+      "date": "2026-03-31",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.79,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2026-04-01",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.81,
+      "US_TREASURY_10Y": 4.33
+    },
+    {
+      "date": "2026-04-02",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.79,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2026-04-03",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.84,
+      "US_TREASURY_10Y": 4.35
+    },
+    {
+      "date": "2026-04-06",
+      "US_TREASURY_3M": 3.72,
+      "US_TREASURY_2Y": 3.84,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2026-04-07",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.81,
+      "US_TREASURY_10Y": 4.33
+    },
+    {
+      "date": "2026-04-08",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.79,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2026-04-09",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.78,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2026-04-10",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.81,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2026-04-13",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.78,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2026-04-14",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.76,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2026-04-15",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.76,
+      "US_TREASURY_10Y": 4.29
+    },
+    {
+      "date": "2026-04-16",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.78,
+      "US_TREASURY_10Y": 4.32
+    },
+    {
+      "date": "2026-04-17",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.71,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2026-04-20",
+      "US_TREASURY_3M": 3.71,
+      "US_TREASURY_2Y": 3.72,
+      "US_TREASURY_10Y": 4.26
+    },
+    {
+      "date": "2026-04-21",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.78,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2026-04-22",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.79,
+      "US_TREASURY_10Y": 4.3
+    },
+    {
+      "date": "2026-04-23",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.83,
+      "US_TREASURY_10Y": 4.34
+    },
+    {
+      "date": "2026-04-24",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.78,
+      "US_TREASURY_10Y": 4.31
+    },
+    {
+      "date": "2026-04-27",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.78,
+      "US_TREASURY_10Y": 4.35
+    },
+    {
+      "date": "2026-04-28",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.84,
+      "US_TREASURY_10Y": 4.36
+    },
+    {
+      "date": "2026-04-29",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.92,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2026-04-30",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2026-05-01",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 3.88,
+      "US_TREASURY_10Y": 4.39
+    },
+    {
+      "date": "2026-05-04",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.95,
+      "US_TREASURY_10Y": 4.45
+    },
+    {
+      "date": "2026-05-05",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.93,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2026-05-06",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.87,
+      "US_TREASURY_10Y": 4.36
+    },
+    {
+      "date": "2026-05-07",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.92,
+      "US_TREASURY_10Y": 4.41
+    },
+    {
+      "date": "2026-05-08",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.9,
+      "US_TREASURY_10Y": 4.38
+    },
+    {
+      "date": "2026-05-11",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 3.95,
+      "US_TREASURY_10Y": 4.42
+    },
+    {
+      "date": "2026-05-12",
+      "US_TREASURY_3M": 3.7,
+      "US_TREASURY_2Y": 4,
+      "US_TREASURY_10Y": 4.46
+    },
+    {
+      "date": "2026-05-13",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.98,
+      "US_TREASURY_10Y": 4.46
+    },
+    {
+      "date": "2026-05-14",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 4,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2026-05-15",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 4.09,
+      "US_TREASURY_10Y": 4.59
+    },
+    {
+      "date": "2026-05-18",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 4.07,
+      "US_TREASURY_10Y": 4.61
+    },
+    {
+      "date": "2026-05-19",
+      "US_TREASURY_3M": 3.67,
+      "US_TREASURY_2Y": 4.13,
+      "US_TREASURY_10Y": 4.67
+    },
+    {
+      "date": "2026-05-20",
+      "US_TREASURY_3M": 3.65,
+      "US_TREASURY_2Y": 4.04,
+      "US_TREASURY_10Y": 4.57
+    },
+    {
+      "date": "2026-05-21",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 4.08,
+      "US_TREASURY_10Y": 4.57
+    },
+    {
+      "date": "2026-05-22",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 4.13,
+      "US_TREASURY_10Y": 4.56
+    },
+    {
+      "date": "2026-05-26",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 4.01,
+      "US_TREASURY_10Y": 4.5
+    },
+    {
+      "date": "2026-05-27",
+      "US_TREASURY_3M": 3.68,
+      "US_TREASURY_2Y": 4,
+      "US_TREASURY_10Y": 4.48
+    },
+    {
+      "date": "2026-05-28",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.99,
+      "US_TREASURY_10Y": 4.45
+    },
+    {
+      "date": "2026-05-29",
+      "US_TREASURY_3M": 3.69,
+      "US_TREASURY_2Y": 3.98,
+      "US_TREASURY_10Y": 4.45
+    },
+    {
+      "date": "2026-06-01",
+      "US_TREASURY_3M": 3.78,
+      "US_TREASURY_2Y": 4.05,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2026-06-02",
+      "US_TREASURY_3M": 3.77,
+      "US_TREASURY_2Y": 4.05,
+      "US_TREASURY_10Y": 4.46
+    },
+    {
+      "date": "2026-06-03",
+      "US_TREASURY_3M": 3.78,
+      "US_TREASURY_2Y": 4.08,
+      "US_TREASURY_10Y": 4.49
+    },
+    {
+      "date": "2026-06-04",
+      "US_TREASURY_3M": 3.78,
+      "US_TREASURY_2Y": 4.05,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2026-06-05",
+      "US_TREASURY_3M": 3.78,
+      "US_TREASURY_2Y": 4.17,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2026-06-08",
+      "US_TREASURY_3M": 3.8,
+      "US_TREASURY_2Y": 4.15,
+      "US_TREASURY_10Y": 4.56
+    },
+    {
+      "date": "2026-06-09",
+      "US_TREASURY_3M": 3.79,
+      "US_TREASURY_2Y": 4.13,
+      "US_TREASURY_10Y": 4.53
+    },
+    {
+      "date": "2026-06-10",
+      "US_TREASURY_3M": 3.79,
+      "US_TREASURY_2Y": 4.13,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2026-06-11",
+      "US_TREASURY_3M": 3.78,
+      "US_TREASURY_2Y": 4.05,
+      "US_TREASURY_10Y": 4.45
+    },
+    {
+      "date": "2026-06-12",
+      "US_TREASURY_3M": 3.78,
+      "US_TREASURY_2Y": 4.09,
+      "US_TREASURY_10Y": 4.48
+    },
+    {
+      "date": "2026-06-15",
+      "US_TREASURY_3M": 3.79,
+      "US_TREASURY_2Y": 4.07,
+      "US_TREASURY_10Y": 4.47
+    },
+    {
+      "date": "2026-06-16",
+      "US_TREASURY_3M": 3.79,
+      "US_TREASURY_2Y": 4.05,
+      "US_TREASURY_10Y": 4.43
+    },
+    {
+      "date": "2026-06-17",
+      "US_TREASURY_3M": 3.83,
+      "US_TREASURY_2Y": 4.2,
+      "US_TREASURY_10Y": 4.49
+    },
+    {
+      "date": "2026-06-18",
+      "US_TREASURY_3M": 3.83,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.46
+    },
+    {
+      "date": "2026-06-22",
+      "US_TREASURY_3M": 3.85,
+      "US_TREASURY_2Y": 4.24,
+      "US_TREASURY_10Y": 4.51
+    },
+    {
+      "date": "2026-06-23",
+      "US_TREASURY_3M": 3.85,
+      "US_TREASURY_2Y": 4.16,
+      "US_TREASURY_10Y": 4.5
+    },
+    {
+      "date": "2026-06-24",
+      "US_TREASURY_3M": 3.85,
+      "US_TREASURY_2Y": 4.11,
+      "US_TREASURY_10Y": 4.41
+    },
+    {
+      "date": "2026-06-25",
+      "US_TREASURY_3M": 3.84,
+      "US_TREASURY_2Y": 4.09,
+      "US_TREASURY_10Y": 4.4
+    },
+    {
+      "date": "2026-06-26",
+      "US_TREASURY_3M": 3.83,
+      "US_TREASURY_2Y": 4.07,
+      "US_TREASURY_10Y": 4.38
+    },
+    {
+      "date": "2026-06-29",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.1,
+      "US_TREASURY_10Y": 4.38
+    },
+    {
+      "date": "2026-06-30",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.14,
+      "US_TREASURY_10Y": 4.44
+    },
+    {
+      "date": "2026-07-01",
+      "US_TREASURY_3M": 3.85,
+      "US_TREASURY_2Y": 4.17,
+      "US_TREASURY_10Y": 4.48
+    },
+    {
+      "date": "2026-07-02",
+      "US_TREASURY_3M": 3.82,
+      "US_TREASURY_2Y": 4.14,
+      "US_TREASURY_10Y": 4.49
+    },
+    {
+      "date": "2026-07-06",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.13,
+      "US_TREASURY_10Y": 4.48
+    },
+    {
+      "date": "2026-07-07",
+      "US_TREASURY_3M": 3.86,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2026-07-08",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.21,
+      "US_TREASURY_10Y": 4.56
+    },
+    {
+      "date": "2026-07-09",
+      "US_TREASURY_3M": 3.83,
+      "US_TREASURY_2Y": 4.16,
+      "US_TREASURY_10Y": 4.54
+    },
+    {
+      "date": "2026-07-10",
+      "US_TREASURY_3M": 3.85,
+      "US_TREASURY_2Y": 4.21,
+      "US_TREASURY_10Y": 4.56
+    },
+    {
+      "date": "2026-07-13",
+      "US_TREASURY_3M": 3.89,
+      "US_TREASURY_2Y": 4.26,
+      "US_TREASURY_10Y": 4.62
+    },
+    {
+      "date": "2026-07-14",
+      "US_TREASURY_3M": 3.84,
+      "US_TREASURY_2Y": 4.18,
+      "US_TREASURY_10Y": 4.58
+    },
+    {
+      "date": "2026-07-15",
+      "US_TREASURY_3M": 3.83,
+      "US_TREASURY_2Y": 4.13,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2026-07-16",
+      "US_TREASURY_3M": 3.84,
+      "US_TREASURY_2Y": 4.16,
+      "US_TREASURY_10Y": 4.57
+    },
+    {
+      "date": "2026-07-17",
+      "US_TREASURY_3M": 3.85,
+      "US_TREASURY_2Y": 4.18,
+      "US_TREASURY_10Y": 4.55
+    },
+    {
+      "date": "2026-07-20",
+      "US_TREASURY_3M": 3.86,
+      "US_TREASURY_2Y": 4.21,
+      "US_TREASURY_10Y": 4.6
+    },
+    {
+      "date": "2026-07-21",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.26,
+      "US_TREASURY_10Y": 4.63
+    },
+    {
+      "date": "2026-07-22",
+      "US_TREASURY_3M": 3.89,
+      "US_TREASURY_2Y": 4.31,
+      "US_TREASURY_10Y": 4.67
+    },
+    {
+      "date": "2026-07-23",
+      "US_TREASURY_3M": 3.95,
+      "US_TREASURY_2Y": 4.37,
+      "US_TREASURY_10Y": 4.71
+    },
+    {
+      "date": "2026-07-24",
+      "US_TREASURY_3M": 3.96,
+      "US_TREASURY_2Y": 4.33,
+      "US_TREASURY_10Y": 4.69
+    },
+    {
+      "date": "2026-07-27",
+      "US_TREASURY_3M": 3.96,
+      "US_TREASURY_2Y": 4.31,
+      "US_TREASURY_10Y": 4.65
+    },
+    {
+      "date": "2026-07-28",
+      "US_TREASURY_3M": 3.9,
+      "US_TREASURY_2Y": 4.26,
+      "US_TREASURY_10Y": 4.61
+    },
+    {
+      "date": "2026-07-29",
+      "US_TREASURY_3M": 3.83,
+      "US_TREASURY_2Y": 4.22,
+      "US_TREASURY_10Y": 4.67
+    },
+    {
+      "date": "2026-07-30",
+      "US_TREASURY_3M": 3.82,
+      "US_TREASURY_2Y": 4.23,
+      "US_TREASURY_10Y": 4.68
+    },
+    {
+      "date": "2026-07-31",
+      "US_TREASURY_3M": 3.83,
+      "US_TREASURY_2Y": 4.28,
+      "US_TREASURY_10Y": 4.75
+    },
+    {
+      "date": "2026-08-03",
+      "US_TREASURY_3M": 3.91,
+      "US_TREASURY_2Y": 4.25,
+      "US_TREASURY_10Y": 4.7
+    },
+    {
+      "date": "2026-08-04",
+      "US_TREASURY_3M": 3.89,
+      "US_TREASURY_2Y": 4.2,
+      "US_TREASURY_10Y": 4.63
+    },
+    {
+      "date": "2026-08-05",
+      "US_TREASURY_3M": 3.89,
+      "US_TREASURY_2Y": 4.18,
+      "US_TREASURY_10Y": 4.63
+    },
+    {
+      "date": "2026-08-06",
+      "US_TREASURY_3M": 3.9,
+      "US_TREASURY_2Y": 4.25,
+      "US_TREASURY_10Y": 4.69
+    },
+    {
+      "date": "2026-08-07",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.65
+    },
+    {
+      "date": "2026-08-10",
+      "US_TREASURY_3M": 3.89,
+      "US_TREASURY_2Y": 4.25,
+      "US_TREASURY_10Y": 4.72
+    },
+    {
+      "date": "2026-08-11",
+      "US_TREASURY_3M": 3.89,
+      "US_TREASURY_2Y": 4.22,
+      "US_TREASURY_10Y": 4.7
+    },
+    {
+      "date": "2026-08-12",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.2,
+      "US_TREASURY_10Y": 4.68
+    },
+    {
+      "date": "2026-08-13",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.15,
+      "US_TREASURY_10Y": 4.63
+    },
+    {
+      "date": "2026-08-14",
+      "US_TREASURY_3M": 3.86,
+      "US_TREASURY_2Y": 4.17,
+      "US_TREASURY_10Y": 4.68
+    },
+    {
+      "date": "2026-08-17",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.72
+    },
+    {
+      "date": "2026-08-18",
+      "US_TREASURY_3M": 3.86,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.71
+    },
+    {
+      "date": "2026-08-19",
+      "US_TREASURY_3M": 3.86,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.65
+    },
+    {
+      "date": "2026-08-20",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.69
+    },
+    {
+      "date": "2026-08-21",
+      "US_TREASURY_3M": 3.88,
+      "US_TREASURY_2Y": 4.24,
+      "US_TREASURY_10Y": 4.74
+    },
+    {
+      "date": "2026-08-24",
+      "US_TREASURY_3M": 3.87,
+      "US_TREASURY_2Y": 4.24,
+      "US_TREASURY_10Y": 4.7
+    },
+    {
+      "date": "2026-08-25",
+      "US_TREASURY_3M": 3.86,
+      "US_TREASURY_2Y": 4.17,
+      "US_TREASURY_10Y": 4.64
+    },
+    {
+      "date": "2026-08-26",
+      "US_TREASURY_3M": 3.85,
+      "US_TREASURY_2Y": 4.19,
+      "US_TREASURY_10Y": 4.66
+    },
+    {
+      "date": "2026-08-27",
+      "US_TREASURY_3M": 3.84,
+      "US_TREASURY_2Y": 4.2,
+      "US_TREASURY_10Y": 4.67
+    },
+    {
+      "date": "2026-08-28",
+      "US_TREASURY_3M": 3.9,
+      "US_TREASURY_2Y": 4.34,
+      "US_TREASURY_10Y": 4.73
+    },
+    {
+      "date": "2026-08-31",
+      "US_TREASURY_3M": 3.91,
+      "US_TREASURY_2Y": 4.34,
+      "US_TREASURY_10Y": 4.75
+    },
+    {
+      "date": "2026-09-01",
+      "US_TREASURY_3M": 3.92,
+      "US_TREASURY_2Y": 4.39,
+      "US_TREASURY_10Y": 4.79
+    },
+    {
+      "date": "2026-09-02",
+      "US_TREASURY_3M": 3.92,
+      "US_TREASURY_2Y": 4.39,
+      "US_TREASURY_10Y": 4.79
+    },
+    {
+      "date": "2026-09-03",
+      "US_TREASURY_3M": 3.89,
+      "US_TREASURY_2Y": 4.34,
+      "US_TREASURY_10Y": 4.77
+    },
+    {
+      "date": "2026-09-04",
+      "US_TREASURY_3M": 3.91,
+      "US_TREASURY_2Y": 4.37,
+      "US_TREASURY_10Y": 4.78
+    },
+    {
+      "date": "2026-09-08",
+      "US_TREASURY_3M": 3.94,
+      "US_TREASURY_2Y": 4.39,
+      "US_TREASURY_10Y": 4.8
+    },
+    {
+      "date": "2026-09-09",
+      "US_TREASURY_3M": 3.95,
+      "US_TREASURY_2Y": 4.43,
+      "US_TREASURY_10Y": 4.83
+    },
+    {
+      "date": "2026-09-10",
+      "US_TREASURY_3M": 4,
+      "US_TREASURY_2Y": 4.56,
+      "US_TREASURY_10Y": 4.95
+    },
+    {
+      "date": "2026-09-11",
+      "US_TREASURY_3M": 4.07,
+      "US_TREASURY_2Y": 4.63,
+      "US_TREASURY_10Y": 4.96
+    },
+    {
+      "date": "2026-09-14",
+      "US_TREASURY_3M": 4.11,
+      "US_TREASURY_2Y": 4.65,
+      "US_TREASURY_10Y": 4.97
+    },
+    {
+      "date": "2026-09-15",
+      "US_TREASURY_3M": 4.11,
+      "US_TREASURY_2Y": 4.67,
+      "US_TREASURY_10Y": 5
+    },
+    {
+      "date": "2026-09-16",
+      "US_TREASURY_3M": 4.14,
+      "US_TREASURY_2Y": 4.74,
+      "US_TREASURY_10Y": 5.01
+    },
+    {
+      "date": "2026-09-17",
+      "US_TREASURY_3M": 4.12,
+      "US_TREASURY_2Y": 4.67,
+      "US_TREASURY_10Y": 4.94
+    },
+    {
+      "date": "2026-09-18",
+      "US_TREASURY_3M": 4.14,
+      "US_TREASURY_2Y": 4.76,
+      "US_TREASURY_10Y": 5.01
+    },
+    {
+      "date": "2026-09-21",
+      "US_TREASURY_3M": 4.17,
+      "US_TREASURY_2Y": 4.76,
+      "US_TREASURY_10Y": 4.96
+    },
+    {
+      "date": "2026-09-22",
+      "US_TREASURY_3M": 4.16,
+      "US_TREASURY_2Y": 4.71,
+      "US_TREASURY_10Y": 4.96
+    },
+    {
+      "date": "2026-09-23",
+      "US_TREASURY_3M": 4.19,
+      "US_TREASURY_2Y": 4.85,
+      "US_TREASURY_10Y": 5.11
+    },
+    {
+      "date": "2026-09-24",
+      "US_TREASURY_3M": 4.24,
+      "US_TREASURY_2Y": 4.87,
+      "US_TREASURY_10Y": 5.18
+    },
+    {
+      "date": "2026-09-25",
+      "US_TREASURY_3M": 4.24,
+      "US_TREASURY_2Y": 4.81,
+      "US_TREASURY_10Y": 5.17
+    },
+    {
+      "date": "2026-09-28",
+      "US_TREASURY_3M": 4.28,
+      "US_TREASURY_2Y": 4.92,
+      "US_TREASURY_10Y": 5.24
+    },
+    {
+      "date": "2026-09-29",
+      "US_TREASURY_3M": 4.25,
+      "US_TREASURY_2Y": 4.89,
+      "US_TREASURY_10Y": 5.26
+    },
+    {
+      "date": "2026-09-30",
+      "US_TREASURY_3M": 4.2,
+      "US_TREASURY_2Y": 4.88,
+      "US_TREASURY_10Y": 5.29
+    },
+    {
+      "date": "2026-10-01",
+      "US_TREASURY_3M": 4.17,
+      "US_TREASURY_2Y": 4.78,
+      "US_TREASURY_10Y": 5.24
+    },
+    {
+      "date": "2026-10-02",
+      "US_TREASURY_3M": 4.19,
+      "US_TREASURY_2Y": 4.83,
+      "US_TREASURY_10Y": 5.28
+    },
+    {
+      "date": "2026-10-05",
+      "US_TREASURY_3M": 4.22,
+      "US_TREASURY_2Y": 4.84,
+      "US_TREASURY_10Y": 5.31
+    },
+    {
+      "date": "2026-10-06",
+      "US_TREASURY_3M": 4.21,
+      "US_TREASURY_2Y": 4.79,
+      "US_TREASURY_10Y": 5.27
+    },
+    {
+      "date": "2026-10-07",
+      "US_TREASURY_3M": 4.22,
+      "US_TREASURY_2Y": 4.77,
+      "US_TREASURY_10Y": 5.28
+    },
+    {
+      "date": "2026-10-08",
+      "US_TREASURY_3M": 4.23,
+      "US_TREASURY_2Y": 4.75,
+      "US_TREASURY_10Y": 5.22
+    },
+    {
+      "date": "2026-10-09",
+      "US_TREASURY_3M": 4.25,
+      "US_TREASURY_2Y": 4.8,
+      "US_TREASURY_10Y": 5.24
+    },
+    {
+      "date": "2026-10-13",
+      "US_TREASURY_3M": 4.26,
+      "US_TREASURY_2Y": 4.79,
+      "US_TREASURY_10Y": 5.21
+    },
+    {
+      "date": "2026-10-14",
+      "US_TREASURY_3M": 4.28,
+      "US_TREASURY_2Y": 4.82,
+      "US_TREASURY_10Y": 5.19
+    },
+    {
+      "date": "2026-10-15",
+      "US_TREASURY_3M": 4.28,
+      "US_TREASURY_2Y": 4.77,
+      "US_TREASURY_10Y": 5.1
+    },
+    {
+      "date": "2026-10-16",
+      "US_TREASURY_3M": 4.26,
+      "US_TREASURY_2Y": 4.74,
+      "US_TREASURY_10Y": 5.09
+    },
+    {
+      "date": "2026-10-19",
+      "US_TREASURY_3M": 4.27,
+      "US_TREASURY_2Y": 4.77,
+      "US_TREASURY_10Y": 5.15
+    },
+    {
+      "date": "2026-10-20",
+      "US_TREASURY_3M": 4.26,
+      "US_TREASURY_2Y": 4.79,
+      "US_TREASURY_10Y": 5.12
+    },
+    {
+      "date": "2026-10-21",
+      "US_TREASURY_3M": 4.25,
+      "US_TREASURY_2Y": 4.81,
+      "US_TREASURY_10Y": 5.13
+    },
+    {
+      "date": "2026-10-22",
+      "US_TREASURY_3M": 4.22,
+      "US_TREASURY_2Y": 4.65,
+      "US_TREASURY_10Y": 4.96
+    },
+    {
+      "date": "2026-10-23",
+      "US_TREASURY_3M": 4.22,
+      "US_TREASURY_2Y": 4.69,
+      "US_TREASURY_10Y": 5
+    },
+    {
+      "date": "2026-10-26",
+      "US_TREASURY_3M": 4.22,
+      "US_TREASURY_2Y": 4.68,
+      "US_TREASURY_10Y": 5
+    },
+    {
+      "date": "2026-10-27",
+      "US_TREASURY_3M": 4.22,
+      "US_TREASURY_2Y": 4.7,
+      "US_TREASURY_10Y": 4.99
+    },
+    {
+      "date": "2026-10-28",
+      "US_TREASURY_3M": 4.18,
+      "US_TREASURY_2Y": 4.67,
+      "US_TREASURY_10Y": 5.05
+    },
+    {
+      "date": "2026-10-29",
+      "US_TREASURY_3M": 4.18,
+      "US_TREASURY_2Y": 4.61,
+      "US_TREASURY_10Y": 4.98
+    }
+  ]
+}

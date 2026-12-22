@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-RES-040-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Blackboards_%E2%80%93_UNM_Astrophysics.JPG",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Blackboards_%E2%80%93_UNM_Astrophysics.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Blackboards – UNM Astrophysics.JPG",
+  "institution": "Wikimedia Commons",
+  "author": "Anthony J. Bentley",
+  "credit": "Own work",
+  "dateCreated": "2011-03-30 08:39:02",
+  "description": "A classroom in the University of New Mexico’s Department of Physics and Astronomy.",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "d35cb82387e1aaa96fdec77a25993ed2da1d3efd75e3405c891e92af4a0f294f",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "d35cb82387e1aaa96fdec77a25993ed2da1d3efd75e3405c891e92af4a0f294f",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}
