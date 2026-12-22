@@ -9,27 +9,15 @@ summary: "Electricity is hard to store cheaply, so prices reflect instantaneous 
 
 Electricity is hard to store cheaply, so prices reflect instantaneous supply, demand and grid constraints, allowing peak–off-peak spreads and curtailment at the same time. This article explains fixed-price PPAs, contracts for difference and renewable structures, and their effects on cash flow and basis risk.
 
-This article builds the discussion around Power Purchase Agreement, Electricity Hedging and Peak–Off-Peak Spread. Wholesale power prices reflect marginal plant cost, fuel prices, load and transmission congestion; renewables have low marginal cost and can depress spot prices when wind and solar are strong, creating price cannibalisation that weakens investment payback. [1][2]
-
-Putting the three on one concept map avoids replacing analysis with a slogan. Power Purchase Agreement answers what object, scope and measurement convention are being discussed; Electricity Hedging explains through which mechanism conditions affect outcomes; Peak–Off-Peak Spread reminds the reader to check the institutional, sample and time conditions under which a conclusion holds. This is a mechanism article: it explains core concepts and shows how to separate primary evidence, measurement conventions and the author’s inference rather than offering context-free conclusions.
-
-A useful reading routine records factual claims, conditional inferences and teaching calculations in three separate columns. Factual claims should rest on a registered authoritative source or primary institutional document; conditional inferences should state the period, population and definition; teaching calculations only demonstrate substitution and comparison, not official statistics, realised returns or forecasts. This separation also helps locate which paragraph needs updating when data are revised or institutions change.
+The analysis connects Power Purchase Agreement, Electricity Hedging and Peak–Off-Peak Spread. Wholesale power prices reflect marginal plant cost, fuel prices, load and transmission congestion; renewables have low marginal cost and can depress spot prices when wind and solar are strong, creating price cannibalisation that weakens investment payback. [1][2]
 
 ## Intuition
 
-Think of Power Purchase Agreement as the legend on a map: it does not replace the roads, but it determines how distance and direction are read. Electricity Hedging resembles the rules connecting roads, shaping how a change travels from one node to the next; Peak–Off-Peak Spread is like a road-condition warning that says when a route remains usable. For “Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables”, separating object, mechanism and constraint is more useful than memorising one conclusion.
-
-In everyday debate people often treat things that happen together as cause and effect. A useful intuitive guardrail is to ask three questions: first, what changed, when and under which definition; second, whether an observable behaviour or price channel links the change to the result; third, whether the result would appear even if that channel did not operate. [1][3]
-
-The analogy does not make institutional detail irrelevant. On the contrary, the map’s boundaries, scale and date affect conclusions; likewise, the legal, incentive, information and enforcement differences inside Peak–Off-Peak Spread require primary-source checking. The formal section turns the intuition into a testable relation, and the worked example shows how numbers enter it.
+Electricity cannot be stockpiled like coal; once generated it must be used immediately, so spot prices vary sharply by hour. Solar and wind push daytime prices down while evening peaks push them up, which creates the peak-valley spread. Retailers lock prices through long-term power-purchase agreements, but if customers concentrate their use in cheap hours the contract carries basis risk.
 
 ## Formal expression
 
-To make the logic auditable, write the core relationship as a conditional expression: $R = B(1+r)$, where $B$ is the base state, $r$ the relative change and $R$ the resulting value. In the teaching example, the low scenario is 86, the base is 100, the high scenario is 114 and the stress scenario is 68, all in index points. The numbers only show how to substitute, compare and recompute; they are not measured data.
-
-Structurally, Power Purchase Agreement corresponds to variable definition and measurement, Electricity Hedging to the transmission from conditions to outcomes, and Peak–Off-Peak Spread to the domain, boundary and error sources. When reading “Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables”, record the numerator and denominator, nominal versus real values, stocks versus flows, sample period and comparison base. If one of these changes, two similar-looking numbers can mean different things.
-
-Distinguish accounting identities from behavioural causation. An identity shows how variables are defined, such as a gap and percentage calculated from a base and an outcome; a causal claim requires ruling out simultaneous shocks, reverse causation and selection. Keeping the two separate avoids both substituting a formula for evidence and dismissing a conditional mechanism simply because other factors exist. The registered sources [1][2][3][4][5] support definitions, mechanisms or institutional background, with their division of labour shown in the final table.
+Writing the relation as a conditional function gives Basis risk = F(Power spot price, Peak-valley spread, PPA structure; other conditions). Comparative statics depend on the marginal response at each link; the teaching scenarios in the worked example (Baseload fixed price/Baseline/Contract for difference/High curtailment: 74/68/92/48 power-sales revenue index points) only illustrate this relation and are not measured data.
 
 ## Conditions
 
@@ -37,24 +25,20 @@ Electricity market design, subsidies and grid rules vary by region; dispatch pri
 
 PPAs allocate long-term price risk between developers and offtakers: fixed-price contracts transfer spot risk but leave volume, availability and settlement basis; contracts for difference settle against a reference price, and term, settlement point and credit support determine real protection. [2][3]
 
-The statements above hold only where definitions agree, units agree and the sample covers the target object. If coverage, base period, policy rules or market structure change, direct comparison mistakes a definitional difference for behavioural change. When conditions fail, downgrade a definite claim to a conditional statement saying for which definition, period and population it holds, add a comparison, robustness check or new verifiable material, and label inferences beyond registered sources as hypotheses to test.
-
-External validity also needs checking. Before moving a relation observed in one sample or period to another country, group or institutional setting, compare whether the key variables remain in the same range, whether enforcement and incentives are comparable, and whether data collection definitions match. With spillovers, general-equilibrium effects or long-run adaptation, the local estimate may no longer apply, so report alternative specifications and boundary conditions instead of presenting the result as a universal law.
-
 ## Worked example
 
-Use the same teaching assumptions: base 100, low 86, high 114 and stress 68, in index points. Check that these numbers match figures 1, 2 and 3, then recompute: the high-minus-base gap is 114 − 100 = 14 index points, and the percentage change is (14 ÷ 100) × 100% = 14.0%; the stress-minus-base gap is 68 − 100 = -32 index points, and the percentage change is (-32 ÷ 100) × 100% = -32.0%.
+Electricity is costly to store, so prices reflect instantaneous supply, demand and network constraints. A fixed-price baseload PPA scores 74 on a power-sales revenue index, the baseline 68, a contract for difference hedges part of spot volatility and scores 92, and high wind and solar output with curtailment lowers captured prices and cuts the index to 48. PPAs reduce price risk but leave basis, shape and settlement risk.
 
-| Scenario | Value (index points) | Difference vs base | Percent vs base |
+| Scenario | Value (power-sales revenue index points) | Difference vs baseline | Percent vs baseline |
 | --- | --- | --- | --- |
-| Low | 86 | -14 | -14.0% |
-| Base | 100 | 0 | 0.0% |
-| High | 114 | 14 | 14.0% |
-| Stress | 68 | -32 | -32.0% |
+| Baseload fixed price | 74 | +6 | 8.8% |
+| Baseline | 68 | 0 | 0.0% |
+| Contract for difference | 92 | +24 | 35.3% |
+| High curtailment | 48 | -20 | -29.4% |
 
-The point is not memorising four results but seeing why each step is set up: $B$ is the base, $r$ the relative change and $R$ the result. For “Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables”, 86, 114 and 68 are teaching assumptions used to display deviations; read together with the mechanism chain in figure 1 and the scenario comparison in figure 2, they help check whether definitions agree, whether the direction is plausible and which intermediate links need separate empirical evidence.
+Taking Baseline (68 power-sales revenue index points) as the baseline, Contract for difference is 92: the difference is 92 − 68 = +24 (power-sales revenue index points), or (+24 ÷ 68) × 100% = 35.3%; High curtailment is 48, a difference of 48 − 68 = -20 (power-sales revenue index points), or (-20 ÷ 68) × 100% = -29.4%. Analyse PPAs through baseload, peak-valley shape and renewable capture prices; a fixed price does not remove all risk, and settlement rules determine who bears the remaining basis risk.
 
-If the assumptions are replaced in a research note, state the source, unit and period of the new numbers first, then recompute gaps and percentages. Do not label the stress scenario as a forecast or an official scenario: it only demonstrates sensitivity. When comparing data from two sources, align definitions, base periods and currencies and record revision vintages; otherwise a gap may reflect statistical treatment more than economic mechanism.
+The table for "Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables" recomputes teaching assumptions in power-sales revenue index points to show how definitions, units and the baseline shape comparisons; the values are not measured data, official statistics or forecasts.
 
 ## Common misreadings
 
@@ -62,96 +46,126 @@ Treating the annual average power price as the whole revenue story, or assuming 
 
 Storage and flexible demand can capture peak–off-peak spreads but face round-trip efficiency, lifetime and capacity degradation; grid connection, ancillary services and capacity payments change project returns, so hedging must use hourly profiles rather than annual averages. [4][5]
 
-Common misreadings also include treating correlation as causation, nominal changes as real changes, teaching examples as measured data, or ignoring that a source supports only what it explicitly states. [1][5] The fix is not more assertions but separating layers of evidence: what the source directly states, what the formula assumes, what the teaching example demonstrates and what the author infers. For Power Purchase Agreement, Electricity Hedging and Peak–Off-Peak Spread, if these layers are mixed, separate them first; if sources cover definitions but not current data, add verifiable material instead of hiding the gap in complex wording.
-
-When reviewing “Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables”, turn each step into a checkable question: does the definition match a registered source? What are the unit, base period and denominator? Which link in the mechanism is only the author’s inference? Would the conclusion hold under another sample, period or institutional setting? Registered sources can be updated or revised, so keep access dates and versions; judgements beyond the five registered sources should be stated as hypotheses rather than hidden behind “research shows”.
-
 ## Related
 
-- Prerequisite and related reading: MKT-001 (Assets and Instruments).
+- Prerequisite: MKT-001 (Assets and Instruments); related reading: MKT-013 (Crude Oil and Refined Products); MKT-014 (Natural Gas and Electricity Markets).
 
 ## Figures
 
-The three figures check the mechanism, comparison and numeric review in this article; all numbers are one set of teaching assumptions, not measured data.
+The three figures show the mechanism chain, scenario comparison and numeric review for "Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables"; figures 2 and 3 use one set of teaching assumptions in power-sales revenue index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="mkt-099-en-1-title mkt-099-en-1-desc" viewBox="0 0 460 280" width="100%">
     <title id="mkt-099-en-1-title">Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables Figure 1</title>
-    <desc id="mkt-099-en-1-desc">Figure 1: Mechanism chain (Power Purchase Agreement–Electricity Hedging–Peak–Off-Peak Spread). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <rect x="14" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.23"/><text x="60" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Power P…</text><text x="60" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">Start 86</text>
-    <line x1="106" y1="123" x2="136" y2="123" stroke="var(--muted)" stroke-width="2"/>
-    <rect x="136" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.40"/><text x="182" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Electri…</text><text x="182" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">Mechanism 100</text>
-    <line x1="228" y1="123" x2="258" y2="123" stroke="var(--muted)" stroke-width="2"/>
-    <rect x="258" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.58"/><text x="304" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Peak–Of…</text><text x="304" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">Transmission 114</text>
-    <line x1="350" y1="123" x2="374" y2="123" stroke="var(--muted)" stroke-width="2"/>
-    <rect x="374" y="92" width="72" height="62" rx="8" fill="var(--border)" opacity="0.55"/><text x="410" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Outcome</text><text x="410" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">68</text>
-    <text x="230" y="196" font-size="10" text-anchor="middle" fill="var(--muted)" font-family="inherit">Power Pu… → Electric… → Peak–Off…</text>
-    <text x="230" y="232" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">All values are one teaching assumption, not measured data</text>
+    <desc id="mkt-099-en-1-desc">Figure 1 shows the mechanism chain in &quot;Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables&quot;: Power spot price, Peak-valley spread, PPA structure, Basis risk; conceptual only, with no numeric values.</desc>
+    <rect x="8" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.23"/>
+    <text x="58" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Power spot</text>
+    <text x="58" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">price</text>
+    <text x="58" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Input</text>
+    <line x1="108" y1="123" x2="120" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="120" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.40"/>
+    <text x="170" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Peak-valley</text>
+    <text x="170" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">spread</text>
+    <text x="170" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Link</text>
+    <line x1="220" y1="123" x2="232" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="232" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.58"/>
+    <text x="282" y="120" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">PPA structure</text>
+    <text x="282" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Constraint</text>
+    <line x1="332" y1="123" x2="344" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="344" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.55"/>
+    <text x="394" y="120" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Basis risk</text>
+    <text x="394" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Outcome</text>
+    <text x="230" y="198" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">Power spot → Peak-valley → PPA structure → Basis risk</text>
+    <text x="230" y="232" font-size="9.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Schematic: mechanism analysis; no empirical values</text>
   </svg>
-  <figcaption>Figure 1: Mechanism chain (Power Purchase Agreement–Electricity Hedging–Peak–Off-Peak Spread). Unit: index points; sample: teaching example; source: article example and registered source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 1: Mechanism-chain schematic starting from &quot;Power spot price&quot;. Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 <figure>
   <svg role="img" aria-labelledby="mkt-099-en-2-title mkt-099-en-2-desc" viewBox="0 0 460 280" width="100%">
     <title id="mkt-099-en-2-title">Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables Figure 2</title>
-    <desc id="mkt-099-en-2-desc">Figure 2: Scenario comparison (low, base, high and stress). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <text x="24" y="80" font-size="10" fill="var(--text)" font-family="inherit">Low 86</text><rect x="140" y="68" width="150" height="18" rx="4" fill="var(--accent)" opacity="0.35"/><text x="298" y="82" font-size="10" fill="var(--muted)" font-family="inherit">86 index points</text>
-    <text x="24" y="124" font-size="10" fill="var(--text)" font-family="inherit">Base 100</text><rect x="140" y="112" width="176" height="18" rx="4" fill="var(--accent)" opacity="0.50"/><text x="324" y="126" font-size="10" fill="var(--muted)" font-family="inherit">100 index points</text>
-    <text x="24" y="168" font-size="10" fill="var(--text)" font-family="inherit">High 114</text><rect x="140" y="156" width="200" height="18" rx="4" fill="var(--accent)" opacity="0.65"/><text x="348" y="170" font-size="10" fill="var(--muted)" font-family="inherit">114 index points</text>
-    <text x="24" y="212" font-size="10" fill="var(--text)" font-family="inherit">Stress 68</text><rect x="140" y="200" width="124" height="18" rx="4" fill="var(--accent)" opacity="0.80"/><text x="272" y="214" font-size="10" fill="var(--muted)" font-family="inherit">68 index points</text>
-    <text x="230" y="258" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">Reading order: base, deviation, then stress</text>
+    <desc id="mkt-099-en-2-desc">Figure 2 compares teaching-example scenarios for &quot;Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables&quot;: Baseload fixed price 74, Baseline 68, Contract for difference 92, High curtailment 48, in power-sales revenue index points; values are teaching assumptions.</desc>
+    <text x="12" y="81" font-size="8.2" fill="var(--text)" font-family="inherit">Baseload fixed price</text>
+    <rect x="180" y="68" width="137" height="18" rx="4" fill="var(--accent)" opacity="0.35"/>
+    <text x="323" y="81" font-size="8.5" fill="var(--muted)" font-family="inherit">74</text>
+    <text x="12" y="125" font-size="8.2" fill="var(--text)" font-family="inherit">Baseline</text>
+    <rect x="180" y="112" width="126" height="18" rx="4" fill="var(--accent)" opacity="0.49"/>
+    <text x="312" y="125" font-size="8.5" fill="var(--muted)" font-family="inherit">68</text>
+    <text x="12" y="169" font-size="8.2" fill="var(--text)" font-family="inherit">Contract for</text>
+    <rect x="180" y="156" width="170" height="18" rx="4" fill="var(--accent)" opacity="0.63"/>
+    <text x="356" y="169" font-size="8.5" fill="var(--muted)" font-family="inherit">92</text>
+    <text x="12" y="213" font-size="8.2" fill="var(--text)" font-family="inherit">High curtailment</text>
+    <rect x="180" y="200" width="89" height="18" rx="4" fill="var(--accent)" opacity="0.77"/>
+    <text x="275" y="213" font-size="8.5" fill="var(--muted)" font-family="inherit">48</text>
+    <text x="230" y="258" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Reading order: baseline, deviations, then stress</text>
   </svg>
-  <figcaption>Figure 2: Scenario comparison (low, base, high and stress), comparing relative changes under alternative assumptions. Unit: index points; sample: teaching example; source: article example and registered source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 2: Scenario comparison for the teaching example (74 / 68 / 92 / 48). Unit: power-sales revenue index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
 </figure>
 
 <figure>
   <svg role="img" aria-labelledby="mkt-099-en-3-title mkt-099-en-3-desc" viewBox="0 0 460 280" width="100%">
     <title id="mkt-099-en-3-title">Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables Figure 3</title>
-    <desc id="mkt-099-en-3-desc">Figure 3: Numeric review of the teaching example (four scenarios). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <line x1="34" y1="218" x2="426" y2="218" stroke="var(--border)" stroke-width="1"/><rect x="58" y="135" width="52" height="83" rx="4" fill="var(--accent)" opacity="0.55"/><text x="84" y="128" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">86</text><text x="84" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Low 86</text><rect x="150" y="121" width="52" height="97" rx="4" fill="var(--accent)" opacity="0.65"/><text x="176" y="114" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">100</text><text x="176" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Base 100</text><rect x="242" y="108" width="52" height="110" rx="4" fill="var(--accent)" opacity="0.75"/><text x="268" y="101" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">114</text><text x="268" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">High 114</text><rect x="334" y="152" width="52" height="66" rx="4" fill="var(--accent)" opacity="0.85"/><text x="360" y="145" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">68</text><text x="360" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Stress 68</text><text x="230" y="266" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Check order: definition → unit → scenario → source</text>
+    <desc id="mkt-099-en-3-desc">Figure 3 reviews four teaching-example scenarios for &quot;Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables&quot;: Baseload fixed price 74, Baseline 68, Contract for difference 92, High curtailment 48, baseline 68, in power-sales revenue index points.</desc>
+    <line x1="28" y1="220" x2="438" y2="220" stroke="var(--border)" stroke-width="1"/>
+    <rect x="40" y="109" width="56" height="111" rx="4" fill="var(--accent)" opacity="0.5"/>
+    <text x="68" y="102" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">74</text>
+    <text x="68" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseload</text>
+    <text x="68" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">fixed</text>
+    <rect x="145" y="125" width="56" height="95" rx="4" fill="var(--accent)" opacity="0.62"/>
+    <text x="173" y="118" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">68</text>
+    <text x="173" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline</text>
+    <rect x="250" y="60" width="56" height="160" rx="4" fill="var(--accent)" opacity="0.74"/>
+    <text x="278" y="53" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">92</text>
+    <text x="278" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Contract</text>
+    <text x="278" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">for</text>
+    <rect x="355" y="180" width="56" height="40" rx="4" fill="var(--accent)" opacity="0.86"/>
+    <text x="383" y="173" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">48</text>
+    <text x="383" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">High</text>
+    <text x="383" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">curtailment</text>
+    <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 68; verification only, not a forecast</text>
   </svg>
-  <figcaption>Figure 3: Numeric review of the teaching example (four scenarios), checking base, gaps and percentages. Unit: index points; sample: teaching example; source: article example and registered source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 3: Numeric review of the teaching example (baseline 68). Unit: power-sales revenue index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
 </figure>
 
 ## Exercises
 
-1. **Concept check.** Define Power Purchase Agreement and Electricity Hedging in two sentences each and explain why the article adds Peak–Off-Peak Spread as a boundary condition.
-2. **Mechanism chain.** Write the chain from condition to outcome through Power Purchase Agreement, Electricity Hedging and Peak–Off-Peak Spread in four steps, and add one falsification condition that would break the chain.
-3. **Numeric recomputation (high case).** The teaching example gives base 100, low 86, high 114 and stress 68 (unit: index points). Compute the high-minus-base gap and percentage change to one decimal place, and explain whether it can be called measured growth.
-4. **Numeric recomputation (stress case).** Compute the gap and ratio between stress 68 and low 86 to two decimals, then compute the stress percentage change versus base to one decimal place.
-5. **Role of a source.** What role does source [1], EIA energy data, play in this article? Can it alone establish every causal or historical judgement?
-6. **Figure check.** Compare 86, 100, 114 and 68 in figures 2 and 3, state their evidence type and correct the claim that the stress scenario is a forecast.
-7. **Definition checklist.** Which four pieces of measurement information are needed to audit any key number here? State one evidence limitation made explicit in the article.
-8. **Alternative explanations.** For Electricity Hedging, list two alternative explanations that could remove or reverse the apparent relation, and give one testable implication for each.
-9. **Paired reading.** When reading this article beside MKT-001, if one uses nominal values and the other real values, what conversion is required before comparison, and why is direct comparison misleading?
-10. **Transport boundary.** Before moving the conclusion on Peak–Off-Peak Spread to another institutional setting, which three conditions should be checked? Rewrite the original claim as one conditional hypothesis.
-11. **Review workflow.** Design a minimal four-step workflow from primary material to figures and tables for this article, and identify the step where a teaching example is most easily mislabelled as measured data.
+1. **Condition versus conclusion.** The article writes the link from "Power spot price" to "Basis risk" as a conditional chain. If someone sees improvement in "Power spot price" and concludes that "Basis risk" must rise, which two intermediate links are being ignored? Explain using the article's definitions.
+2. **Mechanism chain across scenarios.** Compare "Baseload fixed price" with "Contract for difference": how do Peak-valley spread and PPA structure change, and how do those changes push Basis risk to different levels? Answer in four steps and give one condition that would break the chain.
+3. **Numeric recomputation (Contract for difference).** The worked example gives Baseload fixed price 74, Baseline 68, Contract for difference 92 and High curtailment 48 (unit: power-sales revenue index points). Compute the gap and percentage change of Contract for difference versus the baseline to one decimal place, and state the evidential status of these numbers.
+4. **Numeric recomputation (High curtailment).** Compute the gap and ratio between High curtailment 48 and Baseload fixed price 74 (ratio to two decimals), then compute the percentage change of High curtailment versus baseline 68 (one decimal place). Why is High curtailment not necessarily the lowest value?
+5. **Role of source [1].** Source [1] is "EIA energy data" (EIA). What kind of claim about "Power spot price" or "Peak-valley spread" can it help verify, and why can it not establish the whole causal chain by itself?
+6. **Figure check.** Figures 2 and 3 both display 74, 68, 92 and 48 (Baseload fixed price, Baseline, Contract for difference, High curtailment; unit: power-sales revenue index points). What type of evidence are these numbers? If a report says the High curtailment scenario is a forecast, how should it be corrected?
+7. **Measurement checklist.** If someone wants to reproduce table 1's four scenarios with new data, which four pieces of measurement information must be recorded? State one evidential limitation the article already makes explicit.
+8. **Alternative explanations.** The article's core judgement is: "Analyse PPAs through baseload, peak-valley shape and renewable capture prices; a fixed price does not remove all risk, and settlement rules determine who bears the remaining basis risk." Propose two alternative explanations that could weaken or reverse this judgement, each with one testable implication.
+9. **Paired reading.** This article's related reading includes MKT-013 ("Crude Oil and Refined Products"). Which two measurement conventions must be aligned before comparing the two pieces, and which link of the "Peak-valley spread → PPA structure" chain may be missing in the other topic?
+10. **Transfer boundary.** Before moving the conclusion about "Basis risk" to another country, industry or period, which three conditions should be checked? Rewrite the core judgement "Analyse PPAs through baseload, peak-valley shape and renewable capture prices; a fixed price does not remove all risk, and settlement rules determine who bears the remaining basis risk." as one conditional, testable hypothesis.
+11. **Review workflow.** A colleague wants to cite the numbers in figure 2 and table 1 in a research memo. Design a four-step review workflow and identify where the teaching scenario High curtailment (48 power-sales revenue index points) is most likely to be mislabelled as measured data.
 
 ## Answers and scoring guide
 
-1. **Model answer:** Power Purchase Agreement sets object and definition, Electricity Hedging links conditions to outcomes and Peak–Off-Peak Spread limits the domain; they are not interchangeable (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-2. **Model answer:** a condition changes through Electricity Hedging, altering incentives, prices or information, producing a directional outcome bounded by Peak–Off-Peak Spread; the falsifier should name which link can fail (5 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-3. **Model answer:** gap 114 − 100 = 14 index points; percentage (14 ÷ 100) × 100% = 14.0%. This is a teaching assumption, not measured growth (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-4. **Model answer:** gap 68 − 86 = -18 index points; ratio 68 ÷ 86 ≈ 0.79; percentage versus base (68 − 100) ÷ 100 × 100% = -32.0% (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-5. **Model answer:** source [1] is used to check definitions, measurement conventions or institutional background; it cannot alone prove every causal or historical claim, which needs primary data, counterfactuals and cross-sources (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-6. **Model answer:** the numbers in figures 2 and 3 are one set of teaching assumptions in index points, not official statistics or forecasts; describe them as stress-scenario teaching assumptions with unit and base (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-7. **Model answer:** unit (index points), denominator or base (100), time range and frequency, and coverage; the article explicitly limits the numbers to a teaching assumption (5 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-8. **Model answer:** alternatives include definition change, sample selection or reverse causation; each needs a testable implication such as differences shrinking after harmonising definitions or becoming unstable under an external shock (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-9. **Model answer:** convert nominal values into real values with the same price index or a common base period, and name the index and base; direct comparison mistakes price changes for quantity differences (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-10. **Model answer:** check information availability, comparability of incentives and constraints, and legal or institutional enforcement, then rewrite as “under … conditions, it may …” (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-11. **Model answer:** minimal workflow: source and claim → definition, unit and denominator → recompute four scenarios → compare captions and source table → record versions; captions and body labels are most error-prone (5 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
+1. **Model answer:** That conclusion does not follow directly. The chain is "Power spot price" → "Peak-valley spread" → "PPA structure" → "Basis risk"; unless "Peak-valley spread" or "PPA structure" also changes, improvement at the start does not pass through to the outcome. **Scoring guide:** Accurate concept and complete chain (2 points); names the missing links (1 point); precise, non-absolute wording (1 point). **Common mistake:** Treating improvement in the first indicator as proof of the final outcome while skipping the intermediate links.
+2. **Model answer:** Under "Baseload fixed price", the combination of Peak-valley spread and PPA structure leaves Basis risk at 74 (power-sales revenue index points); under "Contract for difference" both improve and Basis risk reaches 92. The chain breaks if Peak-valley spread is offset by an external institutional or price shock, or if PPA structure cannot adjust. **Scoring guide:** Complete four-link transmission (2 points); compares the two scenarios (1 point); gives a plausible break condition (1 point). **Common mistake:** Writing only that one scenario is worse and the other better, without explaining how the effect travels.
+3. **Model answer:** Gap 92 − 68 = +24 (power-sales revenue index points); percentage change (+24 ÷ 68) × 100% = 35.3%. This is a recomputation under teaching assumptions, not measured growth or a forecast. **Scoring guide:** Correct gap (1 point); correct percentage and denominator (1 point); identifies teaching-assumption status (1 point); unit and baseline clear (1 point). **Common mistake:** Using the wrong denominator for percentage change, or presenting the teaching value as measured data.
+4. **Model answer:** Gap 48 − 74 = -26 (power-sales revenue index points); ratio 48 ÷ 74 ≈ 0.65; versus baseline (48 − 68) ÷ 68 × 100% = -29.4%. High curtailment (48) is above the lowest Baseload fixed price (74); "stress" describes the shock direction, not a guaranteed lowest rank. **Scoring guide:** Correct gap and ratio (2 points); correct percentage versus baseline (1 point); explains label-versus-value distinction (1 point). **Common mistake:** Assuming the stress scenario must have the lowest number, or confusing a ratio with a percentage.
+5. **Model answer:** Source [1] can check definitions, measurement conventions or institutional background tied to "Power spot price" and "Peak-valley spread". As a registered source it does not warrant every inference in the article: it cannot alone establish the causal chain from "PPA structure" to "Basis risk", and the teaching value 68 is not attributed to it. **Scoring guide:** Specific verification role (2 points); notes limits for the causal chain (1 point); separates source from teaching example (1 point). **Common mistake:** Treating the source as backing every conclusion, or attributing the teaching numbers to it.
+6. **Model answer:** They are a numeric recomputation under one set of teaching assumptions: figure 2 compares scenarios and figure 3 checks deviations around baseline 68. They are not official statistics or forecasts. Rewrite the claim as a teaching scenario in power-sales revenue index points with High curtailment set to 48, and note that it is not measured data. **Scoring guide:** Identifies teaching-assumption status (2 points); corrects the forecast claim (1 point); gives unit or baseline (1 point). **Common mistake:** Describing the numbers in figures 2 and 3 as official statistics or future forecasts.
+7. **Model answer:** Record: (i) the definition of Basis risk; (ii) the unit (power-sales revenue index points) and baseline scenario (Baseline = 68); (iii) the four scenario labels and values (Baseload fixed price, Baseline, Contract for difference, High curtailment); and (iv) the status of the data as teaching assumptions, not measured or official statistics. The article states these values only illustrate definitions, units and comparisons, not real outcomes. **Scoring guide:** Four items including unit and baseline (3 points); accurate statement of the evidential limitation (1 point). **Common mistake:** Copying the four numbers without recording the unit, baseline and scenario definitions.
+8. **Model answer:** One rival explanation is an external shock outside "Power spot price" that moves both "Peak-valley spread" and "Basis risk", making correlation look like causation; another is a change in sample coverage or measurement conventions that distorts "PPA structure". Testable implications: after controlling for the external shock or using a consistent definition, the difference in Basis risk should shrink; a replication on independent data should show the same sign. **Scoring guide:** Two specific alternative explanations (2 points); one testable implication for each (2 points). **Common mistake:** Repeating the article conclusion without offering a rival mechanism that data could refute.
+9. **Model answer:** Align conceptual definitions and measurement conventions first, then the time period (including nominal versus real terms, currency and units). Check whether the other topic actually contains the "Peak-valley spread" and "PPA structure" transmission links; if a link is missing or defined differently, compare the two only side by side and do not transfer the power-sales revenue index points numbers directly. **Scoring guide:** Names two measurement conventions (2 points); identifies the missing link or mechanism difference (2 points). **Common mistake:** Comparing the two articles’ numbers directly without checking definitions, periods and units.
+10. **Model answer:** Check (i) whether "Peak-valley spread" operates in the same way in the target setting; (ii) whether the constraints or costs behind "PPA structure" are comparable; and (iii) whether the measurement convention and baseline (68) for power-sales revenue index points are consistent. Conditional hypothesis: if these three conditions hold, then "Analyse PPAs through baseload, peak-valley shape and renewable capture prices; a fixed price does not remove all risk, and settlement rules determine who bears the remaining basis risk."; if any fails, the conclusion must be retested. **Scoring guide:** Three specific conditions (2 points); correct conditional hypothesis (2 points). **Common mistake:** Presenting the conclusion as an unconditional law, or saying only that the setting differs without naming the link.
+11. **Model answer:** Steps: (i) match sources [1]–[5] to the claims they support; (ii) confirm the unit (power-sales revenue index points), baseline (Baseline = 68) and four scenario labels; (iii) independently recompute gaps and percentages (e.g. 92 − 68 = +24, 35.3%); (iv) check captions, summary and source-limit notes, and record the version. The final step is most error-prone: diagrams and teaching examples get rewritten as measured data or forecasts. **Scoring guide:** Complete four-step workflow (3 points); identifies the error-prone step and why (1 point). **Common mistake:** Skipping recomputation or adding captions and source limits last, letting teaching numbers pass as measured data.
 
 ## Source-to-claim map
 
 | Source | Main claims it supports |
 | --- | --- |
-| [1] EIA energy data（EIA） | Used to check the definition, convention or institutional background for claim 1; not an endorsement of every conclusion in the article. |
-| [2] Basics of Futures Trading（CFTC） | Used to check the definition, convention or institutional background for claim 2; not an endorsement of every conclusion in the article. |
-| [3] OECD data（OECD） | Used to check the definition, convention or institutional background for claim 3; not an endorsement of every conclusion in the article. |
-| [4] Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e) — World Development Indicators（World Bank） | Used to check the definition, convention or institutional background for claim 4; not an endorsement of every conclusion in the article. |
-| [5] Back to Basics: Economic Concepts Explained（IMF） | Used to check the definition, convention or institutional background for claim 5; not an endorsement of every conclusion in the article. |
+| [1] EIA energy data (EIA) | checks definitions, conventions or institutional background for "Power spot price" and "Peak-valley spread"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [2] Basics of Futures Trading (CFTC) | checks institutional facts and measurement conventions behind "Peak-valley spread" that bound the mechanism; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [3] OECD data (OECD) | checks evidence or measurement conventions linking "PPA structure" to "Basis risk"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [4] Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e) — World Development Indicators (World Bank) | offers alternative explanations, cross-case context or background for "Basis risk"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [5] Back to Basics: Economic Concepts Explained (IMF) | adds research background and further-reading leads on "Power spot price"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
 
-The sources are used only for the definitions, conventions and background they cover; teaching examples and author inference are labelled separately and not attributed to any source.
+For "Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables", the sources are used only for the definitions, conventions and background they cover; teaching examples and author inference are labelled separately and not attributed to any source.
 
 ## Archival and documentary photographs
 

@@ -9,27 +9,15 @@ summary: "Banks fund long-lived assets with short-term deposits, so ordinary mat
 
 Banks fund long-lived assets with short-term deposits, so ordinary maturity transformation rests on confidence and liquidity buffers. This article separates insolvency from liquidity mismatch, explains why runs can be self-fulfilling, how digital banking accelerates withdrawals, and where public liquidity and deposit insurance stop.
 
-This article builds the discussion around Liquidity Risk, Deposit Runs and Fire-Sale Discount. Demand deposits withdrawable at par and illiquid long-term loans create structural mismatch; when enough depositors withdraw at once, even a bank with adequate long-run asset value may be forced to sell assets or fail to pay immediately. [1][2]
-
-Putting the three on one concept map avoids replacing analysis with a slogan. Liquidity Risk answers what object, scope and measurement convention are being discussed; Deposit Runs explains through which mechanism conditions affect outcomes; Fire-Sale Discount reminds the reader to check the institutional, sample and time conditions under which a conclusion holds. This is a mechanism article: it explains core concepts and shows how to separate primary evidence, measurement conventions and the author’s inference rather than offering context-free conclusions.
-
-A useful reading routine records factual claims, conditional inferences and teaching calculations in three separate columns. Factual claims should rest on a registered authoritative source or primary institutional document; conditional inferences should state the period, population and definition; teaching calculations only demonstrate substitution and comparison, not official statistics, realised returns or forecasts. This separation also helps locate which paragraph needs updating when data are revised or institutions change.
+The analysis connects Liquidity Risk, Deposit Runs and Fire-Sale Discount. Demand deposits withdrawable at par and illiquid long-term loans create structural mismatch; when enough depositors withdraw at once, even a bank with adequate long-run asset value may be forced to sell assets or fail to pay immediately. [1][2]
 
 ## Intuition
 
-Think of Liquidity Risk as the legend on a map: it does not replace the roads, but it determines how distance and direction are read. Deposit Runs resembles the rules connecting roads, shaping how a change travels from one node to the next; Fire-Sale Discount is like a road-condition warning that says when a route remains usable. For “Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support”, separating object, mechanism and constraint is more useful than memorising one conclusion.
-
-In everyday debate people often treat things that happen together as cause and effect. A useful intuitive guardrail is to ask three questions: first, what changed, when and under which definition; second, whether an observable behaviour or price channel links the change to the result; third, whether the result would appear even if that channel did not operate. [1][3]
-
-The analogy does not make institutional detail irrelevant. On the contrary, the map’s boundaries, scale and date affect conclusions; likewise, the legal, incentive, information and enforcement differences inside Fire-Sale Discount require primary-source checking. The formal section turns the intuition into a testable relation, and the worked example shows how numbers enter it.
+Banks fund long-term loans with short-term deposits; in normal times only a few depositors withdraw each day, so the mismatch is manageable. Once a rumour triggers a confidence shock, everyone arrives at once and the bank must sell assets at fire-sale prices, so even a solvent institution can fail. Deposit insurance and high-quality liquidity buffers exist to stop this self-fulfilling spiral.
 
 ## Formal expression
 
-To make the logic auditable, write the core relationship as a conditional expression: $R = B(1+r)$, where $B$ is the base state, $r$ the relative change and $R$ the resulting value. In the teaching example, the low scenario is 85, the base is 100, the high scenario is 114 and the stress scenario is 67, all in index points. The numbers only show how to substitute, compare and recompute; they are not measured data.
-
-Structurally, Liquidity Risk corresponds to variable definition and measurement, Deposit Runs to the transmission from conditions to outcomes, and Fire-Sale Discount to the domain, boundary and error sources. When reading “Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support”, record the numerator and denominator, nominal versus real values, stocks versus flows, sample period and comparison base. If one of these changes, two similar-looking numbers can mean different things.
-
-Distinguish accounting identities from behavioural causation. An identity shows how variables are defined, such as a gap and percentage calculated from a base and an outcome; a causal claim requires ruling out simultaneous shocks, reverse causation and selection. Keeping the two separate avoids both substituting a formula for evidence and dismissing a conditional mechanism simply because other factors exist. The registered sources [1][2][3][4][5] support definitions, mechanisms or institutional background, with their division of labour shown in the final table.
+Writing the relation as a conditional function gives Fire-sale discount = F(Maturity mismatch, Confidence shock, Deposit run; other conditions). Comparative statics depend on the marginal response at each link; the teaching scenarios in the worked example (Normal withdrawals/Baseline/Insurance + liquidity buffer/Digital bank run: 82/68/96/44 liquidity-resilience index points) only illustrate this relation and are not measured data.
 
 ## Conditions
 
@@ -37,24 +25,20 @@ Balance-sheet structure, deposit-insurance limits and collateral rules differ; b
 
 Runs can be self-fulfilling: if each depositor believes others will stay, staying is preferable, but once expectations shift, running first becomes individually rational, and digital banking and social media speed coordination. [2][3]
 
-The statements above hold only where definitions agree, units agree and the sample covers the target object. If coverage, base period, policy rules or market structure change, direct comparison mistakes a definitional difference for behavioural change. When conditions fail, downgrade a definite claim to a conditional statement saying for which definition, period and population it holds, add a comparison, robustness check or new verifiable material, and label inferences beyond registered sources as hypotheses to test.
-
-External validity also needs checking. Before moving a relation observed in one sample or period to another country, group or institutional setting, compare whether the key variables remain in the same range, whether enforcement and incentives are comparable, and whether data collection definitions match. With spillovers, general-equilibrium effects or long-run adaptation, the local estimate may no longer apply, so report alternative specifications and boundary conditions instead of presenting the result as a universal law.
-
 ## Worked example
 
-Use the same teaching assumptions: base 100, low 85, high 114 and stress 67, in index points. Check that these numbers match figures 1, 2 and 3, then recompute: the high-minus-base gap is 114 − 100 = 14 index points, and the percentage change is (14 ÷ 100) × 100% = 14.0%; the stress-minus-base gap is 67 − 100 = -33 index points, and the percentage change is (-33 ÷ 100) × 100% = -33.0%.
+A bank funds long-term loans with short-term deposits. Its liquidity-resilience index is 82 under normal withdrawals, 68 in the baseline, 96 when deposit insurance and sufficient high-quality liquid assets cover stressed outflows, and 44 when mobile banking concentrates withdrawals within hours and marketable assets run short. A liquidity failure differs from insolvency: long-run asset value can be sound while immediate cash is unavailable.
 
-| Scenario | Value (index points) | Difference vs base | Percent vs base |
+| Scenario | Value (liquidity-resilience index points) | Difference vs baseline | Percent vs baseline |
 | --- | --- | --- | --- |
-| Low | 85 | -15 | -15.0% |
-| Base | 100 | 0 | 0.0% |
-| High | 114 | 14 | 14.0% |
-| Stress | 67 | -33 | -33.0% |
+| Normal withdrawals | 82 | +14 | 20.6% |
+| Baseline | 68 | 0 | 0.0% |
+| Insurance + liquidity buffer | 96 | +28 | 41.2% |
+| Digital bank run | 44 | -24 | -35.3% |
 
-The point is not memorising four results but seeing why each step is set up: $B$ is the base, $r$ the relative change and $R$ the result. For “Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support”, 85, 114 and 67 are teaching assumptions used to display deviations; read together with the mechanism chain in figure 1 and the scenario comparison in figure 2, they help check whether definitions agree, whether the direction is plausible and which intermediate links need separate empirical evidence.
+Taking Baseline (68 liquidity-resilience index points) as the baseline, Insurance + liquidity buffer is 96: the difference is 96 − 68 = +28 (liquidity-resilience index points), or (+28 ÷ 68) × 100% = 41.2%; Digital bank run is 44, a difference of 44 − 68 = -24 (liquidity-resilience index points), or (-24 ÷ 68) × 100% = -35.3%. Runs can be self-fulfilling through confidence; public liquidity and deposit insurance can stop coordination failure, provided solvency and temporary liquidity shortages are separated and collateral and exit conditions are set.
 
-If the assumptions are replaced in a research note, state the source, unit and period of the new numbers first, then recompute gaps and percentages. Do not label the stress scenario as a forecast or an official scenario: it only demonstrates sensitivity. When comparing data from two sources, align definitions, base periods and currencies and record revision vintages; otherwise a gap may reflect statistical treatment more than economic mechanism.
+The table for "Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support" recomputes teaching assumptions in liquidity-resilience index points to show how definitions, units and the baseline shape comparisons; the values are not measured data, official statistics or forecasts.
 
 ## Common misreadings
 
@@ -62,96 +46,127 @@ Attributing every liquidity squeeze to insolvency, or assuming deposit insurance
 
 Liquidity coverage ratios, high-quality liquid assets, stress tests and central-bank collateral arrangements provide buffers, yet emergency lending requires eligible collateral and a solvency assessment; deposit insurance reduces small-depositor runs but leaves wholesale funding and uninsured deposits exposed. [4][5]
 
-Common misreadings also include treating correlation as causation, nominal changes as real changes, teaching examples as measured data, or ignoring that a source supports only what it explicitly states. [1][5] The fix is not more assertions but separating layers of evidence: what the source directly states, what the formula assumes, what the teaching example demonstrates and what the author infers. For Liquidity Risk, Deposit Runs and Fire-Sale Discount, if these layers are mixed, separate them first; if sources cover definitions but not current data, add verifiable material instead of hiding the gap in complex wording.
-
-When reviewing “Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support”, turn each step into a checkable question: does the definition match a registered source? What are the unit, base period and denominator? Which link in the mechanism is only the author’s inference? Would the conclusion hold under another sample, period or institutional setting? Registered sources can be updated or revised, so keep access dates and versions; judgements beyond the five registered sources should be stated as hypotheses rather than hidden behind “research shows”.
-
 ## Related
 
-- Prerequisite and related reading: FIN-001 (Functions of Money).
+- Prerequisite: FIN-001 (Functions of Money); related reading: FIN-003 (Bank Balance Sheets); FIN-004 (Deposits, Lending and Credit Creation).
 
 ## Figures
 
-The three figures check the mechanism, comparison and numeric review in this article; all numbers are one set of teaching assumptions, not measured data.
+The three figures show the mechanism chain, scenario comparison and numeric review for "Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support"; figures 2 and 3 use one set of teaching assumptions in liquidity-resilience index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="fin-085-en-1-title fin-085-en-1-desc" viewBox="0 0 460 280" width="100%">
     <title id="fin-085-en-1-title">Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support Figure 1</title>
-    <desc id="fin-085-en-1-desc">Figure 1: Mechanism chain (Liquidity Risk–Deposit Runs–Fire-Sale Discount). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <rect x="14" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.23"/><text x="60" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Liquidi…</text><text x="60" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">Start 85</text>
-    <line x1="106" y1="123" x2="136" y2="123" stroke="var(--muted)" stroke-width="2"/>
-    <rect x="136" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.40"/><text x="182" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Deposit…</text><text x="182" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">Mechanism 100</text>
-    <line x1="228" y1="123" x2="258" y2="123" stroke="var(--muted)" stroke-width="2"/>
-    <rect x="258" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.58"/><text x="304" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Fire-Sa…</text><text x="304" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">Transmission 114</text>
-    <line x1="350" y1="123" x2="374" y2="123" stroke="var(--muted)" stroke-width="2"/>
-    <rect x="374" y="92" width="72" height="62" rx="8" fill="var(--border)" opacity="0.55"/><text x="410" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Outcome</text><text x="410" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">67</text>
-    <text x="230" y="196" font-size="10" text-anchor="middle" fill="var(--muted)" font-family="inherit">Liquidit… → Deposit … → Fire-Sal…</text>
-    <text x="230" y="232" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">All values are one teaching assumption, not measured data</text>
+    <desc id="fin-085-en-1-desc">Figure 1 shows the mechanism chain in &quot;Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support&quot;: Maturity mismatch, Confidence shock, Deposit run, Fire-sale discount; conceptual only, with no numeric values.</desc>
+    <rect x="8" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.23"/>
+    <text x="58" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Maturity</text>
+    <text x="58" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">mismatch</text>
+    <text x="58" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Input</text>
+    <line x1="108" y1="123" x2="120" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="120" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.40"/>
+    <text x="170" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Confidence</text>
+    <text x="170" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">shock</text>
+    <text x="170" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Link</text>
+    <line x1="220" y1="123" x2="232" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="232" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.58"/>
+    <text x="282" y="120" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Deposit run</text>
+    <text x="282" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Constraint</text>
+    <line x1="332" y1="123" x2="344" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="344" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.55"/>
+    <text x="394" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Fire-sale</text>
+    <text x="394" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">discount</text>
+    <text x="394" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Outcome</text>
+    <text x="230" y="198" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">Maturity → Confidence → Deposit run → Fire-sale</text>
+    <text x="230" y="232" font-size="9.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Schematic: mechanism analysis; no empirical values</text>
   </svg>
-  <figcaption>Figure 1: Mechanism chain (Liquidity Risk–Deposit Runs–Fire-Sale Discount). Unit: index points; sample: teaching example; source: article example and registered source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 1: Mechanism-chain schematic starting from &quot;Maturity mismatch&quot;. Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 <figure>
   <svg role="img" aria-labelledby="fin-085-en-2-title fin-085-en-2-desc" viewBox="0 0 460 280" width="100%">
     <title id="fin-085-en-2-title">Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support Figure 2</title>
-    <desc id="fin-085-en-2-desc">Figure 2: Scenario comparison (low, base, high and stress). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <text x="24" y="80" font-size="10" fill="var(--text)" font-family="inherit">Low 85</text><rect x="140" y="68" width="150" height="18" rx="4" fill="var(--accent)" opacity="0.35"/><text x="298" y="82" font-size="10" fill="var(--muted)" font-family="inherit">85 index points</text>
-    <text x="24" y="124" font-size="10" fill="var(--text)" font-family="inherit">Base 100</text><rect x="140" y="112" width="176" height="18" rx="4" fill="var(--accent)" opacity="0.50"/><text x="324" y="126" font-size="10" fill="var(--muted)" font-family="inherit">100 index points</text>
-    <text x="24" y="168" font-size="10" fill="var(--text)" font-family="inherit">High 114</text><rect x="140" y="156" width="200" height="18" rx="4" fill="var(--accent)" opacity="0.65"/><text x="348" y="170" font-size="10" fill="var(--muted)" font-family="inherit">114 index points</text>
-    <text x="24" y="212" font-size="10" fill="var(--text)" font-family="inherit">Stress 67</text><rect x="140" y="200" width="124" height="18" rx="4" fill="var(--accent)" opacity="0.80"/><text x="272" y="214" font-size="10" fill="var(--muted)" font-family="inherit">67 index points</text>
-    <text x="230" y="258" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">Reading order: base, deviation, then stress</text>
+    <desc id="fin-085-en-2-desc">Figure 2 compares teaching-example scenarios for &quot;Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support&quot;: Normal withdrawals 82, Baseline 68, Insurance + liquidity buffer 96, Digital bank run 44, in liquidity-resilience index points; values are teaching assumptions.</desc>
+    <text x="12" y="81" font-size="8.2" fill="var(--text)" font-family="inherit">Normal withdrawals</text>
+    <rect x="180" y="68" width="145" height="18" rx="4" fill="var(--accent)" opacity="0.35"/>
+    <text x="331" y="81" font-size="8.5" fill="var(--muted)" font-family="inherit">82</text>
+    <text x="12" y="125" font-size="8.2" fill="var(--text)" font-family="inherit">Baseline</text>
+    <rect x="180" y="112" width="120" height="18" rx="4" fill="var(--accent)" opacity="0.49"/>
+    <text x="306" y="125" font-size="8.5" fill="var(--muted)" font-family="inherit">68</text>
+    <text x="12" y="169" font-size="8.2" fill="var(--text)" font-family="inherit">Insurance +</text>
+    <rect x="180" y="156" width="170" height="18" rx="4" fill="var(--accent)" opacity="0.63"/>
+    <text x="356" y="169" font-size="8.5" fill="var(--muted)" font-family="inherit">96</text>
+    <text x="12" y="213" font-size="8.2" fill="var(--text)" font-family="inherit">Digital bank run</text>
+    <rect x="180" y="200" width="78" height="18" rx="4" fill="var(--accent)" opacity="0.77"/>
+    <text x="264" y="213" font-size="8.5" fill="var(--muted)" font-family="inherit">44</text>
+    <text x="230" y="258" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Reading order: baseline, deviations, then stress</text>
   </svg>
-  <figcaption>Figure 2: Scenario comparison (low, base, high and stress), comparing relative changes under alternative assumptions. Unit: index points; sample: teaching example; source: article example and registered source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 2: Scenario comparison for the teaching example (82 / 68 / 96 / 44). Unit: liquidity-resilience index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
 </figure>
 
 <figure>
   <svg role="img" aria-labelledby="fin-085-en-3-title fin-085-en-3-desc" viewBox="0 0 460 280" width="100%">
     <title id="fin-085-en-3-title">Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support Figure 3</title>
-    <desc id="fin-085-en-3-desc">Figure 3: Numeric review of the teaching example (four scenarios). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <line x1="34" y1="218" x2="426" y2="218" stroke="var(--border)" stroke-width="1"/><rect x="58" y="136" width="52" height="82" rx="4" fill="var(--accent)" opacity="0.55"/><text x="84" y="129" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">85</text><text x="84" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Low 85</text><rect x="150" y="121" width="52" height="97" rx="4" fill="var(--accent)" opacity="0.65"/><text x="176" y="114" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">100</text><text x="176" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Base 100</text><rect x="242" y="108" width="52" height="110" rx="4" fill="var(--accent)" opacity="0.75"/><text x="268" y="101" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">114</text><text x="268" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">High 114</text><rect x="334" y="153" width="52" height="65" rx="4" fill="var(--accent)" opacity="0.85"/><text x="360" y="146" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">67</text><text x="360" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Stress 67</text><text x="230" y="266" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Check order: definition → unit → scenario → source</text>
+    <desc id="fin-085-en-3-desc">Figure 3 reviews four teaching-example scenarios for &quot;Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support&quot;: Normal withdrawals 82, Baseline 68, Insurance + liquidity buffer 96, Digital bank run 44, baseline 68, in liquidity-resilience index points.</desc>
+    <line x1="28" y1="220" x2="438" y2="220" stroke="var(--border)" stroke-width="1"/>
+    <rect x="40" y="92" width="56" height="128" rx="4" fill="var(--accent)" opacity="0.5"/>
+    <text x="68" y="85" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">82</text>
+    <text x="68" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Normal</text>
+    <text x="68" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">withdrawals</text>
+    <rect x="145" y="125" width="56" height="95" rx="4" fill="var(--accent)" opacity="0.62"/>
+    <text x="173" y="118" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">68</text>
+    <text x="173" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline</text>
+    <rect x="250" y="60" width="56" height="160" rx="4" fill="var(--accent)" opacity="0.74"/>
+    <text x="278" y="53" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">96</text>
+    <text x="278" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Insurance</text>
+    <text x="278" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">+</text>
+    <rect x="355" y="180" width="56" height="40" rx="4" fill="var(--accent)" opacity="0.86"/>
+    <text x="383" y="173" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">44</text>
+    <text x="383" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Digital</text>
+    <text x="383" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">bank run</text>
+    <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 68; verification only, not a forecast</text>
   </svg>
-  <figcaption>Figure 3: Numeric review of the teaching example (four scenarios), checking base, gaps and percentages. Unit: index points; sample: teaching example; source: article example and registered source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 3: Numeric review of the teaching example (baseline 68). Unit: liquidity-resilience index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
 </figure>
 
 ## Exercises
 
-1. **Concept check.** Define Liquidity Risk and Deposit Runs in two sentences each and explain why the article adds Fire-Sale Discount as a boundary condition.
-2. **Mechanism chain.** Write the chain from condition to outcome through Liquidity Risk, Deposit Runs and Fire-Sale Discount in four steps, and add one falsification condition that would break the chain.
-3. **Numeric recomputation (high case).** The teaching example gives base 100, low 85, high 114 and stress 67 (unit: index points). Compute the high-minus-base gap and percentage change to one decimal place, and explain whether it can be called measured growth.
-4. **Numeric recomputation (stress case).** Compute the gap and ratio between stress 67 and low 85 to two decimals, then compute the stress percentage change versus base to one decimal place.
-5. **Role of a source.** What role does source [1], Assets and Liabilities of Commercial Banks in the United States (H.8), play in this article? Can it alone establish every causal or historical judgement?
-6. **Figure check.** Compare 85, 100, 114 and 67 in figures 2 and 3, state their evidence type and correct the claim that the stress scenario is a forecast.
-7. **Definition checklist.** Which four pieces of measurement information are needed to audit any key number here? State one evidence limitation made explicit in the article.
-8. **Alternative explanations.** For Deposit Runs, list two alternative explanations that could remove or reverse the apparent relation, and give one testable implication for each.
-9. **Paired reading.** When reading this article beside FIN-001, if one uses nominal values and the other real values, what conversion is required before comparison, and why is direct comparison misleading?
-10. **Transport boundary.** Before moving the conclusion on Fire-Sale Discount to another institutional setting, which three conditions should be checked? Rewrite the original claim as one conditional hypothesis.
-11. **Review workflow.** Design a minimal four-step workflow from primary material to figures and tables for this article, and identify the step where a teaching example is most easily mislabelled as measured data.
+1. **Condition versus conclusion.** The article writes the link from "Maturity mismatch" to "Fire-sale discount" as a conditional chain. If someone sees improvement in "Maturity mismatch" and concludes that "Fire-sale discount" must rise, which two intermediate links are being ignored? Explain using the article's definitions.
+2. **Mechanism chain across scenarios.** Compare "Normal withdrawals" with "Insurance + liquidity buffer": how do Confidence shock and Deposit run change, and how do those changes push Fire-sale discount to different levels? Answer in four steps and give one condition that would break the chain.
+3. **Numeric recomputation (Insurance + liquidity buffer).** The worked example gives Normal withdrawals 82, Baseline 68, Insurance + liquidity buffer 96 and Digital bank run 44 (unit: liquidity-resilience index points). Compute the gap and percentage change of Insurance + liquidity buffer versus the baseline to one decimal place, and state the evidential status of these numbers.
+4. **Numeric recomputation (Digital bank run).** Compute the gap and ratio between Digital bank run 44 and Normal withdrawals 82 (ratio to two decimals), then compute the percentage change of Digital bank run versus baseline 68 (one decimal place). Why is Digital bank run not necessarily the lowest value?
+5. **Role of source [1].** Source [1] is "Assets and Liabilities of Commercial Banks in the United States (H.8)" (Board of Governors of the Federal Reserve System). What kind of claim about "Maturity mismatch" or "Confidence shock" can it help verify, and why can it not establish the whole causal chain by itself?
+6. **Figure check.** Figures 2 and 3 both display 82, 68, 96 and 44 (Normal withdrawals, Baseline, Insurance + liquidity buffer, Digital bank run; unit: liquidity-resilience index points). What type of evidence are these numbers? If a report says the Digital bank run scenario is a forecast, how should it be corrected?
+7. **Measurement checklist.** If someone wants to reproduce table 1's four scenarios with new data, which four pieces of measurement information must be recorded? State one evidential limitation the article already makes explicit.
+8. **Alternative explanations.** The article's core judgement is: "Runs can be self-fulfilling through confidence; public liquidity and deposit insurance can stop coordination failure, provided solvency and temporary liquidity shortages are separated and collateral and exit conditions are set." Propose two alternative explanations that could weaken or reverse this judgement, each with one testable implication.
+9. **Paired reading.** This article's related reading includes FIN-003 ("Bank Balance Sheets"). Which two measurement conventions must be aligned before comparing the two pieces, and which link of the "Confidence shock → Deposit run" chain may be missing in the other topic?
+10. **Transfer boundary.** Before moving the conclusion about "Fire-sale discount" to another country, industry or period, which three conditions should be checked? Rewrite the core judgement "Runs can be self-fulfilling through confidence; public liquidity and deposit insurance can stop coordination failure, provided solvency and temporary liquidity shortages are separated and collateral and exit conditions are set." as one conditional, testable hypothesis.
+11. **Review workflow.** A colleague wants to cite the numbers in figure 2 and table 1 in a research memo. Design a four-step review workflow and identify where the teaching scenario Digital bank run (44 liquidity-resilience index points) is most likely to be mislabelled as measured data.
 
 ## Answers and scoring guide
 
-1. **Model answer:** Liquidity Risk sets object and definition, Deposit Runs links conditions to outcomes and Fire-Sale Discount limits the domain; they are not interchangeable (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-2. **Model answer:** a condition changes through Deposit Runs, altering incentives, prices or information, producing a directional outcome bounded by Fire-Sale Discount; the falsifier should name which link can fail (5 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-3. **Model answer:** gap 114 − 100 = 14 index points; percentage (14 ÷ 100) × 100% = 14.0%. This is a teaching assumption, not measured growth (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-4. **Model answer:** gap 67 − 85 = -18 index points; ratio 67 ÷ 85 ≈ 0.79; percentage versus base (67 − 100) ÷ 100 × 100% = -33.0% (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-5. **Model answer:** source [1] is used to check definitions, measurement conventions or institutional background; it cannot alone prove every causal or historical claim, which needs primary data, counterfactuals and cross-sources (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-6. **Model answer:** the numbers in figures 2 and 3 are one set of teaching assumptions in index points, not official statistics or forecasts; describe them as stress-scenario teaching assumptions with unit and base (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-7. **Model answer:** unit (index points), denominator or base (100), time range and frequency, and coverage; the article explicitly limits the numbers to a teaching assumption (5 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-8. **Model answer:** alternatives include definition change, sample selection or reverse causation; each needs a testable implication such as differences shrinking after harmonising definitions or becoming unstable under an external shock (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-9. **Model answer:** convert nominal values into real values with the same price index or a common base period, and name the index and base; direct comparison mistakes price changes for quantity differences (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-10. **Model answer:** check information availability, comparability of incentives and constraints, and legal or institutional enforcement, then rewrite as “under … conditions, it may …” (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-11. **Model answer:** minimal workflow: source and claim → definition, unit and denominator → recompute four scenarios → compare captions and source table → record versions; captions and body labels are most error-prone (5 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
+1. **Model answer:** That conclusion does not follow directly. The chain is "Maturity mismatch" → "Confidence shock" → "Deposit run" → "Fire-sale discount"; unless "Confidence shock" or "Deposit run" also changes, improvement at the start does not pass through to the outcome. **Scoring guide:** Accurate concept and complete chain (2 points); names the missing links (1 point); precise, non-absolute wording (1 point). **Common mistake:** Treating improvement in the first indicator as proof of the final outcome while skipping the intermediate links.
+2. **Model answer:** Under "Normal withdrawals", the combination of Confidence shock and Deposit run leaves Fire-sale discount at 82 (liquidity-resilience index points); under "Insurance + liquidity buffer" both improve and Fire-sale discount reaches 96. The chain breaks if Confidence shock is offset by an external institutional or price shock, or if Deposit run cannot adjust. **Scoring guide:** Complete four-link transmission (2 points); compares the two scenarios (1 point); gives a plausible break condition (1 point). **Common mistake:** Writing only that one scenario is worse and the other better, without explaining how the effect travels.
+3. **Model answer:** Gap 96 − 68 = +28 (liquidity-resilience index points); percentage change (+28 ÷ 68) × 100% = 41.2%. This is a recomputation under teaching assumptions, not measured growth or a forecast. **Scoring guide:** Correct gap (1 point); correct percentage and denominator (1 point); identifies teaching-assumption status (1 point); unit and baseline clear (1 point). **Common mistake:** Using the wrong denominator for percentage change, or presenting the teaching value as measured data.
+4. **Model answer:** Gap 44 − 82 = -38 (liquidity-resilience index points); ratio 44 ÷ 82 ≈ 0.54; versus baseline (44 − 68) ÷ 68 × 100% = -35.3%. Digital bank run (44) is above the lowest Normal withdrawals (82); "stress" describes the shock direction, not a guaranteed lowest rank. **Scoring guide:** Correct gap and ratio (2 points); correct percentage versus baseline (1 point); explains label-versus-value distinction (1 point). **Common mistake:** Assuming the stress scenario must have the lowest number, or confusing a ratio with a percentage.
+5. **Model answer:** Source [1] can check definitions, measurement conventions or institutional background tied to "Maturity mismatch" and "Confidence shock". As a registered source it does not warrant every inference in the article: it cannot alone establish the causal chain from "Deposit run" to "Fire-sale discount", and the teaching value 68 is not attributed to it. **Scoring guide:** Specific verification role (2 points); notes limits for the causal chain (1 point); separates source from teaching example (1 point). **Common mistake:** Treating the source as backing every conclusion, or attributing the teaching numbers to it.
+6. **Model answer:** They are a numeric recomputation under one set of teaching assumptions: figure 2 compares scenarios and figure 3 checks deviations around baseline 68. They are not official statistics or forecasts. Rewrite the claim as a teaching scenario in liquidity-resilience index points with Digital bank run set to 44, and note that it is not measured data. **Scoring guide:** Identifies teaching-assumption status (2 points); corrects the forecast claim (1 point); gives unit or baseline (1 point). **Common mistake:** Describing the numbers in figures 2 and 3 as official statistics or future forecasts.
+7. **Model answer:** Record: (i) the definition of Fire-sale discount; (ii) the unit (liquidity-resilience index points) and baseline scenario (Baseline = 68); (iii) the four scenario labels and values (Normal withdrawals, Baseline, Insurance + liquidity buffer, Digital bank run); and (iv) the status of the data as teaching assumptions, not measured or official statistics. The article states these values only illustrate definitions, units and comparisons, not real outcomes. **Scoring guide:** Four items including unit and baseline (3 points); accurate statement of the evidential limitation (1 point). **Common mistake:** Copying the four numbers without recording the unit, baseline and scenario definitions.
+8. **Model answer:** One rival explanation is an external shock outside "Maturity mismatch" that moves both "Confidence shock" and "Fire-sale discount", making correlation look like causation; another is a change in sample coverage or measurement conventions that distorts "Deposit run". Testable implications: after controlling for the external shock or using a consistent definition, the difference in Fire-sale discount should shrink; a replication on independent data should show the same sign. **Scoring guide:** Two specific alternative explanations (2 points); one testable implication for each (2 points). **Common mistake:** Repeating the article conclusion without offering a rival mechanism that data could refute.
+9. **Model answer:** Align conceptual definitions and measurement conventions first, then the time period (including nominal versus real terms, currency and units). Check whether the other topic actually contains the "Confidence shock" and "Deposit run" transmission links; if a link is missing or defined differently, compare the two only side by side and do not transfer the liquidity-resilience index points numbers directly. **Scoring guide:** Names two measurement conventions (2 points); identifies the missing link or mechanism difference (2 points). **Common mistake:** Comparing the two articles’ numbers directly without checking definitions, periods and units.
+10. **Model answer:** Check (i) whether "Confidence shock" operates in the same way in the target setting; (ii) whether the constraints or costs behind "Deposit run" are comparable; and (iii) whether the measurement convention and baseline (68) for liquidity-resilience index points are consistent. Conditional hypothesis: if these three conditions hold, then "Runs can be self-fulfilling through confidence; public liquidity and deposit insurance can stop coordination failure, provided solvency and temporary liquidity shortages are separated and collateral and exit conditions are set."; if any fails, the conclusion must be retested. **Scoring guide:** Three specific conditions (2 points); correct conditional hypothesis (2 points). **Common mistake:** Presenting the conclusion as an unconditional law, or saying only that the setting differs without naming the link.
+11. **Model answer:** Steps: (i) match sources [1]–[5] to the claims they support; (ii) confirm the unit (liquidity-resilience index points), baseline (Baseline = 68) and four scenario labels; (iii) independently recompute gaps and percentages (e.g. 96 − 68 = +28, 41.2%); (iv) check captions, summary and source-limit notes, and record the version. The final step is most error-prone: diagrams and teaching examples get rewritten as measured data or forecasts. **Scoring guide:** Complete four-step workflow (3 points); identifies the error-prone step and why (1 point). **Common mistake:** Skipping recomputation or adding captions and source limits last, letting teaching numbers pass as measured data.
 
 ## Source-to-claim map
 
 | Source | Main claims it supports |
 | --- | --- |
-| [1] Assets and Liabilities of Commercial Banks in the United States (H.8)（Board of Governors of the Federal Reserve System） | Used to check the definition, convention or institutional background for claim 1; not an endorsement of every conclusion in the article. |
-| [2] H.4.1 Factors Affecting Reserve Balances（Board of Governors of the Federal Reserve System） | Used to check the definition, convention or institutional background for claim 2; not an endorsement of every conclusion in the article. |
-| [3] What is collateral?（European Central Bank） | Used to check the definition, convention or institutional background for claim 3; not an endorsement of every conclusion in the article. |
-| [4] Deposit Insurance（FDIC） | Used to check the definition, convention or institutional background for claim 4; not an endorsement of every conclusion in the article. |
-| [5] BIS statistics（BIS） | Used to check the definition, convention or institutional background for claim 5; not an endorsement of every conclusion in the article. |
+| [1] Assets and Liabilities of Commercial Banks in the United States (H.8) (Board of Governors of the Federal Reserve System) | checks definitions, conventions or institutional background for "Maturity mismatch" and "Confidence shock"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [2] H.4.1 Factors Affecting Reserve Balances (Board of Governors of the Federal Reserve System) | checks institutional facts and measurement conventions behind "Confidence shock" that bound the mechanism; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [3] What is collateral? (European Central Bank) | checks evidence or measurement conventions linking "Deposit run" to "Fire-sale discount"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [4] Deposit Insurance (FDIC) | offers alternative explanations, cross-case context or background for "Fire-sale discount"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [5] BIS statistics (BIS) | adds research background and further-reading leads on "Maturity mismatch"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
 
-The sources are used only for the definitions, conventions and background they cover; teaching examples and author inference are labelled separately and not attributed to any source.
+For "Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support", the sources are used only for the definitions, conventions and background they cover; teaching examples and author inference are labelled separately and not attributed to any source.
 
 ## Archival and documentary photographs
 
