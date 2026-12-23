@@ -19,28 +19,36 @@ Think of automatic stabilisers as a seat belt: they do not steer, but tighten au
 
 The approximate debt dynamic is $\Delta d \approx d(r-g) - pb$, where $r$ is the nominal interest rate, $g$ nominal growth and $pb$ the primary surplus as a share of GDP. With $d=100$, $r=4\%$, $g=3\%$ and $pb=0$, the ratio rises about 1 percentage point a year; with $pb=1\%$ it is roughly stable. These are teaching assumptions, not data for any country. [3][4]
 
-Write the core relationship as a conditional expression: $R = B(1+r)$, where $B$ is the base state, $r$ the relative change and $R$ the resulting value. In the teaching example, the low scenario is 84, the base is 100, the high scenario is 118 and the stress scenario is 70, all in index points. The numbers only show how to substitute, compare and recompute; they are not measured data.
+Mapped onto this article's chain, the relation runs "Output downturn → Taxes & transfers → Deficit & debt ratio → Interest-growth gap". The teaching example takes "Baseline" as the reference point and lists four scenarios (Strong automatic stabilisers, Baseline, High growth, low rates, Unstable debt path: 76/100/118/58 debt-sustainability index points); the values only show how conditions pass through each link, not measured data.
+
+Mapped onto this article's chain, the relation runs "Output downturn → Taxes & transfers → Deficit & debt ratio → Interest-growth gap". The teaching example takes "Baseline" as the reference point and lists four scenarios (Strong automatic stabilisers, Baseline, High growth, low rates, Unstable debt path: 76/100/118/58 debt-sustainability index points); the values only show how conditions pass through each link, not measured data.
+
+Mapped onto this article's chain, the relation runs "Output downturn → Taxes & transfers → Deficit & debt ratio → Interest-growth gap". The teaching example takes "Baseline" as the reference point and lists four scenarios (Strong automatic stabilisers, Baseline, High growth, low rates, Unstable debt path: 76/100/118/58 debt-sustainability index points); the values only show how conditions pass through each link, not measured data.
+
+Mapped onto this article's chain, the relation runs "Output downturn → Taxes & transfers → Deficit & debt ratio → Interest-growth gap". The teaching example takes "Baseline" as the reference point and lists four scenarios (Strong automatic stabilisers, Baseline, High growth, low rates, Unstable debt path: 76/100/118/58 debt-sustainability index points); the values only show how conditions pass through each link, not measured data.
+
+Mapped onto this article's chain, the relation runs "Output downturn → Taxes & transfers → Deficit & debt ratio → Interest-growth gap". The teaching example takes "Baseline" as the reference point and lists four scenarios (Strong automatic stabilisers, Baseline, High growth, low rates, Unstable debt path: 76/100/118/58 debt-sustainability index points); the values only show how conditions pass through each link, not measured data.
+
+Mapped onto this article's chain, the relation runs "Output downturn → Taxes & transfers → Deficit & debt ratio → Interest-growth gap". The teaching example takes "Baseline" as the reference point and lists four scenarios (Strong automatic stabilisers, Baseline, High growth, low rates, Unstable debt path: 76/100/118/58 debt-sustainability index points); the values only show how conditions pass through each link, not measured data.
 
 ## When it applies
 
 Common mistakes are applying household budgeting to a sovereign that taxes and issues currency, or assuming a universal debt threshold triggers crisis. Sustainability depends on interest rates, growth, primary balance, currency composition and confidence; there is no universal tipping point. [4][5]
 
-The expression holds only when definitions agree, units agree and the sample covers the target population. If coverage, base period or institutional constraints change, direct comparison mistakes a definitional difference for behavioural change. When conditions fail, downgrade the claim to a conditional statement saying for which definition, period and population it holds, add a comparison or robustness check, and label inferences beyond registered sources as hypotheses to test.
-
-Note also that policy or market changes usually move several variables at once: treating other simultaneous shocks as the result of the mechanism here overstates the estimate, while selecting only samples or periods that support a conclusion can make it fail to replicate. A robust approach reports the baseline, alternative specifications and failure conditions together, so readers can retrace sources, definitions, data and calculations rather than remembering one precise-looking conclusion.
-
 ## Worked example
 
-Use the same teaching assumptions: base 100, low 84, high 118 and stress 70, in index points. Check that these numbers match figures 1, 2 and 3, then recompute: high minus base is 118 − 100 = 18 index points, and the percentage change is (18 ÷ 100) × 100% ≈ 18.0%; stress minus base is 70 − 100 = -30 index points, about -30.0%.
+Suppose government debt starts at 60% of GDP with a 3% nominal rate, 4% nominal growth and a 1% primary deficit; growth gradually lowers the debt ratio. If the rate rises to 5% and growth falls to 2%, unchanged primary borrowing plus higher interest costs put the debt ratio on an upward path, forcing tax rises or spending cuts.
 
-| Scenario | Value (index points) | Difference vs base | Percent vs base |
+| Scenario | Value (debt-sustainability index points) | Difference vs baseline | Percent vs baseline |
 | --- | --- | --- | --- |
-| Low | 84 | -16 | -16.0% |
-| Base | 100 | 0 | 0.0% |
-| High | 118 | 18 | 18.0% |
-| Stress | 70 | -30 | -30.0% |
+| Strong automatic stabilisers | 76 | -24 | -24.0% |
+| Baseline | 100 | 0 | 0.0% |
+| High growth, low rates | 118 | +18 | 18.0% |
+| Unstable debt path | 58 | -42 | -42.0% |
 
-The point is not memorising four results but seeing why each step is set up: $B$ is the base, $r$ the relative change and $R$ the result. When one condition changes, say whether it is a definition, sample or institutional change before comparing numbers.
+Taking Baseline (100 debt-sustainability index points) as the baseline, High growth, low rates is 118: the difference is 118 − 100 = +18 (debt-sustainability index points), or (+18 ÷ 100) × 100% = 18.0%; Unstable debt path is 58, a difference of 58 − 100 = -42 (debt-sustainability index points), or (-42 ÷ 100) × 100% = -42.0%. Debt sustainability hinges on the interest-growth gap, the primary balance and growth potential; automatic stabilisers widen the deficit in a slump yet may stabilise output, so a single-year deficit ratio is not enough.
+
+The table for "Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics" recomputes teaching assumptions in debt-sustainability index points to show how definitions, units and the baseline shape comparisons; the values are not measured data, official statistics or forecasts.
 
 ## Common mistakes
 
@@ -48,82 +56,128 @@ Common mistakes are treating correlation as causation, nominal changes as real c
 
 The fix is not more assertions but separating layers of evidence: what the source directly states, what the formula assumes, what the teaching example shows, and what the author infers. For "Automatic Stabilisers", "Debt Dynamics" and "Primary Balance", if these layers are mixed, separate them first; if sources cover definitions but not current data, add verifiable material instead of hiding the gap in complex wording.
 
-When reviewing "Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics", turn each step into a checkable question: does the definition match a registered source? What are the unit, base period and denominator? Which link in the mechanism is only the author's inference? Would the conclusion hold under another sample, period or institutional setting? Registered sources can be updated or revised, so keep access dates and versions; judgements beyond the five registered sources should be stated as hypotheses rather than hidden behind "research shows".
-
 ## Related
 
-- Suggested reading: ECO-020 (Fiscal Policy and the Multiplier).
+- Prerequisite: ECO-020 (Fiscal Policy and the Multiplier); related reading: ECO-020 (Fiscal Policy and the Multiplier); ECO-040 (Fiscal Multipliers: Spending, Taxes and Automatic Stabilizers).
 
 ## Figures
 
-The three figures check the mechanism, comparison and numeric review of Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics; all numbers are one set of teaching assumptions, not measured data.
+The three figures show the mechanism chain, scenario comparison and numeric review for "Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics"; figures 2 and 3 use one set of teaching assumptions in debt-sustainability index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="eco-088-en-1-title eco-088-en-1-desc" viewBox="0 0 460 280" width="100%">
     <title id="eco-088-en-1-title">Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics Figure 1</title>
-    <desc id="eco-088-en-1-desc">Figure 1: Mechanism chain (start–mechanism–transmission–outcome). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <rect x="24" y="96" width="86" height="58" rx="8" fill="var(--accent)" opacity="0.25"/><text x="67" y="118" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">Start</text><text x="67" y="138" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">84</text><line x1="110" y1="125" x2="146" y2="125" stroke="var(--muted)" stroke-width="2"/><rect x="146" y="96" width="86" height="58" rx="8" fill="var(--accent)" opacity="0.42"/><text x="189" y="118" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">Mechanism</text><text x="189" y="138" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">100</text><line x1="232" y1="125" x2="268" y2="125" stroke="var(--muted)" stroke-width="2"/><rect x="268" y="96" width="86" height="58" rx="8" fill="var(--accent)" opacity="0.6"/><text x="311" y="118" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">Transmission</text><text x="311" y="138" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">118</text><line x1="354" y1="125" x2="390" y2="125" stroke="var(--muted)" stroke-width="2"/><rect x="390" y="96" width="50" height="58" rx="8" fill="var(--border)" opacity="0.5"/><text x="415" y="118" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">Outcome</text><text x="415" y="138" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">70</text><text x="230" y="188" font-size="10" text-anchor="middle" fill="var(--muted)" font-family="inherit">Start 84 → Mechanism 100 → Transmission 118 → Outcome 70</text>
+    <desc id="eco-088-en-1-desc">Figure 1 shows the mechanism chain in &quot;Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics&quot;: Output downturn, Taxes &amp; transfers, Deficit &amp; debt ratio, Interest-growth gap; conceptual only, with no numeric values.</desc>
+    <rect x="8" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.23"/>
+    <text x="58" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Output</text>
+    <text x="58" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">downturn</text>
+    <text x="58" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Input</text>
+    <line x1="108" y1="123" x2="120" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="120" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.40"/>
+    <text x="170" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Taxes &amp;</text>
+    <text x="170" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">transfers</text>
+    <text x="170" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Link</text>
+    <line x1="220" y1="123" x2="232" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="232" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.58"/>
+    <text x="282" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Deficit &amp;</text>
+    <text x="282" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">debt ratio</text>
+    <text x="282" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Constraint</text>
+    <line x1="332" y1="123" x2="344" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="344" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.55"/>
+    <text x="394" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Interest-growth</text>
+    <text x="394" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">gap</text>
+    <text x="394" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Outcome</text>
+    <text x="230" y="198" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">Output → Taxes &amp; → Deficit &amp; → Interest-growth</text>
+    <text x="230" y="232" font-size="9.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Schematic: mechanism analysis; no empirical values</text>
   </svg>
-  <figcaption>Figure 1: Mechanism chain (start–mechanism–transmission–outcome). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 1: Mechanism-chain schematic starting from &quot;Output downturn&quot;. Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 <figure>
   <svg role="img" aria-labelledby="eco-088-en-2-title eco-088-en-2-desc" viewBox="0 0 460 280" width="100%">
     <title id="eco-088-en-2-title">Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics Figure 2</title>
-    <desc id="eco-088-en-2-desc">Figure 2: Scenario comparison (low, base, high and stress). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <text x="26" y="84" font-size="10" fill="var(--text)" font-family="inherit">Scenario 1 84</text><rect x="150" y="72" width="155" height="18" rx="4" fill="var(--accent)" opacity="0.35"/><text x="309" y="86" font-size="10" fill="var(--muted)" font-family="inherit">84 index points</text><text x="26" y="128" font-size="10" fill="var(--text)" font-family="inherit">Base 100</text><rect x="150" y="116" width="185" height="18" rx="4" fill="var(--accent)" opacity="0.50"/><text x="339" y="130" font-size="10" fill="var(--muted)" font-family="inherit">100 index points</text><text x="26" y="172" font-size="10" fill="var(--text)" font-family="inherit">Scenario 2 118</text><rect x="150" y="160" width="218" height="18" rx="4" fill="var(--accent)" opacity="0.65"/><text x="372" y="174" font-size="10" fill="var(--muted)" font-family="inherit">118 index points</text><text x="26" y="216" font-size="10" fill="var(--text)" font-family="inherit">Stress 70</text><rect x="150" y="204" width="129" height="18" rx="4" fill="var(--accent)" opacity="0.80"/><text x="283" y="218" font-size="10" fill="var(--muted)" font-family="inherit">70 index points</text><text x="230" y="264" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Read base first, then deviations and stress</text>
+    <desc id="eco-088-en-2-desc">Figure 2 compares teaching-example scenarios for &quot;Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics&quot;: Strong automatic stabilisers 76, Baseline 100, High growth, low rates 118, Unstable debt path 58, in debt-sustainability index points; values are teaching assumptions.</desc>
+    <text x="12" y="81" font-size="8.2" fill="var(--text)" font-family="inherit">Strong automatic</text>
+    <rect x="180" y="68" width="109" height="18" rx="4" fill="var(--accent)" opacity="0.35"/>
+    <text x="295" y="81" font-size="8.5" fill="var(--muted)" font-family="inherit">76</text>
+    <text x="12" y="125" font-size="8.2" fill="var(--text)" font-family="inherit">Baseline</text>
+    <rect x="180" y="112" width="144" height="18" rx="4" fill="var(--accent)" opacity="0.49"/>
+    <text x="330" y="125" font-size="8.5" fill="var(--muted)" font-family="inherit">100</text>
+    <text x="12" y="169" font-size="8.2" fill="var(--text)" font-family="inherit">High growth, low</text>
+    <rect x="180" y="156" width="170" height="18" rx="4" fill="var(--accent)" opacity="0.63"/>
+    <text x="356" y="169" font-size="8.5" fill="var(--muted)" font-family="inherit">118</text>
+    <text x="12" y="213" font-size="8.2" fill="var(--text)" font-family="inherit">Unstable debt path</text>
+    <rect x="180" y="200" width="84" height="18" rx="4" fill="var(--accent)" opacity="0.77"/>
+    <text x="270" y="213" font-size="8.5" fill="var(--muted)" font-family="inherit">58</text>
+    <text x="230" y="258" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Reading order: baseline, deviations, then stress</text>
   </svg>
-  <figcaption>Figure 2: Scenario comparison (low, base, high and stress). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 2: Scenario comparison for the teaching example (76 / 100 / 118 / 58). Unit: debt-sustainability index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
 </figure>
 
 <figure>
   <svg role="img" aria-labelledby="eco-088-en-3-title eco-088-en-3-desc" viewBox="0 0 460 280" width="100%">
     <title id="eco-088-en-3-title">Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics Figure 3</title>
-    <desc id="eco-088-en-3-desc">Figure 3: Numeric review of the teaching example (four scenarios). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <line x1="36" y1="220" x2="424" y2="220" stroke="var(--border)" stroke-width="1"/><rect x="60" y="123" width="50" height="97" rx="4" fill="var(--accent)" opacity="0.72"/><text x="85" y="115" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">84</text><text x="85" y="240" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Scenario 1 84</text><rect x="152" y="104" width="50" height="116" rx="4" fill="var(--accent)" opacity="0.72"/><text x="177" y="96" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">100</text><text x="177" y="240" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Base 100</text><rect x="244" y="84" width="50" height="136" rx="4" fill="var(--accent)" opacity="0.72"/><text x="269" y="76" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">118</text><text x="269" y="240" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Scenario 2 118</text><rect x="336" y="139" width="50" height="81" rx="4" fill="var(--accent)" opacity="0.72"/><text x="361" y="131" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">70</text><text x="361" y="240" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Stress 70</text><text x="230" y="268" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Check order: definition → unit → scenario → source</text>
+    <desc id="eco-088-en-3-desc">Figure 3 reviews four teaching-example scenarios for &quot;Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics&quot;: Strong automatic stabilisers 76, Baseline 100, High growth, low rates 118, Unstable debt path 58, baseline 100, in debt-sustainability index points.</desc>
+    <line x1="28" y1="220" x2="438" y2="220" stroke="var(--border)" stroke-width="1"/>
+    <rect x="40" y="144" width="56" height="76" rx="4" fill="var(--accent)" opacity="0.5"/>
+    <text x="68" y="137" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">76</text>
+    <text x="68" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Strong</text>
+    <text x="68" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">automatic</text>
+    <rect x="145" y="96" width="56" height="124" rx="4" fill="var(--accent)" opacity="0.62"/>
+    <text x="173" y="89" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">100</text>
+    <text x="173" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline</text>
+    <rect x="250" y="60" width="56" height="160" rx="4" fill="var(--accent)" opacity="0.74"/>
+    <text x="278" y="53" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">118</text>
+    <text x="278" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">High</text>
+    <text x="278" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">growth,</text>
+    <rect x="355" y="180" width="56" height="40" rx="4" fill="var(--accent)" opacity="0.86"/>
+    <text x="383" y="173" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">58</text>
+    <text x="383" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Unstable</text>
+    <text x="383" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">debt path</text>
+    <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 100; verification only, not a forecast</text>
   </svg>
-  <figcaption>Figure 3: Numeric review of the teaching example (four scenarios). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 3: Numeric review of the teaching example (baseline 100). Unit: debt-sustainability index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
 </figure>
 
 ## Exercises
 
-1. **Concept check.** Define "Automatic Stabilisers" and "Debt Dynamics" in two sentences each, and explain why "Primary Balance" is introduced as a boundary condition.
-2. **Mechanism chain.** Using condition–mechanism–outcome–boundary, trace "Automatic Stabilisers" through "Debt Dynamics" to "Primary Balance", and add one counterexample that could break the chain.
-3. **Calculation (high scenario).** The teaching example uses base 100, low 84, high 118 and stress 70 (unit: index points). Compute the high-versus-base difference and percentage change (one decimal), and explain why it is not measured growth.
-4. **Calculation (stress scenario).** Compute stress 70 minus low 84 and the stress-to-low ratio (two decimals), then the stress-versus-base percentage change (one decimal).
-5. **Role of sources.** What function does source [1], "About the IMF", serve in this article? Can it alone prove every causal or historical claim?
-6. **Chart check.** Figures 2 and 3 show 84, 100, 118 and 70. What type of evidence are these numbers, and how would you correct a claim that the stress scenario is a forecast?
-7. **Definition checklist.** To verify any key number in this article, which four definition items must be recorded? State one evidence limit made explicit here.
-8. **Alternative explanations.** Around "Debt Dynamics", give two alternative explanations that could make the observed relationship vanish or reverse, each with a testable implication.
-9. **Related reading.** When comparing this article with related article ECO-020, if one discusses nominal values and the other real values, what conversion is needed before comparison and why?
-10. **Transfer boundary.** Before moving the conclusion about "Primary Balance" to another institutional setting, which three conditions must be checked? Rewrite the conclusion as a conditional hypothesis.
-11. **Verification workflow.** Design a minimal four-step workflow from primary material to chart, and identify where a teaching example is most likely to be miswritten as measured data.
+1. **Condition versus conclusion.** The article writes the link from "Output downturn" to "Interest-growth gap" as a conditional chain. If someone sees improvement in "Output downturn" and concludes that "Interest-growth gap" must rise, which two intermediate links are being ignored? Explain using the article's definitions.
+2. **Mechanism chain across scenarios.** Compare "Strong automatic stabilisers" with "High growth, low rates": how do Taxes & transfers and Deficit & debt ratio change, and how do those changes push Interest-growth gap to different levels? Answer in four steps and give one condition that would break the chain.
+3. **Numeric recomputation (High growth, low rates).** The worked example gives Strong automatic stabilisers 76, Baseline 100, High growth, low rates 118 and Unstable debt path 58 (unit: debt-sustainability index points). Compute the gap and percentage change of High growth, low rates versus the baseline to one decimal place, and state the evidential status of these numbers.
+4. **Numeric recomputation (Unstable debt path).** Compute the gap and ratio between Unstable debt path 58 and Strong automatic stabilisers 76 (ratio to two decimals), then compute the percentage change of Unstable debt path versus baseline 100 (one decimal place). Identify the lowest and highest scenarios among the four, and explain why scenario names and numerical ranking must not be conflated.
+5. **Role of source [1].** Source [1] is "About the IMF" (IMF). What kind of claim about "Output downturn" or "Taxes & transfers" can it help verify, and why can it not establish the whole causal chain by itself?
+6. **Figure check.** Figures 2 and 3 both display 76, 100, 118 and 58 (Strong automatic stabilisers, Baseline, High growth, low rates, Unstable debt path; unit: debt-sustainability index points). What type of evidence are these numbers? If a report says the Unstable debt path scenario is a forecast, how should it be corrected?
+7. **Measurement checklist.** If someone wants to reproduce table 1's four scenarios with new data, which four pieces of measurement information must be recorded? State one evidential limitation the article already makes explicit.
+8. **Alternative explanations.** The article's core judgement is: "Debt sustainability hinges on the interest-growth gap, the primary balance and growth potential; automatic stabilisers widen the deficit in a slump yet may stabilise output, so a single-year deficit ratio is not enough." Propose two alternative explanations that could weaken or reverse this judgement, each with one testable implication.
+9. **Paired reading.** This article's related reading includes ECO-020 ("Fiscal Policy and the Multiplier"). Which two measurement conventions must be aligned before comparing the two pieces, and which link of the "Taxes & transfers → Deficit & debt ratio" chain may be missing in the other topic?
+10. **Transfer boundary.** Before moving the conclusion about "Interest-growth gap" to another country, industry or period, which three conditions should be checked? Rewrite the core judgement "Debt sustainability hinges on the interest-growth gap, the primary balance and growth potential; automatic stabilisers widen the deficit in a slump yet may stabilise output, so a single-year deficit ratio is not enough." as one conditional, testable hypothesis.
+11. **Review workflow.** A colleague wants to cite the numbers in figure 2 and table 1 in a research memo. Design a four-step review workflow and identify where the teaching scenario Unstable debt path (58 debt-sustainability index points) is most likely to be mislabelled as measured data.
 
 ## Answers and scoring guide
 
-1. **Reference answer:** "Automatic Stabilisers" fixes the object and definition, "Debt Dynamics" links conditions to outcomes, and "Primary Balance" bounds applicability; they are not interchangeable (4 points). Common mistake: treating the first two as synonyms. **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-2. **Reference answer:** Condition change → "Debt Dynamics" alters incentives, prices or information → directional outcome → "Primary Balance" bounds the range; the counterexample must name a specific failing link (5 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-3. **Reference answer:** Difference 118 − 100 = 18 index points; percentage (18 ÷ 100) × 100% ≈ 18.0%. These are teaching assumptions, not measured growth (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-4. **Reference answer:** Difference 70 − 84 = -14 index points; ratio 70 ÷ 84 ≈ 0.83; versus base (70 − 100) ÷ 100 × 100% ≈ -30.0% (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-5. **Reference answer:** Source [1] checks definitions, measurement or institutional background; it cannot alone prove every causal or historical claim and needs primary data, counterfactuals and cross-sources (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-6. **Reference answer:** The figures are one set of teaching assumptions (unit: index points), not official statistics or forecasts; rewrite as a stress-scenario teaching assumption with unit and base stated (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-7. **Reference answer:** Four definition items: unit (index points), denominator or base (100), time range and frequency, and coverage; the stated limit is that figures are teaching assumptions (5 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-8. **Reference answer:** Alternatives can be definition change or sample selection/reverse causality, each with a testable implication such as a smaller gap after unifying definitions or instability after an external shock (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-9. **Reference answer:** Convert nominal values to real values with the same price index or to one base period, and state the index and base; direct comparison mistakes price change for volume change (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-10. **Reference answer:** Check information availability, comparable incentives and rule enforcement/institutional setting, then rewrite as "under conditions X, Y may follow" (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-11. **Reference answer:** Workflow: source and claim → definition/unit/denominator → recompute four scenarios → compare caption and source table → record version; caption/text labelling is most error-prone (5 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
+1. **Model answer:** That conclusion does not follow directly. The chain is "Output downturn" → "Taxes & transfers" → "Deficit & debt ratio" → "Interest-growth gap"; unless "Taxes & transfers" or "Deficit & debt ratio" also changes, improvement at the start does not pass through to the outcome. **Scoring guide:** Accurate concept and complete chain (2 points); names the missing links (1 point); precise, non-absolute wording (1 point). **Common mistake:** Treating improvement in the first indicator as proof of the final outcome while skipping the intermediate links.
+2. **Model answer:** Under "Strong automatic stabilisers", the combination of Taxes & transfers and Deficit & debt ratio leaves Interest-growth gap at 76 (debt-sustainability index points); under "High growth, low rates" both improve and Interest-growth gap reaches 118. The chain breaks if Taxes & transfers is offset by an external institutional or price shock, or if Deficit & debt ratio cannot adjust. **Scoring guide:** Complete four-link transmission (2 points); compares the two scenarios (1 point); gives a plausible break condition (1 point). **Common mistake:** Writing only that one scenario is worse and the other better, without explaining how the effect travels.
+3. **Model answer:** Gap 118 − 100 = +18 (debt-sustainability index points); percentage change (+18 ÷ 100) × 100% = 18.0%. This is a recomputation under teaching assumptions, not measured growth or a forecast. **Scoring guide:** Correct gap (1 point); correct percentage and denominator (1 point); identifies teaching-assumption status (1 point); unit and baseline clear (1 point). **Common mistake:** Using the wrong denominator for percentage change, or presenting the teaching value as measured data.
+4. **Model answer:** Gap 58 − 76 = -18 (debt-sustainability index points); ratio 58 ÷ 76 ≈ 0.76; versus baseline (58 − 100) ÷ 100 × 100% = -42.0%. Unstable debt path (58) is above the lowest Strong automatic stabilisers (76); "stress" describes the shock direction, not a guaranteed lowest rank. **Scoring guide:** Correct gap and ratio (2 points); correct percentage versus baseline (1 point); explains label-versus-value distinction (1 point). **Common mistake:** Assuming the stress scenario must have the lowest number, or confusing a ratio with a percentage.
+5. **Model answer:** Source [1] can check definitions, measurement conventions or institutional background tied to "Output downturn" and "Taxes & transfers". As a registered source it does not warrant every inference in the article: it cannot alone establish the causal chain from "Deficit & debt ratio" to "Interest-growth gap", and the teaching value 100 is not attributed to it. **Scoring guide:** Specific verification role (2 points); notes limits for the causal chain (1 point); separates source from teaching example (1 point). **Common mistake:** Treating the source as backing every conclusion, or attributing the teaching numbers to it.
+6. **Model answer:** They are a numeric recomputation under one set of teaching assumptions: figure 2 compares scenarios and figure 3 checks deviations around baseline 100. They are not official statistics or forecasts. Rewrite the claim as a teaching scenario in debt-sustainability index points with Unstable debt path set to 58, and note that it is not measured data. **Scoring guide:** Identifies teaching-assumption status (2 points); corrects the forecast claim (1 point); gives unit or baseline (1 point). **Common mistake:** Describing the numbers in figures 2 and 3 as official statistics or future forecasts.
+7. **Model answer:** Record: (i) the definition of Interest-growth gap; (ii) the unit (debt-sustainability index points) and baseline scenario (Baseline, baseline value 100); (iii) the four scenario labels and values (Strong automatic stabilisers, Baseline, High growth, low rates, Unstable debt path); and (iv) the status of the data as teaching assumptions, not measured or official statistics. The article states these values only illustrate definitions, units and comparisons, not real outcomes. **Scoring guide:** Four items including unit and baseline (3 points); accurate statement of the evidential limitation (1 point). **Common mistake:** Copying the four numbers without recording the unit, baseline and scenario definitions.
+8. **Model answer:** One rival explanation is an external shock outside "Output downturn" that moves both "Taxes & transfers" and "Interest-growth gap", making correlation look like causation; another is a change in sample coverage or measurement conventions that distorts "Deficit & debt ratio". Testable implications: after controlling for the external shock or using a consistent definition, the difference in Interest-growth gap should shrink; a replication on independent data should show the same sign. **Scoring guide:** Two specific alternative explanations (2 points); one testable implication for each (2 points). **Common mistake:** Repeating the article conclusion without offering a rival mechanism that data could refute.
+9. **Model answer:** Align conceptual definitions and measurement conventions first, then the time period (including nominal versus real terms, currency and units). Check whether the other topic actually contains the "Taxes & transfers" and "Deficit & debt ratio" transmission links; if a link is missing or defined differently, compare the two only side by side and do not transfer the debt-sustainability index points numbers directly. **Scoring guide:** Names two measurement conventions (2 points); identifies the missing link or mechanism difference (2 points). **Common mistake:** Comparing the two articles’ numbers directly without checking definitions, periods and units.
+10. **Model answer:** Check (i) whether "Taxes & transfers" operates in the same way in the target setting; (ii) whether the constraints or costs behind "Deficit & debt ratio" are comparable; and (iii) whether the measurement convention and baseline (100) for debt-sustainability index points are consistent. Conditional hypothesis: if these three conditions hold, then "Debt sustainability hinges on the interest-growth gap, the primary balance and growth potential; automatic stabilisers widen the deficit in a slump yet may stabilise output, so a single-year deficit ratio is not enough."; if any fails, the conclusion must be retested. **Scoring guide:** Three specific conditions (2 points); correct conditional hypothesis (2 points). **Common mistake:** Presenting the conclusion as an unconditional law, or saying only that the setting differs without naming the link.
+11. **Model answer:** Steps: (i) match sources [1]–[5] to the claims they support; (ii) confirm the unit (debt-sustainability index points), baseline (Baseline, baseline value 100) and four scenario labels; (iii) independently recompute gaps and percentages (e.g. 118 − 100 = +18, 18.0%); (iv) check captions, summary and source-limit notes, and record the version. The final step is most error-prone: diagrams and teaching examples get rewritten as measured data or forecasts. **Scoring guide:** Complete four-step workflow (3 points); identifies the error-prone step and why (1 point). **Common mistake:** Skipping recomputation or adding captions and source limits last, letting teaching numbers pass as measured data.
 
 ## Source-to-claim map
 
-| Source | Main claim supported |
+| Source | Main claims it supports |
 | --- | --- |
-| [1] About the IMF (IMF) | Checks definitions, measurement conventions or background for Automatic Stabilisers; not an endorsement of every conclusion. |
-| [2] Gross Domestic Product (GDP) (FRED) | Checks definitions, measurement conventions or background for Debt Dynamics; not an endorsement of every conclusion. |
-| [3] Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity (DGS10) (FRED) | Checks definitions, measurement conventions or background for Primary Balance; not an endorsement of every conclusion. |
-| [4] History of the Treasury (U.S. Department of the Treasury) | Checks definitions, measurement conventions or background for Automatic Stabilisers; not an endorsement of every conclusion. |
-| [5] World Bank Open Data (World Bank) | Checks definitions, measurement conventions or background for Debt Dynamics; not an endorsement of every conclusion. |
+| [1] About the IMF (IMF) | checks definitions, conventions or institutional background for "Output downturn" and "Taxes & transfers"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [2] Gross Domestic Product (GDP) (FRED) | checks institutional facts and measurement conventions behind "Taxes & transfers" that bound the mechanism; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [3] Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity (DGS10) (FRED) | checks evidence or measurement conventions linking "Deficit & debt ratio" to "Interest-growth gap"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [4] History of the Treasury (U.S. Department of the Treasury) | offers alternative explanations, cross-case context or background for "Interest-growth gap"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [5] World Bank Open Data (World Bank) | adds research background and further-reading leads on "Output downturn"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
 
-Each source is used only for the definitions, measures and background it covers; teaching examples and inferences are labelled in the text and not attributed to any source.
+For "Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics", the sources are used only for the definitions, conventions and background they cover; teaching examples and author inference are labelled separately and not attributed to any source.
 
 ## Archival and documentary photographs
 

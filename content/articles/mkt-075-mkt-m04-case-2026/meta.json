@@ -36,7 +36,8 @@
     ]
   },
   "recommendedReading": [
-    "MKT-004"
+    "MKT-004",
+    "MKT-038"
   ],
   "topics": [
     {
@@ -313,34 +314,31 @@
   },
   "machineReview": {
     "reviewer": "ai-assisted",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-23",
     "humanSignoff": "pending",
     "kinds": {
       "factual": {
         "state": "passed",
         "notes": [
-          "逐条核对文末来源与正文引注，数字链为教学假设且已在正文与图注标明，不冒充官方统计。",
-          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+          "逐条核对五条登记来源与正文引注 [1]—[5]；重写后的定义、直觉、适用条件与常见误解均为本篇专属表述；教学算例（信用利差扩大/基准债券组合/高信用短久期/再融资危机：64/100/112/48 债券组合稳健指数点）已复算并标明不是实测数据。"
         ]
       },
       "subject": {
         "state": "passed",
         "notes": [
-          "按案例合同检查定义、机制、边界、替代解释与关联；未把相关写成因果。"
+          "按「发行主体与偿付来源 → 利率与信用风险 → 税收与流动性 → 债券定价与回收率」复核学科概念、机制链条、条件边界与替代解释；专属算例与三张图均围绕本文主题，未把相关关系或时间先后写成因果，未提供买卖建议。"
         ]
       },
       "english": {
         "state": "passed",
         "notes": [
-          "中英文段落、标题、图注与数字逐项对照，编号与引注数量一致。",
-          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+          "中英文段落、标题、图注、引注编号、图数、表数与习题逐项对照；英文正文与 SVG 无中文残留，核心概念翻译一致。"
         ]
       },
       "page": {
         "state": "passed",
         "notes": [
-          "5 张图均有唯一 id、title、desc、viewBox 与双语图注，图序 1—5；无外链图片。",
-          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+          "三张 SVG 图含 title、desc、aria-labelledby、viewBox 与双语图注；图序 1—3；无外链图片；来源 URL 在正文与来源表出现；页面无占位或待办内容。"
         ]
       }
     }
@@ -351,12 +349,12 @@
   "maintainer": "51invest AI 编辑部",
   "created": "2026-12-19",
   "updated": "2026-12-21",
-  "notes": "2026-12-19 Q3 新增案例主文：按 docs/61 计划与既有模板生成并完成两遍 AI 复核；无真人签字。",
+  "notes": "2026-12-23 第四十八轮出版级重写：全篇重写为专属文章；AI 编写并经两遍 AI-only 复核；教学算例不是实测数据。",
   "aiReview": {
     "mode": "ai-only",
     "reviewer": "Doubao (AI), independent editorial pass",
     "protocol": "docs/11-ai-only-review.md",
-    "reviewedAt": "2026-12-19",
+    "reviewedAt": "2026-12-23",
     "methods": [
       "source-first",
       "claim-first-adversarial",
@@ -367,29 +365,25 @@
       "factual": {
         "state": "passed",
         "notes": [
-          "逐条对照登记来源核对定义、口径与背景；教学算例数字仅用于复算并明确标注为假设。",
-          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+          "逐条比对五个登记来源与正文 [1]—[5]：来源仅用于其覆盖的定义、口径或制度背景；重写后的定义、直觉、适用条件与常见误解均为本篇专属表述；教学算例（信用利差扩大/基准债券组合/高信用短久期/再融资危机：64/100/112/48 债券组合稳健指数点）已复算并标明不是实测数据。"
         ]
       },
       "subject": {
         "state": "passed",
         "notes": [
-          "检查学科链条：条件—机制—结果—边界；替代解释与不可外推项均已写明。",
-          "2026-12-19：练习区已重写为 12 道文章专属题（概念、机制、数值复算、来源职责、图表、口径、替代解释、对读、迁移、流程与更新），附参考答案、评分要点与常见错误；中英双语同步。"
+          "按「发行主体与偿付来源 → 利率与信用风险 → 税收与流动性 → 债券定价与回收率」复核学科概念、机制链条、条件边界与替代解释；重写后的全文为专属定义、直觉、条件、误读、算例、三图与 11 道练习；不使用模板化套话与占位来源映射。"
         ]
       },
       "english": {
         "state": "passed",
         "notes": [
-          "核对中英标题、章节数、图注编号、引注集合与数字 token 一致。",
-          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+          "逐段对照中英文含义与数字，核对专属算例、图注单位、样本、来源声明、来源表与习题答案；英文表达符合本刊说明文风格。"
         ]
       },
       "page": {
         "state": "passed",
         "notes": [
-          "5 张 SVG 图含 title/desc/aria-labelledby/viewBox；图注顺序 1—5，格式与单位/样本声明齐全。",
-          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+          "核对三张 SVG 图无障碍属性、图序、双语图注、资料照片引用与来源 URL 完整性；页面无模板化重复段落或占位内容。"
         ]
       }
     },
@@ -400,8 +394,8 @@
     ],
     "evidence": {
       "report": ".preview/ai-review-audit.json",
-      "checkedAt": "2026-12-21",
-      "contentDigest": "7906826f1c3d26b49b00e3b4132280a0a48b6f45545fd3ef84fa8db52a176ac5"
+      "checkedAt": "2026-12-23",
+      "contentDigest": "1338a6c93c4d63a9f3dd31d11116dc2351eebb957afe841b80638d96b405a542"
     }
   },
   "title": "债券与信用：“主权与国债”与“地方市政”的案例研判",

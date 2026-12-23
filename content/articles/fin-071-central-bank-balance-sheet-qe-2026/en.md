@@ -19,28 +19,36 @@ Think of QE as moving long bonds from the market into a central-bank warehouse: 
 
 Effects depend on market segmentation, arbitrage capital and expectations: if long rates are already low or banks will not lend, QE may do little for real demand; combined with fiscal expansion it may raise inflation expectations. A large balance sheet brings interest-rate risk, exit communication and political-economy debates, but not necessarily high inflation. [3][4]
 
-Write the core relationship as a conditional expression: $R = B(1+r)$, where $B$ is the base state, $r$ the relative change and $R$ the resulting value. In the teaching example, the low scenario is 84, the base is 100, the high scenario is 116 and the stress scenario is 70, all in index points. The numbers only show how to substitute, compare and recompute; they are not measured data.
+Mapped onto this article's chain, the relation runs "Central-bank asset purchases → Bank reserves → Term premia & asset prices → Demand & exit". The teaching example takes "QE baseline" as the reference point and lists four scenarios (Premature exit, QE baseline, Durable balance sheet plus guidance, Disruptive exit: 72/100/114/56 policy-easing effectiveness index points); the values only show how conditions pass through each link, not measured data.
+
+Mapped onto this article's chain, the relation runs "Central-bank asset purchases → Bank reserves → Term premia & asset prices → Demand & exit". The teaching example takes "QE baseline" as the reference point and lists four scenarios (Premature exit, QE baseline, Durable balance sheet plus guidance, Disruptive exit: 72/100/114/56 policy-easing effectiveness index points); the values only show how conditions pass through each link, not measured data.
+
+Mapped onto this article's chain, the relation runs "Central-bank asset purchases → Bank reserves → Term premia & asset prices → Demand & exit". The teaching example takes "QE baseline" as the reference point and lists four scenarios (Premature exit, QE baseline, Durable balance sheet plus guidance, Disruptive exit: 72/100/114/56 policy-easing effectiveness index points); the values only show how conditions pass through each link, not measured data.
+
+Mapped onto this article's chain, the relation runs "Central-bank asset purchases → Bank reserves → Term premia & asset prices → Demand & exit". The teaching example takes "QE baseline" as the reference point and lists four scenarios (Premature exit, QE baseline, Durable balance sheet plus guidance, Disruptive exit: 72/100/114/56 policy-easing effectiveness index points); the values only show how conditions pass through each link, not measured data.
+
+Mapped onto this article's chain, the relation runs "Central-bank asset purchases → Bank reserves → Term premia & asset prices → Demand & exit". The teaching example takes "QE baseline" as the reference point and lists four scenarios (Premature exit, QE baseline, Durable balance sheet plus guidance, Disruptive exit: 72/100/114/56 policy-easing effectiveness index points); the values only show how conditions pass through each link, not measured data.
+
+Mapped onto this article's chain, the relation runs "Central-bank asset purchases → Bank reserves → Term premia & asset prices → Demand & exit". The teaching example takes "QE baseline" as the reference point and lists four scenarios (Premature exit, QE baseline, Durable balance sheet plus guidance, Disruptive exit: 72/100/114/56 policy-easing effectiveness index points); the values only show how conditions pass through each link, not measured data.
 
 ## When it applies
 
 Common mistakes are equating QE with “helicopter money” or inevitable hyperinflation; QE mainly changes portfolios and reserves, while inflation depends on demand, supply and expectations. Another is assuming QT tightens liquidity immediately, ignoring reserve abundance and money-market rates. [4][5]
 
-The expression holds only when definitions agree, units agree and the sample covers the target population. If coverage, base period or institutional constraints change, direct comparison mistakes a definitional difference for behavioural change. When conditions fail, downgrade the claim to a conditional statement saying for which definition, period and population it holds, add a comparison or robustness check, and label inferences beyond registered sources as hypotheses to test.
-
-Note also that policy or market changes usually move several variables at once: treating other simultaneous shocks as the result of the mechanism here overstates the estimate, while selecting only samples or periods that support a conclusion can make it fail to replicate. A robust approach reports the baseline, alternative specifications and failure conditions together, so readers can retrace sources, definitions, data and calculations rather than remembering one precise-looking conclusion.
-
 ## Worked example
 
-Use the same teaching assumptions: base 100, low 84, high 116 and stress 70, in index points. Check that these numbers match figures 1, 2 and 3, then recompute: high minus base is 116 − 100 = 16 index points, and the percentage change is (16 ÷ 100) × 100% ≈ 16.0%; stress minus base is 70 − 100 = -30 index points, about -30.0%.
+Suppose the central bank buys 10-year government bonds, lowering long-term yields: bank reserves rise, term premia compress and mortgage and corporate rates fall. Rapid balance-sheet shrinking before recovery lifts long yields and hits risk assets, whereas gradual tapering with forward guidance lets accommodation unwind in an orderly way.
 
-| Scenario | Value (index points) | Difference vs base | Percent vs base |
+| Scenario | Value (policy-easing effectiveness index points) | Difference vs baseline | Percent vs baseline |
 | --- | --- | --- | --- |
-| Low | 84 | -16 | -16.0% |
-| Base | 100 | 0 | 0.0% |
-| High | 116 | 16 | 16.0% |
-| Stress | 70 | -30 | -30.0% |
+| Premature exit | 72 | -28 | -28.0% |
+| QE baseline | 100 | 0 | 0.0% |
+| Durable balance sheet plus guidance | 114 | +14 | 14.0% |
+| Disruptive exit | 56 | -44 | -44.0% |
 
-The point is not memorising four results but seeing why each step is set up: $B$ is the base, $r$ the relative change and $R$ the result. When one condition changes, say whether it is a definition, sample or institutional change before comparing numbers.
+Taking QE baseline (100 policy-easing effectiveness index points) as the baseline, Durable balance sheet plus guidance is 114: the difference is 114 − 100 = +14 (policy-easing effectiveness index points), or (+14 ÷ 100) × 100% = 14.0%; Disruptive exit is 56, a difference of 56 − 100 = -44 (policy-easing effectiveness index points), or (-44 ÷ 100) × 100% = -44.0%. Quantitative easing works through reserve supply, term premia, asset prices and signalling; exit costs must be judged alongside policy goals, and the central-bank balance sheet cannot be read as a simple quantity measure of stimulus.
+
+The table for "Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit" recomputes teaching assumptions in policy-easing effectiveness index points to show how definitions, units and the baseline shape comparisons; the values are not measured data, official statistics or forecasts.
 
 ## Common mistakes
 
@@ -48,82 +56,127 @@ Common mistakes are treating correlation as causation, nominal changes as real c
 
 The fix is not more assertions but separating layers of evidence: what the source directly states, what the formula assumes, what the teaching example shows, and what the author infers. For "Quantitative Easing", "Reserves" and "Term Premium", if these layers are mixed, separate them first; if sources cover definitions but not current data, add verifiable material instead of hiding the gap in complex wording.
 
-When reviewing "Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit", turn each step into a checkable question: does the definition match a registered source? What are the unit, base period and denominator? Which link in the mechanism is only the author's inference? Would the conclusion hold under another sample, period or institutional setting? Registered sources can be updated or revised, so keep access dates and versions; judgements beyond the five registered sources should be stated as hypotheses rather than hidden behind "research shows".
-
 ## Related
 
-- Suggested reading: FIN-030 (Financial Stability).
+- Prerequisite: FIN-030 (Financial Stability); related reading: FIN-005 (Central Bank Balance Sheets); FIN-006 (Reserves and Liquidity).
 
 ## Figures
 
-The three figures check the mechanism, comparison and numeric review of Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit; all numbers are one set of teaching assumptions, not measured data.
+The three figures show the mechanism chain, scenario comparison and numeric review for "Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit"; figures 2 and 3 use one set of teaching assumptions in policy-easing effectiveness index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="fin-071-en-1-title fin-071-en-1-desc" viewBox="0 0 460 280" width="100%">
     <title id="fin-071-en-1-title">Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit Figure 1</title>
-    <desc id="fin-071-en-1-desc">Figure 1: Mechanism chain (start–mechanism–transmission–outcome). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <rect x="24" y="96" width="86" height="58" rx="8" fill="var(--accent)" opacity="0.25"/><text x="67" y="118" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">Start</text><text x="67" y="138" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">84</text><line x1="110" y1="125" x2="146" y2="125" stroke="var(--muted)" stroke-width="2"/><rect x="146" y="96" width="86" height="58" rx="8" fill="var(--accent)" opacity="0.42"/><text x="189" y="118" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">Mechanism</text><text x="189" y="138" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">100</text><line x1="232" y1="125" x2="268" y2="125" stroke="var(--muted)" stroke-width="2"/><rect x="268" y="96" width="86" height="58" rx="8" fill="var(--accent)" opacity="0.6"/><text x="311" y="118" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">Transmission</text><text x="311" y="138" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">116</text><line x1="354" y1="125" x2="390" y2="125" stroke="var(--muted)" stroke-width="2"/><rect x="390" y="96" width="50" height="58" rx="8" fill="var(--border)" opacity="0.5"/><text x="415" y="118" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">Outcome</text><text x="415" y="138" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">70</text><text x="230" y="188" font-size="10" text-anchor="middle" fill="var(--muted)" font-family="inherit">Start 84 → Mechanism 100 → Transmission 116 → Outcome 70</text>
+    <desc id="fin-071-en-1-desc">Figure 1 shows the mechanism chain in &quot;Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit&quot;: Central-bank asset purchases, Bank reserves, Term premia &amp; asset prices, Demand &amp; exit; conceptual only, with no numeric values.</desc>
+    <rect x="8" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.23"/>
+    <text x="58" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Central-bank</text>
+    <text x="58" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">asset</text>
+    <text x="58" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Input</text>
+    <line x1="108" y1="123" x2="120" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="120" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.40"/>
+    <text x="170" y="120" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Bank reserves</text>
+    <text x="170" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Link</text>
+    <line x1="220" y1="123" x2="232" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="232" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.58"/>
+    <text x="282" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Term premia &amp;</text>
+    <text x="282" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">asset prices</text>
+    <text x="282" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Constraint</text>
+    <line x1="332" y1="123" x2="344" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="344" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.55"/>
+    <text x="394" y="120" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Demand &amp; exit</text>
+    <text x="394" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Outcome</text>
+    <text x="230" y="198" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">Central-bank → Bank reserves → Term premia &amp; → Demand &amp; exit</text>
+    <text x="230" y="232" font-size="9.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Schematic: mechanism analysis; no empirical values</text>
   </svg>
-  <figcaption>Figure 1: Mechanism chain (start–mechanism–transmission–outcome). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 1: Mechanism-chain schematic starting from &quot;Central-bank asset purchases&quot;. Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 <figure>
   <svg role="img" aria-labelledby="fin-071-en-2-title fin-071-en-2-desc" viewBox="0 0 460 280" width="100%">
     <title id="fin-071-en-2-title">Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit Figure 2</title>
-    <desc id="fin-071-en-2-desc">Figure 2: Scenario comparison (low, base, high and stress). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <text x="26" y="84" font-size="10" fill="var(--text)" font-family="inherit">Scenario 1 84</text><rect x="150" y="72" width="158" height="18" rx="4" fill="var(--accent)" opacity="0.35"/><text x="312" y="86" font-size="10" fill="var(--muted)" font-family="inherit">84 index points</text><text x="26" y="128" font-size="10" fill="var(--text)" font-family="inherit">Base 100</text><rect x="150" y="116" width="188" height="18" rx="4" fill="var(--accent)" opacity="0.50"/><text x="342" y="130" font-size="10" fill="var(--muted)" font-family="inherit">100 index points</text><text x="26" y="172" font-size="10" fill="var(--text)" font-family="inherit">Scenario 2 116</text><rect x="150" y="160" width="218" height="18" rx="4" fill="var(--accent)" opacity="0.65"/><text x="372" y="174" font-size="10" fill="var(--muted)" font-family="inherit">116 index points</text><text x="26" y="216" font-size="10" fill="var(--text)" font-family="inherit">Stress 70</text><rect x="150" y="204" width="132" height="18" rx="4" fill="var(--accent)" opacity="0.80"/><text x="286" y="218" font-size="10" fill="var(--muted)" font-family="inherit">70 index points</text><text x="230" y="264" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Read base first, then deviations and stress</text>
+    <desc id="fin-071-en-2-desc">Figure 2 compares teaching-example scenarios for &quot;Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit&quot;: Premature exit 72, QE baseline 100, Durable balance sheet plus guidance 114, Disruptive exit 56, in policy-easing effectiveness index points; values are teaching assumptions.</desc>
+    <text x="12" y="81" font-size="8.2" fill="var(--text)" font-family="inherit">Premature exit</text>
+    <rect x="180" y="68" width="107" height="18" rx="4" fill="var(--accent)" opacity="0.35"/>
+    <text x="293" y="81" font-size="8.5" fill="var(--muted)" font-family="inherit">72</text>
+    <text x="12" y="125" font-size="8.2" fill="var(--text)" font-family="inherit">QE baseline</text>
+    <rect x="180" y="112" width="149" height="18" rx="4" fill="var(--accent)" opacity="0.49"/>
+    <text x="335" y="125" font-size="8.5" fill="var(--muted)" font-family="inherit">100</text>
+    <text x="12" y="169" font-size="8.2" fill="var(--text)" font-family="inherit">Durable balance</text>
+    <rect x="180" y="156" width="170" height="18" rx="4" fill="var(--accent)" opacity="0.63"/>
+    <text x="356" y="169" font-size="8.5" fill="var(--muted)" font-family="inherit">114</text>
+    <text x="12" y="213" font-size="8.2" fill="var(--text)" font-family="inherit">Disruptive exit</text>
+    <rect x="180" y="200" width="84" height="18" rx="4" fill="var(--accent)" opacity="0.77"/>
+    <text x="270" y="213" font-size="8.5" fill="var(--muted)" font-family="inherit">56</text>
+    <text x="230" y="258" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Reading order: baseline, deviations, then stress</text>
   </svg>
-  <figcaption>Figure 2: Scenario comparison (low, base, high and stress). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 2: Scenario comparison for the teaching example (72 / 100 / 114 / 56). Unit: policy-easing effectiveness index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
 </figure>
 
 <figure>
   <svg role="img" aria-labelledby="fin-071-en-3-title fin-071-en-3-desc" viewBox="0 0 460 280" width="100%">
     <title id="fin-071-en-3-title">Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit Figure 3</title>
-    <desc id="fin-071-en-3-desc">Figure 3: Numeric review of the teaching example (four scenarios). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <line x1="36" y1="220" x2="424" y2="220" stroke="var(--border)" stroke-width="1"/><rect x="60" y="121" width="50" height="99" rx="4" fill="var(--accent)" opacity="0.72"/><text x="85" y="113" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">84</text><text x="85" y="240" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Scenario 1 84</text><rect x="152" y="102" width="50" height="118" rx="4" fill="var(--accent)" opacity="0.72"/><text x="177" y="94" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">100</text><text x="177" y="240" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Base 100</text><rect x="244" y="84" width="50" height="136" rx="4" fill="var(--accent)" opacity="0.72"/><text x="269" y="76" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">116</text><text x="269" y="240" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Scenario 2 116</text><rect x="336" y="138" width="50" height="82" rx="4" fill="var(--accent)" opacity="0.72"/><text x="361" y="130" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">70</text><text x="361" y="240" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Stress 70</text><text x="230" y="268" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Check order: definition → unit → scenario → source</text>
+    <desc id="fin-071-en-3-desc">Figure 3 reviews four teaching-example scenarios for &quot;Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit&quot;: Premature exit 72, QE baseline 100, Durable balance sheet plus guidance 114, Disruptive exit 56, baseline 100, in policy-easing effectiveness index points.</desc>
+    <line x1="28" y1="220" x2="438" y2="220" stroke="var(--border)" stroke-width="1"/>
+    <rect x="40" y="147" width="56" height="73" rx="4" fill="var(--accent)" opacity="0.5"/>
+    <text x="68" y="140" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">72</text>
+    <text x="68" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Premature</text>
+    <text x="68" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">exit</text>
+    <rect x="145" y="89" width="56" height="131" rx="4" fill="var(--accent)" opacity="0.62"/>
+    <text x="173" y="82" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">100</text>
+    <text x="173" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">QE</text>
+    <text x="173" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">baseline</text>
+    <rect x="250" y="60" width="56" height="160" rx="4" fill="var(--accent)" opacity="0.74"/>
+    <text x="278" y="53" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">114</text>
+    <text x="278" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Durable</text>
+    <text x="278" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">balance</text>
+    <rect x="355" y="180" width="56" height="40" rx="4" fill="var(--accent)" opacity="0.86"/>
+    <text x="383" y="173" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">56</text>
+    <text x="383" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Disruptive</text>
+    <text x="383" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">exit</text>
+    <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 100; verification only, not a forecast</text>
   </svg>
-  <figcaption>Figure 3: Numeric review of the teaching example (four scenarios). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 3: Numeric review of the teaching example (baseline 100). Unit: policy-easing effectiveness index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
 </figure>
 
 ## Exercises
 
-1. **Concept check.** Define "Quantitative Easing" and "Reserves" in two sentences each, and explain why "Term Premium" is introduced as a boundary condition.
-2. **Mechanism chain.** Using condition–mechanism–outcome–boundary, trace "Quantitative Easing" through "Reserves" to "Term Premium", and add one counterexample that could break the chain.
-3. **Calculation (high scenario).** The teaching example uses base 100, low 84, high 116 and stress 70 (unit: index points). Compute the high-versus-base difference and percentage change (one decimal), and explain why it is not measured growth.
-4. **Calculation (stress scenario).** Compute stress 70 minus low 84 and the stress-to-low ratio (two decimals), then the stress-versus-base percentage change (one decimal).
-5. **Role of sources.** What function does source [1], "History of the Federal Reserve System", serve in this article? Can it alone prove every causal or historical claim?
-6. **Chart check.** Figures 2 and 3 show 84, 100, 116 and 70. What type of evidence are these numbers, and how would you correct a claim that the stress scenario is a forecast?
-7. **Definition checklist.** To verify any key number in this article, which four definition items must be recorded? State one evidence limit made explicit here.
-8. **Alternative explanations.** Around "Reserves", give two alternative explanations that could make the observed relationship vanish or reverse, each with a testable implication.
-9. **Related reading.** When comparing this article with related article FIN-030, if one discusses nominal values and the other real values, what conversion is needed before comparison and why?
-10. **Transfer boundary.** Before moving the conclusion about "Term Premium" to another institutional setting, which three conditions must be checked? Rewrite the conclusion as a conditional hypothesis.
-11. **Verification workflow.** Design a minimal four-step workflow from primary material to chart, and identify where a teaching example is most likely to be miswritten as measured data.
+1. **Condition versus conclusion.** The article writes the link from "Central-bank asset purchases" to "Demand & exit" as a conditional chain. If someone sees improvement in "Central-bank asset purchases" and concludes that "Demand & exit" must rise, which two intermediate links are being ignored? Explain using the article's definitions.
+2. **Mechanism chain across scenarios.** Compare "Premature exit" with "Durable balance sheet plus guidance": how do Bank reserves and Term premia & asset prices change, and how do those changes push Demand & exit to different levels? Answer in four steps and give one condition that would break the chain.
+3. **Numeric recomputation (Durable balance sheet plus guidance).** The worked example gives Premature exit 72, QE baseline 100, Durable balance sheet plus guidance 114 and Disruptive exit 56 (unit: policy-easing effectiveness index points). Compute the gap and percentage change of Durable balance sheet plus guidance versus the baseline to one decimal place, and state the evidential status of these numbers.
+4. **Numeric recomputation (Disruptive exit).** Compute the gap and ratio between Disruptive exit 56 and Premature exit 72 (ratio to two decimals), then compute the percentage change of Disruptive exit versus baseline 100 (one decimal place). Identify the lowest and highest scenarios among the four, and explain why scenario names and numerical ranking must not be conflated.
+5. **Role of source [1].** Source [1] is "History of the Federal Reserve System" (Federal Reserve Board). What kind of claim about "Central-bank asset purchases" or "Bank reserves" can it help verify, and why can it not establish the whole causal chain by itself?
+6. **Figure check.** Figures 2 and 3 both display 72, 100, 114 and 56 (Premature exit, QE baseline, Durable balance sheet plus guidance, Disruptive exit; unit: policy-easing effectiveness index points). What type of evidence are these numbers? If a report says the Disruptive exit scenario is a forecast, how should it be corrected?
+7. **Measurement checklist.** If someone wants to reproduce table 1's four scenarios with new data, which four pieces of measurement information must be recorded? State one evidential limitation the article already makes explicit.
+8. **Alternative explanations.** The article's core judgement is: "Quantitative easing works through reserve supply, term premia, asset prices and signalling; exit costs must be judged alongside policy goals, and the central-bank balance sheet cannot be read as a simple quantity measure of stimulus." Propose two alternative explanations that could weaken or reverse this judgement, each with one testable implication.
+9. **Paired reading.** This article's related reading includes FIN-005 ("Central Bank Balance Sheets"). Which two measurement conventions must be aligned before comparing the two pieces, and which link of the "Bank reserves → Term premia & asset prices" chain may be missing in the other topic?
+10. **Transfer boundary.** Before moving the conclusion about "Demand & exit" to another country, industry or period, which three conditions should be checked? Rewrite the core judgement "Quantitative easing works through reserve supply, term premia, asset prices and signalling; exit costs must be judged alongside policy goals, and the central-bank balance sheet cannot be read as a simple quantity measure of stimulus." as one conditional, testable hypothesis.
+11. **Review workflow.** A colleague wants to cite the numbers in figure 2 and table 1 in a research memo. Design a four-step review workflow and identify where the teaching scenario Disruptive exit (56 policy-easing effectiveness index points) is most likely to be mislabelled as measured data.
 
 ## Answers and scoring guide
 
-1. **Reference answer:** "Quantitative Easing" fixes the object and definition, "Reserves" links conditions to outcomes, and "Term Premium" bounds applicability; they are not interchangeable (4 points). Common mistake: treating the first two as synonyms. **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-2. **Reference answer:** Condition change → "Reserves" alters incentives, prices or information → directional outcome → "Term Premium" bounds the range; the counterexample must name a specific failing link (5 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-3. **Reference answer:** Difference 116 − 100 = 16 index points; percentage (16 ÷ 100) × 100% ≈ 16.0%. These are teaching assumptions, not measured growth (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-4. **Reference answer:** Difference 70 − 84 = -14 index points; ratio 70 ÷ 84 ≈ 0.83; versus base (70 − 100) ÷ 100 × 100% ≈ -30.0% (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-5. **Reference answer:** Source [1] checks definitions, measurement or institutional background; it cannot alone prove every causal or historical claim and needs primary data, counterfactuals and cross-sources (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-6. **Reference answer:** The figures are one set of teaching assumptions (unit: index points), not official statistics or forecasts; rewrite as a stress-scenario teaching assumption with unit and base stated (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-7. **Reference answer:** Four definition items: unit (index points), denominator or base (100), time range and frequency, and coverage; the stated limit is that figures are teaching assumptions (5 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-8. **Reference answer:** Alternatives can be definition change or sample selection/reverse causality, each with a testable implication such as a smaller gap after unifying definitions or instability after an external shock (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-9. **Reference answer:** Convert nominal values to real values with the same price index or to one base period, and state the index and base; direct comparison mistakes price change for volume change (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-10. **Reference answer:** Check information availability, comparable incentives and rule enforcement/institutional setting, then rewrite as "under conditions X, Y may follow" (4 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
-11. **Reference answer:** Workflow: source and claim → definition/unit/denominator → recompute four scenarios → compare caption and source table → record version; caption/text labelling is most error-prone (5 points). **Scoring:** complete points, separating source facts from teaching assumptions. **Common mistake:** presenting teaching examples as measured data, or ignoring definitions and boundaries.
+1. **Model answer:** That conclusion does not follow directly. The chain is "Central-bank asset purchases" → "Bank reserves" → "Term premia & asset prices" → "Demand & exit"; unless "Bank reserves" or "Term premia & asset prices" also changes, improvement at the start does not pass through to the outcome. **Scoring guide:** Accurate concept and complete chain (2 points); names the missing links (1 point); precise, non-absolute wording (1 point). **Common mistake:** Treating improvement in the first indicator as proof of the final outcome while skipping the intermediate links.
+2. **Model answer:** Under "Premature exit", the combination of Bank reserves and Term premia & asset prices leaves Demand & exit at 72 (policy-easing effectiveness index points); under "Durable balance sheet plus guidance" both improve and Demand & exit reaches 114. The chain breaks if Bank reserves is offset by an external institutional or price shock, or if Term premia & asset prices cannot adjust. **Scoring guide:** Complete four-link transmission (2 points); compares the two scenarios (1 point); gives a plausible break condition (1 point). **Common mistake:** Writing only that one scenario is worse and the other better, without explaining how the effect travels.
+3. **Model answer:** Gap 114 − 100 = +14 (policy-easing effectiveness index points); percentage change (+14 ÷ 100) × 100% = 14.0%. This is a recomputation under teaching assumptions, not measured growth or a forecast. **Scoring guide:** Correct gap (1 point); correct percentage and denominator (1 point); identifies teaching-assumption status (1 point); unit and baseline clear (1 point). **Common mistake:** Using the wrong denominator for percentage change, or presenting the teaching value as measured data.
+4. **Model answer:** Gap 56 − 72 = -16 (policy-easing effectiveness index points); ratio 56 ÷ 72 ≈ 0.78; versus baseline (56 − 100) ÷ 100 × 100% = -44.0%. Disruptive exit (56) is above the lowest Premature exit (72); "stress" describes the shock direction, not a guaranteed lowest rank. **Scoring guide:** Correct gap and ratio (2 points); correct percentage versus baseline (1 point); explains label-versus-value distinction (1 point). **Common mistake:** Assuming the stress scenario must have the lowest number, or confusing a ratio with a percentage.
+5. **Model answer:** Source [1] can check definitions, measurement conventions or institutional background tied to "Central-bank asset purchases" and "Bank reserves". As a registered source it does not warrant every inference in the article: it cannot alone establish the causal chain from "Term premia & asset prices" to "Demand & exit", and the teaching value 100 is not attributed to it. **Scoring guide:** Specific verification role (2 points); notes limits for the causal chain (1 point); separates source from teaching example (1 point). **Common mistake:** Treating the source as backing every conclusion, or attributing the teaching numbers to it.
+6. **Model answer:** They are a numeric recomputation under one set of teaching assumptions: figure 2 compares scenarios and figure 3 checks deviations around baseline 100. They are not official statistics or forecasts. Rewrite the claim as a teaching scenario in policy-easing effectiveness index points with Disruptive exit set to 56, and note that it is not measured data. **Scoring guide:** Identifies teaching-assumption status (2 points); corrects the forecast claim (1 point); gives unit or baseline (1 point). **Common mistake:** Describing the numbers in figures 2 and 3 as official statistics or future forecasts.
+7. **Model answer:** Record: (i) the definition of Demand & exit; (ii) the unit (policy-easing effectiveness index points) and baseline scenario (QE baseline, baseline value 100); (iii) the four scenario labels and values (Premature exit, QE baseline, Durable balance sheet plus guidance, Disruptive exit); and (iv) the status of the data as teaching assumptions, not measured or official statistics. The article states these values only illustrate definitions, units and comparisons, not real outcomes. **Scoring guide:** Four items including unit and baseline (3 points); accurate statement of the evidential limitation (1 point). **Common mistake:** Copying the four numbers without recording the unit, baseline and scenario definitions.
+8. **Model answer:** One rival explanation is an external shock outside "Central-bank asset purchases" that moves both "Bank reserves" and "Demand & exit", making correlation look like causation; another is a change in sample coverage or measurement conventions that distorts "Term premia & asset prices". Testable implications: after controlling for the external shock or using a consistent definition, the difference in Demand & exit should shrink; a replication on independent data should show the same sign. **Scoring guide:** Two specific alternative explanations (2 points); one testable implication for each (2 points). **Common mistake:** Repeating the article conclusion without offering a rival mechanism that data could refute.
+9. **Model answer:** Align conceptual definitions and measurement conventions first, then the time period (including nominal versus real terms, currency and units). Check whether the other topic actually contains the "Bank reserves" and "Term premia & asset prices" transmission links; if a link is missing or defined differently, compare the two only side by side and do not transfer the policy-easing effectiveness index points numbers directly. **Scoring guide:** Names two measurement conventions (2 points); identifies the missing link or mechanism difference (2 points). **Common mistake:** Comparing the two articles’ numbers directly without checking definitions, periods and units.
+10. **Model answer:** Check (i) whether "Bank reserves" operates in the same way in the target setting; (ii) whether the constraints or costs behind "Term premia & asset prices" are comparable; and (iii) whether the measurement convention and baseline (100) for policy-easing effectiveness index points are consistent. Conditional hypothesis: if these three conditions hold, then "Quantitative easing works through reserve supply, term premia, asset prices and signalling; exit costs must be judged alongside policy goals, and the central-bank balance sheet cannot be read as a simple quantity measure of stimulus."; if any fails, the conclusion must be retested. **Scoring guide:** Three specific conditions (2 points); correct conditional hypothesis (2 points). **Common mistake:** Presenting the conclusion as an unconditional law, or saying only that the setting differs without naming the link.
+11. **Model answer:** Steps: (i) match sources [1]–[5] to the claims they support; (ii) confirm the unit (policy-easing effectiveness index points), baseline (QE baseline, baseline value 100) and four scenario labels; (iii) independently recompute gaps and percentages (e.g. 114 − 100 = +14, 14.0%); (iv) check captions, summary and source-limit notes, and record the version. The final step is most error-prone: diagrams and teaching examples get rewritten as measured data or forecasts. **Scoring guide:** Complete four-step workflow (3 points); identifies the error-prone step and why (1 point). **Common mistake:** Skipping recomputation or adding captions and source limits last, letting teaching numbers pass as measured data.
 
 ## Source-to-claim map
 
-| Source | Main claim supported |
+| Source | Main claims it supports |
 | --- | --- |
-| [1] History of the Federal Reserve System (Federal Reserve Board) | Checks definitions, measurement conventions or background for Quantitative Easing; not an endorsement of every conclusion. |
-| [2] Federal Funds Effective Rate (FEDFUNDS) (FRED) | Checks definitions, measurement conventions or background for Reserves; not an endorsement of every conclusion. |
-| [3] Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity (DGS10) (FRED) | Checks definitions, measurement conventions or background for Term Premium; not an endorsement of every conclusion. |
-| [4] M2 Money Stock (M2SL) (FRED) | Checks definitions, measurement conventions or background for Quantitative Easing; not an endorsement of every conclusion. |
-| [5] European Central Bank (ECB) | Checks definitions, measurement conventions or background for Reserves; not an endorsement of every conclusion. |
+| [1] History of the Federal Reserve System (Federal Reserve Board) | checks definitions, conventions or institutional background for "Central-bank asset purchases" and "Bank reserves"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [2] Federal Funds Effective Rate (FEDFUNDS) (FRED) | checks institutional facts and measurement conventions behind "Bank reserves" that bound the mechanism; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [3] Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity (DGS10) (FRED) | checks evidence or measurement conventions linking "Term premia & asset prices" to "Demand & exit"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [4] M2 Money Stock (M2SL) (FRED) | offers alternative explanations, cross-case context or background for "Demand & exit"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [5] European Central Bank (ECB) | adds research background and further-reading leads on "Central-bank asset purchases"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
 
-Each source is used only for the definitions, measures and background it covers; teaching examples and inferences are labelled in the text and not attributed to any source.
+For "Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit", the sources are used only for the definitions, conventions and background they cover; teaching examples and author inference are labelled separately and not attributed to any source.
 
 ## Archival and documentary photographs
 
