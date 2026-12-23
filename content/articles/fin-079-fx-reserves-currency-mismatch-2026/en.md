@@ -212,6 +212,8 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-FIN-003-02"></div>
 
+<div data-photo="PH-FIN-079-02"></div>
+
 ## Sources
 
 1. International Monetary Fund. *About the IMF*. IMF. <https://www.imf.org/en/About> (accessed 2026-12-22)

@@ -202,6 +202,8 @@ summary: "解释城市集聚经济与拥挤成本的权衡，以及住房供给�
 
 <div data-photo="PH-ECO-011-02"></div>
 
+<div data-photo="PH-ECO-092-02"></div>
+
 ## 来源
 
 1. National Bureau of Statistics of China. *National Bureau of Statistics of China*. NBS. <https://www.stats.gov.cn/>（访问日期：2026-12-22）

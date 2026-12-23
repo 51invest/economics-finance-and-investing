@@ -202,6 +202,8 @@ summary: "解释外汇储备的来源与成本、冲销干预、短期外债覆�
 
 <div data-photo="PH-FIN-003-02"></div>
 
+<div data-photo="PH-FIN-079-02"></div>
+
 ## 来源
 
 1. International Monetary Fund. *About the IMF*. IMF. <https://www.imf.org/en/About>（访问日期：2026-12-22）

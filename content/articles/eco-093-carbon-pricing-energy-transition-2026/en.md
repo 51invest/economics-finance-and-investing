@@ -213,6 +213,8 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-ECO-010-01"></div>
 
+<div data-photo="PH-ECO-093-02"></div>
+
 ## Sources
 
 1. World Bank. *World Bank Open Data*. World Bank. <https://data.worldbank.org/> (accessed 2026-12-22)

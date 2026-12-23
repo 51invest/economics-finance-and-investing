@@ -203,6 +203,8 @@ This table maps each registered source to the claim it supports, so readers can 
 | [12] World Bank | The World Bank Open Data indicator “Unpaid Workers (%), Male” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources. |
 | [13] World Bank | Used to show per-capita emissions in five EU member states around the launch of the carbon market; the series excludes LULUCF and does not account for emissions embodied in imports. |
 
+<div data-photo="PH-ECO-070-02"></div>
+
 ## Sources
 
 1. World Bank, *State and Trends of Carbon Pricing 2024*, World Bank. https://openknowledge.worldbank.org/bitstreams/d14ff4b1-823f-4d70-927c-456449772089/download

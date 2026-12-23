@@ -170,6 +170,8 @@ summary: "看出口竞争力不能只看总额，还要看国内增加值、中�
 
 <div data-photo="PH-ECO-009-01"></div>
 
+<div data-photo="PH-ECO-096-02"></div>
+
 ## 来源
 
 1. World Bank. *Merchandise trade (% of GDP) — World Bank Open Data indicator*. World Bank. <https://data.worldbank.org/indicator/TG.VAL.TOTL.GD.ZS>（访问日期：2026-12-22）

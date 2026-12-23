@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-23",
   "note": "Photo ledger. Every record points to a local license-evidence file in docs/data-evidence/photos/; only licenses permitting commercial use and adaptation are included.（本文件为 knowledge 内容源子集，本地构建时由 sync-content-repos 合并为全站 photo-register）",
   "scope": "knowledge",
   "photos": [
@@ -37904,6 +37904,941 @@
         "source": "cb3f78d4e758545ebb56259e642114a53300c24e65ce3680efe76b8a0e17980e"
       },
       "verifiedBy": "AI editorial pass 2026-12-22"
+    },
+    {
+      "id": "PH-ECO-070-02",
+      "status": "verified",
+      "articleIds": [
+        "ECO-070"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-ECO-070-02/",
+      "files": {
+        "640": "PH-ECO-070-02-640.webp",
+        "1024": "PH-ECO-070-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 572,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "EmDee",
+        "title": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2019-09-14 14:06:31",
+        "location": "",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-ECO-070-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：EmDee；来源：Wikimedia Commons；许可：CC BY-SA 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: EmDee; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "位于比利时布鲁塞尔的欧盟委员会总部贝尔莱蒙大楼外观；资料照片，用于补充欧盟气候与碳市场政策的机构背景，具体年代与地点以原始来源页为准。",
+        "en": "Exterior of the Berlaymont building, headquarters of the European Commission in Brussels; a documentary photograph for the EU climate and carbon-market policy context; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "欧盟委员会总部贝尔莱蒙大楼外观（资料照片）",
+        "en": "Exterior view of the Berlaymont building in Brussels (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "97809255886d9795ecf6bcbc5cc52a249e25e1c63b0c84db931a3348647efc9b",
+        "1024": "06ad0b683bf7ee0f3d24420f2c18a3a59ea6f685f672827b98106ffeb3c89fb7",
+        "source": "96fca49e04ffb343768a0cb721ad9fe70ba8229e729e2bee7622f79b89179d68"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-ECO-092-02",
+      "status": "verified",
+      "articleIds": [
+        "ECO-092"
+      ],
+      "topicIds": [],
+      "role": "scene",
+      "assetBase": "/photos/PH-ECO-092-02/",
+      "files": {
+        "640": "PH-ECO-092-02-640.webp",
+        "1024": "PH-ECO-092-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 444,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Diliff",
+        "title": "File:Hong Kong Skyline Restitch - Dec 2007.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2007-12-13",
+        "location": "",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ECO-092-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Diliff；来源：Wikimedia Commons；许可：CC BY 3.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Diliff; source: Wikimedia Commons; licence: CC BY 3.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "香港维多利亚港两岸的高密度城市天际线；资料照片，用于说明集聚经济中的城市规模、通勤与住房供给背景，具体年代与地点以原始来源页为准。",
+        "en": "High-density skyline around Victoria Harbour in Hong Kong; a documentary photograph illustrating urban scale, commuting and housing supply in agglomeration economies; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "香港维多利亚港两岸的高密度城市天际线（资料照片）",
+        "en": "High-density Hong Kong skyline around Victoria Harbour (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "6035d69f977d96bb9e64da18df9afc4c947a7a911ec0ca73f6dd6ba748c9e8ff",
+        "1024": "90ac49e1b4f417aaf6c93ef1ac6430f5e4cec092549b8c2d881c6a04f8c73433",
+        "source": "566d447524039c7910e047171936d79039466b13b59fb66822c7801cd7176937"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-ECO-093-02",
+      "status": "verified",
+      "articleIds": [
+        "ECO-093"
+      ],
+      "topicIds": [],
+      "role": "scene",
+      "assetBase": "/photos/PH-ECO-093-02/",
+      "files": {
+        "640": "PH-ECO-093-02-640.webp",
+        "1024": "PH-ECO-093-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 683,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Kritzolina",
+        "title": "File:Middelgrunden offshore wind farm 03.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Middelgrunden_offshore_wind_farm_03.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Middelgrunden_offshore_wind_farm_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2022-08-23 13:47:15",
+        "location": "",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-ECO-093-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Kritzolina；来源：Wikimedia Commons；许可：CC BY-SA 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Kritzolina; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "丹麦哥本哈根附近的米德尔格伦登海上风电场；资料照片，用于说明能源转型与碳定价下的可再生能源基础设施，具体年代以原始来源页为准。",
+        "en": "The Middelgrunden offshore wind farm near Copenhagen, Denmark; a documentary photograph illustrating renewable-energy infrastructure in the energy transition and carbon pricing; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "米德尔格伦登海上风电场中的风力发电机组（资料照片）",
+        "en": "Wind turbines at the Middelgrunden offshore wind farm (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "dd7091587ac473b8f6d7dd1c29a95844c583818414c63e38a201babfacefc828",
+        "1024": "e91ab17afc9aff441dd4976f0249109c83e480e18ba4b2d1f5268e995c4d9db3",
+        "source": "2b770614291d09bcbc83551808ce7a0fc04a4c13271949fe20abaed4d0c6deb9"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-ECO-096-02",
+      "status": "verified",
+      "articleIds": [
+        "ECO-096"
+      ],
+      "topicIds": [],
+      "role": "scene",
+      "assetBase": "/photos/PH-ECO-096-02/",
+      "files": {
+        "640": "PH-ECO-096-02-640.webp",
+        "1024": "PH-ECO-096-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 682,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Bruno Corpet ( Quoique )",
+        "title": "File:Shanghai-Yangshan-Port-Containers2013-01.JPG",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Shanghai-Yangshan-Port-Containers2013-01.JPG",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Shanghai-Yangshan-Port-Containers2013-01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2013-05-10 07:06:17",
+        "location": "",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-ECO-096-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Bruno Corpet ( Quoique )；来源：Wikimedia Commons；许可：CC BY-SA 3.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Bruno Corpet ( Quoique ); source: Wikimedia Commons; licence: CC BY-SA 3.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "上海洋山深水港集装箱码头；资料照片，用于说明出口升级与全球价值链中的港口物流环节，具体年代以原始来源页为准。",
+        "en": "Container terminal at Shanghai's Yangshan deep-water port; a documentary photograph illustrating port logistics in export upgrading and global value chains; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "上海洋山深水港集装箱堆场与码头（资料照片）",
+        "en": "Container yard and terminal at Yangshan deep-water port in Shanghai (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "ee51a90672fc95dd97b9670d9af08ac59cb48edfd11e5e0c8ed38d9ce7795ed3",
+        "1024": "e38841695f7b126dc704a0884a1eca204e3b39f5bc4217e59d06095e084c4d28",
+        "source": "5a2b2256c1e1e3b71a973c19b4d5ea6657fbd88e90363d6cbf0bd2510fa1987f"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-ECO-097-02",
+      "status": "verified",
+      "articleIds": [
+        "ECO-097"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-ECO-097-02/",
+      "files": {
+        "640": "PH-ECO-097-02-640.webp",
+        "1024": "PH-ECO-097-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "WiNG",
+        "title": "File:Hong Kong Exchange Trade Lobby 2007.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Exchange_Trade_Lobby_2007.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Hong_Kong_Exchange_Trade_Lobby_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2007-02-21",
+        "location": "",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-ECO-097-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：WiNG；来源：Wikimedia Commons；许可：CC BY-SA 3.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: WiNG; source: Wikimedia Commons; licence: CC BY-SA 3.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "香港交易所交易大厅；资料照片，用于说明离岸金融市场与人民币国际化的交易基础设施，具体年代以原始来源页为准。",
+        "en": "Trading lobby of the Hong Kong Stock Exchange; a documentary photograph illustrating offshore financial-market infrastructure and renminbi internationalisation; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "香港交易所交易大厅内的电子显示屏与交易席位（资料照片）",
+        "en": "Trading lobby of the Hong Kong Stock Exchange (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "bd6195e3120131382b64ec20a685546aee27d05ec1f91d78d662959f983cdcc4",
+        "1024": "a15a43c691ad8f61e9f7dbb8ae05ffdf3086d3f5c45879648781453b5dfefd31",
+        "source": "c346ddd37d6e8332957f616545200506b2b1573c2cdd89e491c1e2256a8d2d83"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-ECO-100-02",
+      "status": "verified",
+      "articleIds": [
+        "ECO-100"
+      ],
+      "topicIds": [],
+      "role": "scene",
+      "assetBase": "/photos/PH-ECO-100-02/",
+      "files": {
+        "640": "PH-ECO-100-02-640.webp",
+        "1024": "PH-ECO-100-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 740,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Fensterblick .",
+        "title": "File:Aerial photograph of Globalfoundries Dresden.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Globalfoundries_Dresden.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2011-07-26 08:54",
+        "location": "",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-ECO-100-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Fensterblick .；来源：Wikimedia Commons；许可：CC BY-SA 3.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Fensterblick .; source: Wikimedia Commons; licence: CC BY-SA 3.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "德国德累斯顿的格罗方德半导体晶圆厂航拍；资料照片，用于说明产业政策与全球供应链重构中的先进制造环节，具体年代以原始来源页为准。",
+        "en": "Aerial view of the GlobalFoundries semiconductor plant in Dresden, Germany; a documentary photograph illustrating advanced manufacturing in industrial policy and supply-chain reconfiguration; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "德国德累斯顿格罗方德半导体晶圆厂园区航拍（资料照片）",
+        "en": "Aerial view of the GlobalFoundries semiconductor plant in Dresden (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "40890885f5bee249d2db0dff7614c5c3b9e405fb6a3190d13a4d9674c32d8971",
+        "1024": "829a0048003baed48e10333fabc70fba43449291fc672682d6f6c94b1f95fe09",
+        "source": "d225a6870af882b7653085d45cac8bf6aea9ddf565078463c2a8bd79989eee97"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-ECO-103-02",
+      "status": "verified",
+      "articleIds": [
+        "ECO-103"
+      ],
+      "topicIds": [],
+      "role": "scene",
+      "assetBase": "/photos/PH-ECO-103-02/",
+      "files": {
+        "640": "PH-ECO-103-02-640.webp",
+        "1024": "PH-ECO-103-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 684,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Photo by Chris Allan. – U.S. Department of Energy from United States",
+        "title": "File:A photovoltaic power station in the United States (36130544874).jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:A_photovoltaic_power_station_in_the_United_States_(36130544874).jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/A_photovoltaic_power_station_in_the_United_States_%2836130544874%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2017-08-01 19:29",
+        "location": "",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": false,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-ECO-103-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Photo by Chris Allan. – U.S. Department of Energy from United States；来源：Wikimedia Commons；许可：Public domain；已裁切、缩放并转为 WebP。",
+        "en": "Author: Photo by Chris Allan. – U.S. Department of Energy from United States; source: Wikimedia Commons; licence: Public domain; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "美国一处地面光伏电站；资料照片，用于说明气候转型政策组合中的可再生能源投资，具体年代与地点以原始来源页为准。",
+        "en": "A utility-scale photovoltaic power station in the United States; a documentary photograph illustrating renewable-energy investment in a climate transition policy mix; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "美国一处地面光伏电站的太阳能电池板阵列（资料照片）",
+        "en": "Solar panel array at a photovoltaic power station in the United States (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "2be4dbfafbaa9bf96b99d85c5c95275e582574209b91c590ddfbcc1daea95579",
+        "1024": "f7d91d7cb40611b4b701fd91390ee340b4a7480a2bb5d505ce7cbbea3da3e4b9",
+        "source": "f95dd921cf070dc563106a065b72d40da603a99c6de9bad920539a1f546a6d3c"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-FIN-068-02",
+      "status": "verified",
+      "articleIds": [
+        "FIN-068"
+      ],
+      "topicIds": [],
+      "role": "archive",
+      "assetBase": "/photos/PH-FIN-068-02/",
+      "files": {
+        "640": "PH-FIN-068-02-640.webp",
+        "1024": "PH-FIN-068-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 803,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Wikideas1 Wikideas1 ( talk ) ( Uploads )",
+        "title": "File:Bank Run on American Union Bank.jpeg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bank_Run_on_American_Union_Bank.jpeg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bank_Run_on_American_Union_Bank.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "1932-04-26",
+        "location": "",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": false,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-FIN-068-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Wikideas1 Wikideas1 ( talk ) ( Uploads )；来源：Wikimedia Commons；许可：Public domain；已裁切、缩放并转为 WebP。",
+        "en": "Author: Wikideas1 Wikideas1 ( talk ) ( Uploads ); source: Wikimedia Commons; licence: Public domain; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "美国联合银行挤兑现场的历史照片（美国国家档案馆藏）；资料照片，用于说明存款保险与银行挤兑中的协调失败，具体日期以原始来源页为准。",
+        "en": "Historical photograph of the bank run at the American Union Bank (US National Archives); a documentary photograph illustrating deposit insurance and coordination failure in bank runs; see the original source page for the exact date."
+      },
+      "alt": {
+        "zh": "美国联合银行门外聚集的挤兑人群历史照片（资料照片）",
+        "en": "Crowd gathered outside the American Union Bank during a bank run (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "6eafce47517bfd6eacc2025b32b31668ab92fdd0b8ca266ebbce0b60b7bb2827",
+        "1024": "8fbfb5e303a5a511e71e941a127e58a8c2d8aa8fd1b0fad6ea2717d4935b07c0",
+        "source": "c5e2d9d672101bcb1234ae121ded05646c2aa6aab5028871b5a0179349a5509e"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-FIN-070-02",
+      "status": "verified",
+      "articleIds": [
+        "FIN-070"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-FIN-070-02/",
+      "files": {
+        "640": "PH-FIN-070-02-640.webp",
+        "1024": "PH-FIN-070-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "ajay_suresh",
+        "title": "File:The World Bank Group (53844804648).jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:The_World_Bank_Group_(53844804648).jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/The_World_Bank_Group_%2853844804648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2024-06-21 16:30",
+        "location": "",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-FIN-070-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：ajay_suresh；来源：Wikimedia Commons；许可：CC BY 2.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: ajay_suresh; source: Wikimedia Commons; licence: CC BY 2.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "位于美国华盛顿的世界银行集团总部大楼；资料照片，用于说明布雷顿森林体系下的国际金融机构与储备货币安排，具体年代以原始来源页为准。",
+        "en": "The World Bank Group headquarters building in Washington, D.C.; a documentary photograph illustrating the Bretton Woods institutions and reserve-currency arrangements; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "华盛顿世界银行集团总部大楼外观（资料照片）",
+        "en": "Exterior of the World Bank Group headquarters in Washington, D.C. (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "50cf8a7fe68ededbc80b2a5944dca3c10b0d9e7022638f42bc31fdf28674a37b",
+        "1024": "52c1f1aed3aa187d2111a4c5742947917a7776fd641d90686185ca8c49749ae2",
+        "source": "4dc5db6c79c70a9bf3adcbde7767b59e7cb3350f759dadc6c5b70568041e9c64"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-FIN-071-02",
+      "status": "verified",
+      "articleIds": [
+        "FIN-071"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-FIN-071-02/",
+      "files": {
+        "640": "PH-FIN-071-02-640.webp",
+        "1024": "PH-FIN-071-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 568,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "AgnosticPreachersKid",
+        "title": "File:Marriner S. Eccles Federal Reserve Board Building.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "Taken on 13 August 2008",
+        "location": "",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-FIN-071-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：AgnosticPreachersKid；来源：Wikimedia Commons；许可：CC BY-SA 3.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: AgnosticPreachersKid; source: Wikimedia Commons; licence: CC BY-SA 3.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "位于美国华盛顿的美联储理事会马里纳·埃克尔斯大楼；资料照片，用于说明央行资产负债表与量化宽松的决策机构，具体年代以原始来源页为准。",
+        "en": "The Marriner S. Eccles Federal Reserve Board Building in Washington, D.C.; a documentary photograph illustrating the institution behind central-bank balance-sheet policy and quantitative easing; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "美联储理事会马里纳·埃克尔斯大楼外观（资料照片）",
+        "en": "Exterior of the Marriner S. Eccles Federal Reserve Board Building (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "e13d634eaca56e775bb7ec4d1d3bef0d5044bde4120df0726576d4f3a472ef05",
+        "1024": "ab6389d9da3c3943624087ea5978d306a02860d9081eb19f5468045c13897d68",
+        "source": "599ab184377e6b173749cc2a5da8f40f2373e3ed373212c5f47795c013d775cf"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-FIN-073-02",
+      "status": "verified",
+      "articleIds": [
+        "FIN-073"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-FIN-073-02/",
+      "files": {
+        "640": "PH-FIN-073-02-640.webp",
+        "1024": "PH-FIN-073-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Sealy j",
+        "title": "File:U.S. Treasury Building and Albert Gallatin Statue.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2017-09-02",
+        "location": "",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-FIN-073-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Sealy j；来源：Wikimedia Commons；许可：CC BY-SA 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Sealy j; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "美国财政部大楼与阿尔伯特·加勒廷雕像；资料照片，用于说明国债发行、收益率曲线与财政融资背景，具体年代以原始来源页为准。",
+        "en": "The US Treasury Building and the Albert Gallatin statue in Washington, D.C.; a documentary photograph illustrating government debt issuance and the Treasury market behind the yield curve; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "华盛顿美国财政部大楼与前方加勒廷雕像（资料照片）",
+        "en": "US Treasury Building and Albert Gallatin statue in Washington, D.C. (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "4fe7a653bda6cc7f8e695ca65e23f1f8ffb8899ab6f39dee7ff19578f9b86d8f",
+        "1024": "fe8c1cfe6ffd07a927fe1bf95ac00ee70e468a40209e3a001b9f932c90a258bc",
+        "source": "bc2ffa99121932ddd52bd1cd0dc179590e25150539c1d8d3ae6596415f93cfe6"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-FIN-079-02",
+      "status": "verified",
+      "articleIds": [
+        "FIN-079"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-FIN-079-02/",
+      "files": {
+        "640": "PH-FIN-079-02-640.webp",
+        "1024": "PH-FIN-079-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 1450,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Beyond My Ken",
+        "title": "File:2015 Federal Reserve Bank of New York from west.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2015_Federal_Reserve_Bank_of_New_York_from_west.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/2015_Federal_Reserve_Bank_of_New_York_from_west.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2015-04-28",
+        "location": "",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-FIN-079-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Beyond My Ken；来源：Wikimedia Commons；许可：CC BY-SA 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Beyond My Ken; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "位于纽约的联邦储备银行大楼西侧外观；资料照片，用于说明外汇储备管理、货币错配与央行流动性操作，具体年代以原始来源页为准。",
+        "en": "West façade of the Federal Reserve Bank of New York; a documentary photograph illustrating foreign-reserve management, currency mismatch and central-bank liquidity operations; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "纽约联邦储备银行大楼西侧石砌立面（资料照片）",
+        "en": "West façade of the Federal Reserve Bank of New York building (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "e44d83bf8c01ad836de543fd859b9d855f4e5ec463755b2f38ddc13e7243f02d",
+        "1024": "249dee3edaa6c9de35f4c56dee1b69413374a8bf403782acdea64ef2e5654045",
+        "source": "d1ad9adf06569f5df747379f37dc84663402ab9946d3dd529ecde34e5f07d57e"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-FIN-083-02",
+      "status": "verified",
+      "articleIds": [
+        "FIN-083"
+      ],
+      "topicIds": [],
+      "role": "object",
+      "assetBase": "/photos/PH-FIN-083-02/",
+      "files": {
+        "640": "PH-FIN-083-02-640.webp",
+        "1024": "PH-FIN-083-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 690,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "AmarinderBrar",
+        "title": "File:Contactless Payment Card opened to show RF antenna.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Contactless_Payment_Card_opened_to_show_RF_antenna.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Contactless_Payment_Card_opened_to_show_RF_antenna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2020-11-19",
+        "location": "",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-FIN-083-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：AmarinderBrar；来源：Wikimedia Commons；许可：CC BY-SA 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: AmarinderBrar; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "一张打开外壳、露出射频天线的非接触式支付卡；资料照片，用于说明代币化存款与支付基础设施中的非接触支付技术，具体年代以原始来源页为准。",
+        "en": "A contactless payment card opened to show its radio-frequency antenna; a documentary photograph illustrating contactless payment technology in tokenised deposits and payment rails; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "展示内部射频天线线圈的非接触式支付卡（资料照片）",
+        "en": "Contactless payment card opened to reveal its internal RF antenna (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "9137be55abd0d63066d85f481ed102ca5241356702a7f9f5fb007d42cceb745c",
+        "1024": "70394ff90baffafcbff32e21b8cff44798fc7b2034b2ec1b6e712323e0b45c82",
+        "source": "a5f84b9191250e65de1627161ca157f77ad4208a981f24a33d1984b441aa136a"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-FIN-088-02",
+      "status": "verified",
+      "articleIds": [
+        "FIN-088"
+      ],
+      "topicIds": [],
+      "role": "archive",
+      "assetBase": "/photos/PH-FIN-088-02/",
+      "files": {
+        "640": "PH-FIN-088-02-640.webp",
+        "1024": "PH-FIN-088-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 1276,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Underhill, Irving, -1960, photographer",
+        "title": "File:New York Clearing House LCCN00650320.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:New_York_Clearing_House_LCCN00650320.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/New_York_Clearing_House_LCCN00650320.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "1910",
+        "location": "",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": false,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-FIN-088-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Underhill, Irving, -1960, photographer；来源：Wikimedia Commons；许可：Public domain；已裁切、缩放并转为 WebP。",
+        "en": "Author: Underhill, Irving, -1960, photographer; source: Wikimedia Commons; licence: Public domain; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "纽约清算所协会大楼历史照片（美国国会图书馆藏）；资料照片，用于说明支付清算与结算机构的制度角色，具体年代以原始来源页为准。",
+        "en": "Historical photograph of the New York Clearing House Association building (Library of Congress); a documentary photograph illustrating the institutional role of payment clearing and settlement; see the original source page for the exact date."
+      },
+      "alt": {
+        "zh": "纽约清算所协会大楼历史外观（资料照片）",
+        "en": "Historic exterior of the New York Clearing House Association building (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "3b7f6e7cf00198f6a31b61dab0bd23ba373a11169fa2e1ba6e39fcb44672e821",
+        "1024": "7ddcec5241405394ee4a61cd58f5f617939570c7a8f1f9e9736d5fb101fe9a58",
+        "source": "cfcf90d7bd36283572b29c328402ca4788137f2ee711df23b91c8b94f9215440"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-FIN-090-02",
+      "status": "verified",
+      "articleIds": [
+        "FIN-090"
+      ],
+      "topicIds": [],
+      "role": "scene",
+      "assetBase": "/photos/PH-FIN-090-02/",
+      "files": {
+        "640": "PH-FIN-090-02-640.webp",
+        "1024": "PH-FIN-090-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 576,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "The wub",
+        "title": "File:Canary Wharf from entrance to Limehouse Basin - 2022-04-03.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Canary_Wharf_from_entrance_to_Limehouse_Basin_-_2022-04-03.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Canary_Wharf_from_entrance_to_Limehouse_Basin_-_2022-04-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2022-04-03 18:16:51",
+        "location": "",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-FIN-090-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：The wub；来源：Wikimedia Commons；许可：CC BY-SA 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: The wub; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "伦敦金丝雀码头金融区高层建筑群；资料照片，用于说明影子银行、非银行杠杆与金融市场基础设施的空间集聚，具体年代以原始来源页为准。",
+        "en": "The Canary Wharf financial district in London; a documentary photograph illustrating the concentration of shadow banking, non-bank leverage and market infrastructure; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "伦敦金丝雀码头金融区的高层办公楼群（资料照片）",
+        "en": "High-rise office cluster in London's Canary Wharf financial district (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "6e7d7c60fa7dafe73f37af4d09e4445d3d7a4c8a65909e5223618e9213a160d1",
+        "1024": "af3aae2f31a82f1af57708de2dc78bda157520839d47e06f6e26797f668a3a1f",
+        "source": "aeb726029955902e8c4f5e332e12a2596750b0f30536687ce0a46616a32fa493"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-INV-027-02",
+      "status": "verified",
+      "articleIds": [
+        "INV-027"
+      ],
+      "topicIds": [],
+      "role": "archive",
+      "assetBase": "/photos/PH-INV-027-02/",
+      "files": {
+        "640": "PH-INV-027-02-640.webp",
+        "1024": "PH-INV-027-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 1305,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Carol M. Highsmith",
+        "title": "File:Trading floor of the New York Stock Exchange, New York City LCCN2011632435.tif",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Trading_floor_of_the_New_York_Stock_Exchange,_New_York_City_LCCN2011632435.tif",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Trading_floor_of_the_New_York_Stock_Exchange%2C_New_York_City_LCCN2011632435.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "between 1980 and 2006",
+        "location": "",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": false,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-INV-027-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Carol M. Highsmith；来源：Wikimedia Commons；许可：Public domain；已裁切、缩放并转为 WebP。",
+        "en": "Author: Carol M. Highsmith; source: Wikimedia Commons; licence: Public domain; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "纽约证券交易所交易大厅历史照片（卡罗尔·M·海史密斯摄，美国国会图书馆藏）；资料照片，用于说明交易执行、冲击成本与流动性，具体年代以原始来源页为准。",
+        "en": "Historical photograph of the New York Stock Exchange trading floor by Carol M. Highsmith (Library of Congress); a documentary photograph illustrating trade execution, market impact and liquidity; see the original source page for the exact date."
+      },
+      "alt": {
+        "zh": "纽约证券交易所交易大厅内的交易柜台与显示屏（资料照片）",
+        "en": "Trading posts and screens on the New York Stock Exchange floor (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "2b751f33b41448ce545b8e5743d072352f07d20ece9ff763c761271c6e466b6f",
+        "1024": "28a64f66510cc30d0c9f4c4aa9aae045421b5e65a39c1779f0496abc1a9f3c83",
+        "source": "48df3956c22476f2addeb060115bfc2ed03fe39c763b985bd1714681b416e348"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-INV-047-02",
+      "status": "verified",
+      "articleIds": [
+        "INV-047"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-INV-047-02/",
+      "files": {
+        "640": "PH-INV-047-02-640.webp",
+        "1024": "PH-INV-047-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 1536,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Jeffrey Zeldman from Manhattan, USA",
+        "title": "File:New York Stock Exchange Facade 2015.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Facade_2015.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/New_York_Stock_Exchange_Facade_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2015-11-15 11:16",
+        "location": "",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-INV-047-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Jeffrey Zeldman from Manhattan, USA；来源：Wikimedia Commons；许可：CC BY 2.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Jeffrey Zeldman from Manhattan, USA; source: Wikimedia Commons; licence: CC BY 2.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "纽约证券交易所大楼立面（2015 年）；资料照片，用于说明开盘与收盘集合竞价所处的交易所机构环境，具体时间与地点以原始来源页为准。",
+        "en": "Façade of the New York Stock Exchange building (2015); a documentary photograph illustrating the exchange setting for opening and closing auctions; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "纽约证券交易所大楼正面立柱与旗帜（资料照片）",
+        "en": "Front columns and flags of the New York Stock Exchange building (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "7ef1c9322802ec7cb4ccceea1cdab121a83f287e6ee3a53fc403763983c145f6",
+        "1024": "05b7c9431a63c78113e0368d4fd900f10f9348e75069cd18578457ee7ae6b0c6",
+        "source": "b23d4c6a777bd79390e0dd07c03bb3484bab2c4a8cd5078ca8c13cca3600c0d8"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
     }
   ]
 }

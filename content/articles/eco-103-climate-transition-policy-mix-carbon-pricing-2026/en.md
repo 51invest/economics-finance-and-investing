@@ -176,6 +176,8 @@ The documentary photograph below supplements the objects, institutions or histor
 
 <div data-photo="PH-ECO-017-01"></div>
 
+<div data-photo="PH-ECO-103-02"></div>
+
 ## Sources
 
 1. World Bank. *Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e) — World Development Indicators*. World Bank. <https://data.worldbank.org/indicator/EN.GHG.CO2.PI.MT.CE.AR5> (accessed 2026-12-22)

@@ -212,6 +212,8 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-ECO-002-01"></div>
 
+<div data-photo="PH-FIN-073-02"></div>
+
 ## Sources
 
 1. Federal Reserve Bank of St. Louis. *Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity (DGS10)*. FRED. <https://fred.stlouisfed.org/series/DGS10> (accessed 2026-12-22)

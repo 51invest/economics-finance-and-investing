@@ -203,6 +203,8 @@ summary: "比较碳税与碳排放权交易的价格机制、覆盖范围与分�
 
 <div data-photo="PH-ECO-010-01"></div>
 
+<div data-photo="PH-ECO-093-02"></div>
+
 ## 来源
 
 1. World Bank. *World Bank Open Data*. World Bank. <https://data.worldbank.org/>（访问日期：2026-12-22）

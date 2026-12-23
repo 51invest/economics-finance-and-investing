@@ -301,6 +301,8 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-INV-047-01"></div>
 
+<div data-photo="PH-INV-047-02"></div>
+
 ## Sources
 
 1. U.S. Securities and Exchange Commission. *Beginners' Guide to Asset Allocation, Diversification, and Rebalancing*. U.S. Securities and Exchange Commission. <https://www.sec.gov/investor/pubs/assetallocation.htm> (accessed 2026-11-25)

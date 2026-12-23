@@ -211,6 +211,8 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-FIN-001-01"></div>
 
+<div data-photo="PH-FIN-071-02"></div>
+
 ## Sources
 
 1. Board of Governors of the Federal Reserve System. *History of the Federal Reserve System*. Federal Reserve Board. <https://www.federalreserve.gov/aboutthefed/history.htm> (accessed 2026-12-22)

@@ -203,6 +203,8 @@ summary: "用协调博弈解释银行挤兑，比较存款保险、最后贷款�
 
 <div data-photo="PH-ECO-051-02"></div>
 
+<div data-photo="PH-FIN-068-02"></div>
+
 ## 来源
 
 1. Dahlquist, Julie; Knight, Rainford; Cooper, E. Bracy; et al.. *Principles of Finance*. OpenStax, Rice University. <https://openstax.org/books/principles-finance/pages/1-why-it-matters>（访问日期：2026-12-22）

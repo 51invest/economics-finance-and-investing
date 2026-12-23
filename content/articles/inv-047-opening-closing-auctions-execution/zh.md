@@ -301,6 +301,8 @@ summary: "本文把“开盘拍卖”“收盘拍卖”“执行成本”放在�
 
 <div data-photo="PH-INV-047-01"></div>
 
+<div data-photo="PH-INV-047-02"></div>
+
 ## 来源
 
 1. U.S. Securities and Exchange Commission. *Beginners' Guide to Asset Allocation, Diversification, and Rebalancing*. U.S. Securities and Exchange Commission. <https://www.sec.gov/investor/pubs/assetallocation.htm>（访问日期：2026-11-25）

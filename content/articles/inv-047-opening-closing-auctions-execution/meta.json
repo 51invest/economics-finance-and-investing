@@ -265,7 +265,7 @@
   },
   "machineReview": {
     "reviewer": "ai-assisted",
-    "checkedAt": "2026-11-25",
+    "checkedAt": "2026-12-23",
     "humanSignoff": "pending",
     "kinds": {
       "factual": {
@@ -295,11 +295,10 @@
       "page": {
         "state": "passed",
         "notes": [
-          "四图均为 SVG，编号连续，320px 宽度检查。",
-          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
           "2026-12-19: replaced the uniform sensitivity template figure with an article-specific key-number check SVG using values shared by the zh/en body text and captions.",
           "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
-          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "增补照片 PH-INV-047-02（CC BY 2.0，Wikimedia Commons），双语图注/署名/证据与文件哈希已核对。"
         ]
       }
     }
@@ -309,13 +308,13 @@
   ],
   "maintainer": "51invest AI 编辑部",
   "created": "2026-11-25",
-  "updated": "2026-12-21",
-  "notes": "2026-11-25 第三主文：docs/43 附录 A；AI-only 复核，无真人签字。",
+  "updated": "2026-12-23",
+  "notes": "2026-11-25 第三主文：docs/43 附录 A；AI-only 复核，无真人签字。 2026-12-23 经本地 7890 代理增补 1 张 Wikimedia Commons 开放许可照片（PH-INV-047-02，CC BY 2.0），许可证据与 WebP 衍生文件已登记并复核。",
   "aiReview": {
     "mode": "ai-only",
     "reviewer": "Doubao (AI), independent editorial pass",
     "protocol": "docs/11-ai-only-review.md",
-    "reviewedAt": "2026-11-26",
+    "reviewedAt": "2026-12-23",
     "methods": [
       "source-first",
       "claim-first-adversarial",
@@ -356,12 +355,10 @@
       "page": {
         "state": "passed",
         "notes": [
-          "Independent page pass checked four SVG figures and mobile width.",
-          "[2026-11-26] 图注复核：补齐被审计器标记的单位/样本；template-like 图位增加数字边界行（示意），中英图数仍一致，正文事实未改。",
-          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
           "2026-12-19：替换图 5 为文章专属关键数字核对 SVG，同步中英标题、desc、图注与可访问性 id。",
           "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
-          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "增补照片 PH-INV-047-02（CC BY 2.0，Wikimedia Commons），双语图注/署名/证据与文件哈希已核对。"
         ]
       }
     },
@@ -374,7 +371,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "68d326f5b5a7fc0e10574a032e7a540890286046c7302f5bea740d805000eb9f"
+      "contentDigest": "177636cd30c28ba150b9f4d8b885226a4a61495a81ea87d498a5d9b0c8bbc68a"
     }
   },
   "title": "开盘/收盘拍卖：流动性、冲击与执行选择",

@@ -170,6 +170,8 @@ summary: "一笔支付从指令到最终结算要经过报文、清算和资金�
 
 <div data-photo="PH-FIN-007-01"></div>
 
+<div data-photo="PH-FIN-088-02"></div>
+
 ## 来源
 
 1. Board of Governors of the Federal Reserve System. *H.4.1 Factors Affecting Reserve Balances*. Board of Governors of the Federal Reserve System. <https://www.federalreserve.gov/releases/h41/current/default.htm>（访问日期：2026-12-22）

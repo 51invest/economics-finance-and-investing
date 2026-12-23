@@ -168,6 +168,8 @@ summary: "气候转型需要把排放外部性内部化，又要解决基础设�
 
 <div data-photo="PH-ECO-017-01"></div>
 
+<div data-photo="PH-ECO-103-02"></div>
+
 ## 来源
 
 1. World Bank. *Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e) — World Development Indicators*. World Bank. <https://data.worldbank.org/indicator/EN.GHG.CO2.PI.MT.CE.AR5>（访问日期：2026-12-22）

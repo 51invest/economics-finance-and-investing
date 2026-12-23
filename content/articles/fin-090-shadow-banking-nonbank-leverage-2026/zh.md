@@ -169,6 +169,8 @@ summary: "非银行金融机构通过基金、货币市场工具和证券融资�
 
 <div data-photo="PH-FIN-028-01"></div>
 
+<div data-photo="PH-FIN-090-02"></div>
+
 ## 来源
 
 1. Bank for International Settlements. *BIS statistics*. BIS. <https://www.bis.org/statistics/>（访问日期：2026-12-22）

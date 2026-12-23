@@ -175,6 +175,8 @@ The documentary photograph below supplements the objects, institutions or histor
 
 <div data-photo="PH-ECO-036-01"></div>
 
+<div data-photo="PH-ECO-100-02"></div>
+
 ## Sources
 
 1. World Bank. *Merchandise trade (% of GDP) — World Bank Open Data indicator*. World Bank. <https://data.worldbank.org/indicator/TG.VAL.TOTL.GD.ZS> (accessed 2026-12-22)

@@ -174,6 +174,8 @@ The documentary photograph below supplements the objects, institutions or histor
 
 <div data-photo="PH-ECO-014-02"></div>
 
+<div data-photo="PH-ECO-097-02"></div>
+
 ## Sources
 
 1. Bank for International Settlements. *BIS statistics*. BIS. <https://www.bis.org/statistics/> (accessed 2026-12-22)

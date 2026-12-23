@@ -213,6 +213,8 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-ECO-051-02"></div>
 
+<div data-photo="PH-FIN-068-02"></div>
+
 ## Sources
 
 1. Dahlquist, Julie; Knight, Rainford; Cooper, E. Bracy; et al.. *Principles of Finance*. OpenStax, Rice University. <https://openstax.org/books/principles-finance/pages/1-why-it-matters> (accessed 2026-12-22)

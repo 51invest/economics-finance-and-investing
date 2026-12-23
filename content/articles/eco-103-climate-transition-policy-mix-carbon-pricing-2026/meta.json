@@ -161,7 +161,7 @@
   },
   "machineReview": {
     "reviewer": "ai-assisted",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-23",
     "humanSignoff": "pending",
     "kinds": {
       "factual": {
@@ -185,7 +185,8 @@
       "page": {
         "state": "passed",
         "notes": [
-          "三张 SVG 图含 title、desc、aria-labelledby、viewBox 与双语图注；图序 1—3；无外链图片；来源 URL 在正文与来源表出现；页面无占位或待办内容。"
+          "三张 SVG 图含 title、desc、aria-labelledby、viewBox 与双语图注；图序 1—3；无外链图片；来源 URL 在正文与来源表出现；页面无占位或待办内容。",
+          "增补照片 PH-ECO-103-02（Public domain，Wikimedia Commons），双语图注/署名/证据与文件哈希已核对。"
         ]
       }
     }
@@ -195,13 +196,13 @@
   ],
   "maintainer": "51invest AI 编辑部",
   "created": "2026-12-22",
-  "updated": "2026-12-22",
-  "notes": "2026-12-22 Phase 2 内容补全新增主文：AI 编写并经两遍 AI-only 复核；2026-12-22 终审去模板化重写（专属直觉、专属算例、三图、11 道专属练习、来源映射与关联阅读）并重算 digest；教学算例不是实测数据。",
+  "updated": "2026-12-23",
+  "notes": "2026-12-22 Phase 2 内容补全新增主文：AI 编写并经两遍 AI-only 复核；2026-12-22 终审去模板化重写（专属直觉、专属算例、三图、11 道专属练习、来源映射与关联阅读）并重算 digest；教学算例不是实测数据。 2026-12-23 经本地 7890 代理增补 1 张 Wikimedia Commons 开放许可照片（PH-ECO-103-02，Public domain），许可证据与 WebP 衍生文件已登记并复核。",
   "aiReview": {
     "mode": "ai-only",
     "reviewer": "Doubao (AI), independent editorial pass",
     "protocol": "docs/11-ai-only-review.md",
-    "reviewedAt": "2026-12-22",
+    "reviewedAt": "2026-12-23",
     "methods": [
       "rule-consistency",
       "source-first",
@@ -231,7 +232,8 @@
       "page": {
         "state": "passed",
         "notes": [
-          "核对三张 SVG 图无障碍属性、图序、双语图注、资料照片引用与来源 URL 完整性；页面无模板化重复段落或占位内容。"
+          "核对三张 SVG 图无障碍属性、图序、双语图注、资料照片引用与来源 URL 完整性；页面无模板化重复段落或占位内容。",
+          "增补照片 PH-ECO-103-02（Public domain，Wikimedia Commons），双语图注/署名/证据与文件哈希已核对。"
         ]
       }
     },
@@ -243,7 +245,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-22",
-      "contentDigest": "1622eed4fbd5a6c353f43b19cea9a6b91a2d1d1d9e5dfacc843521e156e77c40"
+      "contentDigest": "30f9646dd3ddc6c25cb180f2ea6e1dc3018771839db9c2b62be1aa7eba59f2c4"
     }
   }
 }

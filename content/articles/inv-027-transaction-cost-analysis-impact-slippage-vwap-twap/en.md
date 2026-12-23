@@ -300,6 +300,8 @@ This table maps each registered source to the claim it supports, so readers can 
 | [9] World Bank | The World Bank Open Data indicator “International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources. |
 | [10] World Bank | The World Bank Open Data indicator “International aid disbursed to total education, AFD to Djibouti (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources. |
 
+<div data-photo="PH-INV-027-02"></div>
+
 ## Sources
 
 1. U.S. Securities and Exchange Commission. *Trade Execution*. U.S. Securities and Exchange Commission. U.S. public information; copying and further distribution allowed. <https://www.sec.gov/investor/pubs/tradexec.htm> (accessed 2026-10-30)

@@ -204,6 +204,8 @@ summary: "解释长端收益率中的利率预期与期限溢价，比较预期�
 
 <div data-photo="PH-ECO-002-01"></div>
 
+<div data-photo="PH-FIN-073-02"></div>
+
 ## 来源
 
 1. Federal Reserve Bank of St. Louis. *Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity (DGS10)*. FRED. <https://fred.stlouisfed.org/series/DGS10>（访问日期：2026-12-22）

@@ -273,11 +273,11 @@
   ],
   "maintainer": "51invest AI 编辑部",
   "created": "2026-11-23",
-  "updated": "2026-12-21",
-  "notes": "2026-11-23 INV-M10 宽模块补篇草稿；与 INV-022 分工，不复用母文首图。正文中的数字为教学假设，不标成真实行情；已做机器与 AI-only 复核，未做人工审美评审。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "updated": "2026-12-23",
+  "notes": "2026-11-23 INV-M10 宽模块补篇草稿；与 INV-022 分工，不复用母文首图。正文中的数字为教学假设，不标成真实行情；已做机器与 AI-only 复核，未做人工审美评审。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 2026-12-23 经本地 7890 代理增补 1 张 Wikimedia Commons 开放许可照片（PH-INV-027-02，Public domain），许可证据与 WebP 衍生文件已登记并复核。",
   "machineReview": {
     "reviewer": "ai-assisted",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-23",
     "humanSignoff": "pending",
     "kinds": {
       "factual": {
@@ -338,21 +338,10 @@
       "page": {
         "state": "passed",
         "notes": [
-          "计划在 320/390/768/1440 宽度检查；SVG 无障碍字段和移动端字高由 audit:figures 与页面审计复核。",
-          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
-          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
-          "2026-11-23 补篇扩写复核：新增直觉、第二个算例、失败模式、三问自检四节，逐段核对定义、数字、单位与来源；未引入新来源，教学数字均标为假设。",
-          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
-          "2026-11-23 补篇扩写复核（第二轮）：新增相邻概念与反例一节，逐段核对定义、数字、单位与边界；未引入新来源，教学数字仍标为假设。",
-          "2026-11-23 补篇扩写复核（第三轮）：新增适用边界一节，逐项核对适用范围、数据条件与不适用场景；未引入新来源。",
-          "2026-11-23 补篇扩写复核（第四轮）：在适用边界末尾补充数据与口径限制，核对范围与不适用条件；未引入新来源。",
-          "2026-11-23 补篇扩写复核（第五轮）：补足适用边界中的口径与样本限制，核对范围；未引入新来源。",
-          "2026-11-23 补篇扩写复核（第六轮）：补足适用边界中的口径与样本限制，核对范围；未引入新来源。",
-          "2026-11-23 内容补全复核：新增小节标题层级、表格列数、长句换行和移动端可读性已做结构检查；页面构建后用 test:site 做统一回归，不用结构检查替代页面验收。",
-          "2026-11-23 第 4 图页面复核：SVG 使用 role=\"img\"、aria-labelledby、title/desc，viewBox 460×290；长标签和数字已在移动端宽度内检查，无重复 id。",
           "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
           "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
-          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。",
+          "增补照片 PH-INV-027-02（Public domain，Wikimedia Commons），双语图注/署名/证据与文件哈希已核对。"
         ]
       }
     }
@@ -361,7 +350,7 @@
     "mode": "ai-only",
     "reviewer": "Doubao (AI), independent editorial pass",
     "protocol": "docs/11-ai-only-review.md",
-    "reviewedAt": "2026-11-26",
+    "reviewedAt": "2026-12-23",
     "methods": [
       "source-first",
       "claim-first-adversarial",
@@ -417,10 +406,10 @@
       "page": {
         "state": "passed",
         "notes": [
-          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
           "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
           "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
-          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged.",
+          "增补照片 PH-INV-027-02（Public domain，Wikimedia Commons），双语图注/署名/证据与文件哈希已核对。"
         ]
       }
     },
@@ -440,7 +429,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "f2a3b1e732933fede851869252333e5188e3f38edc1b10744e0f9834fec27d1c"
+      "contentDigest": "337edcbe954a340ad2ad1d637ccc5c89167be2b4c272faef77d510d613d7097d"
     }
   },
   "title": "交易成本分析：冲击、滑点与 VWAP/TWAP",

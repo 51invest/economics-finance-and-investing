@@ -282,6 +282,8 @@ ECO-070｜来源怎么用：完整出处见文末来源。这条来自World Bank
 | [12] World Bank | 世界银行公开指标“Unpaid Workers (%), Male”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。 |
 | [13] 世界银行 | 用于展示五个欧盟成员国在碳市场建立前后的人均排放水平；人均排放不含土地利用变化，也不反映进口商品的隐含排放。 |
 
+<div data-photo="PH-ECO-070-02"></div>
+
 ## 来源
 
 1. World Bank, *State and Trends of Carbon Pricing 2024*, World Bank. https://openknowledge.worldbank.org/bitstreams/d14ff4b1-823f-4d70-927c-456449772089/download

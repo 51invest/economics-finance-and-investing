@@ -169,6 +169,8 @@ summary: "一种货币的国际化同时体现在贸易结算、金融计价和�
 
 <div data-photo="PH-ECO-014-02"></div>
 
+<div data-photo="PH-ECO-097-02"></div>
+
 ## 来源
 
 1. Bank for International Settlements. *BIS statistics*. BIS. <https://www.bis.org/statistics/>（访问日期：2026-12-22）

@@ -174,6 +174,8 @@ The documentary photograph below supplements the objects, institutions or histor
 
 <div data-photo="PH-FIN-007-01"></div>
 
+<div data-photo="PH-FIN-088-02"></div>
+
 ## Sources
 
 1. Board of Governors of the Federal Reserve System. *H.4.1 Factors Affecting Reserve Balances*. Board of Governors of the Federal Reserve System. <https://www.federalreserve.gov/releases/h41/current/default.htm> (accessed 2026-12-22)

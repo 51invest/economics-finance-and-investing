@@ -170,6 +170,8 @@ summary: "稳定币承诺按面值兑换，但不同储备结构和赎回安排�
 
 <div data-photo="PH-FIN-056-02"></div>
 
+<div data-photo="PH-FIN-083-02"></div>
+
 ## 来源
 
 1. Bank for International Settlements. *BIS statistics*. BIS. <https://www.bis.org/statistics/>（访问日期：2026-12-22）

@@ -300,6 +300,8 @@ VWAP、TWAP 和实现差额容易混用。VWAP 按成交量加权，适合评价
 | [9] World Bank | 世界银行公开指标“International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。 |
 | [10] World Bank | 世界银行公开指标“International aid disbursed to total education, AFD to Djibouti (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。 |
 
+<div data-photo="PH-INV-027-02"></div>
+
 ## 来源
 
 1. U.S. Securities and Exchange Commission. *Trade Execution*. U.S. Securities and Exchange Commission. U.S. public information; copying and further distribution allowed. <https://www.sec.gov/investor/pubs/tradexec.htm>（访问日期：2026-10-30）
