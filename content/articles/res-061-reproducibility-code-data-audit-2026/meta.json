@@ -243,7 +243,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "cc0e39dbd78e4ace19862c1018cdf3f81801c7c63d740171e3b259ec2ddfd98d"
+      "contentDigest": "d44fe25be30da3b4a865c75bfd6841e605d4b4e61b3b1f665b0bad36e9390bee"
     }
   },
   "title": "研究可复现性：代码、数据与环境审计",

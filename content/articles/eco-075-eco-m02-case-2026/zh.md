@@ -46,7 +46,7 @@ summary: "从预算约束与偏好排序出发，说明消费者如何在替代�
 
 ## 图解
 
-下面三幅图依次给出《消费者与家庭：“偏好”与“效用”的案例研判》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组效用实现指数点教学假设，不是实测数据。
+下面四幅图依次给出《消费者与家庭：“偏好”与“效用”的案例研判》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组效用实现指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="eco-075-zh-1-title eco-075-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -117,6 +117,29 @@ summary: "从预算约束与偏好排序出发，说明消费者如何在替代�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：效用实现指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="eco-075-zh-4-title eco-075-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="eco-075-zh-4-title">消费者与家庭：“偏好”与“效用”的案例研判 图 4</title>
+    <desc id="eco-075-zh-4-desc">图 4 以两栏列出《消费者与家庭：“偏好”与“效用”的案例研判》的适用条件与失效边界：左栏为「价格与收入」「预算约束」「替代效应与收入效应」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「价格与收入」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「预算约束」到「替代效应与收入效应」</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">的传递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③把价格变化拆成替代效应和收入效应，可</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">以避免从总销量变化直接推断政策效果</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「消费选择与需求」的度量口径或样本改</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「预算约束」被外部冲击替代，观察不到</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">「替代效应与收入效应」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「价格与收入」→「消费选择与需求」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

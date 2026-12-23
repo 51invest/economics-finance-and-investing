@@ -31,6 +31,8 @@ summary: "比较碳税与碳排放权交易的价格机制、覆盖范围与分�
 
 把上述机制落到本文链条，可写成「碳价与标准 → 相对价格 → 低碳投资与学习 → 排放与分配」。下文的教学算例以「基准混合工具」为参照，列出「政策反复」「基准混合工具」「稳定碳价加边界调整」「单一碳税缺协调」四种情景（60/100/116/70 减排可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「碳价与标准 → 相对价格 → 低碳投资与学习 → 排放与分配」。下文的教学算例以「基准混合工具」为参照，列出「政策反复」「基准混合工具」「稳定碳价加边界调整」「单一碳税缺协调」四种情景（60/100/116/70 减排可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是认为碳税一定减少总排放，忽略覆盖面与泄漏；另一个误解是认为碳市场只是金融交易。评估政策要看实际减排、创新、分配与财政使用，而不只看碳价数字或交易量。 [4][5]
@@ -60,7 +62,7 @@ summary: "比较碳税与碳排放权交易的价格机制、覆盖范围与分�
 
 ## 图解
 
-下面三幅图依次给出《碳定价与能源转型：碳税、总量交易与边界调整》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组减排可信度指数点教学假设，不是实测数据。
+下面四幅图依次给出《碳定价与能源转型：碳税、总量交易与边界调整》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组减排可信度指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="eco-093-zh-1-title eco-093-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -131,6 +133,28 @@ summary: "比较碳税与碳排放权交易的价格机制、覆盖范围与分�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：减排可信度指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="eco-093-zh-4-title eco-093-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="eco-093-zh-4-title">碳定价与能源转型：碳税、总量交易与边界调整 图 4</title>
+    <desc id="eco-093-zh-4-desc">图 4 以两栏列出《碳定价与能源转型：碳税、总量交易与边界调整》的适用条件与失效边界：左栏为「碳价与标准」「相对价格」「低碳投资与学习」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「碳价与标准」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「相对价格」到「低碳投资与学习」的传</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③碳定价要与技术标准、电网和界限调整配</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">套</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「排放与分配」的度量口径或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「相对价格」被外部冲击替代，观察不到</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">「低碳投资与学习」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「碳价与标准」→「排放与分配」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

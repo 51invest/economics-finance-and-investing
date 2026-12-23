@@ -31,6 +31,8 @@ Mapped onto this article's chain, the relation runs "Raw monthly data → Season
 
 Mapped onto this article's chain, the relation runs "Raw monthly data → Seasonality and holiday effects → Seasonal adjustment → Year-on-year and month-on-month reading". The teaching example takes "Seasonally adjusted baseline" as the reference point and lists four scenarios (Unadjusted year-on-year, Seasonally adjusted baseline, Moving-holiday and trading-day adjustment, Over-smoothed model: 64/100/112/48 seasonal-adjustment credibility index points); the values only show how conditions pass through each link, not measured data.
 
+Mapped onto this article's chain, the relation runs "Raw monthly data → Seasonality and holiday effects → Seasonal adjustment → Year-on-year and month-on-month reading". The teaching example takes "Seasonally adjusted baseline" as the reference point and lists four scenarios (Unadjusted year-on-year, Seasonally adjusted baseline, Moving-holiday and trading-day adjustment, Over-smoothed model: 64/100/112/48 seasonal-adjustment credibility index points); the values only show how conditions pass through each link, not measured data.
+
 ## When it applies
 
 Common mistakes are treating an unadjusted MoM fall as weakening or a single adjusted month as a trend. Compare YoY, MoM, moving averages and method notes, and check revisions and outlier treatment. [4][5]
@@ -62,7 +64,7 @@ The fix is not more assertions but separating layers of evidence: what the sourc
 
 ## Figures
 
-The three figures show the mechanism chain, scenario comparison and numeric review for "Seasonality and Seasonal Adjustment: YoY, MoM and Moving Holidays"; figures 2 and 3 use one set of teaching assumptions in seasonal-adjustment credibility index points, not empirical data.
+The four figures show the mechanism chain, scenario comparison, numeric review and boundary check for "Seasonality and Seasonal Adjustment: YoY, MoM and Moving Holidays"; figures 2 and 3 use one set of teaching assumptions in seasonal-adjustment credibility index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="res-069-en-1-title res-069-en-1-desc" viewBox="0 0 460 280" width="100%">
@@ -138,6 +140,31 @@ The three figures show the mechanism chain, scenario comparison and numeric revi
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 100; verification only, not a forecast</text>
   </svg>
   <figcaption>Figure 3: Numeric review of the teaching example (baseline 100). Unit: seasonal-adjustment credibility index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="res-069-en-4-title res-069-en-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-069-en-4-title">Seasonality and Seasonal Adjustment: YoY, MoM and Moving Holidays Figure 4</title>
+    <desc id="res-069-en-4-desc">Figure 4 lists the conditions and failure boundaries for &quot;Seasonality and Seasonal Adjustment: YoY, MoM and Moving Holidays&quot; in two columns: the left covers &quot;Raw monthly data&quot;, &quot;Seasonality and holiday effects&quot;, &quot;Seasonal adjustment&quot; and the core judgement; the right covers changed measures, external shocks and treating teaching scenarios as measured data.</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Holds under these conditions</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Recheck in these cases</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">1. &quot;Raw monthly data&quot; is</text>
+    <text x="28" y="81" font-size="8.4" fill="var(--text)" font-family="inherit">observable and consistently</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">2. The link from &quot;Seasonality</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">and holiday effects&quot; to</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">3. Seasonal adjustment is not</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">cosmetic: year-on-year,</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">1. The measure or sample for</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Year-on-year and</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">2. External shocks override</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Seasonality and holiday</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">3. Teaching scenarios are</text>
+    <text x="248" y="205" font-size="8.4" fill="var(--muted)" font-family="inherit">treated as measured data or</text>
+
+  </svg>
+  <figcaption>Figure 4: Conditions for applying the mechanism and failure boundaries (&quot;Raw monthly data&quot; → &quot;Year-on-year and month-on-month reading&quot;). Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 ## Exercises

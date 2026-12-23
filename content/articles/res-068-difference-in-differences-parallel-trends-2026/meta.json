@@ -243,7 +243,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "94642f830343a70fa95dabe9fe23bc78e1fd3305bdd68220b845de5325cb0afa"
+      "contentDigest": "59f6aa800426048e32c0b1135f2afe40d44b5793403b8385ce50a9d70ee1ef04"
     }
   },
   "title": "双重差分（DID）：平行趋势、处理时点与异质性效应",

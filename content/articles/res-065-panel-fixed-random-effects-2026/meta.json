@@ -243,7 +243,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "4a4e23ac2e4f34ce1229f4ea4fd47ea75ed90708458db963bba80722c74f8169"
+      "contentDigest": "d6111c49021b7d9575ffb2aa57d4fdddedd4254b6da23afcdb107057c5240a85"
     }
   },
   "title": "面板模型：固定效应、随机效应与不可观测异质性",

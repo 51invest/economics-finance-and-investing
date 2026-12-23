@@ -31,6 +31,8 @@ ETF 套利需要一篮子资产、授权参与人、流动性与时间；若底�
 
 把上述机制落到本文链条，可写成「申赎机制 → 一级二级市场 → 套利与折溢价 → 流动性与费用」。下文的教学算例以「基准ETF」为参照，列出「封闭基金深度折价」「基准ETF」「申赎畅通套利」「市场压力折价扩大」四种情景（64/100/112/46 价格效率指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「申赎机制 → 一级二级市场 → 套利与折溢价 → 流动性与费用」。下文的教学算例以「基准ETF」为参照，列出「封闭基金深度折价」「基准ETF」「申赎畅通套利」「市场压力折价扩大」四种情景（64/100/112/46 价格效率指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是“ETF 一定比共同基金便宜”或“封闭式基金折价就是便宜”。费率与交易成本需合计，折价可能反映治理、费用或流动性；选择应看投资目标、跟踪质量、税务与交易方式。 [4][5]
@@ -60,7 +62,7 @@ ETF 套利需要一篮子资产、授权参与人、流动性与时间；若底�
 
 ## 图解
 
-下面三幅图依次给出《共同基金、ETF 与封闭式基金：申赎机制、折溢价与流动性》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组价格效率指数点教学假设，不是实测数据。
+下面四幅图依次给出《共同基金、ETF 与封闭式基金：申赎机制、折溢价与流动性》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组价格效率指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="mkt-085-zh-1-title mkt-085-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -131,6 +133,27 @@ ETF 套利需要一篮子资产、授权参与人、流动性与时间；若底�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：价格效率指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="mkt-085-zh-4-title mkt-085-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="mkt-085-zh-4-title">共同基金、ETF 与封闭式基金：申赎机制、折溢价与流动性 图 4</title>
+    <desc id="mkt-085-zh-4-desc">图 4 以两栏列出《共同基金、ETF 与封闭式基金：申赎机制、折溢价与流动性》的适用条件与失效边界：左栏为「申赎机制」「一级二级市场」「套利与折溢价」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「申赎过程」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「一级二级市场」到「套利与折溢价」的</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">传递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③基金份额的申赎过程决定折溢价和流动性</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「流动性与费用」的度量口径或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「一级二级市场」被外部冲击替代，观察</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">不到「套利与折溢价」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「申赎机制」→「流动性与费用」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

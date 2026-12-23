@@ -31,6 +31,8 @@ summary: "说明因子如何定义、标准化、正交化与组合，解释数�
 
 把上述机制落到本文链条，可写成「因子定义 → 数据预处理与正交化 → 多重检验 → 样本外因子收益」。下文的教学算例以「基准单因子」为参照，列出「数据挖掘过拟合」「基准单因子」「预注册与经济逻辑」「多重检验未校正」四种情景（58/100/112/46 因子可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「因子定义 → 数据预处理与正交化 → 多重检验 → 样本外因子收益」。下文的教学算例以「基准单因子」为参照，列出「数据挖掘过拟合」「基准单因子」「预注册与经济逻辑」「多重检验未校正」四种情景（58/100/112/46 因子可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是把回测显著的因子当作稳定收益来源，或把因子暴露与选股能力混同。稳健做法是坚持样本外验证、披露多重检验、控制风险暴露与成本，并理解因子在不同宏观环境中的表现差异。 [4][5]
@@ -60,7 +62,7 @@ summary: "说明因子如何定义、标准化、正交化与组合，解释数�
 
 ## 图解
 
-下面三幅图依次给出《因子构造与数据挖掘：标准化、正交化与多重检验》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组因子可信度指数点教学假设，不是实测数据。
+下面四幅图依次给出《因子构造与数据挖掘：标准化、正交化与多重检验》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组因子可信度指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="inv-069-zh-1-title inv-069-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -132,6 +134,28 @@ summary: "说明因子如何定义、标准化、正交化与组合，解释数�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：因子可信度指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="inv-069-zh-4-title inv-069-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="inv-069-zh-4-title">因子构造与数据挖掘：标准化、正交化与多重检验 图 4</title>
+    <desc id="inv-069-zh-4-desc">图 4 以两栏列出《因子构造与数据挖掘：标准化、正交化与多重检验》的适用条件与失效边界：左栏为「因子定义」「数据预处理与正交化」「多重检验」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「因子定义」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「数据预处理与正交化」到「多重检验」</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">的传递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③因子研究最容易把数据挖掘当发现</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「样本外因子收益」的度量口径或样本改</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「数据预处理与正交化」被外部冲击替代</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">，观察不到「多重检验」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「因子定义」→「样本外因子收益」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

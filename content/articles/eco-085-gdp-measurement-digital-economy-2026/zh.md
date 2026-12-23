@@ -31,6 +31,8 @@ GDP 可以从支出、收入与生产三面核算，理论上相等：支出法�
 
 把上述机制落到本文链条，可写成「生产边界 → 市场价值 → 质量调整 → 福利判断」。下文的教学算例以「基准」为参照，列出「免费数字服务扩张」「基准」「质量调整完善」「重复交易高估」四种情景（68/100/110/52 产出核算完整度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「生产边界 → 市场价值 → 质量调整 → 福利判断」。下文的教学算例以「基准」为参照，列出「免费数字服务扩张」「基准」「质量调整完善」「重复交易高估」四种情景（68/100/110/52 产出核算完整度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是把 GDP 增长等同于居民福利改善，忽略分配、环境、休闲与健康；另一个误解是认为免费数字服务“没有价值”，实际上它们有使用价值但缺少市场价格，需要卫星账户或消费者剩余等方法估算。 [4][5]
@@ -60,7 +62,7 @@ GDP 可以从支出、收入与生产三面核算，理论上相等：支出法�
 
 ## 图解
 
-下面三幅图依次给出《GDP 核算与数字经济：生产边界、免费服务与质量调整》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组产出核算完整度指数点教学假设，不是实测数据。
+下面四幅图依次给出《GDP 核算与数字经济：生产边界、免费服务与质量调整》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组产出核算完整度指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="eco-085-zh-1-title eco-085-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -131,6 +133,27 @@ GDP 可以从支出、收入与生产三面核算，理论上相等：支出法�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：产出核算完整度指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="eco-085-zh-4-title eco-085-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="eco-085-zh-4-title">GDP 核算与数字经济：生产边界、免费服务与质量调整 图 4</title>
+    <desc id="eco-085-zh-4-desc">图 4 以两栏列出《GDP 核算与数字经济：生产边界、免费服务与质量调整》的适用条件与失效边界：左栏为「生产边界」「市场价值」「质量调整」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「生产界限」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「市场价值」到「质量调整」的传递未被</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③GDP 衡量市场产出而非社会福利</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「福利判断」的度量口径或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「市场价值」被外部冲击替代，观察不到</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">「质量调整」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「生产边界」→「福利判断」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

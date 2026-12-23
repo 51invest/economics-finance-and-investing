@@ -31,6 +31,8 @@ Brier 分数写成 $BS = \frac{1}{N} \sum_{t=1}^N (p_t - o_t)^2$，其中 $p_t$ 
 
 把上述机制落到本文链条，可写成「预测分布 → 评分规则 → 基线与校准 → 预测评估与决策」。下文的教学算例以「基准概率校准」为参照，列出「只报点预测」「基准概率校准」「适当评分规则」「过度自信预测」四种情景（64/100/112/46 预测可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「预测分布 → 评分规则 → 基线与校准 → 预测评估与决策」。下文的教学算例以「基准概率校准」为参照，列出「只报点预测」「基准概率校准」「适当评分规则」「过度自信预测」四种情景（64/100/112/46 预测可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 适用条件包括：评估期与训练期分离、无前视与幸存者偏差、概率定义与事件边界清晰、样本量足够、交易或决策成本纳入。若数据存在结构突变、发布修订或选择偏差，样本外表现会漂移；应使用滚动窗口、多折时间序列验证与概率校准图，并记录基准与失败案例 [2][4]。 [4][5]
@@ -60,7 +62,7 @@ Brier 分数写成 $BS = \frac{1}{N} \sum_{t=1}^N (p_t - o_t)^2$，其中 $p_t$ 
 
 ## 图解
 
-下面三幅图依次给出《预测评估：适当评分规则、基线与概率校准》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组预测可信度指数点教学假设，不是实测数据。
+下面四幅图依次给出《预测评估：适当评分规则、基线与概率校准》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组预测可信度指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="res-058-zh-1-title res-058-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -131,6 +133,29 @@ Brier 分数写成 $BS = \frac{1}{N} \sum_{t=1}^N (p_t - o_t)^2$，其中 $p_t$ 
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：预测可信度指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="res-058-zh-4-title res-058-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-058-zh-4-title">预测评估：适当评分规则、基线与概率校准 图 4</title>
+    <desc id="res-058-zh-4-desc">图 4 以两栏列出《预测评估：适当评分规则、基线与概率校准》的适用条件与失效边界：左栏为「预测分布」「评分规则」「基线与校准」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「预测分布」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「评分规则」到「基线与校准」的传递未</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③预测评估要同时看校准、区分度和适当评</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">分规则，并与简单基准比照</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「预测评估与决策」的度量口径或样本改</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「评分规则」被外部冲击替代，观察不到</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">「基线与校准」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「预测分布」→「预测评估与决策」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

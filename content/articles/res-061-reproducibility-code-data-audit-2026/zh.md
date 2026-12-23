@@ -31,6 +31,8 @@ summary: "建立从原始数据、处理脚本到图表与结论的可复现审�
 
 把上述机制落到本文链条，可写成「研究假设 → 预注册与分析计划 → 代码与数据复现包 → 独立复跑与可复现性」。下文的教学算例以「基准复现包」为参照，列出「无预注册」「基准复现包」「完整环境与独立复跑」「环境漂移与选择性报告」四种情景（62/100/114/48 可复现性指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「研究假设 → 预注册与分析计划 → 代码与数据复现包 → 独立复跑与可复现性」。下文的教学算例以「基准复现包」为参照，列出「无预注册」「基准复现包」「完整环境与独立复跑」「环境漂移与选择性报告」四种情景（62/100/114/48 可复现性指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 适用条件包括：数据许可允许保存或再分发、计算环境可重建、代码有足够注释、失败尝试也有记录。若使用商业数据库或受限数据，应提供校验和、查询语句与派生文件，并说明访问限制；若计算量大，应保存中间结果与随机种子，避免“只在作者机器上能跑” [2][4]。 [4][5]
@@ -60,7 +62,7 @@ summary: "建立从原始数据、处理脚本到图表与结论的可复现审�
 
 ## 图解
 
-下面三幅图依次给出《研究可复现性：代码、数据与环境审计》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组可复现性指数点教学假设，不是实测数据。
+下面四幅图依次给出《研究可复现性：代码、数据与环境审计》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组可复现性指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="res-061-zh-1-title res-061-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -133,6 +135,29 @@ summary: "建立从原始数据、处理脚本到图表与结论的可复现审�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：可复现性指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="res-061-zh-4-title res-061-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-061-zh-4-title">研究可复现性：代码、数据与环境审计 图 4</title>
+    <desc id="res-061-zh-4-desc">图 4 以两栏列出《研究可复现性：代码、数据与环境审计》的适用条件与失效边界：左栏为「研究假设」「预注册与分析计划」「代码与数据复现包」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「研究假设」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「预注册与分析计划」到「代码与数据复</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">现包」的传递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③可复现性不是附加项而是研究质量的一部</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">分</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「独立复跑与可复现性」的度量口径或样</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「预注册与分析计划」被外部冲击替代，</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">观察不到「代码与数据复现包」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「研究假设」→「独立复跑与可复现性」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

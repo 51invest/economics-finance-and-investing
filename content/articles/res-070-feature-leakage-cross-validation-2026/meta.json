@@ -243,7 +243,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "b99d417fdca7a7d7ca0c06519305f625d1c2747bc4f53195fe14fc44bf80e68e"
+      "contentDigest": "cb8b3c2ff57826dc3c802561f6d8db6a3368ddf399fa98466483e9ba6901c353"
     }
   },
   "title": "特征泄漏与交叉验证：时间序列机器学习的常见陷阱",

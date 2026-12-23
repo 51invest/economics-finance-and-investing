@@ -31,6 +31,8 @@ summary: "区分内部效度与外部效度，解释样本选择、处理版本�
 
 把上述机制落到本文链条，可写成「实验样本 → 处理效应异质性 → 可观测特征与机制 → 目标人群外部效度」。下文的教学算例以「基准可迁移」为参照，列出「样本内有效」「基准可迁移」「机制加多场景验证」「外部失效」四种情景（66/100/114/50 可迁移性指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「实验样本 → 处理效应异质性 → 可观测特征与机制 → 目标人群外部效度」。下文的教学算例以「基准可迁移」为参照，列出「样本内有效」「基准可迁移」「机制加多场景验证」「外部失效」四种情景（66/100/114/50 可迁移性指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 适用条件包括：样本与目标人群的差异可由观测变量刻画、处理版本一致、无溢出与一般均衡变化、实施保真度可比。政策评估中应做异质性分析、剂量反应、不同地区复制与机制检查；若不可观测的选择或宏观反馈重要，外部效度只能写成有条件的推断 [2][4]。 [4][5]
@@ -60,7 +62,7 @@ summary: "区分内部效度与外部效度，解释样本选择、处理版本�
 
 ## 图解
 
-下面三幅图依次给出《外部效度与可迁移性：从实验样本到目标人群的边界》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组可迁移性指数点教学假设，不是实测数据。
+下面四幅图依次给出《外部效度与可迁移性：从实验样本到目标人群的边界》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组可迁移性指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="res-057-zh-1-title res-057-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -131,6 +133,28 @@ summary: "区分内部效度与外部效度，解释样本选择、处理版本�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：可迁移性指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="res-057-zh-4-title res-057-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-057-zh-4-title">外部效度与可迁移性：从实验样本到目标人群的边界 图 4</title>
+    <desc id="res-057-zh-4-desc">图 4 以两栏列出《外部效度与可迁移性：从实验样本到目标人群的边界》的适用条件与失效边界：左栏为「实验样本」「处理效应异质性」「可观测特征与机制」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「实验样本」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「处理效应异质性」到「可观测特征与过</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">程」的传递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③样本内有效不等于外部有效</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「目标人群外部效度」的度量口径或样本</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「处理效应异质性」被外部冲击替代，观</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">察不到「可观测特征与过程」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「实验样本」→「目标人群外部效度」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

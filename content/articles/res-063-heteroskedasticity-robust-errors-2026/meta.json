@@ -243,7 +243,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "6db08bdfacacf9f142075c42494d175dac102e258b19787bab3c2b369c3324d5"
+      "contentDigest": "2c22e3bf27aadfafad11d13729028206476abef7b93ef2c60a259e668831a115"
     }
   },
   "title": "异方差与稳健标准误：什么时候普通 OLS 标准误失效",

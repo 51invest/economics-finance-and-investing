@@ -31,6 +31,8 @@ ESG 评分试图衡量企业在环境、社会与治理维度的表现，但不�
 
 把上述机制落到本文链条，可写成「ESG披露 → 评分口径差异 → 实质性议题 → 资金流与参与」。下文的教学算例以「基准评分」为参照，列出「绿色洗白」「基准评分」「实质性议题加参与」「评分口径冲突」四种情景（64/100/116/52 ESG质量指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「ESG披露 → 评分口径差异 → 实质性议题 → 资金流与参与」。下文的教学算例以「基准评分」为参照，列出「绿色洗白」「基准评分」「实质性议题加参与」「评分口径冲突」四种情景（64/100/116/52 ESG质量指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是认为高 ESG 评分一定带来高回报或低风险，或把 ESG 等同于道德评价。研究与实证结果混合，ESG 与估值、行业暴露相关；投资者应明确目标（风险、价值或影响），警惕“洗绿”与过度收费。 [4][5]
@@ -60,7 +62,7 @@ ESG 评分试图衡量企业在环境、社会与治理维度的表现，但不�
 
 ## 图解
 
-下面三幅图依次给出《ESG 评分与漂绿：口径差异、实质性议题与参与》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组ESG质量指数点教学假设，不是实测数据。
+下面四幅图依次给出《ESG 评分与漂绿：口径差异、实质性议题与参与》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组ESG质量指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="inv-079-zh-1-title inv-079-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -130,6 +132,28 @@ ESG 评分试图衡量企业在环境、社会与治理维度的表现，但不�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：ESG质量指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="inv-079-zh-4-title inv-079-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="inv-079-zh-4-title">ESG 评分与漂绿：口径差异、实质性议题与参与 图 4</title>
+    <desc id="inv-079-zh-4-desc">图 4 以两栏列出《ESG 评分与漂绿：口径差异、实质性议题与参与》的适用条件与失效边界：左栏为「ESG披露」「评分口径差异」「实质性议题」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「ESG披露」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「评分口径区别」到「实质性议题」的传</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③ESG</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">评分不是客观真值，而是方法学与披露口径的映射</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「资金流与参与」的度量口径或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「评分口径区别」被外部冲击替代，观察</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">不到「实质性议题」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「ESG披露」→「资金流与参与」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

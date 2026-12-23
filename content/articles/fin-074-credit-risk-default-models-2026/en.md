@@ -31,6 +31,8 @@ Mapped onto this article's chain, the relation runs "Probability of default → 
 
 Mapped onto this article's chain, the relation runs "Probability of default → Loss given default → Exposure at default → Expected loss & risk premium". The teaching example takes "Baseline" as the reference point and lists four scenarios (Low-default period, Baseline, Strong collateral, high recovery, Cycle turns, defaults rise: 72/100/114/54 credit-risk cushion index points); the values only show how conditions pass through each link, not measured data.
 
+Mapped onto this article's chain, the relation runs "Probability of default → Loss given default → Exposure at default → Expected loss & risk premium". The teaching example takes "Baseline" as the reference point and lists four scenarios (Low-default period, Baseline, Strong collateral, high recovery, Cycle turns, defaults rise: 72/100/114/54 credit-risk cushion index points); the values only show how conditions pass through each link, not measured data.
+
 ## When it applies
 
 Common mistakes are treating high-yield spreads as simply “expensive” or ratings as guarantees. Spreads may reflect liquidity or risk appetite; ratings are opinions. Credit analysis combines cash flow, leverage, maturity structure and stress scenarios, not one metric. [4][5]
@@ -62,7 +64,7 @@ The fix is not more assertions but separating layers of evidence: what the sourc
 
 ## Figures
 
-The three figures show the mechanism chain, scenario comparison and numeric review for "Credit Risk and Default Models: Probability of Default, Loss Given Default and Credit Premia"; figures 2 and 3 use one set of teaching assumptions in credit-risk cushion index points, not empirical data.
+The four figures show the mechanism chain, scenario comparison, numeric review and boundary check for "Credit Risk and Default Models: Probability of Default, Loss Given Default and Credit Premia"; figures 2 and 3 use one set of teaching assumptions in credit-risk cushion index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="fin-074-en-1-title fin-074-en-1-desc" viewBox="0 0 460 280" width="100%">
@@ -137,6 +139,31 @@ The three figures show the mechanism chain, scenario comparison and numeric revi
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 100; verification only, not a forecast</text>
   </svg>
   <figcaption>Figure 3: Numeric review of the teaching example (baseline 100). Unit: credit-risk cushion index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="fin-074-en-4-title fin-074-en-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="fin-074-en-4-title">Credit Risk and Default Models: Probability of Default, Loss Given Default and Credit Premia Figure 4</title>
+    <desc id="fin-074-en-4-desc">Figure 4 lists the conditions and failure boundaries for &quot;Credit Risk and Default Models: Probability of Default, Loss Given Default and Credit Premia&quot; in two columns: the left covers &quot;Probability of default&quot;, &quot;Loss given default&quot;, &quot;Exposure at default&quot; and the core judgement; the right covers changed measures, external shocks and treating teaching scenarios as measured data.</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Holds under these conditions</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Recheck in these cases</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">1. &quot;Probability of default&quot; is</text>
+    <text x="28" y="81" font-size="8.4" fill="var(--text)" font-family="inherit">observable and consistently</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">2. The link from &quot;Loss given</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">default&quot; to &quot;Exposure at</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">3. Credit risk should be read</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">as expected loss from the</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">1. The measure or sample for</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Expected loss &amp; risk premium&quot;</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">2. External shocks override</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Loss given default&quot;, so</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">3. Teaching scenarios are</text>
+    <text x="248" y="205" font-size="8.4" fill="var(--muted)" font-family="inherit">treated as measured data or</text>
+
+  </svg>
+  <figcaption>Figure 4: Conditions for applying the mechanism and failure boundaries (&quot;Probability of default&quot; → &quot;Expected loss &amp; risk premium&quot;). Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 ## Exercises

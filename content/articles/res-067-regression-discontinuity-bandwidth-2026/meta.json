@@ -243,7 +243,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "8f572a5d24bcd527496b2526da50a558251039fcd4b2dd30ab31b620484de837"
+      "contentDigest": "31e8329684fdc51bb3f0be54b0b9d47d56f9baeaaa48d599fa7052d4755fc255"
     }
   },
   "title": "断点回归（RDD）：阈值、带宽与操纵检验",

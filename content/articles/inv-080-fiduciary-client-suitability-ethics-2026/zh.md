@@ -31,6 +31,8 @@ summary: "解释投资顾问的受托与适当性义务、客户画像、利益�
 
 把上述机制落到本文链条，可写成「了解客户 → 适当性匹配 → 利益冲突管理 → 受托责任」。下文的教学算例以「基准适当性」为参照，列出「销售导向」「基准适当性」「独立顾问加全费披露」「风险测评流于形式」四种情景（66/100/114/48 受托合规质量指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「了解客户 → 适当性匹配 → 利益冲突管理 → 受托责任」。下文的教学算例以「基准适当性」为参照，列出「销售导向」「基准适当性」「独立顾问加全费披露」「风险测评流于形式」四种情景（66/100/114/48 受托合规质量指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是“披露即合规”或“客户签字即免责”。有效同意需在充分理解与无重大误导下作出；专业伦理还要求公平对待、能力边界与持续监督，不能把责任全部转嫁给客户。 [4][5]
@@ -60,7 +62,7 @@ summary: "解释投资顾问的受托与适当性义务、客户画像、利益�
 
 ## 图解
 
-下面三幅图依次给出《受托责任与客户适当性：从了解客户到利益冲突管理》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组受托合规质量指数点教学假设，不是实测数据。
+下面四幅图依次给出《受托责任与客户适当性：从了解客户到利益冲突管理》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组受托合规质量指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="inv-080-zh-1-title inv-080-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -130,6 +132,28 @@ summary: "解释投资顾问的受托与适当性义务、客户画像、利益�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：受托合规质量指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="inv-080-zh-4-title inv-080-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="inv-080-zh-4-title">受托责任与客户适当性：从了解客户到利益冲突管理 图 4</title>
+    <desc id="inv-080-zh-4-desc">图 4 以两栏列出《受托责任与客户适当性：从了解客户到利益冲突管理》的适用条件与失效边界：左栏为「了解客户」「适当性匹配」「利益冲突管理」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「了解客户」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「适当性匹配」到「利益冲突管理」的传</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③受托责任的核心是了解客户、适当性匹配</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">、费用透明和冲突管理</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「受托责任」的度量口径或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「适当性匹配」被外部冲击替代，观察不</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">到「利益冲突管理」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「了解客户」→「受托责任」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

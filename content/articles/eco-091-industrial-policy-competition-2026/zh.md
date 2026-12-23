@@ -31,6 +31,8 @@ summary: "比较产业政策的理由与风险，解释外部性、协调失败�
 
 把上述机制落到本文链条，可写成「选择性补贴 → 进入与退出 → 竞争与寻租 → 生产率」。下文的教学算例以「基准」为参照，列出「补贴无退出机制」「基准」「竞争性条件补贴」「价格扭曲」四种情景（62/100/116/50 产业绩效指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「选择性补贴 → 进入与退出 → 竞争与寻租 → 生产率」。下文的教学算例以「基准」为参照，列出「补贴无退出机制」「基准」「竞争性条件补贴」「价格扭曲」四种情景（62/100/116/50 产业绩效指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是把产业政策等同于“政府挑选赢家”，或把它当作万能增长药方。历史经验显示成功案例与资源条件、执行能力、开放竞争和问责机制相关；没有普遍适用模式，政策需持续评估并允许失败。 [4][5]
@@ -60,7 +62,7 @@ summary: "比较产业政策的理由与风险，解释外部性、协调失败�
 
 ## 图解
 
-下面三幅图依次给出《产业政策与竞争：选择性补贴、进入壁垒与政府失灵》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组产业绩效指数点教学假设，不是实测数据。
+下面四幅图依次给出《产业政策与竞争：选择性补贴、进入壁垒与政府失灵》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组产业绩效指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="eco-091-zh-1-title eco-091-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -130,6 +132,28 @@ summary: "比较产业政策的理由与风险，解释外部性、协调失败�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：产业绩效指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="eco-091-zh-4-title eco-091-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="eco-091-zh-4-title">产业政策与竞争：选择性补贴、进入壁垒与政府失灵 图 4</title>
+    <desc id="eco-091-zh-4-desc">图 4 以两栏列出《产业政策与竞争：选择性补贴、进入壁垒与政府失灵》的适用条件与失效边界：左栏为「选择性补贴」「进入与退出」「竞争与寻租」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「选择性补贴」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「进入与退出」到「竞争与寻租」的传递</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③产业政策的争论重点不是要不要干预，而</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">是工具设计：补贴研发与外部性、保持竞争</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「生产率」的度量口径或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「进入与退出」被外部冲击替代，观察不</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">到「竞争与寻租」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「选择性补贴」→「生产率」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

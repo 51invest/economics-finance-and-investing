@@ -31,6 +31,8 @@ Mapped onto this article's chain, the relation runs "Risk budgeting → Target v
 
 Mapped onto this article's chain, the relation runs "Risk budgeting → Target volatility and weights → Rebalancing thresholds → Portfolio risk and behaviour". The teaching example takes "Quarterly baseline" as the reference point and lists four scenarios (No bands, frequent trading, Quarterly baseline, Risk budget with bands, One-way trend concentration: 62/100/114/48 portfolio risk-efficiency index points); the values only show how conditions pass through each link, not measured data.
 
+Mapped onto this article's chain, the relation runs "Risk budgeting → Target volatility and weights → Rebalancing thresholds → Portfolio risk and behaviour". The teaching example takes "Quarterly baseline" as the reference point and lists four scenarios (No bands, frequent trading, Quarterly baseline, Risk budget with bands, One-way trend concentration: 62/100/114/48 portfolio risk-efficiency index points); the values only show how conditions pass through each link, not measured data.
+
 ## When it applies
 
 Conditions include stable covariance estimates, controllable trading costs, no liquidity lockups, clear tax and account constraints, and an investor able to follow the rule. Risk budgeting relies on historical volatility and correlation, which rise in crises while liquidity falls; target-volatility strategies forced to cut exposure when volatility spikes may sell low and buy high, so buffers and human review triggers are needed [3][4]. [4][5]
@@ -62,7 +64,7 @@ The fix is not more assertions but separating layers of evidence: what the sourc
 
 ## Figures
 
-The three figures show the mechanism chain, scenario comparison and numeric review for "Risk Budgeting and Rebalancing Policy: Target Volatility, Thresholds and Behavioural Constraints"; figures 2 and 3 use one set of teaching assumptions in portfolio risk-efficiency index points, not empirical data.
+The four figures show the mechanism chain, scenario comparison, numeric review and boundary check for "Risk Budgeting and Rebalancing Policy: Target Volatility, Thresholds and Behavioural Constraints"; figures 2 and 3 use one set of teaching assumptions in portfolio risk-efficiency index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="inv-061-en-1-title inv-061-en-1-desc" viewBox="0 0 460 280" width="100%">
@@ -138,6 +140,31 @@ The three figures show the mechanism chain, scenario comparison and numeric revi
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 100; verification only, not a forecast</text>
   </svg>
   <figcaption>Figure 3: Numeric review of the teaching example (baseline 100). Unit: portfolio risk-efficiency index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="inv-061-en-4-title inv-061-en-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="inv-061-en-4-title">Risk Budgeting and Rebalancing Policy: Target Volatility, Thresholds and Behavioural Constraints Figure 4</title>
+    <desc id="inv-061-en-4-desc">Figure 4 lists the conditions and failure boundaries for &quot;Risk Budgeting and Rebalancing Policy: Target Volatility, Thresholds and Behavioural Constraints&quot; in two columns: the left covers &quot;Risk budgeting&quot;, &quot;Target volatility and weights&quot;, &quot;Rebalancing thresholds&quot; and the core judgement; the right covers changed measures, external shocks and treating teaching scenarios as measured data.</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Holds under these conditions</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Recheck in these cases</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">1. &quot;Risk budgeting&quot; is</text>
+    <text x="28" y="81" font-size="8.4" fill="var(--text)" font-family="inherit">observable and consistently</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">2. The link from &quot;Target</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">volatility and weights&quot; to</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">3. Risk budgeting and</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">rebalancing aim to keep</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">1. The measure or sample for</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Portfolio risk and behaviour&quot;</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">2. External shocks override</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Target volatility and</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">3. Teaching scenarios are</text>
+    <text x="248" y="205" font-size="8.4" fill="var(--muted)" font-family="inherit">treated as measured data or</text>
+
+  </svg>
+  <figcaption>Figure 4: Conditions for applying the mechanism and failure boundaries (&quot;Risk budgeting&quot; → &quot;Portfolio risk and behaviour&quot;). Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 ## Exercises

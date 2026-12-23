@@ -31,6 +31,8 @@ summary: "比较固定效应与随机效应的假设、优点与代价，解释�
 
 把上述机制落到本文链条，可写成「面板数据结构 → 个体与时间效应 → 固定或随机效应 → 不可观测量与估计」。下文的教学算例以「基准固定效应」为参照，列出「混合OLS」「基准固定效应」「固定效应加时间效应」「随机效应假设不成立」四种情景（64/100/112/48 面板估计可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「面板数据结构 → 个体与时间效应 → 固定或随机效应 → 不可观测量与估计」。下文的教学算例以「基准固定效应」为参照，列出「混合OLS」「基准固定效应」「固定效应加时间效应」「随机效应假设不成立」四种情景（64/100/112/48 面板估计可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是认为固定效应能解决所有遗漏变量；它只控制不随时间变化的异质性，时间变化的混杂仍需控制或识别策略。另一个误解是只看 Hausman 检验显著性选模型，应结合研究问题、变异来源与理论判断。 [4][5]
@@ -60,7 +62,7 @@ summary: "比较固定效应与随机效应的假设、优点与代价，解释�
 
 ## 图解
 
-下面三幅图依次给出《面板模型：固定效应、随机效应与不可观测异质性》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组面板估计可信度指数点教学假设，不是实测数据。
+下面四幅图依次给出《面板模型：固定效应、随机效应与不可观测异质性》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组面板估计可信度指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="res-065-zh-1-title res-065-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -132,6 +134,29 @@ summary: "比较固定效应与随机效应的假设、优点与代价，解释�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：面板估计可信度指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="res-065-zh-4-title res-065-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-065-zh-4-title">面板模型：固定效应、随机效应与不可观测异质性 图 4</title>
+    <desc id="res-065-zh-4-desc">图 4 以两栏列出《面板模型：固定效应、随机效应与不可观测异质性》的适用条件与失效边界：左栏为「面板数据结构」「个体与时间效应」「固定或随机效应」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「面板数据结构」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「个体与时间效应」到「固定或随机效应</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">」的传递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③面板模型的核心是控制不可观测异质性：</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">固定效应控制不随时间变化的个体特征，随</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「不可观测量与估计」的度量口径或样本</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「个体与时间效应」被外部冲击替代，观</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">察不到「固定或随机效应」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「面板数据结构」→「不可观测量与估计」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

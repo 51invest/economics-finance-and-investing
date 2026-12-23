@@ -31,6 +31,8 @@ Mapped onto this article's chain, the relation runs "Past returns → Trend foll
 
 Mapped onto this article's chain, the relation runs "Past returns → Trend following and crowding → Market reversal → Momentum crash tail". The teaching example takes "Momentum baseline" as the reference point and lists four scenarios (Low-volatility trend, Momentum baseline, Stops and volatility targeting, Sharp reversal: 74/100/114/44 momentum risk-adjusted return index points); the values only show how conditions pass through each link, not measured data.
 
+Mapped onto this article's chain, the relation runs "Past returns → Trend following and crowding → Market reversal → Momentum crash tail". The teaching example takes "Momentum baseline" as the reference point and lists four scenarios (Low-volatility trend, Momentum baseline, Stops and volatility targeting, Sharp reversal: 74/100/114/44 momentum risk-adjusted return index points); the values only show how conditions pass through each link, not measured data.
+
 ## When it applies
 
 Common mistakes are looking at high long-run backtest returns while ignoring tail risk or equating momentum with chasing rallies. Momentum is a systematic factor requiring rules, risk budgeting and crash-scenario stress tests. [4][5]
@@ -62,7 +64,7 @@ The fix is not more assertions but separating layers of evidence: what the sourc
 
 ## Figures
 
-The three figures show the mechanism chain, scenario comparison and numeric review for "Momentum and Crash Risk: Trend Persistence, Reversals and Tail Management"; figures 2 and 3 use one set of teaching assumptions in momentum risk-adjusted return index points, not empirical data.
+The four figures show the mechanism chain, scenario comparison, numeric review and boundary check for "Momentum and Crash Risk: Trend Persistence, Reversals and Tail Management"; figures 2 and 3 use one set of teaching assumptions in momentum risk-adjusted return index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="inv-070-en-1-title inv-070-en-1-desc" viewBox="0 0 460 280" width="100%">
@@ -137,6 +139,31 @@ The three figures show the mechanism chain, scenario comparison and numeric revi
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 100; verification only, not a forecast</text>
   </svg>
   <figcaption>Figure 3: Numeric review of the teaching example (baseline 100). Unit: momentum risk-adjusted return index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="inv-070-en-4-title inv-070-en-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="inv-070-en-4-title">Momentum and Crash Risk: Trend Persistence, Reversals and Tail Management Figure 4</title>
+    <desc id="inv-070-en-4-desc">Figure 4 lists the conditions and failure boundaries for &quot;Momentum and Crash Risk: Trend Persistence, Reversals and Tail Management&quot; in two columns: the left covers &quot;Past returns&quot;, &quot;Trend following and crowding&quot;, &quot;Market reversal&quot; and the core judgement; the right covers changed measures, external shocks and treating teaching scenarios as measured data.</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Holds under these conditions</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Recheck in these cases</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">1. &quot;Past returns&quot; is</text>
+    <text x="28" y="81" font-size="8.4" fill="var(--text)" font-family="inherit">observable and consistently</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">2. The link from &quot;Trend</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">following and crowding&quot; to</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">3. Momentum returns partly</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">compensate for crowding and</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">1. The measure or sample for</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Momentum crash tail&quot; changes</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">2. External shocks override</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Trend following and</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">3. Teaching scenarios are</text>
+    <text x="248" y="205" font-size="8.4" fill="var(--muted)" font-family="inherit">treated as measured data or</text>
+
+  </svg>
+  <figcaption>Figure 4: Conditions for applying the mechanism and failure boundaries (&quot;Past returns&quot; → &quot;Momentum crash tail&quot;). Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 ## Exercises

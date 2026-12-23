@@ -31,6 +31,8 @@ summary: "解释信用风险的 PD、LGD、EAD 与预期损失，比较结构化
 
 把上述机制落到本文链条，可写成「违约概率 → 违约损失率 → 违约敞口 → 预期信用损失与风险溢价」。下文的教学算例以「基准」为参照，列出「低违约期」「基准」「抵押充足回收率高」「周期恶化违约上升」四种情景（72/100/114/54 信用风险缓冲指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「违约概率 → 违约损失率 → 违约敞口 → 预期信用损失与风险溢价」。下文的教学算例以「基准」为参照，列出「低违约期」「基准」「抵押充足回收率高」「周期恶化违约上升」四种情景（72/100/114/54 信用风险缓冲指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是认为高收益债利差高就“更贵”或信用评级完全可靠。利差可能反映流动性溢价或风险偏好；评级是意见而非保证。信用分析应结合现金流、杠杆、到期结构与压力情景，而不是只看一个指标。 [4][5]
@@ -60,7 +62,7 @@ summary: "解释信用风险的 PD、LGD、EAD 与预期损失，比较结构化
 
 ## 图解
 
-下面三幅图依次给出《信用风险与违约模型：违约概率、损失率与风险溢价》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组信用风险缓冲指数点教学假设，不是实测数据。
+下面四幅图依次给出《信用风险与违约模型：违约概率、损失率与风险溢价》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组信用风险缓冲指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="fin-074-zh-1-title fin-074-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -131,6 +133,29 @@ summary: "解释信用风险的 PD、LGD、EAD 与预期损失，比较结构化
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：信用风险缓冲指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="fin-074-zh-4-title fin-074-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="fin-074-zh-4-title">信用风险与违约模型：违约概率、损失率与风险溢价 图 4</title>
+    <desc id="fin-074-zh-4-desc">图 4 以两栏列出《信用风险与违约模型：违约概率、损失率与风险溢价》的适用条件与失效边界：左栏为「违约概率」「违约损失率」「违约敞口」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「违约概率」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「违约损失率」到「违约敞口」的传递未</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③信用风险要用 PD、LGD 与</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">EAD</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「预期信用损失与风险溢价」的度量口径</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「违约损失率」被外部冲击替代，观察不</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">到「违约敞口」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「违约概率」→「预期信用损失与风险溢价」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

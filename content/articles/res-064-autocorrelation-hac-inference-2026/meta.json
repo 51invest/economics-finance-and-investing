@@ -243,7 +243,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "70bffe4ad150ab1beff2bfbaf2ee90c22381cbb78b324760505cb45a95e78b34"
+      "contentDigest": "78620de470c2e39007b673e6701b31294168dd7ac5abed05b49d6fd63f9908a8"
     }
   },
   "title": "自相关与 HAC 推断：时间序列标准误、滞后与单位根",

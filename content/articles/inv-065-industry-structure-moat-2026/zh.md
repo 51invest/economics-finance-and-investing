@@ -31,6 +31,8 @@ summary: "用五力模型与资本回报分析行业结构，解释护城河来�
 
 把上述机制落到本文链条，可写成「行业结构 → 进入壁垒 → 定价权 → 资本回报可持续性」。下文的教学算例以「基准行业」为参照，列出「同质化竞争」「基准行业」「高壁垒护城河」「技术替代冲击」四种情景（66/100/114/50 长期资本回报指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「行业结构 → 进入壁垒 → 定价权 → 资本回报可持续性」。下文的教学算例以「基准行业」为参照，列出「同质化竞争」「基准行业」「高壁垒护城河」「技术替代冲击」四种情景（66/100/114/50 长期资本回报指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是把高市场份额等同于护城河，或把历史高增长当作未来高回报。市场份额可能来自补贴或低价，缺乏定价权；护城河需要可验证的客户转换成本、成本优势或网络效应，并持续跟踪侵蚀信号。 [4][5]
@@ -60,7 +62,7 @@ summary: "用五力模型与资本回报分析行业结构，解释护城河来�
 
 ## 图解
 
-下面三幅图依次给出《行业结构与护城河：五力、进入壁垒与资本回报可持续性》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组长期资本回报指数点教学假设，不是实测数据。
+下面四幅图依次给出《行业结构与护城河：五力、进入壁垒与资本回报可持续性》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组长期资本回报指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="inv-065-zh-1-title inv-065-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -131,6 +133,29 @@ summary: "用五力模型与资本回报分析行业结构，解释护城河来�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：长期资本回报指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="inv-065-zh-4-title inv-065-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="inv-065-zh-4-title">行业结构与护城河：五力、进入壁垒与资本回报可持续性 图 4</title>
+    <desc id="inv-065-zh-4-desc">图 4 以两栏列出《行业结构与护城河：五力、进入壁垒与资本回报可持续性》的适用条件与失效边界：左栏为「行业结构」「进入壁垒」「定价权」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「行业结构」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「进入壁垒」到「定价权」的传递未被阻</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③护城河不是公司自我宣称，而是行业结构</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">、进入壁垒和转换成本支持的高资本回报</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「资本回报可持续性」的度量口径或样本</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「进入壁垒」被外部冲击替代，观察不到</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">「定价权」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「行业结构」→「资本回报可持续性」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

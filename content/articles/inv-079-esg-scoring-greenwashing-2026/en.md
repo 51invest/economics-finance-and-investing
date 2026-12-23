@@ -31,6 +31,8 @@ Mapped onto this article's chain, the relation runs "ESG disclosure → Rating m
 
 Mapped onto this article's chain, the relation runs "ESG disclosure → Rating methodology gaps → Materiality → Flows and engagement". The teaching example takes "Baseline rating" as the reference point and lists four scenarios (Greenwashing, Baseline rating, Materiality plus engagement, Conflicting rating methods: 64/100/116/52 ESG quality index points); the values only show how conditions pass through each link, not measured data.
 
+Mapped onto this article's chain, the relation runs "ESG disclosure → Rating methodology gaps → Materiality → Flows and engagement". The teaching example takes "Baseline rating" as the reference point and lists four scenarios (Greenwashing, Baseline rating, Materiality plus engagement, Conflicting rating methods: 64/100/116/52 ESG quality index points); the values only show how conditions pass through each link, not measured data.
+
 ## When it applies
 
 Common mistakes are assuming high ESG scores guarantee higher returns or lower risk, or equating ESG with morality. Evidence is mixed and ESG correlates with valuation and sector exposures; investors should state goals—risk, values or impact—and watch for greenwashing and excess fees. [4][5]
@@ -62,7 +64,7 @@ The fix is not more assertions but separating layers of evidence: what the sourc
 
 ## Figures
 
-The three figures show the mechanism chain, scenario comparison and numeric review for "ESG Scoring and Greenwashing: Methodology Differences, Materiality and Engagement"; figures 2 and 3 use one set of teaching assumptions in ESG quality index points, not empirical data.
+The four figures show the mechanism chain, scenario comparison, numeric review and boundary check for "ESG Scoring and Greenwashing: Methodology Differences, Materiality and Engagement"; figures 2 and 3 use one set of teaching assumptions in ESG quality index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="inv-079-en-1-title inv-079-en-1-desc" viewBox="0 0 460 280" width="100%">
@@ -137,6 +139,31 @@ The three figures show the mechanism chain, scenario comparison and numeric revi
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 100; verification only, not a forecast</text>
   </svg>
   <figcaption>Figure 3: Numeric review of the teaching example (baseline 100). Unit: ESG quality index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="inv-079-en-4-title inv-079-en-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="inv-079-en-4-title">ESG Scoring and Greenwashing: Methodology Differences, Materiality and Engagement Figure 4</title>
+    <desc id="inv-079-en-4-desc">Figure 4 lists the conditions and failure boundaries for &quot;ESG Scoring and Greenwashing: Methodology Differences, Materiality and Engagement&quot; in two columns: the left covers &quot;ESG disclosure&quot;, &quot;Rating methodology gaps&quot;, &quot;Materiality&quot; and the core judgement; the right covers changed measures, external shocks and treating teaching scenarios as measured data.</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Holds under these conditions</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Recheck in these cases</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">1. &quot;ESG disclosure&quot; is</text>
+    <text x="28" y="81" font-size="8.4" fill="var(--text)" font-family="inherit">observable and consistently</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">2. The link from &quot;Rating</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">methodology gaps&quot; to</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">3. ESG ratings are mappings of</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">methodologies and disclosure</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">1. The measure or sample for</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Flows and engagement&quot; changes</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">2. External shocks override</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Rating methodology gaps&quot;, so</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">3. Teaching scenarios are</text>
+    <text x="248" y="205" font-size="8.4" fill="var(--muted)" font-family="inherit">treated as measured data or</text>
+
+  </svg>
+  <figcaption>Figure 4: Conditions for applying the mechanism and failure boundaries (&quot;ESG disclosure&quot; → &quot;Flows and engagement&quot;). Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 ## Exercises

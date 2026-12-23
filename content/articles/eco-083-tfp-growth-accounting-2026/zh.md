@@ -31,6 +31,8 @@ summary: "解释增长核算中资本、劳动与全要素生产率的分解，�
 
 把上述机制落到本文链条，可写成「资本深化 → 劳动投入 → 全要素生产率 → 人均产出增长」。下文的教学算例以「基准」为参照，列出「资本深化放缓」「基准」「技术扩散加速」「投资低效」四种情景（72/100/118/62 人均产出指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「资本深化 → 劳动投入 → 全要素生产率 → 人均产出增长」。下文的教学算例以「基准」为参照，列出「资本深化放缓」「基准」「技术扩散加速」「投资低效」四种情景（72/100/118/62 人均产出指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 适用条件包括：要素份额大致稳定、产出与投入口径一致、资本存量估算可靠。TFP 余值会吸收测量误差、质量改进与周期性产能利用变化，因此不能把余值波动全部叫作“技术进步”；跨国比较还要处理价格水平、非正规部门与人力资本口径 [3][5]。 [4][5]
@@ -60,7 +62,7 @@ summary: "解释增长核算中资本、劳动与全要素生产率的分解，�
 
 ## 图解
 
-下面三幅图依次给出《全要素生产率与增长核算：索洛余值、资本深化与技术扩散》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组人均产出指数点教学假设，不是实测数据。
+下面四幅图依次给出《全要素生产率与增长核算：索洛余值、资本深化与技术扩散》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组人均产出指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="eco-083-zh-1-title eco-083-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -130,6 +132,28 @@ summary: "解释增长核算中资本、劳动与全要素生产率的分解，�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：人均产出指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="eco-083-zh-4-title eco-083-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="eco-083-zh-4-title">全要素生产率与增长核算：索洛余值、资本深化与技术扩散 图 4</title>
+    <desc id="eco-083-zh-4-desc">图 4 以两栏列出《全要素生产率与增长核算：索洛余值、资本深化与技术扩散》的适用条件与失效边界：左栏为「资本深化」「劳动投入」「全要素生产率」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「资本深化」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「劳动投入」到「全要素生产率」的传递</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③索洛余值是增长核算的综合残值，不是可</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">直接称量的技术进步</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「人均产出增长」的度量口径或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「劳动投入」被外部冲击替代，观察不到</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">「全要素生产率」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「资本深化」→「人均产出增长」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

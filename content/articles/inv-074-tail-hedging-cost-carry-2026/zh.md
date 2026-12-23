@@ -31,6 +31,8 @@ summary: "比较尾部对冲工具的收益结构、持续成本、基差风险�
 
 把上述机制落到本文链条，可写成「尾部保险成本 → 期权与趋势对冲 → 现金缓冲 → 组合长期回报」。下文的教学算例以「基准无对冲」为参照，列出「持续买入保护」「基准无对冲」「动态趋势加现金」「保险成本过高」四种情景（66/100/110/48 对冲后组合效率指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「尾部保险成本 → 期权与趋势对冲 → 现金缓冲 → 组合长期回报」。下文的教学算例以「基准无对冲」为参照，列出「持续买入保护」「基准无对冲」「动态趋势加现金」「保险成本过高」四种情景（66/100/110/48 对冲后组合效率指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是把对冲当作提高收益策略，或认为某种工具能完全消除风险。保险有成本，危机中相关性、流动性与基差会变化；是否对冲取决于负债、风险承受能力与极端情景下生存需求。 [4][5]
@@ -60,7 +62,7 @@ summary: "比较尾部对冲工具的收益结构、持续成本、基差风险�
 
 ## 图解
 
-下面三幅图依次给出《尾部对冲的成本与取舍：期权保险、趋势策略与现金缓冲》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组对冲后组合效率指数点教学假设，不是实测数据。
+下面四幅图依次给出《尾部对冲的成本与取舍：期权保险、趋势策略与现金缓冲》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组对冲后组合效率指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="inv-074-zh-1-title inv-074-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -131,6 +133,28 @@ summary: "比较尾部对冲工具的收益结构、持续成本、基差风险�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：对冲后组合效率指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="inv-074-zh-4-title inv-074-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="inv-074-zh-4-title">尾部对冲的成本与取舍：期权保险、趋势策略与现金缓冲 图 4</title>
+    <desc id="inv-074-zh-4-desc">图 4 以两栏列出《尾部对冲的成本与取舍：期权保险、趋势策略与现金缓冲》的适用条件与失效边界：左栏为「尾部保险成本」「期权与趋势对冲」「现金缓冲」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「尾部保险成本」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「期权与趋势对冲」到「现金缓冲」的传</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③尾部对冲是成本与保护程度的权衡：期权</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">保险确定但昂贵，趋势和现金更灵活但有滞</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「组合长期回报」的度量口径或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「期权与趋势对冲」被外部冲击替代，观</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">察不到「现金缓冲」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「尾部保险成本」→「组合长期回报」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

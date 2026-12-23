@@ -31,6 +31,8 @@ summary: "区分完全随机缺失、随机缺失与非随机缺失，解释数�
 
 把上述机制落到本文链条，可写成「缺失机制 → 数据处理与插补 → 数据版本与修订 → Point-in-Time实时评估」。下文的教学算例以「基准简单插补」为参照，列出「完整案例偏差」「基准简单插补」「多重插补加实时库」「前视使用修订值」四种情景（62/100/112/46 数据可得性可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「缺失机制 → 数据处理与插补 → 数据版本与修订 → Point-in-Time实时评估」。下文的教学算例以「基准简单插补」为参照，列出「完整案例偏差」「基准简单插补」「多重插补加实时库」「前视使用修订值」四种情景（62/100/112/46 数据可得性可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 适用条件包括：缺失机制有合理假设、插补模型正确指定、样本量与缺失比例可控、发布时间表准确。若缺失比例很高或缺失与结果相关，插补会制造虚假精度；若数据序列有基准修订、季节调整或口径变化，应固定 vintage 日期、记录发布时间并做敏感性检验 [2][4]。 [4][5]
@@ -60,7 +62,7 @@ summary: "区分完全随机缺失、随机缺失与非随机缺失，解释数�
 
 ## 图解
 
-下面三幅图依次给出《缺失数据、修订与 Point-in-Time 数据：缺失机制与可得性偏差》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组数据可得性可信度指数点教学假设，不是实测数据。
+下面四幅图依次给出《缺失数据、修订与 Point-in-Time 数据：缺失机制与可得性偏差》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组数据可得性可信度指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="res-060-zh-1-title res-060-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -133,6 +135,28 @@ summary: "区分完全随机缺失、随机缺失与非随机缺失，解释数�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：数据可得性可信度指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="res-060-zh-4-title res-060-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-060-zh-4-title">缺失数据、修订与 Point-in-Time 数据：缺失机制与可得性偏差 图 4</title>
+    <desc id="res-060-zh-4-desc">图 4 以两栏列出《缺失数据、修订与 Point-in-Time 数据：缺失机制与可得性偏差》的适用条件与失效边界：左栏为「缺失机制」「数据处理与插补」「数据版本与修订」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「缺失过程」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「数据处理与插补」到「数据版本与修订</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">」的传递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③缺失数据和数据修订都会改变结论</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「Point-in-Time实时评估</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">」的度量口径或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「数据处理与插补」被外部冲击替代，观</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">察不到「数据版本与修订」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「缺失机制」→「Point-in-Time实时评估」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

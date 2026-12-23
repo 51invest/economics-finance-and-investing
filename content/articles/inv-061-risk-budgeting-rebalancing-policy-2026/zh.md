@@ -31,6 +31,8 @@ summary: "比较风险预算、目标波动与固定权重再平衡的机制，�
 
 把上述机制落到本文链条，可写成「风险预算 → 目标波动与权重 → 再平衡阈值 → 组合风险与行为约束」。下文的教学算例以「基准季度再平衡」为参照，列出「无阈值频繁交易」「基准季度再平衡」「风险预算加带宽」「趋势单边集中」四种情景（62/100/114/48 组合风险效率指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「风险预算 → 目标波动与权重 → 再平衡阈值 → 组合风险与行为约束」。下文的教学算例以「基准季度再平衡」为参照，列出「无阈值频繁交易」「基准季度再平衡」「风险预算加带宽」「趋势单边集中」四种情景（62/100/114/48 组合风险效率指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 适用条件包括：协方差估计稳定、交易成本可控、资产无流动性锁定、税务与账户约束清晰，且投资者能坚持规则。风险预算依赖历史波动与相关性，在危机中相关性会上升、流动性会下降；目标波动策略在波动骤升时被迫降仓，可能高卖低买，因此需要再平衡缓冲与人工复核触发条件 [3][4]。 [4][5]
@@ -60,7 +62,7 @@ summary: "比较风险预算、目标波动与固定权重再平衡的机制，�
 
 ## 图解
 
-下面三幅图依次给出《风险预算与再平衡政策：目标波动、阈值与行为约束》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组组合风险效率指数点教学假设，不是实测数据。
+下面四幅图依次给出《风险预算与再平衡政策：目标波动、阈值与行为约束》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组组合风险效率指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="inv-061-zh-1-title inv-061-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -133,6 +135,29 @@ summary: "比较风险预算、目标波动与固定权重再平衡的机制，�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：组合风险效率指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="inv-061-zh-4-title inv-061-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="inv-061-zh-4-title">风险预算与再平衡政策：目标波动、阈值与行为约束 图 4</title>
+    <desc id="inv-061-zh-4-desc">图 4 以两栏列出《风险预算与再平衡政策：目标波动、阈值与行为约束》的适用条件与失效边界：左栏为「风险预算」「目标波动与权重」「再平衡阈值」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「风险预算」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「目标波动与权重」到「再平衡阈值」的</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">传递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③风险预算与再平衡的目的不是预测市场，</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">而是把组合波动和集中度控制在可承受范围</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「组合风险与行为约束」的度量口径或样</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「目标波动与权重」被外部冲击替代，观</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">察不到「再平衡阈值」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「风险预算」→「组合风险与行为约束」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

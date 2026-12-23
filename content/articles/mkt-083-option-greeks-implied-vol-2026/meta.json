@@ -243,7 +243,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "723e68a344a96593f4d5c4a4da64b20268ace78d0b067c901feb3eeb0d3d4120"
+      "contentDigest": "e82f13d9f48d3c42a47998167e9f8b2792fb7d1575cab433e76ea227097c18c7"
     }
   },
   "title": "期权希腊值与隐含波动率：delta、gamma、vega 与时间衰减",

@@ -243,7 +243,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "3bdeeb28701478e164fb9e6df919f86a87ced38e45d8bc6a95f99260a77967e9"
+      "contentDigest": "b0cf48e65bcfe0d3b7c049d5626009b9c05078a3ced39045ea746341e8c212b9"
     }
   },
   "title": "结构突变、滚动窗口与伪回归：非平稳数据的检验流程",

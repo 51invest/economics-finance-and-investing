@@ -31,6 +31,8 @@ Mapped onto this article's chain, the relation runs "Research question → Ident
 
 Mapped onto this article's chain, the relation runs "Research question → Identification strategy → Effect size and uncertainty → Replication checklist and limits". The teaching example takes "Four-part abstract baseline" as the reference point and lists four scenarios (Abstract conclusion only, Four-part abstract baseline, Full text plus replication checklist, Limits ignored: 64/100/114/50 reading-and-replication capability index points); the values only show how conditions pass through each link, not measured data.
 
+Mapped onto this article's chain, the relation runs "Research question → Identification strategy → Effect size and uncertainty → Replication checklist and limits". The teaching example takes "Four-part abstract baseline" as the reference point and lists four scenarios (Abstract conclusion only, Four-part abstract baseline, Full text plus replication checklist, Limits ignored: 64/100/114/50 reading-and-replication capability index points); the values only show how conditions pass through each link, not measured data.
+
 ## When it applies
 
 Common mistakes are treating “proves” or “causes” in an abstract as settled causation or citing secondary coverage without the original. Record source and version, extract and recompute key numbers, label evidence quality, and separate authors’ conclusions from your own inference. [4][5]
@@ -62,7 +64,7 @@ The fix is not more assertions but separating layers of evidence: what the sourc
 
 ## Figures
 
-The three figures show the mechanism chain, scenario comparison and numeric review for "Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits"; figures 2 and 3 use one set of teaching assumptions in reading-and-replication capability index points, not empirical data.
+The four figures show the mechanism chain, scenario comparison, numeric review and boundary check for "Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits"; figures 2 and 3 use one set of teaching assumptions in reading-and-replication capability index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="res-072-en-1-title res-072-en-1-desc" viewBox="0 0 460 280" width="100%">
@@ -138,6 +140,31 @@ The three figures show the mechanism chain, scenario comparison and numeric revi
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 100; verification only, not a forecast</text>
   </svg>
   <figcaption>Figure 3: Numeric review of the teaching example (baseline 100). Unit: reading-and-replication capability index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="res-072-en-4-title res-072-en-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-072-en-4-title">Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits Figure 4</title>
+    <desc id="res-072-en-4-desc">Figure 4 lists the conditions and failure boundaries for &quot;Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits&quot; in two columns: the left covers &quot;Research question&quot;, &quot;Identification strategy&quot;, &quot;Effect size and uncertainty&quot; and the core judgement; the right covers changed measures, external shocks and treating teaching scenarios as measured data.</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Holds under these conditions</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Recheck in these cases</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">1. &quot;Research question&quot; is</text>
+    <text x="28" y="81" font-size="8.4" fill="var(--text)" font-family="inherit">observable and consistently</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">2. The link from</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">&quot;Identification strategy&quot; to</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">3. Read abstracts for</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">question, identification,</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">1. The measure or sample for</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Replication checklist and</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">2. External shocks override</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Identification strategy&quot;, so</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">3. Teaching scenarios are</text>
+    <text x="248" y="205" font-size="8.4" fill="var(--muted)" font-family="inherit">treated as measured data or</text>
+
+  </svg>
+  <figcaption>Figure 4: Conditions for applying the mechanism and failure boundaries (&quot;Research question&quot; → &quot;Replication checklist and limits&quot;). Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 ## Exercises

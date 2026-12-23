@@ -31,6 +31,8 @@ summary: "解释事件研究的正常收益模型、估计窗与事件窗、统�
 
 把上述机制落到本文链条，可写成「事件与公告 → 估计窗口预期收益 → 异常收益计算 → 累计异常收益与检验」。下文的教学算例以「基准市场模型」为参照，列出「短窗口公告效应」「基准市场模型」「多日窗加稳健标准误」「事件窗口泄漏」四种情景（64/100/112/54 事件研究可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
 
+把上述机制落到本文链条，可写成「事件与公告 → 估计窗口预期收益 → 异常收益计算 → 累计异常收益与检验」。下文的教学算例以「基准市场模型」为参照，列出「短窗口公告效应」「基准市场模型」「多日窗加稳健标准误」「事件窗口泄漏」四种情景（64/100/112/54 事件研究可信度指数点）；这些数值只演示条件如何经由各环节传到结果，不是实测数据。
+
 ## 适用条件
 
 常见误解是把异常收益直接等同于因果效应，忽略同期市场、行业与宏观冲击；市场模型只剔除系统性部分，若事件与行业冲击同时发生，残差仍混杂。应使用对照公司、行业调整与安慰剂事件增强识别。 [4][5]
@@ -60,7 +62,7 @@ summary: "解释事件研究的正常收益模型、估计窗与事件窗、统�
 
 ## 图解
 
-下面三幅图依次给出《事件研究：异常收益、估计窗口与泄漏》的机制链、教学算例情景对照与数值复核；图 2、图 3 使用同一组事件研究可信度指数点教学假设，不是实测数据。
+下面四幅图依次给出《事件研究：异常收益、估计窗口与泄漏》的机制链、教学算例情景对照、数值复核与适用边界；图 2、图 3 使用同一组事件研究可信度指数点教学假设，不是实测数据。
 
 <figure>
   <svg role="img" aria-labelledby="res-071-zh-1-title res-071-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -134,6 +136,29 @@ summary: "解释事件研究的正常收益模型、估计窗与事件窗、统�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：事件研究可信度指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="res-071-zh-4-title res-071-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="res-071-zh-4-title">事件研究：异常收益、估计窗口与泄漏 图 4</title>
+    <desc id="res-071-zh-4-desc">图 4 以两栏列出《事件研究：异常收益、估计窗口与泄漏》的适用条件与失效边界：左栏为「事件与公告」「估计窗口预期收益」「异常收益计算」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「事件与公告」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「估计窗口预期收益」到「异常收益计算</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">」的传递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③事件研究要准确界定事件日与估计窗口，</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">选择合适基准模型，并处理事件日聚集和长</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「累计异常收益与检验」的度量口径或样</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「估计窗口预期收益」被外部冲击替代，</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">观察不到「异常收益计算」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「事件与公告」→「累计异常收益与检验」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习

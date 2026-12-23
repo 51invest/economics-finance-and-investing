@@ -243,7 +243,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "2035282f20ec9bb4a09e61f98aa52f0abde1314d010b24c916c177ceefd49460"
+      "contentDigest": "7543fec70a95d3ece0f0b418176d723974c74d0550357097863b5423fffe6c6e"
     }
   },
   "title": "预测评估：适当评分规则、基线与概率校准",

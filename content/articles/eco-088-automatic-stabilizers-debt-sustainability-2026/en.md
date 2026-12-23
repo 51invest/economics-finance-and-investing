@@ -31,6 +31,8 @@ Mapped onto this article's chain, the relation runs "Output downturn → Taxes &
 
 Mapped onto this article's chain, the relation runs "Output downturn → Taxes & transfers → Deficit & debt ratio → Interest-growth gap". The teaching example takes "Baseline" as the reference point and lists four scenarios (Strong automatic stabilisers, Baseline, High growth, low rates, Unstable debt path: 76/100/118/58 debt-sustainability index points); the values only show how conditions pass through each link, not measured data.
 
+Mapped onto this article's chain, the relation runs "Output downturn → Taxes & transfers → Deficit & debt ratio → Interest-growth gap". The teaching example takes "Baseline" as the reference point and lists four scenarios (Strong automatic stabilisers, Baseline, High growth, low rates, Unstable debt path: 76/100/118/58 debt-sustainability index points); the values only show how conditions pass through each link, not measured data.
+
 ## When it applies
 
 Common mistakes are applying household budgeting to a sovereign that taxes and issues currency, or assuming a universal debt threshold triggers crisis. Sustainability depends on interest rates, growth, primary balance, currency composition and confidence; there is no universal tipping point. [4][5]
@@ -62,7 +64,7 @@ The fix is not more assertions but separating layers of evidence: what the sourc
 
 ## Figures
 
-The three figures show the mechanism chain, scenario comparison and numeric review for "Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics"; figures 2 and 3 use one set of teaching assumptions in debt-sustainability index points, not empirical data.
+The four figures show the mechanism chain, scenario comparison, numeric review and boundary check for "Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics"; figures 2 and 3 use one set of teaching assumptions in debt-sustainability index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="eco-088-en-1-title eco-088-en-1-desc" viewBox="0 0 460 280" width="100%">
@@ -137,6 +139,31 @@ The three figures show the mechanism chain, scenario comparison and numeric revi
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 100; verification only, not a forecast</text>
   </svg>
   <figcaption>Figure 3: Numeric review of the teaching example (baseline 100). Unit: debt-sustainability index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="eco-088-en-4-title eco-088-en-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="eco-088-en-4-title">Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics Figure 4</title>
+    <desc id="eco-088-en-4-desc">Figure 4 lists the conditions and failure boundaries for &quot;Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics&quot; in two columns: the left covers &quot;Output downturn&quot;, &quot;Taxes &amp; transfers&quot;, &quot;Deficit &amp; debt ratio&quot; and the core judgement; the right covers changed measures, external shocks and treating teaching scenarios as measured data.</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Holds under these conditions</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Recheck in these cases</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">1. &quot;Output downturn&quot; is</text>
+    <text x="28" y="81" font-size="8.4" fill="var(--text)" font-family="inherit">observable and consistently</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">2. The link from &quot;Taxes &amp;</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">transfers&quot; to &quot;Deficit &amp; debt</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">3. Debt sustainability hinges</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">on the interest-growth gap,</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">1. The measure or sample for</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Interest-growth gap&quot; changes</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">2. External shocks override</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Taxes &amp; transfers&quot;, so</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">3. Teaching scenarios are</text>
+    <text x="248" y="205" font-size="8.4" fill="var(--muted)" font-family="inherit">treated as measured data or</text>
+
+  </svg>
+  <figcaption>Figure 4: Conditions for applying the mechanism and failure boundaries (&quot;Output downturn&quot; → &quot;Interest-growth gap&quot;). Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 ## Exercises

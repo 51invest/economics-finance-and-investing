@@ -31,6 +31,8 @@ Mapped onto this article's chain, the relation runs "Management fee → Trading 
 
 Mapped onto this article's chain, the relation runs "Management fee → Trading and tax costs → Net compounding → Long-run terminal gap". The teaching example takes "Low-cost index baseline" as the reference point and lists four scenarios (High-fee active fund, Low-cost index baseline, Lower fees, low turnover, High turnover and tax drag: 66/100/112/50 long-run net-return index points); the values only show how conditions pass through each link, not measured data.
 
+Mapped onto this article's chain, the relation runs "Management fee → Trading and tax costs → Net compounding → Long-run terminal gap". The teaching example takes "Low-cost index baseline" as the reference point and lists four scenarios (High-fee active fund, Low-cost index baseline, Lower fees, low turnover, High turnover and tax drag: 66/100/112/50 long-run net-return index points); the values only show how conditions pass through each link, not measured data.
+
 ## When it applies
 
 Common mistakes are assuming strong performance justifies high fees—high fees require persistent outperformance to break even, which few active funds deliver—or comparing only management fees while ignoring trading and taxes. Choose by goals, risk, cost and after-tax net return. [4][5]
@@ -62,7 +64,7 @@ The fix is not more assertions but separating layers of evidence: what the sourc
 
 ## Figures
 
-The three figures show the mechanism chain, scenario comparison and numeric review for "Fees and Compounding Drag: How Management Fees, Trading Costs and Taxes Eat Long-Run Returns"; figures 2 and 3 use one set of teaching assumptions in long-run net-return index points, not empirical data.
+The four figures show the mechanism chain, scenario comparison, numeric review and boundary check for "Fees and Compounding Drag: How Management Fees, Trading Costs and Taxes Eat Long-Run Returns"; figures 2 and 3 use one set of teaching assumptions in long-run net-return index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="inv-062-en-1-title inv-062-en-1-desc" viewBox="0 0 460 280" width="100%">
@@ -138,6 +140,31 @@ The three figures show the mechanism chain, scenario comparison and numeric revi
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 100; verification only, not a forecast</text>
   </svg>
   <figcaption>Figure 3: Numeric review of the teaching example (baseline 100). Unit: long-run net-return index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="inv-062-en-4-title inv-062-en-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="inv-062-en-4-title">Fees and Compounding Drag: How Management Fees, Trading Costs and Taxes Eat Long-Run Returns Figure 4</title>
+    <desc id="inv-062-en-4-desc">Figure 4 lists the conditions and failure boundaries for &quot;Fees and Compounding Drag: How Management Fees, Trading Costs and Taxes Eat Long-Run Returns&quot; in two columns: the left covers &quot;Management fee&quot;, &quot;Trading and tax costs&quot;, &quot;Net compounding&quot; and the core judgement; the right covers changed measures, external shocks and treating teaching scenarios as measured data.</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Holds under these conditions</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Recheck in these cases</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">1. &quot;Management fee&quot; is</text>
+    <text x="28" y="81" font-size="8.4" fill="var(--text)" font-family="inherit">observable and consistently</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">2. The link from &quot;Trading and</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">tax costs&quot; to &quot;Net</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">3. Fees and taxes compound</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">against long-run returns and</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">1. The measure or sample for</text>
+    <text x="248" y="81" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Long-run terminal gap&quot;</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">2. External shocks override</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">&quot;Trading and tax costs&quot;, so</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">3. Teaching scenarios are</text>
+    <text x="248" y="205" font-size="8.4" fill="var(--muted)" font-family="inherit">treated as measured data or</text>
+
+  </svg>
+  <figcaption>Figure 4: Conditions for applying the mechanism and failure boundaries (&quot;Management fee&quot; → &quot;Long-run terminal gap&quot;). Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 ## Exercises
