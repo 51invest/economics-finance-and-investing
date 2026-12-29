@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="chart005-title chart005-desc">
   <title id="chart005-title">黄金与实际利率 / Gold and the 10-year real yield</title>
-  <desc id="chart005-desc">Two stacked panels from 2024-01 to 2026-09: monthly gold price in U.S. dollars per troy ounce and the monthly average 10-year Treasury real yield in percent. Gold ranges from 2023 to 5020; the real yield ranges from 1.616 to 2.6381.</desc>
+  <desc id="chart005-desc">Two stacked panels from 2024-01 to 2026-11: monthly gold price in U.S. dollars per troy ounce and the monthly average 10-year Treasury real yield in percent. Gold ranges from 2023 to 5020; the real yield ranges from 1.616 to 2.7824.</desc>
   <rect width="1000" height="680" fill="#ffffff" />
   <text x="82" y="32" fill="#172a31" font-size="22" font-weight="700">黄金与实际利率</text>
-  <text x="82" y="54" fill="#61737c" font-size="13">Gold and the 10-year real yield · 2024-01 to 2026-09</text>
+  <text x="82" y="54" fill="#61737c" font-size="13">Gold and the 10-year real yield · 2024-01 to 2026-11</text>
   <text x="82" y="82" fill="#b58a3a" font-size="13" font-weight="650">Gold, USD / troy ounce</text>
   <text x="82" y="392" fill="#077769" font-size="13" font-weight="650">10Y real yield, % per annum</text>
   <line x1="82" y1="322" x2="958" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
@@ -39,29 +39,29 @@
   <line x1="82" y1="104" x2="82" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
 <line x1="82" y1="414" x2="82" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
 <text x="82" y="658" text-anchor="middle" fill="#61737c" font-size="12">2024-01</text>
-<line x1="246.25" y1="104" x2="246.25" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
-<line x1="246.25" y1="414" x2="246.25" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="246.25" y="658" text-anchor="middle" fill="#61737c" font-size="12">2024-07</text>
-<line x1="410.5" y1="104" x2="410.5" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
-<line x1="410.5" y1="414" x2="410.5" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="410.5" y="658" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
-<line x1="574.75" y1="104" x2="574.75" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
-<line x1="574.75" y1="414" x2="574.75" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="574.75" y="658" text-anchor="middle" fill="#61737c" font-size="12">2025-07</text>
-<line x1="739" y1="104" x2="739" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
-<line x1="739" y1="414" x2="739" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="739" y="658" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
-<line x1="903.25" y1="104" x2="903.25" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
-<line x1="903.25" y1="414" x2="903.25" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="903.25" y="658" text-anchor="middle" fill="#61737c" font-size="12">2026-07</text>
-<line x1="958" y1="104" x2="958" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
-<line x1="958" y1="414" x2="958" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="958" y="658" text-anchor="middle" fill="#61737c" font-size="12">2026-09</text>
+<line x1="236.58823529411765" y1="104" x2="236.58823529411765" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="236.58823529411765" y1="414" x2="236.58823529411765" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="236.58823529411765" y="658" text-anchor="middle" fill="#61737c" font-size="12">2024-07</text>
+<line x1="391.1764705882353" y1="104" x2="391.1764705882353" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="391.1764705882353" y1="414" x2="391.1764705882353" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="391.1764705882353" y="658" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
+<line x1="545.7647058823529" y1="104" x2="545.7647058823529" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="545.7647058823529" y1="414" x2="545.7647058823529" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="545.7647058823529" y="658" text-anchor="middle" fill="#61737c" font-size="12">2025-07</text>
+<line x1="700.3529411764706" y1="104" x2="700.3529411764706" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="700.3529411764706" y1="414" x2="700.3529411764706" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="700.3529411764706" y="658" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
+<line x1="854.9411764705882" y1="104" x2="854.9411764705882" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="854.9411764705882" y1="414" x2="854.9411764705882" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="854.9411764705882" y="658" text-anchor="middle" fill="#61737c" font-size="12">2026-07</text>
+<line x1="906.4705882352941" y1="104" x2="906.4705882352941" y2="322" stroke="#e7edef" stroke-dasharray="3 4" />
+<line x1="906.4705882352941" y1="414" x2="906.4705882352941" y2="632" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="906.4705882352941" y="658" text-anchor="middle" fill="#61737c" font-size="12">2026-09</text>
   <line x1="82" y1="322" x2="958" y2="322" stroke="#53676e" />
   <line x1="82" y1="632" x2="958" y2="632" stroke="#53676e" />
   <line x1="82" y1="104" x2="82" y2="322" stroke="#53676e" />
   <line x1="82" y1="414" x2="82" y2="632" stroke="#53676e" />
-  <path d="M82.00,307.00 L109.38,307.70 L136.75,299.05 L164.13,287.95 L191.50,286.67 L218.88,288.27 L246.25,283.66 L273.63,279.04 L301.00,272.57 L328.38,264.94 L355.75,267.44 L383.13,267.63 L410.50,263.65 L437.88,251.79 L465.25,246.15 L492.63,231.08 L520.00,225.25 L547.38,222.43 L574.75,223.26 L602.13,221.46 L629.50,202.23 L656.88,177.22 L684.25,175.36 L711.63,161.13 L739.00,132.66 L766.38,115.54 L793.75,126.06 L821.13,134.71 L848.50,143.30 L875.88,166.32 L903.25,176.26 L930.63,154.59 L958.00,160.49" fill="none" stroke="#b58a3a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M82.00,570.98 L109.38,550.25 L136.75,554.61 L164.13,515.99 L191.50,515.49 L218.88,530.79 L246.25,542.60 L273.63,575.80 L301.00,598.37 L328.38,568.24 L355.75,533.17 L383.13,524.85 L410.50,502.98 L437.88,534.40 L465.25,546.95 L492.63,532.64 L520.00,521.37 L547.38,525.10 L574.75,537.29 L602.13,556.81 L629.50,577.66 L656.88,576.44 L684.25,565.39 L711.63,554.28 L739.00,553.05 L766.38,565.87 L793.75,552.73 L821.13,548.41 L848.50,532.50 L875.88,510.70 L903.25,483.57 L930.63,476.74 L958.00,439.21" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82.00,307.00 L107.76,307.70 L133.53,299.05 L159.29,287.95 L185.06,286.67 L210.82,288.27 L236.59,283.66 L262.35,279.04 L288.12,272.57 L313.88,264.94 L339.65,267.44 L365.41,267.63 L391.18,263.65 L416.94,251.79 L442.71,246.15 L468.47,231.08 L494.24,225.25 L520.00,222.43 L545.76,223.26 L571.53,221.46 L597.29,202.23 L623.06,177.22 L648.82,175.36 L674.59,161.13 L700.35,132.66 L726.12,115.54 L751.88,126.06 L777.65,134.71 L803.41,143.30 L829.18,166.32 L854.94,176.26 L880.71,154.59 L906.47,160.49 L932.24,174.21 L958.00,192.42" fill="none" stroke="#b58a3a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82.00,570.98 L107.76,550.25 L133.53,554.61 L159.29,515.99 L185.06,515.49 L210.82,530.79 L236.59,542.60 L262.35,575.80 L288.12,598.37 L313.88,568.24 L339.65,533.17 L365.41,524.85 L391.18,502.98 L416.94,534.40 L442.71,546.95 L468.47,532.64 L494.24,521.37 L520.00,525.10 L545.76,537.29 L571.53,556.81 L597.29,577.66 L623.06,576.44 L648.82,565.39 L674.59,554.28 L700.35,553.05 L726.12,565.87 L751.88,552.73 L777.65,548.41 L803.41,532.50 L829.18,510.70 L854.94,483.57 L880.71,476.74 L906.47,439.21 L932.24,416.74 L958.00,419.17" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
   <text x="82" y="678" fill="#61737c" font-size="10">Sources: World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0; U.S. Department of the Treasury, Daily Treasury Real Yield Curve Rates (public domain). Monthly average of daily real yields. Internal preview; research review pending.</text>
 </svg>

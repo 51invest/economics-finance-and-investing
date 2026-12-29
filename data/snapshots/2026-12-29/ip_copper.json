@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-12-29",
+  "seriesId": "IP_COPPER",
+  "titleZh": "工业生产与铜",
+  "titleEn": "Industrial production and copper",
+  "sources": [
+    {
+      "name": "Board of Governors of the Federal Reserve System",
+      "dataset": "G.17 Industrial Production and Capacity Utilization, Industrial Production: Major Industry Groups, Total index (seasonally adjusted)",
+      "url": "https://www.federalreserve.gov/releases/g17/current/default.htm",
+      "file": "https://www.federalreserve.gov/releases/g17/data/FRB_g17_xml.zip",
+      "definition": "Monthly index of total U.S. industrial production, seasonally adjusted, index 2017 = 100.",
+      "license": "U.S. Government work (public domain), 17 U.S.C. 105",
+      "attribution": "Board of Governors of the Federal Reserve System, G.17 Industrial Production and Capacity Utilization."
+    },
+    {
+      "name": "World Bank Commodity Markets",
+      "dataset": "World Bank Commodity Price Data (The Pink Sheet), Monthly Prices",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "file": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "lastUpdated": "2026-10-02",
+      "definition": "Monthly commodity prices, nominal U.S. dollars per unit.",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "attribution": "World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0."
+    }
+  ],
+  "definition": "Monthly U.S. industrial production (G.17 total index, seasonally adjusted) paired with the World Bank Pink Sheet monthly copper price in USD per metric ton, both also rebased to 2024-01 = 100.",
+  "units": {
+    "US_INDUSTRIAL_PRODUCTION": "index, 2017 = 100",
+    "COPPER_MONTHLY": "USD per metric ton",
+    "IP_INDEX": "index, 2024-01 = 100",
+    "COPPER_INDEX": "index, 2024-01 = 100"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "industrial production is seasonally adjusted at source; commodity prices are not adjusted",
+  "derived": {
+    "US_INDUSTRIAL_PRODUCTION": "Source monthly observation, no interpolation.",
+    "COPPER_MONTHLY": "Source monthly observation, no interpolation.",
+    "IP_INDEX": "Industrial production divided by the 2024-01 value, times 100.",
+    "COPPER_INDEX": "Copper price divided by the 2024-01 value, times 100."
+  },
+  "observationPeriod": {
+    "start": "2024-01",
+    "end": "2026-11"
+  },
+  "retrievedAt": "2026-12-29",
+  "license": {
+    "name": "Combined: U.S. Government work (public domain) and CC BY 4.0 (World Bank)",
+    "attribution": "Board of Governors of the Federal Reserve System, G.17; World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0.",
+    "note": "The snapshot records both source licences. Federal Reserve statistical releases carry no express reuse restriction on the release page; the Board's disclaimer of endorsement still applies. No endorsement is implied. This record is not a legal opinion."
+  },
+  "rawFiles": [
+    {
+      "file": "data/raw/fed-g17/FRB_g17_xml.zip",
+      "bytes": 8625953,
+      "sha256": "1e2d22d789e7751461680e48085387886f0404d6f913b704ceb41857fc65865c"
+    },
+    {
+      "file": "data/raw/worldbank/CMO-Historical-Data-Monthly.xlsx",
+      "bytes": 588632,
+      "sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14"
+    }
+  ],
+  "plotSeries": [
+    {
+      "id": "IP_INDEX",
+      "label": "US industrial production",
+      "color": "#077769",
+      "sourceId": "US_INDUSTRIAL_PRODUCTION",
+      "sourceUnit": "index, 2017 = 100",
+      "sourceMin": 99.1395,
+      "sourceMax": 102.8173
+    },
+    {
+      "id": "COPPER_INDEX",
+      "label": "Copper",
+      "color": "#b0673a",
+      "sourceId": "COPPER_MONTHLY",
+      "sourceUnit": "USD per metric ton",
+      "sourceMin": 8305.0,
+      "sourceMax": 14508.0
+    }
+  ],
+  "quality": {
+    "observations": 35,
+    "missingValues": 0,
+    "minDate": "2024-01",
+    "maxDate": "2026-11",
+    "productionMinimum": 99.1395,
+    "productionMaximum": 102.8173,
+    "priceMinimum": 8305.0,
+    "priceMaximum": 14508.0,
+    "indexMinimum": 99.5923,
+    "indexMaximum": 173.9777
+  },
+  "observations": [
+    {
+      "month": "2024-01",
+      "US_INDUSTRIAL_PRODUCTION": 99.1395,
+      "COPPER_MONTHLY": 8339.0,
+      "IP_INDEX": 100.0,
+      "COPPER_INDEX": 100.0
+    },
+    {
+      "month": "2024-02",
+      "US_INDUSTRIAL_PRODUCTION": 99.9593,
+      "COPPER_MONTHLY": 8305.0,
+      "IP_INDEX": 100.8269,
+      "COPPER_INDEX": 99.5923
+    },
+    {
+      "month": "2024-03",
+      "US_INDUSTRIAL_PRODUCTION": 100.3004,
+      "COPPER_MONTHLY": 8689.0,
+      "IP_INDEX": 101.171,
+      "COPPER_INDEX": 104.1971
+    },
+    {
+      "month": "2024-04",
+      "US_INDUSTRIAL_PRODUCTION": 100.0667,
+      "COPPER_MONTHLY": 9464.0,
+      "IP_INDEX": 100.9352,
+      "COPPER_INDEX": 113.4908
+    },
+    {
+      "month": "2024-05",
+      "US_INDUSTRIAL_PRODUCTION": 100.6152,
+      "COPPER_MONTHLY": 10139.0,
+      "IP_INDEX": 101.4885,
+      "COPPER_INDEX": 121.5853
+    },
+    {
+      "month": "2024-06",
+      "US_INDUSTRIAL_PRODUCTION": 100.7524,
+      "COPPER_MONTHLY": 9648.0,
+      "IP_INDEX": 101.6269,
+      "COPPER_INDEX": 115.6973
+    },
+    {
+      "month": "2024-07",
+      "US_INDUSTRIAL_PRODUCTION": 99.8015,
+      "COPPER_MONTHLY": 9385.0,
+      "IP_INDEX": 100.6677,
+      "COPPER_INDEX": 112.5435
+    },
+    {
+      "month": "2024-08",
+      "US_INDUSTRIAL_PRODUCTION": 100.2101,
+      "COPPER_MONTHLY": 8972.0,
+      "IP_INDEX": 101.0799,
+      "COPPER_INDEX": 107.5908
+    },
+    {
+      "month": "2024-09",
+      "US_INDUSTRIAL_PRODUCTION": 99.6301,
+      "COPPER_MONTHLY": 9237.0,
+      "IP_INDEX": 100.4949,
+      "COPPER_INDEX": 110.7687
+    },
+    {
+      "month": "2024-10",
+      "US_INDUSTRIAL_PRODUCTION": 99.3356,
+      "COPPER_MONTHLY": 9534.0,
+      "IP_INDEX": 100.1978,
+      "COPPER_INDEX": 114.3303
+    },
+    {
+      "month": "2024-11",
+      "US_INDUSTRIAL_PRODUCTION": 99.3425,
+      "COPPER_MONTHLY": 9076.0,
+      "IP_INDEX": 100.2048,
+      "COPPER_INDEX": 108.838
+    },
+    {
+      "month": "2024-12",
+      "US_INDUSTRIAL_PRODUCTION": 100.1684,
+      "COPPER_MONTHLY": 8916.0,
+      "IP_INDEX": 101.0378,
+      "COPPER_INDEX": 106.9193
+    },
+    {
+      "month": "2025-01",
+      "US_INDUSTRIAL_PRODUCTION": 100.3001,
+      "COPPER_MONTHLY": 8991.0,
+      "IP_INDEX": 101.1707,
+      "COPPER_INDEX": 107.8187
+    },
+    {
+      "month": "2025-02",
+      "US_INDUSTRIAL_PRODUCTION": 100.8885,
+      "COPPER_MONTHLY": 9331.0,
+      "IP_INDEX": 101.7642,
+      "COPPER_INDEX": 111.8959
+    },
+    {
+      "month": "2025-03",
+      "US_INDUSTRIAL_PRODUCTION": 100.9221,
+      "COPPER_MONTHLY": 9740.0,
+      "IP_INDEX": 101.7981,
+      "COPPER_INDEX": 116.8006
+    },
+    {
+      "month": "2025-04",
+      "US_INDUSTRIAL_PRODUCTION": 100.8063,
+      "COPPER_MONTHLY": 9177.0,
+      "IP_INDEX": 101.6813,
+      "COPPER_INDEX": 110.0492
+    },
+    {
+      "month": "2025-05",
+      "US_INDUSTRIAL_PRODUCTION": 100.5608,
+      "COPPER_MONTHLY": 9533.0,
+      "IP_INDEX": 101.4336,
+      "COPPER_INDEX": 114.3183
+    },
+    {
+      "month": "2025-06",
+      "US_INDUSTRIAL_PRODUCTION": 101.0358,
+      "COPPER_MONTHLY": 9835.0,
+      "IP_INDEX": 101.9128,
+      "COPPER_INDEX": 117.9398
+    },
+    {
+      "month": "2025-07",
+      "US_INDUSTRIAL_PRODUCTION": 101.2766,
+      "COPPER_MONTHLY": 9771.0,
+      "IP_INDEX": 102.1556,
+      "COPPER_INDEX": 117.1723
+    },
+    {
+      "month": "2025-08",
+      "US_INDUSTRIAL_PRODUCTION": 100.9114,
+      "COPPER_MONTHLY": 9670.0,
+      "IP_INDEX": 101.7873,
+      "COPPER_INDEX": 115.9611
+    },
+    {
+      "month": "2025-09",
+      "US_INDUSTRIAL_PRODUCTION": 100.9893,
+      "COPPER_MONTHLY": 9984.0,
+      "IP_INDEX": 101.8659,
+      "COPPER_INDEX": 119.7266
+    },
+    {
+      "month": "2025-10",
+      "US_INDUSTRIAL_PRODUCTION": 100.5732,
+      "COPPER_MONTHLY": 10740.0,
+      "IP_INDEX": 101.4461,
+      "COPPER_INDEX": 128.7924
+    },
+    {
+      "month": "2025-11",
+      "US_INDUSTRIAL_PRODUCTION": 100.4411,
+      "COPPER_MONTHLY": 10812.0,
+      "IP_INDEX": 101.3129,
+      "COPPER_INDEX": 129.6558
+    },
+    {
+      "month": "2025-12",
+      "US_INDUSTRIAL_PRODUCTION": 100.7055,
+      "COPPER_MONTHLY": 11785.0,
+      "IP_INDEX": 101.5796,
+      "COPPER_INDEX": 141.3239
+    },
+    {
+      "month": "2026-01",
+      "US_INDUSTRIAL_PRODUCTION": 100.3329,
+      "COPPER_MONTHLY": 13012.0,
+      "IP_INDEX": 101.2038,
+      "COPPER_INDEX": 156.0379
+    },
+    {
+      "month": "2026-02",
+      "US_INDUSTRIAL_PRODUCTION": 101.0208,
+      "COPPER_MONTHLY": 12951.0,
+      "IP_INDEX": 101.8976,
+      "COPPER_INDEX": 155.3064
+    },
+    {
+      "month": "2026-03",
+      "US_INDUSTRIAL_PRODUCTION": 101.1593,
+      "COPPER_MONTHLY": 12529.0,
+      "IP_INDEX": 102.0373,
+      "COPPER_INDEX": 150.2458
+    },
+    {
+      "month": "2026-04",
+      "US_INDUSTRIAL_PRODUCTION": 101.6393,
+      "COPPER_MONTHLY": 12951.0,
+      "IP_INDEX": 102.5215,
+      "COPPER_INDEX": 155.3064
+    },
+    {
+      "month": "2026-05",
+      "US_INDUSTRIAL_PRODUCTION": 101.7781,
+      "COPPER_MONTHLY": 13543.0,
+      "IP_INDEX": 102.6615,
+      "COPPER_INDEX": 162.4056
+    },
+    {
+      "month": "2026-06",
+      "US_INDUSTRIAL_PRODUCTION": 101.9524,
+      "COPPER_MONTHLY": 13552.0,
+      "IP_INDEX": 102.8373,
+      "COPPER_INDEX": 162.5135
+    },
+    {
+      "month": "2026-07",
+      "US_INDUSTRIAL_PRODUCTION": 102.2517,
+      "COPPER_MONTHLY": 13543.0,
+      "IP_INDEX": 103.1392,
+      "COPPER_INDEX": 162.4056
+    },
+    {
+      "month": "2026-08",
+      "US_INDUSTRIAL_PRODUCTION": 102.236,
+      "COPPER_MONTHLY": 14326.0,
+      "IP_INDEX": 103.1234,
+      "COPPER_INDEX": 171.7952
+    },
+    {
+      "month": "2026-09",
+      "US_INDUSTRIAL_PRODUCTION": 102.8173,
+      "COPPER_MONTHLY": 14474.0,
+      "IP_INDEX": 103.7097,
+      "COPPER_INDEX": 173.57
+    },
+    {
+      "month": "2026-10",
+      "US_INDUSTRIAL_PRODUCTION": 102.4152,
+      "COPPER_MONTHLY": 14508.0,
+      "IP_INDEX": 103.3041,
+      "COPPER_INDEX": 173.9777
+    },
+    {
+      "month": "2026-11",
+      "US_INDUSTRIAL_PRODUCTION": 102.2902,
+      "COPPER_MONTHLY": 13109.0,
+      "IP_INDEX": 103.178,
+      "COPPER_INDEX": 157.2011
+    }
+  ]
+}

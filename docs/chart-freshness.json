@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-26",
+  "version": "2026-12-29",
   "scope": "12 张已发布数据图；月度检查高频序列，季度检查低频与历史序列。",
   "policy": {
     "monthly": "每月检查利率、汇率、CPI、失业率、能源与金属等高频序列；超过 45 天未复核即标记 stale。",
@@ -16,15 +16,15 @@
       "dataset": "Daily Treasury Par Yield Curve Rates",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "license": "U.S. Government work (public domain)",
-      "snapshot": "data/snapshots/2026-10-30/treasury-yield-curve.json",
-      "observationEnd": "2026-10-29",
-      "retrievedAt": "2026-11-05T00:04:23.802Z",
+      "snapshot": "data/snapshots/2026-12-29/treasury-yield-curve.json",
+      "observationEnd": "2026-12-28",
+      "retrievedAt": "2026-12-29T04:19:47.330Z",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-002",
@@ -34,15 +34,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "BIS statistics terms of permitted use and Federal Reserve Bank of New York data terms; attribution required",
-      "snapshot": "data/snapshots/2026-10-30/us-inflation-policy-rate.json",
-      "observationEnd": "2026-09",
-      "retrievedAt": "2026-11-05T00:04:39.953Z",
+      "snapshot": "data/snapshots/2026-12-29/us-inflation-policy-rate.json",
+      "observationEnd": "2026-11",
+      "retrievedAt": "2026-12-29T04:19:50.710Z",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-003",
@@ -52,15 +52,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "FRED legal terms (citation requested) + BIS statistics terms of permitted use",
-      "snapshot": "data/snapshots/2026-11-04/unemployment-inflation.json",
+      "snapshot": "data/snapshots/2026-12-29/unemployment-inflation.json",
       "observationEnd": "2026-09",
-      "retrievedAt": "2026-11-05",
+      "retrievedAt": "2026-12-29",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-004",
@@ -70,15 +70,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "Combined: U.S. Government work (public domain) and CC BY 4.0 (World Bank)",
-      "snapshot": "data/snapshots/2026-10-30/ip_copper.json",
-      "observationEnd": "2026-09",
-      "retrievedAt": "2026-11-01",
+      "snapshot": "data/snapshots/2026-12-29/ip_copper.json",
+      "observationEnd": "2026-11",
+      "retrievedAt": "2026-12-29",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-005",
@@ -88,15 +88,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "Combined: CC BY 4.0 (World Bank) and U.S. Government work (public domain)",
-      "snapshot": "data/snapshots/2026-10-30/gold-real-yield.json",
-      "observationEnd": "2026-09",
-      "retrievedAt": "2026-10-30",
+      "snapshot": "data/snapshots/2026-12-29/gold-real-yield.json",
+      "observationEnd": "2026-11",
+      "retrievedAt": "2026-12-29",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-006",
@@ -106,15 +106,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "EIA public domain + World Bank Pink Sheet CC BY 4.0",
-      "snapshot": "data/snapshots/2026-11-04/crude-wti-stocks.json",
-      "observationEnd": "2026-09",
-      "retrievedAt": "2026-11-05",
+      "snapshot": "data/snapshots/2026-12-29/crude-wti-stocks.json",
+      "observationEnd": "2026-10",
+      "retrievedAt": "2026-12-29",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-007",
@@ -124,15 +124,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "ECB statistics terms and Federal Reserve Bank of New York data terms; attribution required",
-      "snapshot": "data/snapshots/2026-10-30/eurusd-rate-differential.json",
-      "observationEnd": "2026-09",
-      "retrievedAt": "2026-11-05T00:04:37.164Z",
+      "snapshot": "data/snapshots/2026-12-29/eurusd-rate-differential.json",
+      "observationEnd": "2026-10",
+      "retrievedAt": "2026-12-29T04:19:50.575Z",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-008",
@@ -142,15 +142,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "Combined: U.S. Government work (public domain) and CC BY 4.0 (World Bank)",
-      "snapshot": "data/snapshots/2026-10-30/ip_silver.json",
-      "observationEnd": "2026-09",
-      "retrievedAt": "2026-11-01",
+      "snapshot": "data/snapshots/2026-12-29/ip_silver.json",
+      "observationEnd": "2026-11",
+      "retrievedAt": "2026-12-29",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-009",
@@ -160,15 +160,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
-      "snapshot": "data/snapshots/2026-10-30/gold-silver.json",
-      "observationEnd": "2026-09",
-      "retrievedAt": "2026-11-01",
+      "snapshot": "data/snapshots/2026-12-29/gold-silver.json",
+      "observationEnd": "2026-11",
+      "retrievedAt": "2026-12-29",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-010",
@@ -178,15 +178,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "BIS statistics terms of permitted use, ECB statistics terms and Open Government Licence v3.0",
-      "snapshot": "data/snapshots/2026-11-04/major-economies-cpi.json",
-      "observationEnd": "2026-09",
-      "retrievedAt": "2026-11-05",
+      "snapshot": "data/snapshots/2026-12-29/major-economies-cpi.json",
+      "observationEnd": "2026-11",
+      "retrievedAt": "2026-12-29",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-011",
@@ -196,15 +196,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "ECB statistics terms; attribution required",
-      "snapshot": "data/snapshots/2026-11-04/euro-area-inflation-policy-rate.json",
-      "observationEnd": "2026-09",
-      "retrievedAt": "2026-11-05T00:37:39.386Z",
+      "snapshot": "data/snapshots/2026-12-29/euro-area-inflation-policy-rate.json",
+      "observationEnd": "2026-11",
+      "retrievedAt": "2026-12-29T04:19:50.269Z",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     },
     {
       "id": "CHART-012",
@@ -214,15 +214,15 @@
       "dataset": null,
       "sourceUrl": null,
       "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
-      "snapshot": "data/snapshots/2026-10-30/corn-wti.json",
-      "observationEnd": "2026-09",
-      "retrievedAt": "2026-11-01",
+      "snapshot": "data/snapshots/2026-12-29/corn-wti.json",
+      "observationEnd": "2026-11",
+      "retrievedAt": "2026-12-29",
       "refreshEveryDays": 30,
       "staleAfterDays": 45,
       "cadence": "monthly",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-29",
       "status": "current",
-      "note": "本轮登记来源、许可、快照和检查节奏；数据值未重新抓取。过期后先更新快照，再改状态。"
+      "note": "R58：已按 2026-12-29 新快照重新抓取、重算、重绘并运行 verify-data；lastChecked 为真实复核日期。过期后先更新快照，再改状态。"
     }
   ]
 }

@@ -85,3 +85,10 @@ npm run check:data
 - 2026 年起欧元区 HICP 新数据集的接入（端点、系列键、许可与口径差异说明）需由 Eurostat／ECB 官方页面确定，不能沿用已停用的 ICP 键；
 - “谁更持久”的排序结论仍需真人研究复核，`researchReview.state` 保持 `issues`；
 - 图表仍为 `planned`、`/charts/` 保持 noindex，未发布到正式站点。
+
+
+## R59 数据刷新（2026-12-29）
+
+- 新快照：`data/snapshots/2026-12-29/major-economies-cpi.json`（snapshotId 2026-12-29）。
+- 观察期：2015-01 至 2026-11；观测数：141；缺失值：2；全序列数值范围 -1.12 至 11.09。
+- 本轮已重新从原始/官方源抓取并重算、重绘预览 SVG、运行 `verify-data`（errors 0）；旧快照保留在 `data/snapshots/2026-10-30/` 或 `2026-11-04/` 作为历史证据。上方“尚未完成”等早期说明为初次核验时的历史文本，不代表当前状态。

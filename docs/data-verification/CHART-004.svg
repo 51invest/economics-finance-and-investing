@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="chart-004-title chart-004-desc">
   <title id="chart-004-title">工业生产与铜 / Industrial production and copper</title>
-  <desc id="chart-004-desc">US industrial production and Copper, each rebased to 2024-01 = 100, from 2024-01 to 2026-09. US industrial production source unit index, 2017 = 100, range 99.2223 to 103.9506; Copper source unit USD per metric ton, range 8305 to 14474. The index axis runs from 90 to 180. This panel shows co-movement only, not a causal relationship.</desc>
+  <desc id="chart-004-desc">US industrial production and Copper, each rebased to 2024-01 = 100, from 2024-01 to 2026-11. US industrial production source unit index, 2017 = 100, range 99.1395 to 102.8173; Copper source unit USD per metric ton, range 8305 to 14508. The index axis runs from 90 to 180. This panel shows co-movement only, not a causal relationship.</desc>
   <rect width="1000" height="560" fill="#ffffff" />
   <text x="82" y="32" fill="#172a31" font-size="22" font-weight="700">工业生产与铜</text>
-  <text x="82" y="54" fill="#61737c" font-size="13">Industrial production and copper · 2024-01 to 2026-09</text>
+  <text x="82" y="54" fill="#61737c" font-size="13">Industrial production and copper · 2024-01 to 2026-11</text>
   <text x="82" y="82" fill="#077769" font-size="13" font-weight="650">US industrial production, 2024-01 = 100</text>
 <text x="382" y="82" fill="#b0673a" font-size="13" font-weight="650">Copper, 2024-01 = 100</text>
   <line x1="82" y1="460.00" x2="958" y2="460.00" stroke="#e7edef" stroke-dasharray="3 4" />
@@ -28,21 +28,21 @@
 <text x="70" y="120.00" text-anchor="end" fill="#61737c" font-size="12">180</text>
   <line x1="82.00" y1="116" x2="82.00" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
 <text x="82.00" y="534" text-anchor="middle" fill="#61737c" font-size="12">2024-01</text>
-<line x1="246.25" y1="116" x2="246.25" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="246.25" y="534" text-anchor="middle" fill="#61737c" font-size="12">2024-07</text>
-<line x1="410.50" y1="116" x2="410.50" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="410.50" y="534" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
-<line x1="574.75" y1="116" x2="574.75" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="574.75" y="534" text-anchor="middle" fill="#61737c" font-size="12">2025-07</text>
-<line x1="739.00" y1="116" x2="739.00" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="739.00" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
-<line x1="903.25" y1="116" x2="903.25" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="903.25" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-07</text>
+<line x1="236.59" y1="116" x2="236.59" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="236.59" y="534" text-anchor="middle" fill="#61737c" font-size="12">2024-07</text>
+<line x1="391.18" y1="116" x2="391.18" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="391.18" y="534" text-anchor="middle" fill="#61737c" font-size="12">2025-01</text>
+<line x1="545.76" y1="116" x2="545.76" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="545.76" y="534" text-anchor="middle" fill="#61737c" font-size="12">2025-07</text>
+<line x1="700.35" y1="116" x2="700.35" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="700.35" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-01</text>
+<line x1="854.94" y1="116" x2="854.94" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
+<text x="854.94" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-07</text>
 <line x1="958.00" y1="116" x2="958.00" y2="460" stroke="#e7edef" stroke-dasharray="3 4" />
-<text x="958.00" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-09</text>
+<text x="958.00" y="534" text-anchor="middle" fill="#61737c" font-size="12">2026-11</text>
   <line x1="82" y1="116" x2="82" y2="460" stroke="#53676e" />
   <line x1="82" y1="460" x2="958" y2="460" stroke="#53676e" />
-  <path d="M82.00,421.78 L109.38,417.68 L136.75,417.02 L164.13,417.84 L191.50,415.46 L218.88,415.34 L246.25,418.88 L273.63,417.12 L301.00,419.52 L328.38,420.83 L355.75,421.51 L383.13,417.52 L410.50,418.53 L437.88,414.55 L465.25,414.77 L492.63,414.44 L520.00,415.06 L547.38,413.09 L574.75,411.49 L602.13,412.52 L629.50,412.36 L656.88,414.08 L684.25,414.80 L711.63,413.03 L739.00,414.78 L766.38,411.44 L793.75,412.10 L821.13,408.86 L848.50,408.29 L875.88,407.38 L903.25,406.45 L930.63,406.20 L958.00,403.56" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M82.00,421.78 L109.38,423.34 L136.75,405.74 L164.13,370.21 L191.50,339.27 L218.88,361.78 L246.25,373.83 L273.63,392.76 L301.00,380.62 L328.38,367.00 L355.75,388.00 L383.13,395.33 L410.50,391.89 L437.88,376.31 L465.25,357.56 L492.63,383.37 L520.00,367.05 L547.38,353.21 L574.75,356.14 L602.13,360.77 L629.50,346.38 L656.88,311.73 L684.25,308.43 L711.63,263.83 L739.00,207.59 L766.38,210.38 L793.75,229.73 L821.13,210.38 L848.50,183.25 L875.88,182.84 L903.25,183.25 L930.63,147.36 L958.00,140.58" fill="none" stroke="#b0673a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82.00,421.78 L107.76,418.62 L133.53,417.30 L159.29,418.20 L185.06,416.09 L210.82,415.56 L236.59,419.23 L262.35,417.65 L288.12,419.89 L313.88,421.02 L339.65,420.99 L365.41,417.81 L391.18,417.30 L416.94,415.03 L442.71,414.91 L468.47,415.35 L494.24,416.30 L520.00,414.47 L545.76,413.54 L571.53,414.95 L597.29,414.65 L623.06,416.25 L648.82,416.76 L674.59,415.74 L700.35,417.18 L726.12,414.52 L751.88,413.99 L777.65,412.14 L803.41,411.60 L829.18,410.93 L854.94,409.78 L880.71,409.84 L906.47,407.60 L932.24,409.15 L958.00,409.63" fill="none" stroke="#077769" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82.00,421.78 L107.76,423.34 L133.53,405.74 L159.29,370.21 L185.06,339.27 L210.82,361.78 L236.59,373.83 L262.35,392.76 L288.12,380.62 L313.88,367.00 L339.65,388.00 L365.41,395.33 L391.18,391.89 L416.94,376.31 L442.71,357.56 L468.47,383.37 L494.24,367.05 L520.00,353.21 L545.76,356.14 L571.53,360.77 L597.29,346.38 L623.06,311.73 L648.82,308.43 L674.59,263.83 L700.35,207.59 L726.12,210.38 L751.88,229.73 L777.65,210.38 L803.41,183.25 L829.18,182.84 L854.94,183.25 L880.71,147.36 L906.47,140.58 L932.24,139.02 L958.00,203.14" fill="none" stroke="#b0673a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
   <text x="82" y="556" fill="#61737c" font-size="10">Board of Governors of the Federal Reserve System, G.17; World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0. Indexes are this site's arithmetic on source monthly observations. Internal preview; research review pending.</text>
 </svg>

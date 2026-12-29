@@ -13,10 +13,10 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-10-30/treasury-yield-curve.json",
+        "snapshot": "data/snapshots/2026-12-29/treasury-yield-curve.json",
         "licenseRecord": "U.S. Government work (public domain)",
-        "verifiedAt": "2026-10-30",
-        "note": "Treasury par yields 2024-01-02 to 2026-10-29; 707 observations; AI-only research review completed on 2026-11-22; see aiResearchReview."
+        "verifiedAt": "2026-12-29",
+        "note": "Treasury par yields 2024-01-02 to 2026-10-29; 707 observations; AI-only research review completed on 2026-11-22; see aiResearchReview. R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -97,7 +97,14 @@
       "articleIds": [
         "FIN-012",
         "MKT-001"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-10-30/treasury-yield-curve.json",
+        "snapshot": "data/snapshots/2026-12-29/treasury-yield-curve.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-002",
@@ -109,10 +116,10 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-10-30/us-inflation-policy-rate.json",
+        "snapshot": "data/snapshots/2026-12-29/us-inflation-policy-rate.json",
         "licenseRecord": "BIS statistics terms of permitted use + Federal Reserve Bank of New York data terms; attribution required",
-        "verifiedAt": "2026-11-01",
-        "note": "BIS-compiled U.S. CPI annual rate 2024-01 to 2026-09 paired with the monthly average NY Fed EFFR; 32 observations; 2025-10 has no source CPI value and is excluded from the panel. AI-only research review completed on 2026-11-22; see aiResearchReview."
+        "verifiedAt": "2026-12-29",
+        "note": "BIS-compiled U.S. CPI annual rate 2024-01 to 2026-09 paired with the monthly average NY Fed EFFR; 32 observations; 2025-10 has no source CPI value and is excluded from the panel. AI-only research review completed on 2026-11-22; see aiResearchReview. R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -193,7 +200,14 @@
       "articleIds": [
         "ECO-013",
         "INV-028"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-10-30/us-inflation-policy-rate.json",
+        "snapshot": "data/snapshots/2026-12-29/us-inflation-policy-rate.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-003",
@@ -205,10 +219,10 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-11-04/unemployment-inflation.json",
+        "snapshot": "data/snapshots/2026-12-29/unemployment-inflation.json",
         "licenseRecord": "BLS via FRED; attribution \"Source: BLS via FRED\" per https://fred.stlouisfed.org/legal (read 2026-11-04). The unemployment series is cleared for display and download; commercial redistribution is out of scope for this non-commercial publication.",
-        "verifiedAt": "2026-11-04",
-        "note": "Monthly unemployment rate (percent, seasonally adjusted) paired with the BIS-compiled U.S. CPI annual rate 2024-01 to 2026-09; 32 observations for the unemployment series: 2025-10 is blank, the same month the BIS CPI flow carries no value, so the two series pair on these months. The two series are both written as per cent but measure different things (a rate level versus a year-on-year change), so no shared vertical axis is implied here: the layout ruling for this chart is still to be made and designRuling/researchReview are not yet filled. Chart remains planned and unreviewed by a human."
+        "verifiedAt": "2026-12-29",
+        "note": "Monthly unemployment rate (percent, seasonally adjusted) paired with the BIS-compiled U.S. CPI annual rate 2024-01 to 2026-09; 32 observations for the unemployment series: 2025-10 is blank, the same month the BIS CPI flow carries no value, so the two series pair on these months. The two series are both written as per cent but measure different things (a rate level versus a year-on-year change), so no shared vertical axis is implied here: the layout ruling for this chart is still to be made and designRuling/researchReview are not yet filled. Chart remains planned and unreviewed by a human. R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "designRuling": {
         "decidedBy": "ai-assisted",
@@ -286,7 +300,14 @@
       "articleIds": [
         "ECO-013",
         "ECO-026"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-11-04/unemployment-inflation.json",
+        "snapshot": "data/snapshots/2026-12-29/unemployment-inflation.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-004",
@@ -300,10 +321,10 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-10-30/ip_copper.json",
+        "snapshot": "data/snapshots/2026-12-29/ip_copper.json",
         "licenseRecord": "Federal Reserve Board G.17 (public domain) + World Bank Pink Sheet CC BY 4.0",
-        "verifiedAt": "2026-11-01",
-        "note": "G.17 seasonally adjusted total index 2024-01 to 2026-09 paired with World Bank Pink Sheet monthly copper prices; 33 observations; both series also rebased to 2024-01 = 100 by this site. AI-only research review completed on 2026-11-22; see aiResearchReview."
+        "verifiedAt": "2026-12-29",
+        "note": "G.17 seasonally adjusted total index 2024-01 to 2026-09 paired with World Bank Pink Sheet monthly copper prices; 33 observations; both series also rebased to 2024-01 = 100 by this site. AI-only research review completed on 2026-11-22; see aiResearchReview. R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -383,7 +404,14 @@
       },
       "articleIds": [
         "MKT-011"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-10-30/ip_copper.json",
+        "snapshot": "data/snapshots/2026-12-29/ip_copper.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-005",
@@ -395,10 +423,10 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-10-30/gold-real-yield.json",
+        "snapshot": "data/snapshots/2026-12-29/gold-real-yield.json",
         "licenseRecord": "World Bank CC BY 4.0 + U.S. Treasury public domain",
-        "verifiedAt": "2026-10-30",
-        "note": "Gold monthly 2024-01 to 2026-09; 10Y real yield monthly average; 33 observations; AI-only research review completed on 2026-11-22; see aiResearchReview."
+        "verifiedAt": "2026-12-29",
+        "note": "Gold monthly 2024-01 to 2026-09; 10Y real yield monthly average; 33 observations; AI-only research review completed on 2026-11-22; see aiResearchReview. R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -478,7 +506,14 @@
       },
       "articleIds": [
         "MKT-009"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-10-30/gold-real-yield.json",
+        "snapshot": "data/snapshots/2026-12-29/gold-real-yield.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-006",
@@ -491,10 +526,10 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-11-04/crude-wti-stocks.json",
+        "snapshot": "data/snapshots/2026-12-29/crude-wti-stocks.json",
         "licenseRecord": "World Bank Pink Sheet CC BY 4.0 + EIA public domain (U.S. government work)",
-        "verifiedAt": "2026-11-04",
-        "note": "2024-01 至 2026-09 共 33 个月；WTI 月度 57.9–99.1 美元/桶，库存月末值 406,987–461,636 千桶；窗口内 143 行周度原值随快照 sourceRows 保存，月末值由本站规则挑选（月内最后一个周末观测，周三为周末日）。来源与许可已核到原始页面；图的经济解释与视觉设计仍需真人研究复核。"
+        "verifiedAt": "2026-12-29",
+        "note": "2024-01 至 2026-09 共 33 个月；WTI 月度 57.9–99.1 美元/桶，库存月末值 406,987–461,636 千桶；窗口内 143 行周度原值随快照 sourceRows 保存，月末值由本站规则挑选（月内最后一个周末观测，周三为周末日）。来源与许可已核到原始页面；图的经济解释与视觉设计仍需真人研究复核。 R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -575,7 +610,14 @@
       },
       "articleIds": [
         "MKT-013"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-11-04/crude-wti-stocks.json",
+        "snapshot": "data/snapshots/2026-12-29/crude-wti-stocks.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-007",
@@ -589,11 +631,11 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-10-30/eurusd-rate-differential.json",
+        "snapshot": "data/snapshots/2026-12-29/eurusd-rate-differential.json",
         "licenseRecord": "ECB statistics terms + Federal Reserve Bank of New York data terms; attribution required",
-        "verifiedAt": "2026-10-30",
+        "verifiedAt": "2026-12-29",
         "substitutedFor": "CHART-006",
-        "note": "Fourth validation chart, substituting for blocked CHART-006. EUR/USD monthly average and EFFR minus ECB DFR, 2024-01 to 2026-09, 33 months; AI-only research review completed on 2026-11-22; see aiResearchReview."
+        "note": "Fourth validation chart, substituting for blocked CHART-006. EUR/USD monthly average and EFFR minus ECB DFR, 2024-01 to 2026-09, 33 months; AI-only research review completed on 2026-11-22; see aiResearchReview. R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -673,7 +715,14 @@
       },
       "articleIds": [
         "FIN-028"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-10-30/eurusd-rate-differential.json",
+        "snapshot": "data/snapshots/2026-12-29/eurusd-rate-differential.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-008",
@@ -687,10 +736,10 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-10-30/ip_silver.json",
+        "snapshot": "data/snapshots/2026-12-29/ip_silver.json",
         "licenseRecord": "Federal Reserve Board G.17 (public domain) + World Bank Pink Sheet CC BY 4.0",
-        "verifiedAt": "2026-11-01",
-        "note": "G.17 seasonally adjusted total index 2024-01 to 2026-09 paired with World Bank Pink Sheet monthly silver prices; 33 observations; both series also rebased to 2024-01 = 100 by this site. AI-only research review completed on 2026-11-22; see aiResearchReview."
+        "verifiedAt": "2026-12-29",
+        "note": "G.17 seasonally adjusted total index 2024-01 to 2026-09 paired with World Bank Pink Sheet monthly silver prices; 33 observations; both series also rebased to 2024-01 = 100 by this site. AI-only research review completed on 2026-11-22; see aiResearchReview. R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -769,7 +818,14 @@
       },
       "articleIds": [
         "MKT-010"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-10-30/ip_silver.json",
+        "snapshot": "data/snapshots/2026-12-29/ip_silver.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-009",
@@ -784,10 +840,10 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-10-30/gold-silver.json",
+        "snapshot": "data/snapshots/2026-12-29/gold-silver.json",
         "licenseRecord": "World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0",
-        "verifiedAt": "2026-11-01",
-        "note": "Gold and silver monthly prices 2024-01 to 2026-09 from one Pink Sheet monthly table; 33 observations; indexes are this site's arithmetic on the source prices. AI-only research review completed on 2026-11-22; see aiResearchReview."
+        "verifiedAt": "2026-12-29",
+        "note": "Gold and silver monthly prices 2024-01 to 2026-09 from one Pink Sheet monthly table; 33 observations; indexes are this site's arithmetic on the source prices. AI-only research review completed on 2026-11-22; see aiResearchReview. R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -868,7 +924,14 @@
       "articleIds": [
         "MKT-009",
         "MKT-010"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-10-30/gold-silver.json",
+        "snapshot": "data/snapshots/2026-12-29/gold-silver.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-010",
@@ -883,10 +946,10 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-11-04/major-economies-cpi.json",
+        "snapshot": "data/snapshots/2026-12-29/major-economies-cpi.json",
         "licenseRecord": "BIS statistics terms of permitted use + ECB statistics terms + ONS Open Government Licence v3.0",
-        "verifiedAt": "2026-11-05",
-        "note": "2015-01 至 2026-09 共 140 个配对月份（2025-10 因 BIS 美国 CPI 为 OBS_STATUS M 整月剔除，不插值）。美国/日本/中国/英国四条为 BIS 编制的各国 CPI 年度同比；欧元区改用 ECB 新的 HICP 数据集（序列键 HICP.M.U2.N.000000.4D0.ANR，编制方 Eurostat），取代 2026-02-04 停用的 ICP 数据集。英国线取 BIS 汇编值：ONS 现行发布文件的 Table 1 只带 2023-09 起的月份，重叠 28 个月最大绝对差 0.0864 个百分点、平均 0.0413 个百分点（快照 ukSourceCrossCheck）。欧元区新旧两版在 2015-01 至 2025-12 重叠 132 个月，最大绝对差 0.1 个百分点、平均 0.0045 个百分点、相差至少 0.051 个百分点的月份 6 个（快照 eaMethodologyComparison）；ECB 随观测发布的 11 条方法论注释逐字存于快照 revisionNotes，含 ICP→HICP 替换说明。 改版口径的官方出处：Eurostat HICP 参考元数据（§3.2／§3.4／§3.9／§15.2／§15.3，逐字见 EA_HICP_R 的 verificationNote 与 docs/data-verification/CHART-010.md）"
+        "verifiedAt": "2026-12-29",
+        "note": "2015-01 至 2026-09 共 140 个配对月份（2025-10 因 BIS 美国 CPI 为 OBS_STATUS M 整月剔除，不插值）。美国/日本/中国/英国四条为 BIS 编制的各国 CPI 年度同比；欧元区改用 ECB 新的 HICP 数据集（序列键 HICP.M.U2.N.000000.4D0.ANR，编制方 Eurostat），取代 2026-02-04 停用的 ICP 数据集。英国线取 BIS 汇编值：ONS 现行发布文件的 Table 1 只带 2023-09 起的月份，重叠 28 个月最大绝对差 0.0864 个百分点、平均 0.0413 个百分点（快照 ukSourceCrossCheck）。欧元区新旧两版在 2015-01 至 2025-12 重叠 132 个月，最大绝对差 0.1 个百分点、平均 0.0045 个百分点、相差至少 0.051 个百分点的月份 6 个（快照 eaMethodologyComparison）；ECB 随观测发布的 11 条方法论注释逐字存于快照 revisionNotes，含 ICP→HICP 替换说明。 改版口径的官方出处：Eurostat HICP 参考元数据（§3.2／§3.4／§3.9／§15.2／§15.3，逐字见 EA_HICP_R 的 verificationNote 与 docs/data-verification/CHART-010.md） R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -971,7 +1034,14 @@
       },
       "articleIds": [
         "ECO-013"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-11-04/major-economies-cpi.json",
+        "snapshot": "data/snapshots/2026-12-29/major-economies-cpi.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-011",
@@ -983,11 +1053,11 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-11-04/euro-area-inflation-policy-rate.json",
+        "snapshot": "data/snapshots/2026-12-29/euro-area-inflation-policy-rate.json",
         "licenseRecord": "ECB statistics terms; attribution required",
-        "verifiedAt": "2026-11-05",
+        "verifiedAt": "2026-12-29",
         "substitutedFor": "CHART-002",
-        "note": "Substitute validation chart because BLS CPI access was blocked. Euro-area HICP annual rate and ECB deposit facility rate, 2024-01 to 2025-12, 24 months; AI-only research review completed on 2026-11-22; see aiResearchReview. 2026-11-05 更新：欧元区通胀列改用 ECB 新 HICP 数据集（序列键 HICP.M.U2.N.000000.4D0.ANR，取代 2026-02-04 停用的 ICP 流），窗口由 2024-01 至 2025-12 延长到 2024-01 至 2026-09 共 33 个月，只取 OBS_STATUS A 的观测；HICP 区间 1.7 至 3.8 个百分点，存款便利利率区间 2.0 至 4.0 个百分点。 改版口径的官方出处：Eurostat HICP 参考元数据（§3.2／§3.4／§3.9／§15.2／§15.3，逐字见 EA_HICP_R 的 verificationNote 与 docs/data-verification/CHART-011.md） 本图欧元区线自 2026-11-05 起使用 ECB HICP 数据流的 EA_HICP_R，窗口至 2026-09。"
+        "note": "Substitute validation chart because BLS CPI access was blocked. Euro-area HICP annual rate and ECB deposit facility rate, 2024-01 to 2025-12, 24 months; AI-only research review completed on 2026-11-22; see aiResearchReview. 2026-11-05 更新：欧元区通胀列改用 ECB 新 HICP 数据集（序列键 HICP.M.U2.N.000000.4D0.ANR，取代 2026-02-04 停用的 ICP 流），窗口由 2024-01 至 2025-12 延长到 2024-01 至 2026-09 共 33 个月，只取 OBS_STATUS A 的观测；HICP 区间 1.7 至 3.8 个百分点，存款便利利率区间 2.0 至 4.0 个百分点。 改版口径的官方出处：Eurostat HICP 参考元数据（§3.2／§3.4／§3.9／§15.2／§15.3，逐字见 EA_HICP_R 的 verificationNote 与 docs/data-verification/CHART-011.md） 本图欧元区线自 2026-11-05 起使用 ECB HICP 数据流的 EA_HICP_R，窗口至 2026-09。 R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -1070,7 +1140,14 @@
       "articleIds": [
         "FIN-012",
         "ECO-013"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-11-04/euro-area-inflation-policy-rate.json",
+        "snapshot": "data/snapshots/2026-12-29/euro-area-inflation-policy-rate.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     },
     {
       "id": "CHART-012",
@@ -1084,10 +1161,10 @@
       "status": "published",
       "dataVerification": {
         "status": "source-verified",
-        "snapshot": "data/snapshots/2026-10-30/corn-wti.json",
+        "snapshot": "data/snapshots/2026-12-29/corn-wti.json",
         "licenseRecord": "World Bank Commodity Price Data (The Pink Sheet), CC BY 4.0",
-        "verifiedAt": "2026-11-01",
-        "note": "Maize and WTI monthly prices 2024-01 to 2026-09 from one Pink Sheet monthly table; 33 observations; both series rebased to 2024-01 = 100 by this site. AI-only research review completed on 2026-11-22; see aiResearchReview."
+        "verifiedAt": "2026-12-29",
+        "note": "Maize and WTI monthly prices 2024-01 to 2026-09 from one Pink Sheet monthly table; 33 observations; both series rebased to 2024-01 = 100 by this site. AI-only research review completed on 2026-11-22; see aiResearchReview. R58（2026-12-29）：已从官方/原始源重新抓取并重建新快照，重新运行 verify-data 与预览重绘；旧快照保留于原日期目录。"
       },
       "researchReview": {
         "reviewer": "ai-assisted",
@@ -1166,7 +1243,14 @@
       },
       "articleIds": [
         "MKT-015"
-      ]
+      ],
+      "freshnessRefresh": {
+        "checkedAt": "2026-12-29",
+        "previousSnapshot": "data/snapshots/2026-10-30/corn-wti.json",
+        "snapshot": "data/snapshots/2026-12-29/corn-wti.json",
+        "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
+        "humanSignoff": "pending"
+      }
     }
   ],
   "updatedAt": "2026-11-24"
