@@ -1,0 +1,249 @@
+{
+  "id": "HIS-086",
+  "owner": "economics",
+  "moduleId": "ECO-M14",
+  "type": "case",
+  "level": "systematic",
+  "slug": "globalization-deglobalization-history-corporations-migration-2026",
+  "learningObjectives": {
+    "zh-CN": [
+      "解释《全球化与去全球化史：企业、移民与贸易网络》中「全球化」的定义、统计口径与适用对象。",
+      "复述「去全球化」的传导机制，并用文中教学算例复算情景差值与百分比。",
+      "识别「贸易网络」的适用边界、替代解释与至少两类常见误读。",
+      "对照五条登记来源，说明每项主要主张的证据类型与核验步骤。"
+    ],
+    "en": [
+      "Explain the definition, measurement convention and scope of \"Globalisation\" in Globalisation and Deglobalisation: Firms, Migration and Trade Networks.",
+      "Trace the mechanism of \"Deglobalisation\" and recompute scenario gaps and percentages from the teaching example.",
+      "Identify the boundary, alternative explanations and at least two common misreadings of \"Trade Networks\".",
+      "Map each main claim to its registered source, evidence type and verification step."
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-12-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "HIS-001",
+        "basisKind": "parent-article",
+        "basis": "关联文章 HIS-001 已发布并通过 AI-only 复核；本文只展开同一领域的相邻主题"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-010",
+    "HIS-011"
+  ],
+  "topics": [
+    {
+      "zh-CN": "全球化",
+      "en": "Globalisation"
+    },
+    {
+      "zh-CN": "去全球化",
+      "en": "Deglobalisation"
+    },
+    {
+      "zh-CN": "贸易网络",
+      "en": "Trade Networks"
+    }
+  ],
+  "sources": [
+    {
+      "id": "his-086-src-1",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "World Bank",
+      "title": "Merchandise trade (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TG.VAL.TOTL.GD.ZS",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "用于核对《全球化与去全球化史：企业、移民与贸易网络》中关于「全球化」「去全球化」及相关机制的定义、统计口径或制度背景；正文未明确归因于该来源的判断不视为其观点，教学算例另行标注。",
+        "en": "Used to check definitions, measurement conventions or institutional background on Globalisation and Deglobalisation in \"Globalisation and Deglobalisation: Firms, Migration and Trade Networks\"; claims not explicitly attributed to the source are not treated as its views, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "his-086-src-2",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "World Bank",
+      "title": "Net barter terms of trade index (2015 = 100) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TT.PRI.MRCH.XD.WD",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "用于核对《全球化与去全球化史：企业、移民与贸易网络》中关于「全球化」「去全球化」及相关机制的定义、统计口径或制度背景；正文未明确归因于该来源的判断不视为其观点，教学算例另行标注。",
+        "en": "Used to check definitions, measurement conventions or institutional background on Globalisation and Deglobalisation in \"Globalisation and Deglobalisation: Firms, Migration and Trade Networks\"; claims not explicitly attributed to the source are not treated as its views, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "his-086-src-3",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "Karl Marx and Friedrich Engels",
+      "title": "Manifesto of the Communist Party",
+      "publisher": "Project Gutenberg eBook 61 (original work published 1848)",
+      "url": "https://www.gutenberg.org/ebooks/61",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "用于核对《全球化与去全球化史：企业、移民与贸易网络》中关于「全球化」「去全球化」及相关机制的定义、统计口径或制度背景；正文未明确归因于该来源的判断不视为其观点，教学算例另行标注。",
+        "en": "Used to check definitions, measurement conventions or institutional background on Globalisation and Deglobalisation in \"Globalisation and Deglobalisation: Firms, Migration and Trade Networks\"; claims not explicitly attributed to the source are not treated as its views, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "his-086-src-4",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "Adam Smith",
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg eBook 3300 (original work published 1776)",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "用于核对《全球化与去全球化史：企业、移民与贸易网络》中关于「全球化」「去全球化」及相关机制的定义、统计口径或制度背景；正文未明确归因于该来源的判断不视为其观点，教学算例另行标注。",
+        "en": "Used to check definitions, measurement conventions or institutional background on Globalisation and Deglobalisation in \"Globalisation and Deglobalisation: Firms, Migration and Trade Networks\"; claims not explicitly attributed to the source are not treated as its views, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    },
+    {
+      "id": "his-086-src-5",
+      "accessed": "2026-12-22",
+      "reuse": "cite-only",
+      "author": "Encyclopaedia Britannica",
+      "title": "Industrial Revolution",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Industrial-Revolution",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "用于核对《全球化与去全球化史：企业、移民与贸易网络》中关于「全球化」「去全球化」及相关机制的定义、统计口径或制度背景；正文未明确归因于该来源的判断不视为其观点，教学算例另行标注。",
+        "en": "Used to check definitions, measurement conventions or institutional background on Globalisation and Deglobalisation in \"Globalisation and Deglobalisation: Firms, Migration and Trade Networks\"; claims not explicitly attributed to the source are not treated as its views, and teaching examples are labelled separately."
+      },
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main definition, mechanism or background claim in the article body and source-to-claim table."
+    }
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-12-22",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条核对五条登记来源与正文引注 [1]—[5]；来源只支持其覆盖的定义、口径或制度背景，与作者推演分开标注；教学算例（战间期收缩/基准/高连接阶段/供应链重组：62/78/96/70 全球连接度指数点）已复算并标明不是实测数据。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按「运输通信 → 贸易与移民 → 企业组织 → 全球连接」复核学科概念、机制链条、条件边界与替代解释；未把相关关系或时间先后写成因果，未提供买卖建议。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英文段落、标题、图注、引注编号、图数、表数与习题逐项对照；英文正文与 SVG 无中文残留，核心概念翻译一致。"
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "三张 SVG 图含 title、desc、aria-labelledby、viewBox 与双语图注；图序 1—3；无外链图片；来源 URL 在正文与来源表出现；页面无占位或待办内容。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-12-22",
+  "updated": "2026-12-22",
+  "notes": "2026-12-22 Phase 2 内容补全新增主文：AI 编写并经两遍 AI-only 复核；2026-12-22 终审去模板化重写（专属直觉、专属算例、三图、11 道专属练习、来源映射与关联阅读）并重算 digest；教学算例不是实测数据。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-12-22",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条比对五个登记来源与正文 [1]—[5]：来源仅用于其覆盖的定义、口径或制度背景；教学算例（战间期收缩/基准/高连接阶段/供应链重组：62/78/96/70 全球连接度指数点）与作者推演已标明，不归因于来源。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按「运输通信 → 贸易与移民 → 企业组织 → 全球连接」复核学科概念、机制链条、条件边界与替代解释；专属算例与三张图均围绕本文主题，不再使用通用模板段落或占位来源映射。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "逐段对照中英文含义与数字，核对专属算例、图注单位、样本、来源声明、来源表与习题答案；英文表达符合本刊说明文风格。"
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "核对三张 SVG 图无障碍属性、图序、双语图注、资料照片引用与来源 URL 完整性；页面无模板化重复段落或占位内容。"
+        ]
+      }
+    },
+    "residualRisks": [
+      "本文为双语教学综述，依赖登记来源对定义和制度背景的二手整理；原始数据与制度条款仍应以来源链接的最新版本为准。",
+      "教学算例与图示为假设情景，只用于演示机制和复算步骤，不代表官方统计、真实回报或收益预测。"
+    ],
+    "verdict": "passed",
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-22",
+      "contentDigest": "e601f56a12682ee1ebf55bdaae6c42c4de6ed63772f80a76e9534bdd85901f73"
+    }
+  }
+}

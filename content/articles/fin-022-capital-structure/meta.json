@@ -488,5 +488,30 @@
     "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
     "reviewAuthority": "aiReview (ai-only)",
     "humanReview": "pending"
+  },
+  "deepReview": {
+    "reviewedAt": "2026-12-31",
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI)",
+    "protocol": "docs/118-r94c-deep-review-2026-12-31.md（两轮独立 AI-only 深度复核；无人工签字）",
+    "passes": [
+      {
+        "id": "D1",
+        "name": "结构、证据与数字核验",
+        "method": "script+AI",
+        "checkedAt": "2026-12-31",
+        "evidence": "双语正文 20080 字 / 4618 词；H2 14/14；来源 12 条（5 个域名）；练习题 11 道；contentDigest 重算一致；aiReview passed。"
+      },
+      {
+        "id": "D2",
+        "name": "编辑一致性、双语与模板化复检",
+        "method": "AI-only",
+        "checkedAt": "2026-12-31",
+        "evidence": "数字 token Jaccard 0.99；英文正文汉字 0 个；模板句扫描 0 命中；仅作结构性编辑复核，不替代真人审稿。"
+      }
+    ],
+    "residualRisks": [
+      "仍为 AI-only 复核，无外部同行评议或真人签字；来源事实以登记来源为准。"
+    ]
   }
 }

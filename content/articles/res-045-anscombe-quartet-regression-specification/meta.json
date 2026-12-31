@@ -1,7 +1,7 @@
 {
   "id": "RES-045",
   "owner": "research",
-  "moduleId": "RES-M06",
+  "moduleId": "RES-M02",
   "type": "case",
   "level": "systematic",
   "slug": "anscombe-quartet-regression-specification",

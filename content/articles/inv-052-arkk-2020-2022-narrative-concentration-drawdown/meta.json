@@ -1,7 +1,7 @@
 {
   "id": "INV-052",
-  "owner": "invest",
-  "moduleId": "INV-M09",
+  "owner": "markets",
+  "moduleId": "MKT-M02",
   "type": "case",
   "level": "systematic",
   "slug": "arkk-2020-2022-narrative-concentration-drawdown",

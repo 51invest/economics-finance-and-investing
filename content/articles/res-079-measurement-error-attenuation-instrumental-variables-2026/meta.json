@@ -1,7 +1,7 @@
 {
   "id": "RES-079",
-  "owner": "research",
-  "moduleId": "RES-M06",
+  "owner": "economics",
+  "moduleId": "ECO-M05",
   "type": "method",
   "level": "systematic",
   "slug": "measurement-error-attenuation-instrumental-variables-2026",

@@ -1,7 +1,7 @@
 {
   "id": "INV-040",
-  "owner": "invest",
-  "moduleId": "INV-M08",
+  "owner": "markets",
+  "moduleId": "MKT-M17",
   "type": "concept",
   "level": "systematic",
   "slug": "factor-crowding-alpha-collective-risk-deleveraging",

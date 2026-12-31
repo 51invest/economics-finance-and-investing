@@ -1,0 +1,4129 @@
+{
+  "schemaVersion": "1",
+  "snapshotId": "2026-12-31",
+  "seriesId": "CHART-014",
+  "titleZh": "美国 PCE 与核心 PCE 物价指数",
+  "titleEn": "US PCE and core PCE price indexes",
+  "sources": [
+    {
+      "name": "FRED 序列 PCEPI（原发布方经 FRED 引用，取数 2026-12-29）",
+      "url": "https://fred.stlouisfed.org/series/PCEPI",
+      "license": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+      "licenseUrl": ""
+    }
+  ],
+  "definition": "美国个人消费支出（PCE）物价指数与剔除食品能源的核心 PCE 物价指数（月度，指数基期以来源为准），不插值。 / US PCE price index and core PCE excluding food and energy (monthly, index base as published); no interpolation.",
+  "units": {
+    "PCEPI": "index",
+    "PCEPILFE": "index"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "as published by source",
+  "derived": {},
+  "observationPeriod": {
+    "start": "1959-01",
+    "end": "2026-11"
+  },
+  "retrievedAt": "2026-12-31T00:00:00.000Z",
+  "license": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+  "rawFiles": [],
+  "quality": {
+    "rows": 815,
+    "series": 2,
+    "missing": 0
+  },
+  "plotSeries": [
+    {
+      "id": "PCEPI",
+      "labelZh": "PCE 物价指数",
+      "labelEn": "PCE price index",
+      "label": "PCE 物价指数",
+      "sourceUnit": "index"
+    },
+    {
+      "id": "PCEPILFE",
+      "labelZh": "核心 PCE 物价指数",
+      "labelEn": "Core PCE price index",
+      "label": "核心 PCE 物价指数",
+      "sourceUnit": "index"
+    }
+  ],
+  "observations": [
+    {
+      "month": "1959-01",
+      "PCEPI": 15.164,
+      "PCEPILFE": 15.501
+    },
+    {
+      "month": "1959-02",
+      "PCEPI": 15.179,
+      "PCEPILFE": 15.513
+    },
+    {
+      "month": "1959-03",
+      "PCEPI": 15.189,
+      "PCEPILFE": 15.531
+    },
+    {
+      "month": "1959-04",
+      "PCEPI": 15.219,
+      "PCEPILFE": 15.57
+    },
+    {
+      "month": "1959-05",
+      "PCEPI": 15.227,
+      "PCEPILFE": 15.589
+    },
+    {
+      "month": "1959-06",
+      "PCEPI": 15.271,
+      "PCEPILFE": 15.635
+    },
+    {
+      "month": "1959-07",
+      "PCEPI": 15.303,
+      "PCEPILFE": 15.672
+    },
+    {
+      "month": "1959-08",
+      "PCEPI": 15.325,
+      "PCEPILFE": 15.697
+    },
+    {
+      "month": "1959-09",
+      "PCEPI": 15.365,
+      "PCEPILFE": 15.738
+    },
+    {
+      "month": "1959-10",
+      "PCEPI": 15.402,
+      "PCEPILFE": 15.765
+    },
+    {
+      "month": "1959-11",
+      "PCEPI": 15.412,
+      "PCEPILFE": 15.794
+    },
+    {
+      "month": "1959-12",
+      "PCEPI": 15.43,
+      "PCEPILFE": 15.818
+    },
+    {
+      "month": "1960-01",
+      "PCEPI": 15.421,
+      "PCEPILFE": 15.822
+    },
+    {
+      "month": "1960-02",
+      "PCEPI": 15.437,
+      "PCEPILFE": 15.852
+    },
+    {
+      "month": "1960-03",
+      "PCEPI": 15.446,
+      "PCEPILFE": 15.853
+    },
+    {
+      "month": "1960-04",
+      "PCEPI": 15.502,
+      "PCEPILFE": 15.882
+    },
+    {
+      "month": "1960-05",
+      "PCEPI": 15.518,
+      "PCEPILFE": 15.908
+    },
+    {
+      "month": "1960-06",
+      "PCEPI": 15.525,
+      "PCEPILFE": 15.917
+    },
+    {
+      "month": "1960-07",
+      "PCEPI": 15.553,
+      "PCEPILFE": 15.945
+    },
+    {
+      "month": "1960-08",
+      "PCEPI": 15.579,
+      "PCEPILFE": 15.968
+    },
+    {
+      "month": "1960-09",
+      "PCEPI": 15.588,
+      "PCEPILFE": 15.981
+    },
+    {
+      "month": "1960-10",
+      "PCEPI": 15.606,
+      "PCEPILFE": 15.99
+    },
+    {
+      "month": "1960-11",
+      "PCEPI": 15.659,
+      "PCEPILFE": 16.033
+    },
+    {
+      "month": "1960-12",
+      "PCEPI": 15.662,
+      "PCEPILFE": 16.028
+    },
+    {
+      "month": "1961-01",
+      "PCEPI": 15.665,
+      "PCEPILFE": 16.032
+    },
+    {
+      "month": "1961-02",
+      "PCEPI": 15.679,
+      "PCEPILFE": 16.048
+    },
+    {
+      "month": "1961-03",
+      "PCEPI": 15.67,
+      "PCEPILFE": 16.053
+    },
+    {
+      "month": "1961-04",
+      "PCEPI": 15.661,
+      "PCEPILFE": 16.075
+    },
+    {
+      "month": "1961-05",
+      "PCEPI": 15.67,
+      "PCEPILFE": 16.096
+    },
+    {
+      "month": "1961-06",
+      "PCEPI": 15.677,
+      "PCEPILFE": 16.12
+    },
+    {
+      "month": "1961-07",
+      "PCEPI": 15.711,
+      "PCEPILFE": 16.145
+    },
+    {
+      "month": "1961-08",
+      "PCEPI": 15.724,
+      "PCEPILFE": 16.162
+    },
+    {
+      "month": "1961-09",
+      "PCEPI": 15.742,
+      "PCEPILFE": 16.194
+    },
+    {
+      "month": "1961-10",
+      "PCEPI": 15.741,
+      "PCEPILFE": 16.199
+    },
+    {
+      "month": "1961-11",
+      "PCEPI": 15.742,
+      "PCEPILFE": 16.202
+    },
+    {
+      "month": "1961-12",
+      "PCEPI": 15.746,
+      "PCEPILFE": 16.216
+    },
+    {
+      "month": "1962-01",
+      "PCEPI": 15.776,
+      "PCEPILFE": 16.235
+    },
+    {
+      "month": "1962-02",
+      "PCEPI": 15.818,
+      "PCEPILFE": 16.262
+    },
+    {
+      "month": "1962-03",
+      "PCEPI": 15.839,
+      "PCEPILFE": 16.3
+    },
+    {
+      "month": "1962-04",
+      "PCEPI": 15.857,
+      "PCEPILFE": 16.303
+    },
+    {
+      "month": "1962-05",
+      "PCEPI": 15.867,
+      "PCEPILFE": 16.326
+    },
+    {
+      "month": "1962-06",
+      "PCEPI": 15.877,
+      "PCEPILFE": 16.356
+    },
+    {
+      "month": "1962-07",
+      "PCEPI": 15.868,
+      "PCEPILFE": 16.37
+    },
+    {
+      "month": "1962-08",
+      "PCEPI": 15.891,
+      "PCEPILFE": 16.372
+    },
+    {
+      "month": "1962-09",
+      "PCEPI": 15.969,
+      "PCEPILFE": 16.404
+    },
+    {
+      "month": "1962-10",
+      "PCEPI": 15.953,
+      "PCEPILFE": 16.403
+    },
+    {
+      "month": "1962-11",
+      "PCEPI": 15.964,
+      "PCEPILFE": 16.415
+    },
+    {
+      "month": "1962-12",
+      "PCEPI": 15.958,
+      "PCEPILFE": 16.42
+    },
+    {
+      "month": "1963-01",
+      "PCEPI": 15.997,
+      "PCEPILFE": 16.451
+    },
+    {
+      "month": "1963-02",
+      "PCEPI": 16.014,
+      "PCEPILFE": 16.47
+    },
+    {
+      "month": "1963-03",
+      "PCEPI": 16.001,
+      "PCEPILFE": 16.48
+    },
+    {
+      "month": "1963-04",
+      "PCEPI": 16,
+      "PCEPILFE": 16.5
+    },
+    {
+      "month": "1963-05",
+      "PCEPI": 16.026,
+      "PCEPILFE": 16.53
+    },
+    {
+      "month": "1963-06",
+      "PCEPI": 16.061,
+      "PCEPILFE": 16.558
+    },
+    {
+      "month": "1963-07",
+      "PCEPI": 16.093,
+      "PCEPILFE": 16.573
+    },
+    {
+      "month": "1963-08",
+      "PCEPI": 16.115,
+      "PCEPILFE": 16.588
+    },
+    {
+      "month": "1963-09",
+      "PCEPI": 16.112,
+      "PCEPILFE": 16.618
+    },
+    {
+      "month": "1963-10",
+      "PCEPI": 16.143,
+      "PCEPILFE": 16.655
+    },
+    {
+      "month": "1963-11",
+      "PCEPI": 16.166,
+      "PCEPILFE": 16.67
+    },
+    {
+      "month": "1963-12",
+      "PCEPI": 16.19,
+      "PCEPILFE": 16.694
+    },
+    {
+      "month": "1964-01",
+      "PCEPI": 16.224,
+      "PCEPILFE": 16.717
+    },
+    {
+      "month": "1964-02",
+      "PCEPI": 16.247,
+      "PCEPILFE": 16.749
+    },
+    {
+      "month": "1964-03",
+      "PCEPI": 16.257,
+      "PCEPILFE": 16.765
+    },
+    {
+      "month": "1964-04",
+      "PCEPI": 16.269,
+      "PCEPILFE": 16.78
+    },
+    {
+      "month": "1964-05",
+      "PCEPI": 16.271,
+      "PCEPILFE": 16.794
+    },
+    {
+      "month": "1964-06",
+      "PCEPI": 16.294,
+      "PCEPILFE": 16.806
+    },
+    {
+      "month": "1964-07",
+      "PCEPI": 16.315,
+      "PCEPILFE": 16.823
+    },
+    {
+      "month": "1964-08",
+      "PCEPI": 16.327,
+      "PCEPILFE": 16.845
+    },
+    {
+      "month": "1964-09",
+      "PCEPI": 16.352,
+      "PCEPILFE": 16.852
+    },
+    {
+      "month": "1964-10",
+      "PCEPI": 16.362,
+      "PCEPILFE": 16.859
+    },
+    {
+      "month": "1964-11",
+      "PCEPI": 16.385,
+      "PCEPILFE": 16.883
+    },
+    {
+      "month": "1964-12",
+      "PCEPI": 16.409,
+      "PCEPILFE": 16.907
+    },
+    {
+      "month": "1965-01",
+      "PCEPI": 16.427,
+      "PCEPILFE": 16.93
+    },
+    {
+      "month": "1965-02",
+      "PCEPI": 16.434,
+      "PCEPILFE": 16.95
+    },
+    {
+      "month": "1965-03",
+      "PCEPI": 16.455,
+      "PCEPILFE": 16.96
+    },
+    {
+      "month": "1965-04",
+      "PCEPI": 16.481,
+      "PCEPILFE": 16.98
+    },
+    {
+      "month": "1965-05",
+      "PCEPI": 16.518,
+      "PCEPILFE": 17.011
+    },
+    {
+      "month": "1965-06",
+      "PCEPI": 16.566,
+      "PCEPILFE": 17.007
+    },
+    {
+      "month": "1965-07",
+      "PCEPI": 16.578,
+      "PCEPILFE": 17.024
+    },
+    {
+      "month": "1965-08",
+      "PCEPI": 16.582,
+      "PCEPILFE": 17.056
+    },
+    {
+      "month": "1965-09",
+      "PCEPI": 16.59,
+      "PCEPILFE": 17.076
+    },
+    {
+      "month": "1965-10",
+      "PCEPI": 16.595,
+      "PCEPILFE": 17.07
+    },
+    {
+      "month": "1965-11",
+      "PCEPI": 16.623,
+      "PCEPILFE": 17.102
+    },
+    {
+      "month": "1965-12",
+      "PCEPI": 16.683,
+      "PCEPILFE": 17.154
+    },
+    {
+      "month": "1966-01",
+      "PCEPI": 16.703,
+      "PCEPILFE": 17.159
+    },
+    {
+      "month": "1966-02",
+      "PCEPI": 16.772,
+      "PCEPILFE": 17.201
+    },
+    {
+      "month": "1966-03",
+      "PCEPI": 16.813,
+      "PCEPILFE": 17.223
+    },
+    {
+      "month": "1966-04",
+      "PCEPI": 16.871,
+      "PCEPILFE": 17.285
+    },
+    {
+      "month": "1966-05",
+      "PCEPI": 16.892,
+      "PCEPILFE": 17.331
+    },
+    {
+      "month": "1966-06",
+      "PCEPI": 16.934,
+      "PCEPILFE": 17.387
+    },
+    {
+      "month": "1966-07",
+      "PCEPI": 16.967,
+      "PCEPILFE": 17.438
+    },
+    {
+      "month": "1966-08",
+      "PCEPI": 17.032,
+      "PCEPILFE": 17.47
+    },
+    {
+      "month": "1966-09",
+      "PCEPI": 17.086,
+      "PCEPILFE": 17.524
+    },
+    {
+      "month": "1966-10",
+      "PCEPI": 17.131,
+      "PCEPILFE": 17.581
+    },
+    {
+      "month": "1966-11",
+      "PCEPI": 17.156,
+      "PCEPILFE": 17.625
+    },
+    {
+      "month": "1966-12",
+      "PCEPI": 17.192,
+      "PCEPILFE": 17.679
+    },
+    {
+      "month": "1967-01",
+      "PCEPI": 17.193,
+      "PCEPILFE": 17.695
+    },
+    {
+      "month": "1967-02",
+      "PCEPI": 17.213,
+      "PCEPILFE": 17.727
+    },
+    {
+      "month": "1967-03",
+      "PCEPI": 17.222,
+      "PCEPILFE": 17.754
+    },
+    {
+      "month": "1967-04",
+      "PCEPI": 17.251,
+      "PCEPILFE": 17.803
+    },
+    {
+      "month": "1967-05",
+      "PCEPI": 17.284,
+      "PCEPILFE": 17.842
+    },
+    {
+      "month": "1967-06",
+      "PCEPI": 17.339,
+      "PCEPILFE": 17.887
+    },
+    {
+      "month": "1967-07",
+      "PCEPI": 17.398,
+      "PCEPILFE": 17.948
+    },
+    {
+      "month": "1967-08",
+      "PCEPI": 17.452,
+      "PCEPILFE": 18.003
+    },
+    {
+      "month": "1967-09",
+      "PCEPI": 17.505,
+      "PCEPILFE": 18.067
+    },
+    {
+      "month": "1967-10",
+      "PCEPI": 17.554,
+      "PCEPILFE": 18.134
+    },
+    {
+      "month": "1967-11",
+      "PCEPI": 17.612,
+      "PCEPILFE": 18.192
+    },
+    {
+      "month": "1967-12",
+      "PCEPI": 17.64,
+      "PCEPILFE": 18.237
+    },
+    {
+      "month": "1968-01",
+      "PCEPI": 17.722,
+      "PCEPILFE": 18.318
+    },
+    {
+      "month": "1968-02",
+      "PCEPI": 17.794,
+      "PCEPILFE": 18.397
+    },
+    {
+      "month": "1968-03",
+      "PCEPI": 17.852,
+      "PCEPILFE": 18.47
+    },
+    {
+      "month": "1968-04",
+      "PCEPI": 17.908,
+      "PCEPILFE": 18.538
+    },
+    {
+      "month": "1968-05",
+      "PCEPI": 17.974,
+      "PCEPILFE": 18.608
+    },
+    {
+      "month": "1968-06",
+      "PCEPI": 18.032,
+      "PCEPILFE": 18.681
+    },
+    {
+      "month": "1968-07",
+      "PCEPI": 18.087,
+      "PCEPILFE": 18.743
+    },
+    {
+      "month": "1968-08",
+      "PCEPI": 18.161,
+      "PCEPILFE": 18.816
+    },
+    {
+      "month": "1968-09",
+      "PCEPI": 18.224,
+      "PCEPILFE": 18.892
+    },
+    {
+      "month": "1968-10",
+      "PCEPI": 18.304,
+      "PCEPILFE": 18.969
+    },
+    {
+      "month": "1968-11",
+      "PCEPI": 18.366,
+      "PCEPILFE": 19.041
+    },
+    {
+      "month": "1968-12",
+      "PCEPI": 18.404,
+      "PCEPILFE": 19.098
+    },
+    {
+      "month": "1969-01",
+      "PCEPI": 18.476,
+      "PCEPILFE": 19.17
+    },
+    {
+      "month": "1969-02",
+      "PCEPI": 18.523,
+      "PCEPILFE": 19.236
+    },
+    {
+      "month": "1969-03",
+      "PCEPI": 18.61,
+      "PCEPILFE": 19.326
+    },
+    {
+      "month": "1969-04",
+      "PCEPI": 18.692,
+      "PCEPILFE": 19.4
+    },
+    {
+      "month": "1969-05",
+      "PCEPI": 18.767,
+      "PCEPILFE": 19.478
+    },
+    {
+      "month": "1969-06",
+      "PCEPI": 18.858,
+      "PCEPILFE": 19.545
+    },
+    {
+      "month": "1969-07",
+      "PCEPI": 18.941,
+      "PCEPILFE": 19.636
+    },
+    {
+      "month": "1969-08",
+      "PCEPI": 18.993,
+      "PCEPILFE": 19.691
+    },
+    {
+      "month": "1969-09",
+      "PCEPI": 19.072,
+      "PCEPILFE": 19.77
+    },
+    {
+      "month": "1969-10",
+      "PCEPI": 19.137,
+      "PCEPILFE": 19.855
+    },
+    {
+      "month": "1969-11",
+      "PCEPI": 19.22,
+      "PCEPILFE": 19.931
+    },
+    {
+      "month": "1969-12",
+      "PCEPI": 19.308,
+      "PCEPILFE": 20.005
+    },
+    {
+      "month": "1970-01",
+      "PCEPI": 19.377,
+      "PCEPILFE": 20.071
+    },
+    {
+      "month": "1970-02",
+      "PCEPI": 19.454,
+      "PCEPILFE": 20.148
+    },
+    {
+      "month": "1970-03",
+      "PCEPI": 19.502,
+      "PCEPILFE": 20.223
+    },
+    {
+      "month": "1970-04",
+      "PCEPI": 19.601,
+      "PCEPILFE": 20.303
+    },
+    {
+      "month": "1970-05",
+      "PCEPI": 19.663,
+      "PCEPILFE": 20.375
+    },
+    {
+      "month": "1970-06",
+      "PCEPI": 19.714,
+      "PCEPILFE": 20.448
+    },
+    {
+      "month": "1970-07",
+      "PCEPI": 19.786,
+      "PCEPILFE": 20.526
+    },
+    {
+      "month": "1970-08",
+      "PCEPI": 19.838,
+      "PCEPILFE": 20.597
+    },
+    {
+      "month": "1970-09",
+      "PCEPI": 19.927,
+      "PCEPILFE": 20.683
+    },
+    {
+      "month": "1970-10",
+      "PCEPI": 20.026,
+      "PCEPILFE": 20.785
+    },
+    {
+      "month": "1970-11",
+      "PCEPI": 20.105,
+      "PCEPILFE": 20.892
+    },
+    {
+      "month": "1970-12",
+      "PCEPI": 20.194,
+      "PCEPILFE": 20.997
+    },
+    {
+      "month": "1971-01",
+      "PCEPI": 20.237,
+      "PCEPILFE": 21.08
+    },
+    {
+      "month": "1971-02",
+      "PCEPI": 20.296,
+      "PCEPILFE": 21.16
+    },
+    {
+      "month": "1971-03",
+      "PCEPI": 20.363,
+      "PCEPILFE": 21.228
+    },
+    {
+      "month": "1971-04",
+      "PCEPI": 20.443,
+      "PCEPILFE": 21.307
+    },
+    {
+      "month": "1971-05",
+      "PCEPI": 20.528,
+      "PCEPILFE": 21.4
+    },
+    {
+      "month": "1971-06",
+      "PCEPI": 20.619,
+      "PCEPILFE": 21.485
+    },
+    {
+      "month": "1971-07",
+      "PCEPI": 20.681,
+      "PCEPILFE": 21.567
+    },
+    {
+      "month": "1971-08",
+      "PCEPI": 20.741,
+      "PCEPILFE": 21.597
+    },
+    {
+      "month": "1971-09",
+      "PCEPI": 20.772,
+      "PCEPILFE": 21.633
+    },
+    {
+      "month": "1971-10",
+      "PCEPI": 20.804,
+      "PCEPILFE": 21.667
+    },
+    {
+      "month": "1971-11",
+      "PCEPI": 20.847,
+      "PCEPILFE": 21.716
+    },
+    {
+      "month": "1971-12",
+      "PCEPI": 20.929,
+      "PCEPILFE": 21.784
+    },
+    {
+      "month": "1972-01",
+      "PCEPI": 21.015,
+      "PCEPILFE": 21.877
+    },
+    {
+      "month": "1972-02",
+      "PCEPI": 21.098,
+      "PCEPILFE": 21.936
+    },
+    {
+      "month": "1972-03",
+      "PCEPI": 21.128,
+      "PCEPILFE": 21.979
+    },
+    {
+      "month": "1972-04",
+      "PCEPI": 21.16,
+      "PCEPILFE": 22.03
+    },
+    {
+      "month": "1972-05",
+      "PCEPI": 21.207,
+      "PCEPILFE": 22.081
+    },
+    {
+      "month": "1972-06",
+      "PCEPI": 21.239,
+      "PCEPILFE": 22.126
+    },
+    {
+      "month": "1972-07",
+      "PCEPI": 21.315,
+      "PCEPILFE": 22.189
+    },
+    {
+      "month": "1972-08",
+      "PCEPI": 21.377,
+      "PCEPILFE": 22.236
+    },
+    {
+      "month": "1972-09",
+      "PCEPI": 21.473,
+      "PCEPILFE": 22.31
+    },
+    {
+      "month": "1972-10",
+      "PCEPI": 21.497,
+      "PCEPILFE": 22.323
+    },
+    {
+      "month": "1972-11",
+      "PCEPI": 21.561,
+      "PCEPILFE": 22.382
+    },
+    {
+      "month": "1972-12",
+      "PCEPI": 21.63,
+      "PCEPILFE": 22.449
+    },
+    {
+      "month": "1973-01",
+      "PCEPI": 21.695,
+      "PCEPILFE": 22.463
+    },
+    {
+      "month": "1973-02",
+      "PCEPI": 21.809,
+      "PCEPILFE": 22.534
+    },
+    {
+      "month": "1973-03",
+      "PCEPI": 21.964,
+      "PCEPILFE": 22.625
+    },
+    {
+      "month": "1973-04",
+      "PCEPI": 22.127,
+      "PCEPILFE": 22.756
+    },
+    {
+      "month": "1973-05",
+      "PCEPI": 22.236,
+      "PCEPILFE": 22.844
+    },
+    {
+      "month": "1973-06",
+      "PCEPI": 22.363,
+      "PCEPILFE": 22.943
+    },
+    {
+      "month": "1973-07",
+      "PCEPI": 22.444,
+      "PCEPILFE": 23.041
+    },
+    {
+      "month": "1973-08",
+      "PCEPI": 22.703,
+      "PCEPILFE": 23.148
+    },
+    {
+      "month": "1973-09",
+      "PCEPI": 22.793,
+      "PCEPILFE": 23.265
+    },
+    {
+      "month": "1973-10",
+      "PCEPI": 22.922,
+      "PCEPILFE": 23.355
+    },
+    {
+      "month": "1973-11",
+      "PCEPI": 23.11,
+      "PCEPILFE": 23.468
+    },
+    {
+      "month": "1973-12",
+      "PCEPI": 23.3,
+      "PCEPILFE": 23.598
+    },
+    {
+      "month": "1974-01",
+      "PCEPI": 23.523,
+      "PCEPILFE": 23.714
+    },
+    {
+      "month": "1974-02",
+      "PCEPI": 23.797,
+      "PCEPILFE": 23.865
+    },
+    {
+      "month": "1974-03",
+      "PCEPI": 24.073,
+      "PCEPILFE": 24.051
+    },
+    {
+      "month": "1974-04",
+      "PCEPI": 24.243,
+      "PCEPILFE": 24.231
+    },
+    {
+      "month": "1974-05",
+      "PCEPI": 24.482,
+      "PCEPILFE": 24.464
+    },
+    {
+      "month": "1974-06",
+      "PCEPI": 24.69,
+      "PCEPILFE": 24.715
+    },
+    {
+      "month": "1974-07",
+      "PCEPI": 24.872,
+      "PCEPILFE": 24.934
+    },
+    {
+      "month": "1974-08",
+      "PCEPI": 25.132,
+      "PCEPILFE": 25.174
+    },
+    {
+      "month": "1974-09",
+      "PCEPI": 25.393,
+      "PCEPILFE": 25.4
+    },
+    {
+      "month": "1974-10",
+      "PCEPI": 25.575,
+      "PCEPILFE": 25.599
+    },
+    {
+      "month": "1974-11",
+      "PCEPI": 25.767,
+      "PCEPILFE": 25.786
+    },
+    {
+      "month": "1974-12",
+      "PCEPI": 25.971,
+      "PCEPILFE": 25.968
+    },
+    {
+      "month": "1975-01",
+      "PCEPI": 26.132,
+      "PCEPILFE": 26.119
+    },
+    {
+      "month": "1975-02",
+      "PCEPI": 26.274,
+      "PCEPILFE": 26.304
+    },
+    {
+      "month": "1975-03",
+      "PCEPI": 26.363,
+      "PCEPILFE": 26.441
+    },
+    {
+      "month": "1975-04",
+      "PCEPI": 26.452,
+      "PCEPILFE": 26.57
+    },
+    {
+      "month": "1975-05",
+      "PCEPI": 26.558,
+      "PCEPILFE": 26.683
+    },
+    {
+      "month": "1975-06",
+      "PCEPI": 26.724,
+      "PCEPILFE": 26.813
+    },
+    {
+      "month": "1975-07",
+      "PCEPI": 26.953,
+      "PCEPILFE": 26.978
+    },
+    {
+      "month": "1975-08",
+      "PCEPI": 27.07,
+      "PCEPILFE": 27.071
+    },
+    {
+      "month": "1975-09",
+      "PCEPI": 27.204,
+      "PCEPILFE": 27.218
+    },
+    {
+      "month": "1975-10",
+      "PCEPI": 27.362,
+      "PCEPILFE": 27.354
+    },
+    {
+      "month": "1975-11",
+      "PCEPI": 27.538,
+      "PCEPILFE": 27.535
+    },
+    {
+      "month": "1975-12",
+      "PCEPI": 27.69,
+      "PCEPILFE": 27.702
+    },
+    {
+      "month": "1976-01",
+      "PCEPI": 27.795,
+      "PCEPILFE": 27.844
+    },
+    {
+      "month": "1976-02",
+      "PCEPI": 27.831,
+      "PCEPILFE": 27.955
+    },
+    {
+      "month": "1976-03",
+      "PCEPI": 27.873,
+      "PCEPILFE": 28.047
+    },
+    {
+      "month": "1976-04",
+      "PCEPI": 27.936,
+      "PCEPILFE": 28.157
+    },
+    {
+      "month": "1976-05",
+      "PCEPI": 28.069,
+      "PCEPILFE": 28.29
+    },
+    {
+      "month": "1976-06",
+      "PCEPI": 28.192,
+      "PCEPILFE": 28.405
+    },
+    {
+      "month": "1976-07",
+      "PCEPI": 28.335,
+      "PCEPILFE": 28.561
+    },
+    {
+      "month": "1976-08",
+      "PCEPI": 28.491,
+      "PCEPILFE": 28.726
+    },
+    {
+      "month": "1976-09",
+      "PCEPI": 28.651,
+      "PCEPILFE": 28.894
+    },
+    {
+      "month": "1976-10",
+      "PCEPI": 28.801,
+      "PCEPILFE": 29.036
+    },
+    {
+      "month": "1976-11",
+      "PCEPI": 28.932,
+      "PCEPILFE": 29.168
+    },
+    {
+      "month": "1976-12",
+      "PCEPI": 29.094,
+      "PCEPILFE": 29.326
+    },
+    {
+      "month": "1977-01",
+      "PCEPI": 29.263,
+      "PCEPILFE": 29.505
+    },
+    {
+      "month": "1977-02",
+      "PCEPI": 29.492,
+      "PCEPILFE": 29.686
+    },
+    {
+      "month": "1977-03",
+      "PCEPI": 29.64,
+      "PCEPILFE": 29.812
+    },
+    {
+      "month": "1977-04",
+      "PCEPI": 29.812,
+      "PCEPILFE": 29.959
+    },
+    {
+      "month": "1977-05",
+      "PCEPI": 29.963,
+      "PCEPILFE": 30.112
+    },
+    {
+      "month": "1977-06",
+      "PCEPI": 30.131,
+      "PCEPILFE": 30.292
+    },
+    {
+      "month": "1977-07",
+      "PCEPI": 30.287,
+      "PCEPILFE": 30.479
+    },
+    {
+      "month": "1977-08",
+      "PCEPI": 30.428,
+      "PCEPILFE": 30.629
+    },
+    {
+      "month": "1977-09",
+      "PCEPI": 30.543,
+      "PCEPILFE": 30.758
+    },
+    {
+      "month": "1977-10",
+      "PCEPI": 30.685,
+      "PCEPILFE": 30.907
+    },
+    {
+      "month": "1977-11",
+      "PCEPI": 30.861,
+      "PCEPILFE": 31.067
+    },
+    {
+      "month": "1977-12",
+      "PCEPI": 31.011,
+      "PCEPILFE": 31.227
+    },
+    {
+      "month": "1978-01",
+      "PCEPI": 31.194,
+      "PCEPILFE": 31.414
+    },
+    {
+      "month": "1978-02",
+      "PCEPI": 31.339,
+      "PCEPILFE": 31.535
+    },
+    {
+      "month": "1978-03",
+      "PCEPI": 31.542,
+      "PCEPILFE": 31.706
+    },
+    {
+      "month": "1978-04",
+      "PCEPI": 31.781,
+      "PCEPILFE": 31.911
+    },
+    {
+      "month": "1978-05",
+      "PCEPI": 32.008,
+      "PCEPILFE": 32.099
+    },
+    {
+      "month": "1978-06",
+      "PCEPI": 32.217,
+      "PCEPILFE": 32.278
+    },
+    {
+      "month": "1978-07",
+      "PCEPI": 32.393,
+      "PCEPILFE": 32.468
+    },
+    {
+      "month": "1978-08",
+      "PCEPI": 32.557,
+      "PCEPILFE": 32.642
+    },
+    {
+      "month": "1978-09",
+      "PCEPI": 32.742,
+      "PCEPILFE": 32.83
+    },
+    {
+      "month": "1978-10",
+      "PCEPI": 33.003,
+      "PCEPILFE": 33.071
+    },
+    {
+      "month": "1978-11",
+      "PCEPI": 33.19,
+      "PCEPILFE": 33.249
+    },
+    {
+      "month": "1978-12",
+      "PCEPI": 33.345,
+      "PCEPILFE": 33.378
+    },
+    {
+      "month": "1979-01",
+      "PCEPI": 33.597,
+      "PCEPILFE": 33.549
+    },
+    {
+      "month": "1979-02",
+      "PCEPI": 33.776,
+      "PCEPILFE": 33.659
+    },
+    {
+      "month": "1979-03",
+      "PCEPI": 34.04,
+      "PCEPILFE": 33.852
+    },
+    {
+      "month": "1979-04",
+      "PCEPI": 34.395,
+      "PCEPILFE": 34.165
+    },
+    {
+      "month": "1979-05",
+      "PCEPI": 34.751,
+      "PCEPILFE": 34.462
+    },
+    {
+      "month": "1979-06",
+      "PCEPI": 35.038,
+      "PCEPILFE": 34.655
+    },
+    {
+      "month": "1979-07",
+      "PCEPI": 35.305,
+      "PCEPILFE": 34.829
+    },
+    {
+      "month": "1979-08",
+      "PCEPI": 35.575,
+      "PCEPILFE": 35.06
+    },
+    {
+      "month": "1979-09",
+      "PCEPI": 35.889,
+      "PCEPILFE": 35.299
+    },
+    {
+      "month": "1979-10",
+      "PCEPI": 36.182,
+      "PCEPILFE": 35.557
+    },
+    {
+      "month": "1979-11",
+      "PCEPI": 36.433,
+      "PCEPILFE": 35.784
+    },
+    {
+      "month": "1979-12",
+      "PCEPI": 36.739,
+      "PCEPILFE": 36.041
+    },
+    {
+      "month": "1980-01",
+      "PCEPI": 37.124,
+      "PCEPILFE": 36.315
+    },
+    {
+      "month": "1980-02",
+      "PCEPI": 37.526,
+      "PCEPILFE": 36.677
+    },
+    {
+      "month": "1980-03",
+      "PCEPI": 37.987,
+      "PCEPILFE": 37.017
+    },
+    {
+      "month": "1980-04",
+      "PCEPI": 38.185,
+      "PCEPILFE": 37.207
+    },
+    {
+      "month": "1980-05",
+      "PCEPI": 38.482,
+      "PCEPILFE": 37.507
+    },
+    {
+      "month": "1980-06",
+      "PCEPI": 38.725,
+      "PCEPILFE": 37.756
+    },
+    {
+      "month": "1980-07",
+      "PCEPI": 39.026,
+      "PCEPILFE": 38.021
+    },
+    {
+      "month": "1980-08",
+      "PCEPI": 39.351,
+      "PCEPILFE": 38.296
+    },
+    {
+      "month": "1980-09",
+      "PCEPI": 39.715,
+      "PCEPILFE": 38.657
+    },
+    {
+      "month": "1980-10",
+      "PCEPI": 40.033,
+      "PCEPILFE": 38.975
+    },
+    {
+      "month": "1980-11",
+      "PCEPI": 40.359,
+      "PCEPILFE": 39.282
+    },
+    {
+      "month": "1980-12",
+      "PCEPI": 40.621,
+      "PCEPILFE": 39.518
+    },
+    {
+      "month": "1981-01",
+      "PCEPI": 41.011,
+      "PCEPILFE": 39.861
+    },
+    {
+      "month": "1981-02",
+      "PCEPI": 41.426,
+      "PCEPILFE": 40.152
+    },
+    {
+      "month": "1981-03",
+      "PCEPI": 41.715,
+      "PCEPILFE": 40.375
+    },
+    {
+      "month": "1981-04",
+      "PCEPI": 41.897,
+      "PCEPILFE": 40.633
+    },
+    {
+      "month": "1981-05",
+      "PCEPI": 42.085,
+      "PCEPILFE": 40.913
+    },
+    {
+      "month": "1981-06",
+      "PCEPI": 42.253,
+      "PCEPILFE": 41.117
+    },
+    {
+      "month": "1981-07",
+      "PCEPI": 42.508,
+      "PCEPILFE": 41.365
+    },
+    {
+      "month": "1981-08",
+      "PCEPI": 42.774,
+      "PCEPILFE": 41.642
+    },
+    {
+      "month": "1981-09",
+      "PCEPI": 43.033,
+      "PCEPILFE": 41.915
+    },
+    {
+      "month": "1981-10",
+      "PCEPI": 43.228,
+      "PCEPILFE": 42.165
+    },
+    {
+      "month": "1981-11",
+      "PCEPI": 43.46,
+      "PCEPILFE": 42.411
+    },
+    {
+      "month": "1981-12",
+      "PCEPI": 43.594,
+      "PCEPILFE": 42.568
+    },
+    {
+      "month": "1982-01",
+      "PCEPI": 43.853,
+      "PCEPILFE": 42.829
+    },
+    {
+      "month": "1982-02",
+      "PCEPI": 43.985,
+      "PCEPILFE": 42.994
+    },
+    {
+      "month": "1982-03",
+      "PCEPI": 44.098,
+      "PCEPILFE": 43.182
+    },
+    {
+      "month": "1982-04",
+      "PCEPI": 44.12,
+      "PCEPILFE": 43.353
+    },
+    {
+      "month": "1982-05",
+      "PCEPI": 44.382,
+      "PCEPILFE": 43.589
+    },
+    {
+      "month": "1982-06",
+      "PCEPI": 44.704,
+      "PCEPILFE": 43.808
+    },
+    {
+      "month": "1982-07",
+      "PCEPI": 44.969,
+      "PCEPILFE": 44.092
+    },
+    {
+      "month": "1982-08",
+      "PCEPI": 45.108,
+      "PCEPILFE": 44.295
+    },
+    {
+      "month": "1982-09",
+      "PCEPI": 45.233,
+      "PCEPILFE": 44.459
+    },
+    {
+      "month": "1982-10",
+      "PCEPI": 45.487,
+      "PCEPILFE": 44.741
+    },
+    {
+      "month": "1982-11",
+      "PCEPI": 45.624,
+      "PCEPILFE": 44.906
+    },
+    {
+      "month": "1982-12",
+      "PCEPI": 45.693,
+      "PCEPILFE": 45.049
+    },
+    {
+      "month": "1983-01",
+      "PCEPI": 45.906,
+      "PCEPILFE": 45.357
+    },
+    {
+      "month": "1983-02",
+      "PCEPI": 45.984,
+      "PCEPILFE": 45.525
+    },
+    {
+      "month": "1983-03",
+      "PCEPI": 46.043,
+      "PCEPILFE": 45.583
+    },
+    {
+      "month": "1983-04",
+      "PCEPI": 46.253,
+      "PCEPILFE": 45.721
+    },
+    {
+      "month": "1983-05",
+      "PCEPI": 46.384,
+      "PCEPILFE": 45.787
+    },
+    {
+      "month": "1983-06",
+      "PCEPI": 46.557,
+      "PCEPILFE": 46.001
+    },
+    {
+      "month": "1983-07",
+      "PCEPI": 46.82,
+      "PCEPILFE": 46.311
+    },
+    {
+      "month": "1983-08",
+      "PCEPI": 47.02,
+      "PCEPILFE": 46.55
+    },
+    {
+      "month": "1983-09",
+      "PCEPI": 47.185,
+      "PCEPILFE": 46.738
+    },
+    {
+      "month": "1983-10",
+      "PCEPI": 47.265,
+      "PCEPILFE": 46.821
+    },
+    {
+      "month": "1983-11",
+      "PCEPI": 47.332,
+      "PCEPILFE": 46.93
+    },
+    {
+      "month": "1983-12",
+      "PCEPI": 47.358,
+      "PCEPILFE": 46.965
+    },
+    {
+      "month": "1984-01",
+      "PCEPI": 47.564,
+      "PCEPILFE": 47.121
+    },
+    {
+      "month": "1984-02",
+      "PCEPI": 47.884,
+      "PCEPILFE": 47.418
+    },
+    {
+      "month": "1984-03",
+      "PCEPI": 48.041,
+      "PCEPILFE": 47.598
+    },
+    {
+      "month": "1984-04",
+      "PCEPI": 48.224,
+      "PCEPILFE": 47.822
+    },
+    {
+      "month": "1984-05",
+      "PCEPI": 48.285,
+      "PCEPILFE": 47.933
+    },
+    {
+      "month": "1984-06",
+      "PCEPI": 48.371,
+      "PCEPILFE": 48.046
+    },
+    {
+      "month": "1984-07",
+      "PCEPI": 48.544,
+      "PCEPILFE": 48.253
+    },
+    {
+      "month": "1984-08",
+      "PCEPI": 48.693,
+      "PCEPILFE": 48.412
+    },
+    {
+      "month": "1984-09",
+      "PCEPI": 48.759,
+      "PCEPILFE": 48.486
+    },
+    {
+      "month": "1984-10",
+      "PCEPI": 48.874,
+      "PCEPILFE": 48.595
+    },
+    {
+      "month": "1984-11",
+      "PCEPI": 48.943,
+      "PCEPILFE": 48.698
+    },
+    {
+      "month": "1984-12",
+      "PCEPI": 49.081,
+      "PCEPILFE": 48.891
+    },
+    {
+      "month": "1985-01",
+      "PCEPI": 49.326,
+      "PCEPILFE": 49.165
+    },
+    {
+      "month": "1985-02",
+      "PCEPI": 49.555,
+      "PCEPILFE": 49.42
+    },
+    {
+      "month": "1985-03",
+      "PCEPI": 49.749,
+      "PCEPILFE": 49.593
+    },
+    {
+      "month": "1985-04",
+      "PCEPI": 49.821,
+      "PCEPILFE": 49.652
+    },
+    {
+      "month": "1985-05",
+      "PCEPI": 49.939,
+      "PCEPILFE": 49.823
+    },
+    {
+      "month": "1985-06",
+      "PCEPI": 50.075,
+      "PCEPILFE": 49.988
+    },
+    {
+      "month": "1985-07",
+      "PCEPI": 50.198,
+      "PCEPILFE": 50.134
+    },
+    {
+      "month": "1985-08",
+      "PCEPI": 50.364,
+      "PCEPILFE": 50.38
+    },
+    {
+      "month": "1985-09",
+      "PCEPI": 50.449,
+      "PCEPILFE": 50.484
+    },
+    {
+      "month": "1985-10",
+      "PCEPI": 50.533,
+      "PCEPILFE": 50.565
+    },
+    {
+      "month": "1985-11",
+      "PCEPI": 50.68,
+      "PCEPILFE": 50.689
+    },
+    {
+      "month": "1985-12",
+      "PCEPI": 50.85,
+      "PCEPILFE": 50.827
+    },
+    {
+      "month": "1986-01",
+      "PCEPI": 51.084,
+      "PCEPILFE": 51.101
+    },
+    {
+      "month": "1986-02",
+      "PCEPI": 51.084,
+      "PCEPILFE": 51.233
+    },
+    {
+      "month": "1986-03",
+      "PCEPI": 50.972,
+      "PCEPILFE": 51.389
+    },
+    {
+      "month": "1986-04",
+      "PCEPI": 50.868,
+      "PCEPILFE": 51.482
+    },
+    {
+      "month": "1986-05",
+      "PCEPI": 50.961,
+      "PCEPILFE": 51.57
+    },
+    {
+      "month": "1986-06",
+      "PCEPI": 51.151,
+      "PCEPILFE": 51.725
+    },
+    {
+      "month": "1986-07",
+      "PCEPI": 51.164,
+      "PCEPILFE": 51.819
+    },
+    {
+      "month": "1986-08",
+      "PCEPI": 51.228,
+      "PCEPILFE": 51.925
+    },
+    {
+      "month": "1986-09",
+      "PCEPI": 51.396,
+      "PCEPILFE": 52.096
+    },
+    {
+      "month": "1986-10",
+      "PCEPI": 51.488,
+      "PCEPILFE": 52.273
+    },
+    {
+      "month": "1986-11",
+      "PCEPI": 51.58,
+      "PCEPILFE": 52.384
+    },
+    {
+      "month": "1986-12",
+      "PCEPI": 51.651,
+      "PCEPILFE": 52.452
+    },
+    {
+      "month": "1987-01",
+      "PCEPI": 51.894,
+      "PCEPILFE": 52.578
+    },
+    {
+      "month": "1987-02",
+      "PCEPI": 52.076,
+      "PCEPILFE": 52.685
+    },
+    {
+      "month": "1987-03",
+      "PCEPI": 52.214,
+      "PCEPILFE": 52.841
+    },
+    {
+      "month": "1987-04",
+      "PCEPI": 52.409,
+      "PCEPILFE": 53.065
+    },
+    {
+      "month": "1987-05",
+      "PCEPI": 52.542,
+      "PCEPILFE": 53.214
+    },
+    {
+      "month": "1987-06",
+      "PCEPI": 52.741,
+      "PCEPILFE": 53.36
+    },
+    {
+      "month": "1987-07",
+      "PCEPI": 52.863,
+      "PCEPILFE": 53.498
+    },
+    {
+      "month": "1987-08",
+      "PCEPI": 53.072,
+      "PCEPILFE": 53.679
+    },
+    {
+      "month": "1987-09",
+      "PCEPI": 53.251,
+      "PCEPILFE": 53.892
+    },
+    {
+      "month": "1987-10",
+      "PCEPI": 53.42,
+      "PCEPILFE": 54.122
+    },
+    {
+      "month": "1987-11",
+      "PCEPI": 53.521,
+      "PCEPILFE": 54.235
+    },
+    {
+      "month": "1987-12",
+      "PCEPI": 53.62,
+      "PCEPILFE": 54.349
+    },
+    {
+      "month": "1988-01",
+      "PCEPI": 53.828,
+      "PCEPILFE": 54.606
+    },
+    {
+      "month": "1988-02",
+      "PCEPI": 53.908,
+      "PCEPILFE": 54.718
+    },
+    {
+      "month": "1988-03",
+      "PCEPI": 54.093,
+      "PCEPILFE": 54.952
+    },
+    {
+      "month": "1988-04",
+      "PCEPI": 54.356,
+      "PCEPILFE": 55.219
+    },
+    {
+      "month": "1988-05",
+      "PCEPI": 54.514,
+      "PCEPILFE": 55.407
+    },
+    {
+      "month": "1988-06",
+      "PCEPI": 54.746,
+      "PCEPILFE": 55.641
+    },
+    {
+      "month": "1988-07",
+      "PCEPI": 55.012,
+      "PCEPILFE": 55.868
+    },
+    {
+      "month": "1988-08",
+      "PCEPI": 55.175,
+      "PCEPILFE": 56.007
+    },
+    {
+      "month": "1988-09",
+      "PCEPI": 55.444,
+      "PCEPILFE": 56.307
+    },
+    {
+      "month": "1988-10",
+      "PCEPI": 55.625,
+      "PCEPILFE": 56.521
+    },
+    {
+      "month": "1988-11",
+      "PCEPI": 55.754,
+      "PCEPILFE": 56.676
+    },
+    {
+      "month": "1988-12",
+      "PCEPI": 55.928,
+      "PCEPILFE": 56.864
+    },
+    {
+      "month": "1989-01",
+      "PCEPI": 56.215,
+      "PCEPILFE": 57.152
+    },
+    {
+      "month": "1989-02",
+      "PCEPI": 56.402,
+      "PCEPILFE": 57.297
+    },
+    {
+      "month": "1989-03",
+      "PCEPI": 56.612,
+      "PCEPILFE": 57.468
+    },
+    {
+      "month": "1989-04",
+      "PCEPI": 56.989,
+      "PCEPILFE": 57.661
+    },
+    {
+      "month": "1989-05",
+      "PCEPI": 57.197,
+      "PCEPILFE": 57.833
+    },
+    {
+      "month": "1989-06",
+      "PCEPI": 57.322,
+      "PCEPILFE": 57.987
+    },
+    {
+      "month": "1989-07",
+      "PCEPI": 57.459,
+      "PCEPILFE": 58.136
+    },
+    {
+      "month": "1989-08",
+      "PCEPI": 57.466,
+      "PCEPILFE": 58.217
+    },
+    {
+      "month": "1989-09",
+      "PCEPI": 57.594,
+      "PCEPILFE": 58.419
+    },
+    {
+      "month": "1989-10",
+      "PCEPI": 57.819,
+      "PCEPILFE": 58.631
+    },
+    {
+      "month": "1989-11",
+      "PCEPI": 57.945,
+      "PCEPILFE": 58.787
+    },
+    {
+      "month": "1989-12",
+      "PCEPI": 58.113,
+      "PCEPILFE": 58.954
+    },
+    {
+      "month": "1990-01",
+      "PCEPI": 58.553,
+      "PCEPILFE": 59.181
+    },
+    {
+      "month": "1990-02",
+      "PCEPI": 58.811,
+      "PCEPILFE": 59.468
+    },
+    {
+      "month": "1990-03",
+      "PCEPI": 59.033,
+      "PCEPILFE": 59.754
+    },
+    {
+      "month": "1990-04",
+      "PCEPI": 59.157,
+      "PCEPILFE": 59.932
+    },
+    {
+      "month": "1990-05",
+      "PCEPI": 59.29,
+      "PCEPILFE": 60.115
+    },
+    {
+      "month": "1990-06",
+      "PCEPI": 59.552,
+      "PCEPILFE": 60.349
+    },
+    {
+      "month": "1990-07",
+      "PCEPI": 59.699,
+      "PCEPILFE": 60.501
+    },
+    {
+      "month": "1990-08",
+      "PCEPI": 60.096,
+      "PCEPILFE": 60.753
+    },
+    {
+      "month": "1990-09",
+      "PCEPI": 60.465,
+      "PCEPILFE": 60.965
+    },
+    {
+      "month": "1990-10",
+      "PCEPI": 60.811,
+      "PCEPILFE": 61.172
+    },
+    {
+      "month": "1990-11",
+      "PCEPI": 60.888,
+      "PCEPILFE": 61.246
+    },
+    {
+      "month": "1990-12",
+      "PCEPI": 60.945,
+      "PCEPILFE": 61.331
+    },
+    {
+      "month": "1991-01",
+      "PCEPI": 61.177,
+      "PCEPILFE": 61.637
+    },
+    {
+      "month": "1991-02",
+      "PCEPI": 61.208,
+      "PCEPILFE": 61.807
+    },
+    {
+      "month": "1991-03",
+      "PCEPI": 61.221,
+      "PCEPILFE": 61.936
+    },
+    {
+      "month": "1991-04",
+      "PCEPI": 61.332,
+      "PCEPILFE": 62.06
+    },
+    {
+      "month": "1991-05",
+      "PCEPI": 61.586,
+      "PCEPILFE": 62.307
+    },
+    {
+      "month": "1991-06",
+      "PCEPI": 61.69,
+      "PCEPILFE": 62.442
+    },
+    {
+      "month": "1991-07",
+      "PCEPI": 61.787,
+      "PCEPILFE": 62.632
+    },
+    {
+      "month": "1991-08",
+      "PCEPI": 61.931,
+      "PCEPILFE": 62.804
+    },
+    {
+      "month": "1991-09",
+      "PCEPI": 62.144,
+      "PCEPILFE": 63.055
+    },
+    {
+      "month": "1991-10",
+      "PCEPI": 62.26,
+      "PCEPILFE": 63.194
+    },
+    {
+      "month": "1991-11",
+      "PCEPI": 62.397,
+      "PCEPILFE": 63.312
+    },
+    {
+      "month": "1991-12",
+      "PCEPI": 62.553,
+      "PCEPILFE": 63.468
+    },
+    {
+      "month": "1992-01",
+      "PCEPI": 62.638,
+      "PCEPILFE": 63.641
+    },
+    {
+      "month": "1992-02",
+      "PCEPI": 62.797,
+      "PCEPILFE": 63.814
+    },
+    {
+      "month": "1992-03",
+      "PCEPI": 62.949,
+      "PCEPILFE": 63.973
+    },
+    {
+      "month": "1992-04",
+      "PCEPI": 63.119,
+      "PCEPILFE": 64.183
+    },
+    {
+      "month": "1992-05",
+      "PCEPI": 63.203,
+      "PCEPILFE": 64.273
+    },
+    {
+      "month": "1992-06",
+      "PCEPI": 63.315,
+      "PCEPILFE": 64.323
+    },
+    {
+      "month": "1992-07",
+      "PCEPI": 63.524,
+      "PCEPILFE": 64.566
+    },
+    {
+      "month": "1992-08",
+      "PCEPI": 63.609,
+      "PCEPILFE": 64.625
+    },
+    {
+      "month": "1992-09",
+      "PCEPI": 63.713,
+      "PCEPILFE": 64.73
+    },
+    {
+      "month": "1992-10",
+      "PCEPI": 63.938,
+      "PCEPILFE": 64.979
+    },
+    {
+      "month": "1992-11",
+      "PCEPI": 64.064,
+      "PCEPILFE": 65.121
+    },
+    {
+      "month": "1992-12",
+      "PCEPI": 64.176,
+      "PCEPILFE": 65.242
+    },
+    {
+      "month": "1993-01",
+      "PCEPI": 64.332,
+      "PCEPILFE": 65.432
+    },
+    {
+      "month": "1993-02",
+      "PCEPI": 64.429,
+      "PCEPILFE": 65.557
+    },
+    {
+      "month": "1993-03",
+      "PCEPI": 64.561,
+      "PCEPILFE": 65.7
+    },
+    {
+      "month": "1993-04",
+      "PCEPI": 64.733,
+      "PCEPILFE": 65.891
+    },
+    {
+      "month": "1993-05",
+      "PCEPI": 64.933,
+      "PCEPILFE": 66.114
+    },
+    {
+      "month": "1993-06",
+      "PCEPI": 64.955,
+      "PCEPILFE": 66.177
+    },
+    {
+      "month": "1993-07",
+      "PCEPI": 65.059,
+      "PCEPILFE": 66.314
+    },
+    {
+      "month": "1993-08",
+      "PCEPI": 65.17,
+      "PCEPILFE": 66.438
+    },
+    {
+      "month": "1993-09",
+      "PCEPI": 65.238,
+      "PCEPILFE": 66.538
+    },
+    {
+      "month": "1993-10",
+      "PCEPI": 65.443,
+      "PCEPILFE": 66.647
+    },
+    {
+      "month": "1993-11",
+      "PCEPI": 65.567,
+      "PCEPILFE": 66.819
+    },
+    {
+      "month": "1993-12",
+      "PCEPI": 65.582,
+      "PCEPILFE": 66.849
+    },
+    {
+      "month": "1994-01",
+      "PCEPI": 65.604,
+      "PCEPILFE": 66.902
+    },
+    {
+      "month": "1994-02",
+      "PCEPI": 65.756,
+      "PCEPILFE": 67.047
+    },
+    {
+      "month": "1994-03",
+      "PCEPI": 65.937,
+      "PCEPILFE": 67.275
+    },
+    {
+      "month": "1994-04",
+      "PCEPI": 66.015,
+      "PCEPILFE": 67.376
+    },
+    {
+      "month": "1994-05",
+      "PCEPI": 66.111,
+      "PCEPILFE": 67.526
+    },
+    {
+      "month": "1994-06",
+      "PCEPI": 66.272,
+      "PCEPILFE": 67.676
+    },
+    {
+      "month": "1994-07",
+      "PCEPI": 66.481,
+      "PCEPILFE": 67.818
+    },
+    {
+      "month": "1994-08",
+      "PCEPI": 66.634,
+      "PCEPILFE": 67.894
+    },
+    {
+      "month": "1994-09",
+      "PCEPI": 66.708,
+      "PCEPILFE": 67.997
+    },
+    {
+      "month": "1994-10",
+      "PCEPI": 66.821,
+      "PCEPILFE": 68.157
+    },
+    {
+      "month": "1994-11",
+      "PCEPI": 66.948,
+      "PCEPILFE": 68.282
+    },
+    {
+      "month": "1994-12",
+      "PCEPI": 66.991,
+      "PCEPILFE": 68.305
+    },
+    {
+      "month": "1995-01",
+      "PCEPI": 67.127,
+      "PCEPILFE": 68.475
+    },
+    {
+      "month": "1995-02",
+      "PCEPI": 67.246,
+      "PCEPILFE": 68.587
+    },
+    {
+      "month": "1995-03",
+      "PCEPI": 67.37,
+      "PCEPILFE": 68.755
+    },
+    {
+      "month": "1995-04",
+      "PCEPI": 67.547,
+      "PCEPILFE": 68.915
+    },
+    {
+      "month": "1995-05",
+      "PCEPI": 67.651,
+      "PCEPILFE": 69.032
+    },
+    {
+      "month": "1995-06",
+      "PCEPI": 67.717,
+      "PCEPILFE": 69.092
+    },
+    {
+      "month": "1995-07",
+      "PCEPI": 67.802,
+      "PCEPILFE": 69.201
+    },
+    {
+      "month": "1995-08",
+      "PCEPI": 67.948,
+      "PCEPILFE": 69.367
+    },
+    {
+      "month": "1995-09",
+      "PCEPI": 67.995,
+      "PCEPILFE": 69.458
+    },
+    {
+      "month": "1995-10",
+      "PCEPI": 68.171,
+      "PCEPILFE": 69.627
+    },
+    {
+      "month": "1995-11",
+      "PCEPI": 68.169,
+      "PCEPILFE": 69.672
+    },
+    {
+      "month": "1995-12",
+      "PCEPI": 68.3,
+      "PCEPILFE": 69.77
+    },
+    {
+      "month": "1996-01",
+      "PCEPI": 68.452,
+      "PCEPILFE": 69.849
+    },
+    {
+      "month": "1996-02",
+      "PCEPI": 68.56,
+      "PCEPILFE": 69.94
+    },
+    {
+      "month": "1996-03",
+      "PCEPI": 68.767,
+      "PCEPILFE": 70.102
+    },
+    {
+      "month": "1996-04",
+      "PCEPI": 68.973,
+      "PCEPILFE": 70.197
+    },
+    {
+      "month": "1996-05",
+      "PCEPI": 69.092,
+      "PCEPILFE": 70.319
+    },
+    {
+      "month": "1996-06",
+      "PCEPI": 69.091,
+      "PCEPILFE": 70.373
+    },
+    {
+      "month": "1996-07",
+      "PCEPI": 69.237,
+      "PCEPILFE": 70.505
+    },
+    {
+      "month": "1996-08",
+      "PCEPI": 69.303,
+      "PCEPILFE": 70.566
+    },
+    {
+      "month": "1996-09",
+      "PCEPI": 69.499,
+      "PCEPILFE": 70.78
+    },
+    {
+      "month": "1996-10",
+      "PCEPI": 69.709,
+      "PCEPILFE": 70.948
+    },
+    {
+      "month": "1996-11",
+      "PCEPI": 69.833,
+      "PCEPILFE": 71.041
+    },
+    {
+      "month": "1996-12",
+      "PCEPI": 69.914,
+      "PCEPILFE": 71.068
+    },
+    {
+      "month": "1997-01",
+      "PCEPI": 70.005,
+      "PCEPILFE": 71.144
+    },
+    {
+      "month": "1997-02",
+      "PCEPI": 70.151,
+      "PCEPILFE": 71.29
+    },
+    {
+      "month": "1997-03",
+      "PCEPI": 70.225,
+      "PCEPILFE": 71.46
+    },
+    {
+      "month": "1997-04",
+      "PCEPI": 70.294,
+      "PCEPILFE": 71.6
+    },
+    {
+      "month": "1997-05",
+      "PCEPI": 70.262,
+      "PCEPILFE": 71.652
+    },
+    {
+      "month": "1997-06",
+      "PCEPI": 70.352,
+      "PCEPILFE": 71.758
+    },
+    {
+      "month": "1997-07",
+      "PCEPI": 70.394,
+      "PCEPILFE": 71.807
+    },
+    {
+      "month": "1997-08",
+      "PCEPI": 70.45,
+      "PCEPILFE": 71.778
+    },
+    {
+      "month": "1997-09",
+      "PCEPI": 70.62,
+      "PCEPILFE": 71.927
+    },
+    {
+      "month": "1997-10",
+      "PCEPI": 70.712,
+      "PCEPILFE": 72.036
+    },
+    {
+      "month": "1997-11",
+      "PCEPI": 70.716,
+      "PCEPILFE": 72.058
+    },
+    {
+      "month": "1997-12",
+      "PCEPI": 70.701,
+      "PCEPILFE": 72.1
+    },
+    {
+      "month": "1998-01",
+      "PCEPI": 70.736,
+      "PCEPILFE": 72.21
+    },
+    {
+      "month": "1998-02",
+      "PCEPI": 70.699,
+      "PCEPILFE": 72.272
+    },
+    {
+      "month": "1998-03",
+      "PCEPI": 70.71,
+      "PCEPILFE": 72.349
+    },
+    {
+      "month": "1998-04",
+      "PCEPI": 70.798,
+      "PCEPILFE": 72.482
+    },
+    {
+      "month": "1998-05",
+      "PCEPI": 70.895,
+      "PCEPILFE": 72.552
+    },
+    {
+      "month": "1998-06",
+      "PCEPI": 70.835,
+      "PCEPILFE": 72.461
+    },
+    {
+      "month": "1998-07",
+      "PCEPI": 71.01,
+      "PCEPILFE": 72.665
+    },
+    {
+      "month": "1998-08",
+      "PCEPI": 71.108,
+      "PCEPILFE": 72.807
+    },
+    {
+      "month": "1998-09",
+      "PCEPI": 71.067,
+      "PCEPILFE": 72.795
+    },
+    {
+      "month": "1998-10",
+      "PCEPI": 71.223,
+      "PCEPILFE": 72.937
+    },
+    {
+      "month": "1998-11",
+      "PCEPI": 71.226,
+      "PCEPILFE": 72.95
+    },
+    {
+      "month": "1998-12",
+      "PCEPI": 71.298,
+      "PCEPILFE": 73.076
+    },
+    {
+      "month": "1999-01",
+      "PCEPI": 71.398,
+      "PCEPILFE": 73.18
+    },
+    {
+      "month": "1999-02",
+      "PCEPI": 71.358,
+      "PCEPILFE": 73.155
+    },
+    {
+      "month": "1999-03",
+      "PCEPI": 71.412,
+      "PCEPILFE": 73.177
+    },
+    {
+      "month": "1999-04",
+      "PCEPI": 71.757,
+      "PCEPILFE": 73.365
+    },
+    {
+      "month": "1999-05",
+      "PCEPI": 71.804,
+      "PCEPILFE": 73.435
+    },
+    {
+      "month": "1999-06",
+      "PCEPI": 71.826,
+      "PCEPILFE": 73.474
+    },
+    {
+      "month": "1999-07",
+      "PCEPI": 72.017,
+      "PCEPILFE": 73.606
+    },
+    {
+      "month": "1999-08",
+      "PCEPI": 72.148,
+      "PCEPILFE": 73.642
+    },
+    {
+      "month": "1999-09",
+      "PCEPI": 72.407,
+      "PCEPILFE": 73.837
+    },
+    {
+      "month": "1999-10",
+      "PCEPI": 72.529,
+      "PCEPILFE": 73.963
+    },
+    {
+      "month": "1999-11",
+      "PCEPI": 72.594,
+      "PCEPILFE": 74.034
+    },
+    {
+      "month": "1999-12",
+      "PCEPI": 72.763,
+      "PCEPILFE": 74.128
+    },
+    {
+      "month": "2000-01",
+      "PCEPI": 72.961,
+      "PCEPILFE": 74.306
+    },
+    {
+      "month": "2000-02",
+      "PCEPI": 73.191,
+      "PCEPILFE": 74.415
+    },
+    {
+      "month": "2000-03",
+      "PCEPI": 73.505,
+      "PCEPILFE": 74.568
+    },
+    {
+      "month": "2000-04",
+      "PCEPI": 73.444,
+      "PCEPILFE": 74.617
+    },
+    {
+      "month": "2000-05",
+      "PCEPI": 73.505,
+      "PCEPILFE": 74.697
+    },
+    {
+      "month": "2000-06",
+      "PCEPI": 73.754,
+      "PCEPILFE": 74.754
+    },
+    {
+      "month": "2000-07",
+      "PCEPI": 73.939,
+      "PCEPILFE": 74.925
+    },
+    {
+      "month": "2000-08",
+      "PCEPI": 73.934,
+      "PCEPILFE": 75.021
+    },
+    {
+      "month": "2000-09",
+      "PCEPI": 74.252,
+      "PCEPILFE": 75.203
+    },
+    {
+      "month": "2000-10",
+      "PCEPI": 74.353,
+      "PCEPILFE": 75.308
+    },
+    {
+      "month": "2000-11",
+      "PCEPI": 74.457,
+      "PCEPILFE": 75.441
+    },
+    {
+      "month": "2000-12",
+      "PCEPI": 74.571,
+      "PCEPILFE": 75.515
+    },
+    {
+      "month": "2001-01",
+      "PCEPI": 74.932,
+      "PCEPILFE": 75.796
+    },
+    {
+      "month": "2001-02",
+      "PCEPI": 75.048,
+      "PCEPILFE": 75.93
+    },
+    {
+      "month": "2001-03",
+      "PCEPI": 75.055,
+      "PCEPILFE": 76.009
+    },
+    {
+      "month": "2001-04",
+      "PCEPI": 75.187,
+      "PCEPILFE": 76.13
+    },
+    {
+      "month": "2001-05",
+      "PCEPI": 75.385,
+      "PCEPILFE": 76.148
+    },
+    {
+      "month": "2001-06",
+      "PCEPI": 75.518,
+      "PCEPILFE": 76.318
+    },
+    {
+      "month": "2001-07",
+      "PCEPI": 75.493,
+      "PCEPILFE": 76.515
+    },
+    {
+      "month": "2001-08",
+      "PCEPI": 75.484,
+      "PCEPILFE": 76.553
+    },
+    {
+      "month": "2001-09",
+      "PCEPI": 75.227,
+      "PCEPILFE": 76.118
+    },
+    {
+      "month": "2001-10",
+      "PCEPI": 75.492,
+      "PCEPILFE": 76.654
+    },
+    {
+      "month": "2001-11",
+      "PCEPI": 75.441,
+      "PCEPILFE": 76.81
+    },
+    {
+      "month": "2001-12",
+      "PCEPI": 75.363,
+      "PCEPILFE": 76.828
+    },
+    {
+      "month": "2002-01",
+      "PCEPI": 75.431,
+      "PCEPILFE": 76.871
+    },
+    {
+      "month": "2002-02",
+      "PCEPI": 75.558,
+      "PCEPILFE": 77.018
+    },
+    {
+      "month": "2002-03",
+      "PCEPI": 75.763,
+      "PCEPILFE": 77.11
+    },
+    {
+      "month": "2002-04",
+      "PCEPI": 76.08,
+      "PCEPILFE": 77.325
+    },
+    {
+      "month": "2002-05",
+      "PCEPI": 76.13,
+      "PCEPILFE": 77.411
+    },
+    {
+      "month": "2002-06",
+      "PCEPI": 76.225,
+      "PCEPILFE": 77.534
+    },
+    {
+      "month": "2002-07",
+      "PCEPI": 76.393,
+      "PCEPILFE": 77.692
+    },
+    {
+      "month": "2002-08",
+      "PCEPI": 76.543,
+      "PCEPILFE": 77.845
+    },
+    {
+      "month": "2002-09",
+      "PCEPI": 76.681,
+      "PCEPILFE": 77.972
+    },
+    {
+      "month": "2002-10",
+      "PCEPI": 76.821,
+      "PCEPILFE": 78.038
+    },
+    {
+      "month": "2002-11",
+      "PCEPI": 76.897,
+      "PCEPILFE": 78.114
+    },
+    {
+      "month": "2002-12",
+      "PCEPI": 76.971,
+      "PCEPILFE": 78.187
+    },
+    {
+      "month": "2003-01",
+      "PCEPI": 77.201,
+      "PCEPILFE": 78.24
+    },
+    {
+      "month": "2003-02",
+      "PCEPI": 77.526,
+      "PCEPILFE": 78.348
+    },
+    {
+      "month": "2003-03",
+      "PCEPI": 77.725,
+      "PCEPILFE": 78.474
+    },
+    {
+      "month": "2003-04",
+      "PCEPI": 77.593,
+      "PCEPILFE": 78.561
+    },
+    {
+      "month": "2003-05",
+      "PCEPI": 77.504,
+      "PCEPILFE": 78.674
+    },
+    {
+      "month": "2003-06",
+      "PCEPI": 77.588,
+      "PCEPILFE": 78.718
+    },
+    {
+      "month": "2003-07",
+      "PCEPI": 77.816,
+      "PCEPILFE": 78.915
+    },
+    {
+      "month": "2003-08",
+      "PCEPI": 78.079,
+      "PCEPILFE": 79.004
+    },
+    {
+      "month": "2003-09",
+      "PCEPI": 78.323,
+      "PCEPILFE": 79.114
+    },
+    {
+      "month": "2003-10",
+      "PCEPI": 78.333,
+      "PCEPILFE": 79.26
+    },
+    {
+      "month": "2003-11",
+      "PCEPI": 78.432,
+      "PCEPILFE": 79.368
+    },
+    {
+      "month": "2003-12",
+      "PCEPI": 78.605,
+      "PCEPILFE": 79.467
+    },
+    {
+      "month": "2004-01",
+      "PCEPI": 78.909,
+      "PCEPILFE": 79.671
+    },
+    {
+      "month": "2004-02",
+      "PCEPI": 79.077,
+      "PCEPILFE": 79.8
+    },
+    {
+      "month": "2004-03",
+      "PCEPI": 79.199,
+      "PCEPILFE": 79.934
+    },
+    {
+      "month": "2004-04",
+      "PCEPI": 79.346,
+      "PCEPILFE": 80.142
+    },
+    {
+      "month": "2004-05",
+      "PCEPI": 79.604,
+      "PCEPILFE": 80.252
+    },
+    {
+      "month": "2004-06",
+      "PCEPI": 79.831,
+      "PCEPILFE": 80.379
+    },
+    {
+      "month": "2004-07",
+      "PCEPI": 79.905,
+      "PCEPILFE": 80.474
+    },
+    {
+      "month": "2004-08",
+      "PCEPI": 79.946,
+      "PCEPILFE": 80.505
+    },
+    {
+      "month": "2004-09",
+      "PCEPI": 80.104,
+      "PCEPILFE": 80.656
+    },
+    {
+      "month": "2004-10",
+      "PCEPI": 80.448,
+      "PCEPILFE": 80.831
+    },
+    {
+      "month": "2004-11",
+      "PCEPI": 80.758,
+      "PCEPILFE": 81.005
+    },
+    {
+      "month": "2004-12",
+      "PCEPI": 80.801,
+      "PCEPILFE": 81.109
+    },
+    {
+      "month": "2005-01",
+      "PCEPI": 80.907,
+      "PCEPILFE": 81.401
+    },
+    {
+      "month": "2005-02",
+      "PCEPI": 81.132,
+      "PCEPILFE": 81.536
+    },
+    {
+      "month": "2005-03",
+      "PCEPI": 81.375,
+      "PCEPILFE": 81.737
+    },
+    {
+      "month": "2005-04",
+      "PCEPI": 81.603,
+      "PCEPILFE": 81.831
+    },
+    {
+      "month": "2005-05",
+      "PCEPI": 81.649,
+      "PCEPILFE": 81.999
+    },
+    {
+      "month": "2005-06",
+      "PCEPI": 81.7,
+      "PCEPILFE": 82.056
+    },
+    {
+      "month": "2005-07",
+      "PCEPI": 82.046,
+      "PCEPILFE": 82.176
+    },
+    {
+      "month": "2005-08",
+      "PCEPI": 82.377,
+      "PCEPILFE": 82.243
+    },
+    {
+      "month": "2005-09",
+      "PCEPI": 83.172,
+      "PCEPILFE": 82.425
+    },
+    {
+      "month": "2005-10",
+      "PCEPI": 83.305,
+      "PCEPILFE": 82.662
+    },
+    {
+      "month": "2005-11",
+      "PCEPI": 83.131,
+      "PCEPILFE": 82.873
+    },
+    {
+      "month": "2005-12",
+      "PCEPI": 83.131,
+      "PCEPILFE": 82.959
+    },
+    {
+      "month": "2006-01",
+      "PCEPI": 83.534,
+      "PCEPILFE": 83.145
+    },
+    {
+      "month": "2006-02",
+      "PCEPI": 83.584,
+      "PCEPILFE": 83.279
+    },
+    {
+      "month": "2006-03",
+      "PCEPI": 83.746,
+      "PCEPILFE": 83.509
+    },
+    {
+      "month": "2006-04",
+      "PCEPI": 84.135,
+      "PCEPILFE": 83.764
+    },
+    {
+      "month": "2006-05",
+      "PCEPI": 84.361,
+      "PCEPILFE": 83.974
+    },
+    {
+      "month": "2006-06",
+      "PCEPI": 84.569,
+      "PCEPILFE": 84.186
+    },
+    {
+      "month": "2006-07",
+      "PCEPI": 84.858,
+      "PCEPILFE": 84.268
+    },
+    {
+      "month": "2006-08",
+      "PCEPI": 85.125,
+      "PCEPILFE": 84.44
+    },
+    {
+      "month": "2006-09",
+      "PCEPI": 84.902,
+      "PCEPILFE": 84.573
+    },
+    {
+      "month": "2006-10",
+      "PCEPI": 84.702,
+      "PCEPILFE": 84.726
+    },
+    {
+      "month": "2006-11",
+      "PCEPI": 84.731,
+      "PCEPILFE": 84.766
+    },
+    {
+      "month": "2006-12",
+      "PCEPI": 85.032,
+      "PCEPILFE": 84.88
+    },
+    {
+      "month": "2007-01",
+      "PCEPI": 85.316,
+      "PCEPILFE": 85.224
+    },
+    {
+      "month": "2007-02",
+      "PCEPI": 85.581,
+      "PCEPILFE": 85.408
+    },
+    {
+      "month": "2007-03",
+      "PCEPI": 85.894,
+      "PCEPILFE": 85.494
+    },
+    {
+      "month": "2007-04",
+      "PCEPI": 86.096,
+      "PCEPILFE": 85.616
+    },
+    {
+      "month": "2007-05",
+      "PCEPI": 86.346,
+      "PCEPILFE": 85.717
+    },
+    {
+      "month": "2007-06",
+      "PCEPI": 86.529,
+      "PCEPILFE": 85.859
+    },
+    {
+      "month": "2007-07",
+      "PCEPI": 86.661,
+      "PCEPILFE": 85.988
+    },
+    {
+      "month": "2007-08",
+      "PCEPI": 86.72,
+      "PCEPILFE": 86.116
+    },
+    {
+      "month": "2007-09",
+      "PCEPI": 87.054,
+      "PCEPILFE": 86.351
+    },
+    {
+      "month": "2007-10",
+      "PCEPI": 87.318,
+      "PCEPILFE": 86.576
+    },
+    {
+      "month": "2007-11",
+      "PCEPI": 87.781,
+      "PCEPILFE": 86.746
+    },
+    {
+      "month": "2007-12",
+      "PCEPI": 87.984,
+      "PCEPILFE": 86.92
+    },
+    {
+      "month": "2008-01",
+      "PCEPI": 88.206,
+      "PCEPILFE": 87.093
+    },
+    {
+      "month": "2008-02",
+      "PCEPI": 88.382,
+      "PCEPILFE": 87.178
+    },
+    {
+      "month": "2008-03",
+      "PCEPI": 88.635,
+      "PCEPILFE": 87.349
+    },
+    {
+      "month": "2008-04",
+      "PCEPI": 88.799,
+      "PCEPILFE": 87.4
+    },
+    {
+      "month": "2008-05",
+      "PCEPI": 89.18,
+      "PCEPILFE": 87.559
+    },
+    {
+      "month": "2008-06",
+      "PCEPI": 89.827,
+      "PCEPILFE": 87.76
+    },
+    {
+      "month": "2008-07",
+      "PCEPI": 90.245,
+      "PCEPILFE": 87.918
+    },
+    {
+      "month": "2008-08",
+      "PCEPI": 90.172,
+      "PCEPILFE": 88.026
+    },
+    {
+      "month": "2008-09",
+      "PCEPI": 90.247,
+      "PCEPILFE": 88.116
+    },
+    {
+      "month": "2008-10",
+      "PCEPI": 89.651,
+      "PCEPILFE": 87.991
+    },
+    {
+      "month": "2008-11",
+      "PCEPI": 88.593,
+      "PCEPILFE": 87.952
+    },
+    {
+      "month": "2008-12",
+      "PCEPI": 88.098,
+      "PCEPILFE": 87.909
+    },
+    {
+      "month": "2009-01",
+      "PCEPI": 88.108,
+      "PCEPILFE": 87.882
+    },
+    {
+      "month": "2009-02",
+      "PCEPI": 88.266,
+      "PCEPILFE": 87.952
+    },
+    {
+      "month": "2009-03",
+      "PCEPI": 88.169,
+      "PCEPILFE": 88.015
+    },
+    {
+      "month": "2009-04",
+      "PCEPI": 88.295,
+      "PCEPILFE": 88.211
+    },
+    {
+      "month": "2009-05",
+      "PCEPI": 88.387,
+      "PCEPILFE": 88.279
+    },
+    {
+      "month": "2009-06",
+      "PCEPI": 88.912,
+      "PCEPILFE": 88.392
+    },
+    {
+      "month": "2009-07",
+      "PCEPI": 88.922,
+      "PCEPILFE": 88.468
+    },
+    {
+      "month": "2009-08",
+      "PCEPI": 89.18,
+      "PCEPILFE": 88.599
+    },
+    {
+      "month": "2009-09",
+      "PCEPI": 89.324,
+      "PCEPILFE": 88.755
+    },
+    {
+      "month": "2009-10",
+      "PCEPI": 89.663,
+      "PCEPILFE": 89.082
+    },
+    {
+      "month": "2009-11",
+      "PCEPI": 89.887,
+      "PCEPILFE": 89.16
+    },
+    {
+      "month": "2009-12",
+      "PCEPI": 89.939,
+      "PCEPILFE": 89.236
+    },
+    {
+      "month": "2010-01",
+      "PCEPI": 90.136,
+      "PCEPILFE": 89.368
+    },
+    {
+      "month": "2010-02",
+      "PCEPI": 90.134,
+      "PCEPILFE": 89.446
+    },
+    {
+      "month": "2010-03",
+      "PCEPI": 90.261,
+      "PCEPILFE": 89.579
+    },
+    {
+      "month": "2010-04",
+      "PCEPI": 90.31,
+      "PCEPILFE": 89.625
+    },
+    {
+      "month": "2010-05",
+      "PCEPI": 90.339,
+      "PCEPILFE": 89.724
+    },
+    {
+      "month": "2010-06",
+      "PCEPI": 90.301,
+      "PCEPILFE": 89.767
+    },
+    {
+      "month": "2010-07",
+      "PCEPI": 90.378,
+      "PCEPILFE": 89.769
+    },
+    {
+      "month": "2010-08",
+      "PCEPI": 90.502,
+      "PCEPILFE": 89.855
+    },
+    {
+      "month": "2010-09",
+      "PCEPI": 90.592,
+      "PCEPILFE": 89.906
+    },
+    {
+      "month": "2010-10",
+      "PCEPI": 90.881,
+      "PCEPILFE": 90.043
+    },
+    {
+      "month": "2010-11",
+      "PCEPI": 91.062,
+      "PCEPILFE": 90.16
+    },
+    {
+      "month": "2010-12",
+      "PCEPI": 91.268,
+      "PCEPILFE": 90.179
+    },
+    {
+      "month": "2011-01",
+      "PCEPI": 91.542,
+      "PCEPILFE": 90.372
+    },
+    {
+      "month": "2011-02",
+      "PCEPI": 91.797,
+      "PCEPILFE": 90.53
+    },
+    {
+      "month": "2011-03",
+      "PCEPI": 92.166,
+      "PCEPILFE": 90.667
+    },
+    {
+      "month": "2011-04",
+      "PCEPI": 92.557,
+      "PCEPILFE": 90.875
+    },
+    {
+      "month": "2011-05",
+      "PCEPI": 92.838,
+      "PCEPILFE": 91.091
+    },
+    {
+      "month": "2011-06",
+      "PCEPI": 92.819,
+      "PCEPILFE": 91.191
+    },
+    {
+      "month": "2011-07",
+      "PCEPI": 92.977,
+      "PCEPILFE": 91.326
+    },
+    {
+      "month": "2011-08",
+      "PCEPI": 93.196,
+      "PCEPILFE": 91.508
+    },
+    {
+      "month": "2011-09",
+      "PCEPI": 93.327,
+      "PCEPILFE": 91.57
+    },
+    {
+      "month": "2011-10",
+      "PCEPI": 93.329,
+      "PCEPILFE": 91.614
+    },
+    {
+      "month": "2011-11",
+      "PCEPI": 93.52,
+      "PCEPILFE": 91.808
+    },
+    {
+      "month": "2011-12",
+      "PCEPI": 93.574,
+      "PCEPILFE": 91.96
+    },
+    {
+      "month": "2012-01",
+      "PCEPI": 93.894,
+      "PCEPILFE": 92.235
+    },
+    {
+      "month": "2012-02",
+      "PCEPI": 94.104,
+      "PCEPILFE": 92.364
+    },
+    {
+      "month": "2012-03",
+      "PCEPI": 94.284,
+      "PCEPILFE": 92.521
+    },
+    {
+      "month": "2012-04",
+      "PCEPI": 94.408,
+      "PCEPILFE": 92.661
+    },
+    {
+      "month": "2012-05",
+      "PCEPI": 94.302,
+      "PCEPILFE": 92.755
+    },
+    {
+      "month": "2012-06",
+      "PCEPI": 94.254,
+      "PCEPILFE": 92.85
+    },
+    {
+      "month": "2012-07",
+      "PCEPI": 94.288,
+      "PCEPILFE": 92.946
+    },
+    {
+      "month": "2012-08",
+      "PCEPI": 94.605,
+      "PCEPILFE": 93.005
+    },
+    {
+      "month": "2012-09",
+      "PCEPI": 94.893,
+      "PCEPILFE": 93.119
+    },
+    {
+      "month": "2012-10",
+      "PCEPI": 95.174,
+      "PCEPILFE": 93.345
+    },
+    {
+      "month": "2012-11",
+      "PCEPI": 95.109,
+      "PCEPILFE": 93.445
+    },
+    {
+      "month": "2012-12",
+      "PCEPI": 95.094,
+      "PCEPILFE": 93.514
+    },
+    {
+      "month": "2013-01",
+      "PCEPI": 95.275,
+      "PCEPILFE": 93.703
+    },
+    {
+      "month": "2013-02",
+      "PCEPI": 95.614,
+      "PCEPILFE": 93.805
+    },
+    {
+      "month": "2013-03",
+      "PCEPI": 95.488,
+      "PCEPILFE": 93.891
+    },
+    {
+      "month": "2013-04",
+      "PCEPI": 95.391,
+      "PCEPILFE": 93.937
+    },
+    {
+      "month": "2013-05",
+      "PCEPI": 95.461,
+      "PCEPILFE": 94.047
+    },
+    {
+      "month": "2013-06",
+      "PCEPI": 95.673,
+      "PCEPILFE": 94.209
+    },
+    {
+      "month": "2013-07",
+      "PCEPI": 95.792,
+      "PCEPILFE": 94.329
+    },
+    {
+      "month": "2013-08",
+      "PCEPI": 95.934,
+      "PCEPILFE": 94.431
+    },
+    {
+      "month": "2013-09",
+      "PCEPI": 95.976,
+      "PCEPILFE": 94.543
+    },
+    {
+      "month": "2013-10",
+      "PCEPI": 96.103,
+      "PCEPILFE": 94.703
+    },
+    {
+      "month": "2013-11",
+      "PCEPI": 96.246,
+      "PCEPILFE": 94.86
+    },
+    {
+      "month": "2013-12",
+      "PCEPI": 96.414,
+      "PCEPILFE": 94.961
+    },
+    {
+      "month": "2014-01",
+      "PCEPI": 96.614,
+      "PCEPILFE": 95.064
+    },
+    {
+      "month": "2014-02",
+      "PCEPI": 96.66,
+      "PCEPILFE": 95.109
+    },
+    {
+      "month": "2014-03",
+      "PCEPI": 96.815,
+      "PCEPILFE": 95.25
+    },
+    {
+      "month": "2014-04",
+      "PCEPI": 96.987,
+      "PCEPILFE": 95.413
+    },
+    {
+      "month": "2014-05",
+      "PCEPI": 97.147,
+      "PCEPILFE": 95.574
+    },
+    {
+      "month": "2014-06",
+      "PCEPI": 97.253,
+      "PCEPILFE": 95.682
+    },
+    {
+      "month": "2014-07",
+      "PCEPI": 97.391,
+      "PCEPILFE": 95.848
+    },
+    {
+      "month": "2014-08",
+      "PCEPI": 97.379,
+      "PCEPILFE": 95.885
+    },
+    {
+      "month": "2014-09",
+      "PCEPI": 97.413,
+      "PCEPILFE": 96.013
+    },
+    {
+      "month": "2014-10",
+      "PCEPI": 97.384,
+      "PCEPILFE": 96.096
+    },
+    {
+      "month": "2014-11",
+      "PCEPI": 97.291,
+      "PCEPILFE": 96.181
+    },
+    {
+      "month": "2014-12",
+      "PCEPI": 97.12,
+      "PCEPILFE": 96.249
+    },
+    {
+      "month": "2015-01",
+      "PCEPI": 96.654,
+      "PCEPILFE": 96.214
+    },
+    {
+      "month": "2015-02",
+      "PCEPI": 96.825,
+      "PCEPILFE": 96.324
+    },
+    {
+      "month": "2015-03",
+      "PCEPI": 97.008,
+      "PCEPILFE": 96.47
+    },
+    {
+      "month": "2015-04",
+      "PCEPI": 97.094,
+      "PCEPILFE": 96.648
+    },
+    {
+      "month": "2015-05",
+      "PCEPI": 97.327,
+      "PCEPILFE": 96.766
+    },
+    {
+      "month": "2015-06",
+      "PCEPI": 97.516,
+      "PCEPILFE": 96.882
+    },
+    {
+      "month": "2015-07",
+      "PCEPI": 97.605,
+      "PCEPILFE": 96.978
+    },
+    {
+      "month": "2015-08",
+      "PCEPI": 97.612,
+      "PCEPILFE": 97.056
+    },
+    {
+      "month": "2015-09",
+      "PCEPI": 97.477,
+      "PCEPILFE": 97.196
+    },
+    {
+      "month": "2015-10",
+      "PCEPI": 97.477,
+      "PCEPILFE": 97.228
+    },
+    {
+      "month": "2015-11",
+      "PCEPI": 97.538,
+      "PCEPILFE": 97.332
+    },
+    {
+      "month": "2015-12",
+      "PCEPI": 97.456,
+      "PCEPILFE": 97.396
+    },
+    {
+      "month": "2016-01",
+      "PCEPI": 97.496,
+      "PCEPILFE": 97.567
+    },
+    {
+      "month": "2016-02",
+      "PCEPI": 97.445,
+      "PCEPILFE": 97.736
+    },
+    {
+      "month": "2016-03",
+      "PCEPI": 97.673,
+      "PCEPILFE": 97.876
+    },
+    {
+      "month": "2016-04",
+      "PCEPI": 97.993,
+      "PCEPILFE": 98.117
+    },
+    {
+      "month": "2016-05",
+      "PCEPI": 98.153,
+      "PCEPILFE": 98.284
+    },
+    {
+      "month": "2016-06",
+      "PCEPI": 98.325,
+      "PCEPILFE": 98.386
+    },
+    {
+      "month": "2016-07",
+      "PCEPI": 98.342,
+      "PCEPILFE": 98.529
+    },
+    {
+      "month": "2016-08",
+      "PCEPI": 98.479,
+      "PCEPILFE": 98.703
+    },
+    {
+      "month": "2016-09",
+      "PCEPI": 98.666,
+      "PCEPILFE": 98.834
+    },
+    {
+      "month": "2016-10",
+      "PCEPI": 98.868,
+      "PCEPILFE": 98.961
+    },
+    {
+      "month": "2016-11",
+      "PCEPI": 98.901,
+      "PCEPILFE": 99.005
+    },
+    {
+      "month": "2016-12",
+      "PCEPI": 99.071,
+      "PCEPILFE": 99.12
+    },
+    {
+      "month": "2017-01",
+      "PCEPI": 99.451,
+      "PCEPILFE": 99.385
+    },
+    {
+      "month": "2017-02",
+      "PCEPI": 99.586,
+      "PCEPILFE": 99.561
+    },
+    {
+      "month": "2017-03",
+      "PCEPI": 99.535,
+      "PCEPILFE": 99.519
+    },
+    {
+      "month": "2017-04",
+      "PCEPI": 99.725,
+      "PCEPILFE": 99.723
+    },
+    {
+      "month": "2017-05",
+      "PCEPI": 99.682,
+      "PCEPILFE": 99.803
+    },
+    {
+      "month": "2017-06",
+      "PCEPI": 99.766,
+      "PCEPILFE": 99.937
+    },
+    {
+      "month": "2017-07",
+      "PCEPI": 99.803,
+      "PCEPILFE": 100.01
+    },
+    {
+      "month": "2017-08",
+      "PCEPI": 100.027,
+      "PCEPILFE": 100.118
+    },
+    {
+      "month": "2017-09",
+      "PCEPI": 100.4,
+      "PCEPILFE": 100.24
+    },
+    {
+      "month": "2017-10",
+      "PCEPI": 100.531,
+      "PCEPILFE": 100.486
+    },
+    {
+      "month": "2017-11",
+      "PCEPI": 100.675,
+      "PCEPILFE": 100.535
+    },
+    {
+      "month": "2017-12",
+      "PCEPI": 100.821,
+      "PCEPILFE": 100.683
+    },
+    {
+      "month": "2018-01",
+      "PCEPI": 101.199,
+      "PCEPILFE": 101.007
+    },
+    {
+      "month": "2018-02",
+      "PCEPI": 101.416,
+      "PCEPILFE": 101.198
+    },
+    {
+      "month": "2018-03",
+      "PCEPI": 101.524,
+      "PCEPILFE": 101.419
+    },
+    {
+      "month": "2018-04",
+      "PCEPI": 101.766,
+      "PCEPILFE": 101.602
+    },
+    {
+      "month": "2018-05",
+      "PCEPI": 101.941,
+      "PCEPILFE": 101.78
+    },
+    {
+      "month": "2018-06",
+      "PCEPI": 102.029,
+      "PCEPILFE": 101.872
+    },
+    {
+      "month": "2018-07",
+      "PCEPI": 102.137,
+      "PCEPILFE": 102.006
+    },
+    {
+      "month": "2018-08",
+      "PCEPI": 102.208,
+      "PCEPILFE": 102.016
+    },
+    {
+      "month": "2018-09",
+      "PCEPI": 102.418,
+      "PCEPILFE": 102.205
+    },
+    {
+      "month": "2018-10",
+      "PCEPI": 102.595,
+      "PCEPILFE": 102.366
+    },
+    {
+      "month": "2018-11",
+      "PCEPI": 102.63,
+      "PCEPILFE": 102.556
+    },
+    {
+      "month": "2018-12",
+      "PCEPI": 102.701,
+      "PCEPILFE": 102.735
+    },
+    {
+      "month": "2019-01",
+      "PCEPI": 102.648,
+      "PCEPILFE": 102.87
+    },
+    {
+      "month": "2019-02",
+      "PCEPI": 102.836,
+      "PCEPILFE": 102.963
+    },
+    {
+      "month": "2019-03",
+      "PCEPI": 103.069,
+      "PCEPILFE": 103.058
+    },
+    {
+      "month": "2019-04",
+      "PCEPI": 103.36,
+      "PCEPILFE": 103.265
+    },
+    {
+      "month": "2019-05",
+      "PCEPI": 103.435,
+      "PCEPILFE": 103.371
+    },
+    {
+      "month": "2019-06",
+      "PCEPI": 103.484,
+      "PCEPILFE": 103.56
+    },
+    {
+      "month": "2019-07",
+      "PCEPI": 103.622,
+      "PCEPILFE": 103.678
+    },
+    {
+      "month": "2019-08",
+      "PCEPI": 103.67,
+      "PCEPILFE": 103.797
+    },
+    {
+      "month": "2019-09",
+      "PCEPI": 103.733,
+      "PCEPILFE": 103.873
+    },
+    {
+      "month": "2019-10",
+      "PCEPI": 103.917,
+      "PCEPILFE": 104.028
+    },
+    {
+      "month": "2019-11",
+      "PCEPI": 104.024,
+      "PCEPILFE": 104.092
+    },
+    {
+      "month": "2019-12",
+      "PCEPI": 104.307,
+      "PCEPILFE": 104.322
+    },
+    {
+      "month": "2020-01",
+      "PCEPI": 104.49,
+      "PCEPILFE": 104.507
+    },
+    {
+      "month": "2020-02",
+      "PCEPI": 104.573,
+      "PCEPILFE": 104.711
+    },
+    {
+      "month": "2020-03",
+      "PCEPI": 104.271,
+      "PCEPILFE": 104.632
+    },
+    {
+      "month": "2020-04",
+      "PCEPI": 103.838,
+      "PCEPILFE": 104.293
+    },
+    {
+      "month": "2020-05",
+      "PCEPI": 103.942,
+      "PCEPILFE": 104.402
+    },
+    {
+      "month": "2020-06",
+      "PCEPI": 104.27,
+      "PCEPILFE": 104.565
+    },
+    {
+      "month": "2020-07",
+      "PCEPI": 104.578,
+      "PCEPILFE": 104.937
+    },
+    {
+      "month": "2020-08",
+      "PCEPI": 104.87,
+      "PCEPILFE": 105.243
+    },
+    {
+      "month": "2020-09",
+      "PCEPI": 105.057,
+      "PCEPILFE": 105.41
+    },
+    {
+      "month": "2020-10",
+      "PCEPI": 105.151,
+      "PCEPILFE": 105.507
+    },
+    {
+      "month": "2020-11",
+      "PCEPI": 105.258,
+      "PCEPILFE": 105.605
+    },
+    {
+      "month": "2020-12",
+      "PCEPI": 105.699,
+      "PCEPILFE": 105.896
+    },
+    {
+      "month": "2021-01",
+      "PCEPI": 106.065,
+      "PCEPILFE": 106.168
+    },
+    {
+      "month": "2021-02",
+      "PCEPI": 106.441,
+      "PCEPILFE": 106.435
+    },
+    {
+      "month": "2021-03",
+      "PCEPI": 107.019,
+      "PCEPILFE": 106.865
+    },
+    {
+      "month": "2021-04",
+      "PCEPI": 107.553,
+      "PCEPILFE": 107.493
+    },
+    {
+      "month": "2021-05",
+      "PCEPI": 108.069,
+      "PCEPILFE": 107.989
+    },
+    {
+      "month": "2021-06",
+      "PCEPI": 108.668,
+      "PCEPILFE": 108.522
+    },
+    {
+      "month": "2021-07",
+      "PCEPI": 109.162,
+      "PCEPILFE": 108.971
+    },
+    {
+      "month": "2021-08",
+      "PCEPI": 109.599,
+      "PCEPILFE": 109.34
+    },
+    {
+      "month": "2021-09",
+      "PCEPI": 109.948,
+      "PCEPILFE": 109.548
+    },
+    {
+      "month": "2021-10",
+      "PCEPI": 110.7,
+      "PCEPILFE": 110.119
+    },
+    {
+      "month": "2021-11",
+      "PCEPI": 111.435,
+      "PCEPILFE": 110.671
+    },
+    {
+      "month": "2021-12",
+      "PCEPI": 112.088,
+      "PCEPILFE": 111.28
+    },
+    {
+      "month": "2022-01",
+      "PCEPI": 112.678,
+      "PCEPILFE": 111.822
+    },
+    {
+      "month": "2022-02",
+      "PCEPI": 113.37,
+      "PCEPILFE": 112.362
+    },
+    {
+      "month": "2022-03",
+      "PCEPI": 114.425,
+      "PCEPILFE": 112.807
+    },
+    {
+      "month": "2022-04",
+      "PCEPI": 114.688,
+      "PCEPILFE": 113.178
+    },
+    {
+      "month": "2022-05",
+      "PCEPI": 115.401,
+      "PCEPILFE": 113.571
+    },
+    {
+      "month": "2022-06",
+      "PCEPI": 116.512,
+      "PCEPILFE": 114.273
+    },
+    {
+      "month": "2022-07",
+      "PCEPI": 116.65,
+      "PCEPILFE": 114.658
+    },
+    {
+      "month": "2022-08",
+      "PCEPI": 116.924,
+      "PCEPILFE": 115.248
+    },
+    {
+      "month": "2022-09",
+      "PCEPI": 117.307,
+      "PCEPILFE": 115.727
+    },
+    {
+      "month": "2022-10",
+      "PCEPI": 117.902,
+      "PCEPILFE": 116.186
+    },
+    {
+      "month": "2022-11",
+      "PCEPI": 118.221,
+      "PCEPILFE": 116.52
+    },
+    {
+      "month": "2022-12",
+      "PCEPI": 118.372,
+      "PCEPILFE": 116.923
+    },
+    {
+      "month": "2023-01",
+      "PCEPI": 118.938,
+      "PCEPILFE": 117.415
+    },
+    {
+      "month": "2023-02",
+      "PCEPI": 119.265,
+      "PCEPILFE": 117.825
+    },
+    {
+      "month": "2023-03",
+      "PCEPI": 119.564,
+      "PCEPILFE": 118.295
+    },
+    {
+      "month": "2023-04",
+      "PCEPI": 119.886,
+      "PCEPILFE": 118.671
+    },
+    {
+      "month": "2023-05",
+      "PCEPI": 120.129,
+      "PCEPILFE": 119.061
+    },
+    {
+      "month": "2023-06",
+      "PCEPI": 120.41,
+      "PCEPILFE": 119.35
+    },
+    {
+      "month": "2023-07",
+      "PCEPI": 120.571,
+      "PCEPILFE": 119.515
+    },
+    {
+      "month": "2023-08",
+      "PCEPI": 120.944,
+      "PCEPILFE": 119.662
+    },
+    {
+      "month": "2023-09",
+      "PCEPI": 121.403,
+      "PCEPILFE": 120.053
+    },
+    {
+      "month": "2023-10",
+      "PCEPI": 121.557,
+      "PCEPILFE": 120.321
+    },
+    {
+      "month": "2023-11",
+      "PCEPI": 121.636,
+      "PCEPILFE": 120.525
+    },
+    {
+      "month": "2023-12",
+      "PCEPI": 121.76,
+      "PCEPILFE": 120.694
+    },
+    {
+      "month": "2024-01",
+      "PCEPI": 122.206,
+      "PCEPILFE": 121.201
+    },
+    {
+      "month": "2024-02",
+      "PCEPI": 122.613,
+      "PCEPILFE": 121.57
+    },
+    {
+      "month": "2024-03",
+      "PCEPI": 123.093,
+      "PCEPILFE": 122.016
+    },
+    {
+      "month": "2024-04",
+      "PCEPI": 123.289,
+      "PCEPILFE": 122.252
+    },
+    {
+      "month": "2024-05",
+      "PCEPI": 123.369,
+      "PCEPILFE": 122.406
+    },
+    {
+      "month": "2024-06",
+      "PCEPI": 123.504,
+      "PCEPILFE": 122.667
+    },
+    {
+      "month": "2024-07",
+      "PCEPI": 123.701,
+      "PCEPILFE": 122.872
+    },
+    {
+      "month": "2024-08",
+      "PCEPI": 123.891,
+      "PCEPILFE": 123.135
+    },
+    {
+      "month": "2024-09",
+      "PCEPI": 124.146,
+      "PCEPILFE": 123.462
+    },
+    {
+      "month": "2024-10",
+      "PCEPI": 124.482,
+      "PCEPILFE": 123.816
+    },
+    {
+      "month": "2024-11",
+      "PCEPI": 124.666,
+      "PCEPILFE": 123.989
+    },
+    {
+      "month": "2024-12",
+      "PCEPI": 124.984,
+      "PCEPILFE": 124.198
+    },
+    {
+      "month": "2025-01",
+      "PCEPI": 125.423,
+      "PCEPILFE": 124.609
+    },
+    {
+      "month": "2025-02",
+      "PCEPI": 125.77,
+      "PCEPILFE": 125.002
+    },
+    {
+      "month": "2025-03",
+      "PCEPI": 125.869,
+      "PCEPILFE": 125.144
+    },
+    {
+      "month": "2025-04",
+      "PCEPI": 126.163,
+      "PCEPILFE": 125.524
+    },
+    {
+      "month": "2025-05",
+      "PCEPI": 126.408,
+      "PCEPILFE": 125.818
+    },
+    {
+      "month": "2025-06",
+      "PCEPI": 126.73,
+      "PCEPILFE": 126.133
+    },
+    {
+      "month": "2025-07",
+      "PCEPI": 126.906,
+      "PCEPILFE": 126.363
+    },
+    {
+      "month": "2025-08",
+      "PCEPI": 127.229,
+      "PCEPILFE": 126.646
+    },
+    {
+      "month": "2025-09",
+      "PCEPI": 127.601,
+      "PCEPILFE": 126.94
+    },
+    {
+      "month": "2025-10",
+      "PCEPI": 127.79,
+      "PCEPILFE": 127.165
+    },
+    {
+      "month": "2025-11",
+      "PCEPI": 128.045,
+      "PCEPILFE": 127.363
+    },
+    {
+      "month": "2025-12",
+      "PCEPI": 128.455,
+      "PCEPILFE": 127.765
+    },
+    {
+      "month": "2026-01",
+      "PCEPI": 128.845,
+      "PCEPILFE": 128.27
+    },
+    {
+      "month": "2026-02",
+      "PCEPI": 129.293,
+      "PCEPILFE": 128.701
+    },
+    {
+      "month": "2026-03",
+      "PCEPI": 130.105,
+      "PCEPILFE": 129.03
+    },
+    {
+      "month": "2026-04",
+      "PCEPI": 130.672,
+      "PCEPILFE": 129.395
+    },
+    {
+      "month": "2026-05",
+      "PCEPI": 131.241,
+      "PCEPILFE": 129.796
+    },
+    {
+      "month": "2026-06",
+      "PCEPI": 131.106,
+      "PCEPILFE": 129.969
+    },
+    {
+      "month": "2026-07",
+      "PCEPI": 131.191,
+      "PCEPILFE": 130.153
+    },
+    {
+      "month": "2026-08",
+      "PCEPI": 131.635,
+      "PCEPILFE": 130.516
+    },
+    {
+      "month": "2026-09",
+      "PCEPI": 132.327,
+      "PCEPILFE": 130.977
+    },
+    {
+      "month": "2026-10",
+      "PCEPI": 132.773,
+      "PCEPILFE": 131.387
+    },
+    {
+      "month": "2026-11",
+      "PCEPI": 132.847,
+      "PCEPILFE": 131.71
+    }
+  ],
+  "note": "R94 verified expansion: assembled only from the existing cleared observatory snapshot 2026-12-29 real series; no synthetic or interpolated observations."
+}

@@ -1,7 +1,7 @@
 {
   "id": "INV-070",
-  "owner": "invest",
-  "moduleId": "INV-M08",
+  "owner": "markets",
+  "moduleId": "MKT-M14",
   "type": "concept",
   "level": "systematic",
   "slug": "momentum-crash-risk-2026",

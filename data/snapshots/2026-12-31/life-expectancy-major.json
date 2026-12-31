@@ -1,0 +1,598 @@
+{
+  "schemaVersion": "1",
+  "snapshotId": "2026-12-31",
+  "seriesId": "CHART-023",
+  "titleZh": "预期寿命：世界与主要经济体",
+  "titleEn": "Life expectancy: world and major economies",
+  "sources": [
+    {
+      "name": "World Bank World Development Indicators（WDI，指标 SP.DYN.LE00.IN，API 取数 2026-12-29）",
+      "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+      "license": "World Bank Open Data，CC BY 4.0（署名 World Bank；可展示与再分发，须注明是否修改）。",
+      "licenseUrl": ""
+    }
+  ],
+  "definition": "世界银行 WDI 出生时预期寿命（年度，岁），世界、中国、印度、美国与欧盟按年份对齐；仅呈现历史数据。 / World Bank WDI life expectancy at birth (annual, years) for the world, China, India, the United States and the European Union, aligned by year; historical data only.",
+  "units": {
+    "world": "岁",
+    "china": "岁",
+    "india": "岁",
+    "usa": "岁",
+    "eu": "岁"
+  },
+  "frequency": "annual",
+  "seasonalAdjustment": "as published by source",
+  "derived": {},
+  "observationPeriod": {
+    "start": "1960-01",
+    "end": "2024-01"
+  },
+  "retrievedAt": "2026-12-31T00:00:00.000Z",
+  "license": "World Bank Open Data，CC BY 4.0（署名 World Bank；可展示与再分发，须注明是否修改）。",
+  "rawFiles": [],
+  "quality": {
+    "rows": 65,
+    "series": 5,
+    "missing": 0
+  },
+  "plotSeries": [
+    {
+      "id": "world",
+      "labelZh": "世界",
+      "labelEn": "World",
+      "label": "世界",
+      "sourceUnit": "岁"
+    },
+    {
+      "id": "china",
+      "labelZh": "中国",
+      "labelEn": "China",
+      "label": "中国",
+      "sourceUnit": "岁"
+    },
+    {
+      "id": "india",
+      "labelZh": "印度",
+      "labelEn": "India",
+      "label": "印度",
+      "sourceUnit": "岁"
+    },
+    {
+      "id": "usa",
+      "labelZh": "美国",
+      "labelEn": "United States",
+      "label": "美国",
+      "sourceUnit": "岁"
+    },
+    {
+      "id": "eu",
+      "labelZh": "欧盟",
+      "labelEn": "European Union",
+      "label": "欧盟",
+      "sourceUnit": "岁"
+    }
+  ],
+  "observations": [
+    {
+      "world": 50.9,
+      "china": 33.4,
+      "india": 45.6,
+      "usa": 69.8,
+      "eu": 69.1,
+      "month": "1960-01"
+    },
+    {
+      "world": 52.8,
+      "china": 40.2,
+      "india": 45.8,
+      "usa": 70.3,
+      "eu": 69.4,
+      "month": "1961-01"
+    },
+    {
+      "world": 55.3,
+      "china": 51,
+      "india": 46.1,
+      "usa": 70.1,
+      "eu": 69.3,
+      "month": "1962-01"
+    },
+    {
+      "world": 55.7,
+      "china": 51.7,
+      "india": 46.5,
+      "usa": 69.9,
+      "eu": 69.6,
+      "month": "1963-01"
+    },
+    {
+      "world": 56.1,
+      "china": 52.3,
+      "india": 46.7,
+      "usa": 70.2,
+      "eu": 70.2,
+      "month": "1964-01"
+    },
+    {
+      "world": 55.9,
+      "china": 53,
+      "india": 45.6,
+      "usa": 70.2,
+      "eu": 70.3,
+      "month": "1965-01"
+    },
+    {
+      "world": 56.4,
+      "china": 53.7,
+      "india": 45.9,
+      "usa": 70.2,
+      "eu": 70.6,
+      "month": "1966-01"
+    },
+    {
+      "world": 56.9,
+      "china": 54.4,
+      "india": 46.2,
+      "usa": 70.6,
+      "eu": 70.6,
+      "month": "1967-01"
+    },
+    {
+      "world": 57.3,
+      "china": 55.2,
+      "india": 47.9,
+      "usa": 70,
+      "eu": 70.6,
+      "month": "1968-01"
+    },
+    {
+      "world": 57.7,
+      "china": 56,
+      "india": 48.3,
+      "usa": 70.5,
+      "eu": 70.4,
+      "month": "1969-01"
+    },
+    {
+      "world": 57.9,
+      "china": 56.8,
+      "india": 48.6,
+      "usa": 70.8,
+      "eu": 70.8,
+      "month": "1970-01"
+    },
+    {
+      "world": 58,
+      "china": 57.7,
+      "india": 48.9,
+      "usa": 71.1,
+      "eu": 71,
+      "month": "1971-01"
+    },
+    {
+      "world": 58.8,
+      "china": 58.6,
+      "india": 49.2,
+      "usa": 71.2,
+      "eu": 71.3,
+      "month": "1972-01"
+    },
+    {
+      "world": 59.3,
+      "china": 59.5,
+      "india": 49.6,
+      "usa": 71.4,
+      "eu": 71.5,
+      "month": "1973-01"
+    },
+    {
+      "world": 59.7,
+      "china": 60.2,
+      "india": 50.3,
+      "usa": 72,
+      "eu": 71.8,
+      "month": "1974-01"
+    },
+    {
+      "world": 60.1,
+      "china": 61,
+      "india": 50.8,
+      "usa": 72.6,
+      "eu": 71.8,
+      "month": "1975-01"
+    },
+    {
+      "world": 60.5,
+      "china": 61.2,
+      "india": 51.3,
+      "usa": 72.9,
+      "eu": 72.1,
+      "month": "1976-01"
+    },
+    {
+      "world": 61,
+      "china": 62.5,
+      "india": 51.8,
+      "usa": 73.3,
+      "eu": 72.4,
+      "month": "1977-01"
+    },
+    {
+      "world": 61.4,
+      "china": 63.1,
+      "india": 52.4,
+      "usa": 73.4,
+      "eu": 72.5,
+      "month": "1978-01"
+    },
+    {
+      "world": 61.8,
+      "china": 63.7,
+      "india": 53,
+      "usa": 73.8,
+      "eu": 72.8,
+      "month": "1979-01"
+    },
+    {
+      "world": 62.2,
+      "china": 64.2,
+      "india": 53.6,
+      "usa": 73.6,
+      "eu": 72.8,
+      "month": "1980-01"
+    },
+    {
+      "world": 62.5,
+      "china": 64.8,
+      "india": 54.2,
+      "usa": 74,
+      "eu": 73.1,
+      "month": "1981-01"
+    },
+    {
+      "world": 62.9,
+      "china": 65.2,
+      "india": 54.7,
+      "usa": 74.4,
+      "eu": 73.4,
+      "month": "1982-01"
+    },
+    {
+      "world": 63.1,
+      "china": 65.7,
+      "india": 55.3,
+      "usa": 74.5,
+      "eu": 73.5,
+      "month": "1983-01"
+    },
+    {
+      "world": 63.4,
+      "china": 66.1,
+      "india": 55.8,
+      "usa": 74.6,
+      "eu": 73.7,
+      "month": "1984-01"
+    },
+    {
+      "world": 63.7,
+      "china": 66.5,
+      "india": 56.3,
+      "usa": 74.6,
+      "eu": 73.8,
+      "month": "1985-01"
+    },
+    {
+      "world": 64.1,
+      "china": 66.9,
+      "india": 56.8,
+      "usa": 74.6,
+      "eu": 74.1,
+      "month": "1986-01"
+    },
+    {
+      "world": 64.5,
+      "china": 67.3,
+      "india": 57.3,
+      "usa": 74.8,
+      "eu": 74.3,
+      "month": "1987-01"
+    },
+    {
+      "world": 64.7,
+      "china": 67.6,
+      "india": 57.7,
+      "usa": 74.8,
+      "eu": 74.5,
+      "month": "1988-01"
+    },
+    {
+      "world": 65,
+      "china": 67.9,
+      "india": 58.2,
+      "usa": 75,
+      "eu": 74.7,
+      "month": "1989-01"
+    },
+    {
+      "world": 65.1,
+      "china": 68.2,
+      "india": 58.6,
+      "usa": 75.2,
+      "eu": 74.7,
+      "month": "1990-01"
+    },
+    {
+      "world": 65.3,
+      "china": 68.6,
+      "india": 59,
+      "usa": 75.4,
+      "eu": 74.8,
+      "month": "1991-01"
+    },
+    {
+      "world": 65.5,
+      "china": 69.1,
+      "india": 59.4,
+      "usa": 75.6,
+      "eu": 75.1,
+      "month": "1992-01"
+    },
+    {
+      "world": 65.7,
+      "china": 69.5,
+      "india": 59.8,
+      "usa": 75.4,
+      "eu": 75.3,
+      "month": "1993-01"
+    },
+    {
+      "world": 66,
+      "china": 69.8,
+      "india": 60.2,
+      "usa": 75.6,
+      "eu": 75.5,
+      "month": "1994-01"
+    },
+    {
+      "world": 66.2,
+      "china": 70.4,
+      "india": 60.6,
+      "usa": 75.6,
+      "eu": 75.7,
+      "month": "1995-01"
+    },
+    {
+      "world": 66.5,
+      "china": 70.8,
+      "india": 61,
+      "usa": 76,
+      "eu": 75.9,
+      "month": "1996-01"
+    },
+    {
+      "world": 66.8,
+      "china": 71.2,
+      "india": 61.4,
+      "usa": 76.4,
+      "eu": 76.2,
+      "month": "1997-01"
+    },
+    {
+      "world": 67.1,
+      "china": 71.6,
+      "india": 61.9,
+      "usa": 76.6,
+      "eu": 76.5,
+      "month": "1998-01"
+    },
+    {
+      "world": 67.3,
+      "china": 72,
+      "india": 62.3,
+      "usa": 76.6,
+      "eu": 76.7,
+      "month": "1999-01"
+    },
+    {
+      "world": 67.7,
+      "china": 72.3,
+      "india": 62.7,
+      "usa": 76.6,
+      "eu": 77.1,
+      "month": "2000-01"
+    },
+    {
+      "world": 67.9,
+      "china": 72.7,
+      "india": 63.2,
+      "usa": 76.8,
+      "eu": 77.4,
+      "month": "2001-01"
+    },
+    {
+      "world": 68.2,
+      "china": 73,
+      "india": 63.6,
+      "usa": 76.9,
+      "eu": 77.5,
+      "month": "2002-01"
+    },
+    {
+      "world": 68.5,
+      "china": 73.4,
+      "india": 64.1,
+      "usa": 77,
+      "eu": 77.6,
+      "month": "2003-01"
+    },
+    {
+      "world": 68.8,
+      "china": 73.7,
+      "india": 64.5,
+      "usa": 77.5,
+      "eu": 78.1,
+      "month": "2004-01"
+    },
+    {
+      "world": 69.1,
+      "china": 74.1,
+      "india": 64.9,
+      "usa": 77.5,
+      "eu": 78.3,
+      "month": "2005-01"
+    },
+    {
+      "world": 69.5,
+      "china": 74.4,
+      "india": 65.4,
+      "usa": 77.7,
+      "eu": 78.7,
+      "month": "2006-01"
+    },
+    {
+      "world": 69.8,
+      "china": 74.8,
+      "india": 65.8,
+      "usa": 78,
+      "eu": 78.9,
+      "month": "2007-01"
+    },
+    {
+      "world": 70,
+      "china": 74.8,
+      "india": 66.2,
+      "usa": 78,
+      "eu": 79.1,
+      "month": "2008-01"
+    },
+    {
+      "world": 70.4,
+      "china": 75.3,
+      "india": 66.7,
+      "usa": 78.4,
+      "eu": 79.4,
+      "month": "2009-01"
+    },
+    {
+      "world": 70.7,
+      "china": 75.7,
+      "india": 67.2,
+      "usa": 78.5,
+      "eu": 79.6,
+      "month": "2010-01"
+    },
+    {
+      "world": 71,
+      "china": 75.9,
+      "india": 67.6,
+      "usa": 78.6,
+      "eu": 80.1,
+      "month": "2011-01"
+    },
+    {
+      "world": 71.3,
+      "china": 76.2,
+      "india": 68.1,
+      "usa": 78.7,
+      "eu": 80.2,
+      "month": "2012-01"
+    },
+    {
+      "world": 71.5,
+      "china": 76.5,
+      "india": 68.5,
+      "usa": 78.7,
+      "eu": 80.5,
+      "month": "2013-01"
+    },
+    {
+      "world": 71.8,
+      "china": 76.7,
+      "india": 68.9,
+      "usa": 78.8,
+      "eu": 80.9,
+      "month": "2014-01"
+    },
+    {
+      "world": 72,
+      "china": 77,
+      "india": 69.3,
+      "usa": 78.7,
+      "eu": 80.6,
+      "month": "2015-01"
+    },
+    {
+      "world": 72.2,
+      "china": 77.2,
+      "india": 69.7,
+      "usa": 78.5,
+      "eu": 81,
+      "month": "2016-01"
+    },
+    {
+      "world": 72.4,
+      "china": 77.2,
+      "india": 70.1,
+      "usa": 78.5,
+      "eu": 80.9,
+      "month": "2017-01"
+    },
+    {
+      "world": 72.6,
+      "china": 77.7,
+      "india": 70.4,
+      "usa": 78.6,
+      "eu": 81,
+      "month": "2018-01"
+    },
+    {
+      "world": 72.9,
+      "china": 77.9,
+      "india": 70.7,
+      "usa": 78.8,
+      "eu": 81.3,
+      "month": "2019-01"
+    },
+    {
+      "world": 72.2,
+      "china": 78,
+      "india": 70.2,
+      "usa": 77,
+      "eu": 80.4,
+      "month": "2020-01"
+    },
+    {
+      "world": 71.2,
+      "china": 78.1,
+      "india": 67.3,
+      "usa": 76.3,
+      "eu": 80.3,
+      "month": "2021-01"
+    },
+    {
+      "world": 73,
+      "china": 78.2,
+      "india": 71.7,
+      "usa": 77.4,
+      "eu": 80.7,
+      "month": "2022-01"
+    },
+    {
+      "world": 73.3,
+      "china": 78,
+      "india": 72,
+      "usa": 78.4,
+      "eu": 81.4,
+      "month": "2023-01"
+    },
+    {
+      "world": 73.5,
+      "china": 78,
+      "india": 72.2,
+      "usa": 78.9,
+      "eu": 81.6,
+      "month": "2024-01"
+    }
+  ],
+  "note": "R94 verified expansion: assembled only from the existing cleared observatory snapshot 2026-12-29 real series; no synthetic or interpolated observations."
+}

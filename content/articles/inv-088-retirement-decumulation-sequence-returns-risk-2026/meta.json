@@ -1,7 +1,7 @@
 {
   "id": "INV-088",
-  "owner": "invest",
-  "moduleId": "INV-M15",
+  "owner": "markets",
+  "moduleId": "MKT-M19",
   "type": "method",
   "level": "systematic",
   "slug": "retirement-decumulation-sequence-returns-risk-2026",

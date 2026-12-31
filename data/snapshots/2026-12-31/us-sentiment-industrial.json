@@ -1,0 +1,6123 @@
+{
+  "schemaVersion": "1",
+  "snapshotId": "2026-12-31",
+  "seriesId": "CHART-016",
+  "titleZh": "美国消费者信心与工业生产",
+  "titleEn": "US consumer sentiment and industrial production",
+  "sources": [
+    {
+      "name": "FRED 序列 UMCSENT（原发布方经 FRED 引用，取数 2026-12-29）",
+      "url": "https://fred.stlouisfed.org/series/UMCSENT",
+      "license": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+      "licenseUrl": ""
+    }
+  ],
+  "definition": "密歇根大学消费者信心指数与美联储工业生产指数（月度，指数口径以来源为准），按月份对齐。 / University of Michigan consumer sentiment and Federal Reserve industrial production index (monthly, index as published), aligned by month.",
+  "units": {
+    "UMCSENT": "index",
+    "INDPRO": "index"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "as published by source",
+  "derived": {},
+  "observationPeriod": {
+    "start": "1919-01",
+    "end": "2026-11"
+  },
+  "retrievedAt": "2026-12-31T00:00:00.000Z",
+  "license": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+  "rawFiles": [],
+  "quality": {
+    "rows": 1295,
+    "series": 2,
+    "missing": 0
+  },
+  "plotSeries": [
+    {
+      "id": "UMCSENT",
+      "labelZh": "密歇根消费者信心指数",
+      "labelEn": "U. Michigan consumer sentiment",
+      "label": "密歇根消费者信心指数",
+      "sourceUnit": "index"
+    },
+    {
+      "id": "INDPRO",
+      "labelZh": "工业生产指数",
+      "labelEn": "Industrial production index",
+      "label": "工业生产指数",
+      "sourceUnit": "index"
+    }
+  ],
+  "observations": [
+    {
+      "month": "1919-01",
+      "INDPRO": 4.812
+    },
+    {
+      "month": "1919-02",
+      "INDPRO": 4.599
+    },
+    {
+      "month": "1919-03",
+      "INDPRO": 4.466
+    },
+    {
+      "month": "1919-04",
+      "INDPRO": 4.546
+    },
+    {
+      "month": "1919-05",
+      "INDPRO": 4.572
+    },
+    {
+      "month": "1919-06",
+      "INDPRO": 4.865
+    },
+    {
+      "month": "1919-07",
+      "INDPRO": 5.157
+    },
+    {
+      "month": "1919-08",
+      "INDPRO": 5.237
+    },
+    {
+      "month": "1919-09",
+      "INDPRO": 5.131
+    },
+    {
+      "month": "1919-10",
+      "INDPRO": 5.077
+    },
+    {
+      "month": "1919-11",
+      "INDPRO": 4.998
+    },
+    {
+      "month": "1919-12",
+      "INDPRO": 5.077
+    },
+    {
+      "month": "1920-01",
+      "INDPRO": 5.556
+    },
+    {
+      "month": "1920-02",
+      "INDPRO": 5.556
+    },
+    {
+      "month": "1920-03",
+      "INDPRO": 5.45
+    },
+    {
+      "month": "1920-04",
+      "INDPRO": 5.157
+    },
+    {
+      "month": "1920-05",
+      "INDPRO": 5.29
+    },
+    {
+      "month": "1920-06",
+      "INDPRO": 5.343
+    },
+    {
+      "month": "1920-07",
+      "INDPRO": 5.21
+    },
+    {
+      "month": "1920-08",
+      "INDPRO": 5.237
+    },
+    {
+      "month": "1920-09",
+      "INDPRO": 5.051
+    },
+    {
+      "month": "1920-10",
+      "INDPRO": 4.838
+    },
+    {
+      "month": "1920-11",
+      "INDPRO": 4.439
+    },
+    {
+      "month": "1920-12",
+      "INDPRO": 4.174
+    },
+    {
+      "month": "1921-01",
+      "INDPRO": 3.934
+    },
+    {
+      "month": "1921-02",
+      "INDPRO": 3.855
+    },
+    {
+      "month": "1921-03",
+      "INDPRO": 3.748
+    },
+    {
+      "month": "1921-04",
+      "INDPRO": 3.748
+    },
+    {
+      "month": "1921-05",
+      "INDPRO": 3.855
+    },
+    {
+      "month": "1921-06",
+      "INDPRO": 3.828
+    },
+    {
+      "month": "1921-07",
+      "INDPRO": 3.801
+    },
+    {
+      "month": "1921-08",
+      "INDPRO": 3.934
+    },
+    {
+      "month": "1921-09",
+      "INDPRO": 3.961
+    },
+    {
+      "month": "1921-10",
+      "INDPRO": 4.2
+    },
+    {
+      "month": "1921-11",
+      "INDPRO": 4.147
+    },
+    {
+      "month": "1921-12",
+      "INDPRO": 4.12
+    },
+    {
+      "month": "1922-01",
+      "INDPRO": 4.28
+    },
+    {
+      "month": "1922-02",
+      "INDPRO": 4.466
+    },
+    {
+      "month": "1922-03",
+      "INDPRO": 4.705
+    },
+    {
+      "month": "1922-04",
+      "INDPRO": 4.546
+    },
+    {
+      "month": "1922-05",
+      "INDPRO": 4.785
+    },
+    {
+      "month": "1922-06",
+      "INDPRO": 5.024
+    },
+    {
+      "month": "1922-07",
+      "INDPRO": 5.024
+    },
+    {
+      "month": "1922-08",
+      "INDPRO": 4.918
+    },
+    {
+      "month": "1922-09",
+      "INDPRO": 5.184
+    },
+    {
+      "month": "1922-10",
+      "INDPRO": 5.476
+    },
+    {
+      "month": "1922-11",
+      "INDPRO": 5.715
+    },
+    {
+      "month": "1922-12",
+      "INDPRO": 5.875
+    },
+    {
+      "month": "1923-01",
+      "INDPRO": 5.742
+    },
+    {
+      "month": "1923-02",
+      "INDPRO": 5.822
+    },
+    {
+      "month": "1923-03",
+      "INDPRO": 6.008
+    },
+    {
+      "month": "1923-04",
+      "INDPRO": 6.141
+    },
+    {
+      "month": "1923-05",
+      "INDPRO": 6.22
+    },
+    {
+      "month": "1923-06",
+      "INDPRO": 6.167
+    },
+    {
+      "month": "1923-07",
+      "INDPRO": 6.114
+    },
+    {
+      "month": "1923-08",
+      "INDPRO": 6.008
+    },
+    {
+      "month": "1923-09",
+      "INDPRO": 5.875
+    },
+    {
+      "month": "1923-10",
+      "INDPRO": 5.848
+    },
+    {
+      "month": "1923-11",
+      "INDPRO": 5.848
+    },
+    {
+      "month": "1923-12",
+      "INDPRO": 5.715
+    },
+    {
+      "month": "1924-01",
+      "INDPRO": 5.848
+    },
+    {
+      "month": "1924-02",
+      "INDPRO": 5.955
+    },
+    {
+      "month": "1924-03",
+      "INDPRO": 5.848
+    },
+    {
+      "month": "1924-04",
+      "INDPRO": 5.662
+    },
+    {
+      "month": "1924-05",
+      "INDPRO": 5.423
+    },
+    {
+      "month": "1924-06",
+      "INDPRO": 5.184
+    },
+    {
+      "month": "1924-07",
+      "INDPRO": 5.104
+    },
+    {
+      "month": "1924-08",
+      "INDPRO": 5.29
+    },
+    {
+      "month": "1924-09",
+      "INDPRO": 5.476
+    },
+    {
+      "month": "1924-10",
+      "INDPRO": 5.609
+    },
+    {
+      "month": "1924-11",
+      "INDPRO": 5.715
+    },
+    {
+      "month": "1924-12",
+      "INDPRO": 5.875
+    },
+    {
+      "month": "1925-01",
+      "INDPRO": 6.061
+    },
+    {
+      "month": "1925-02",
+      "INDPRO": 6.061
+    },
+    {
+      "month": "1925-03",
+      "INDPRO": 6.061
+    },
+    {
+      "month": "1925-04",
+      "INDPRO": 6.114
+    },
+    {
+      "month": "1925-05",
+      "INDPRO": 6.088
+    },
+    {
+      "month": "1925-06",
+      "INDPRO": 6.034
+    },
+    {
+      "month": "1925-07",
+      "INDPRO": 6.194
+    },
+    {
+      "month": "1925-08",
+      "INDPRO": 6.088
+    },
+    {
+      "month": "1925-09",
+      "INDPRO": 6.008
+    },
+    {
+      "month": "1925-10",
+      "INDPRO": 6.247
+    },
+    {
+      "month": "1925-11",
+      "INDPRO": 6.38
+    },
+    {
+      "month": "1925-12",
+      "INDPRO": 6.46
+    },
+    {
+      "month": "1926-01",
+      "INDPRO": 6.353
+    },
+    {
+      "month": "1926-02",
+      "INDPRO": 6.353
+    },
+    {
+      "month": "1926-03",
+      "INDPRO": 6.433
+    },
+    {
+      "month": "1926-04",
+      "INDPRO": 6.433
+    },
+    {
+      "month": "1926-05",
+      "INDPRO": 6.38
+    },
+    {
+      "month": "1926-06",
+      "INDPRO": 6.46
+    },
+    {
+      "month": "1926-07",
+      "INDPRO": 6.486
+    },
+    {
+      "month": "1926-08",
+      "INDPRO": 6.566
+    },
+    {
+      "month": "1926-09",
+      "INDPRO": 6.672
+    },
+    {
+      "month": "1926-10",
+      "INDPRO": 6.672
+    },
+    {
+      "month": "1926-11",
+      "INDPRO": 6.646
+    },
+    {
+      "month": "1926-12",
+      "INDPRO": 6.619
+    },
+    {
+      "month": "1927-01",
+      "INDPRO": 6.593
+    },
+    {
+      "month": "1927-02",
+      "INDPRO": 6.646
+    },
+    {
+      "month": "1927-03",
+      "INDPRO": 6.725
+    },
+    {
+      "month": "1927-04",
+      "INDPRO": 6.566
+    },
+    {
+      "month": "1927-05",
+      "INDPRO": 6.619
+    },
+    {
+      "month": "1927-06",
+      "INDPRO": 6.593
+    },
+    {
+      "month": "1927-07",
+      "INDPRO": 6.513
+    },
+    {
+      "month": "1927-08",
+      "INDPRO": 6.513
+    },
+    {
+      "month": "1927-09",
+      "INDPRO": 6.407
+    },
+    {
+      "month": "1927-10",
+      "INDPRO": 6.274
+    },
+    {
+      "month": "1927-11",
+      "INDPRO": 6.274
+    },
+    {
+      "month": "1927-12",
+      "INDPRO": 6.3
+    },
+    {
+      "month": "1928-01",
+      "INDPRO": 6.433
+    },
+    {
+      "month": "1928-02",
+      "INDPRO": 6.486
+    },
+    {
+      "month": "1928-03",
+      "INDPRO": 6.539
+    },
+    {
+      "month": "1928-04",
+      "INDPRO": 6.513
+    },
+    {
+      "month": "1928-05",
+      "INDPRO": 6.593
+    },
+    {
+      "month": "1928-06",
+      "INDPRO": 6.646
+    },
+    {
+      "month": "1928-07",
+      "INDPRO": 6.725
+    },
+    {
+      "month": "1928-08",
+      "INDPRO": 6.858
+    },
+    {
+      "month": "1928-09",
+      "INDPRO": 6.912
+    },
+    {
+      "month": "1928-10",
+      "INDPRO": 7.044
+    },
+    {
+      "month": "1928-11",
+      "INDPRO": 7.177
+    },
+    {
+      "month": "1928-12",
+      "INDPRO": 7.31
+    },
+    {
+      "month": "1929-01",
+      "INDPRO": 7.417
+    },
+    {
+      "month": "1929-02",
+      "INDPRO": 7.39
+    },
+    {
+      "month": "1929-03",
+      "INDPRO": 7.417
+    },
+    {
+      "month": "1929-04",
+      "INDPRO": 7.55
+    },
+    {
+      "month": "1929-05",
+      "INDPRO": 7.682
+    },
+    {
+      "month": "1929-06",
+      "INDPRO": 7.736
+    },
+    {
+      "month": "1929-07",
+      "INDPRO": 7.842
+    },
+    {
+      "month": "1929-08",
+      "INDPRO": 7.762
+    },
+    {
+      "month": "1929-09",
+      "INDPRO": 7.709
+    },
+    {
+      "month": "1929-10",
+      "INDPRO": 7.576
+    },
+    {
+      "month": "1929-11",
+      "INDPRO": 7.204
+    },
+    {
+      "month": "1929-12",
+      "INDPRO": 6.885
+    },
+    {
+      "month": "1930-01",
+      "INDPRO": 6.885
+    },
+    {
+      "month": "1930-02",
+      "INDPRO": 6.858
+    },
+    {
+      "month": "1930-03",
+      "INDPRO": 6.752
+    },
+    {
+      "month": "1930-04",
+      "INDPRO": 6.699
+    },
+    {
+      "month": "1930-05",
+      "INDPRO": 6.593
+    },
+    {
+      "month": "1930-06",
+      "INDPRO": 6.407
+    },
+    {
+      "month": "1930-07",
+      "INDPRO": 6.114
+    },
+    {
+      "month": "1930-08",
+      "INDPRO": 5.981
+    },
+    {
+      "month": "1930-09",
+      "INDPRO": 5.875
+    },
+    {
+      "month": "1930-10",
+      "INDPRO": 5.715
+    },
+    {
+      "month": "1930-11",
+      "INDPRO": 5.582
+    },
+    {
+      "month": "1930-12",
+      "INDPRO": 5.45
+    },
+    {
+      "month": "1931-01",
+      "INDPRO": 5.423
+    },
+    {
+      "month": "1931-02",
+      "INDPRO": 5.45
+    },
+    {
+      "month": "1931-03",
+      "INDPRO": 5.556
+    },
+    {
+      "month": "1931-04",
+      "INDPRO": 5.582
+    },
+    {
+      "month": "1931-05",
+      "INDPRO": 5.503
+    },
+    {
+      "month": "1931-06",
+      "INDPRO": 5.37
+    },
+    {
+      "month": "1931-07",
+      "INDPRO": 5.29
+    },
+    {
+      "month": "1931-08",
+      "INDPRO": 5.104
+    },
+    {
+      "month": "1931-09",
+      "INDPRO": 4.865
+    },
+    {
+      "month": "1931-10",
+      "INDPRO": 4.679
+    },
+    {
+      "month": "1931-11",
+      "INDPRO": 4.625
+    },
+    {
+      "month": "1931-12",
+      "INDPRO": 4.599
+    },
+    {
+      "month": "1932-01",
+      "INDPRO": 4.466
+    },
+    {
+      "month": "1932-02",
+      "INDPRO": 4.36
+    },
+    {
+      "month": "1932-03",
+      "INDPRO": 4.306
+    },
+    {
+      "month": "1932-04",
+      "INDPRO": 4.014
+    },
+    {
+      "month": "1932-05",
+      "INDPRO": 3.881
+    },
+    {
+      "month": "1932-06",
+      "INDPRO": 3.748
+    },
+    {
+      "month": "1932-07",
+      "INDPRO": 3.642
+    },
+    {
+      "month": "1932-08",
+      "INDPRO": 3.748
+    },
+    {
+      "month": "1932-09",
+      "INDPRO": 3.987
+    },
+    {
+      "month": "1932-10",
+      "INDPRO": 4.12
+    },
+    {
+      "month": "1932-11",
+      "INDPRO": 4.12
+    },
+    {
+      "month": "1932-12",
+      "INDPRO": 4.041
+    },
+    {
+      "month": "1933-01",
+      "INDPRO": 3.961
+    },
+    {
+      "month": "1933-02",
+      "INDPRO": 3.987
+    },
+    {
+      "month": "1933-03",
+      "INDPRO": 3.748
+    },
+    {
+      "month": "1933-04",
+      "INDPRO": 4.014
+    },
+    {
+      "month": "1933-05",
+      "INDPRO": 4.679
+    },
+    {
+      "month": "1933-06",
+      "INDPRO": 5.396
+    },
+    {
+      "month": "1933-07",
+      "INDPRO": 5.901
+    },
+    {
+      "month": "1933-08",
+      "INDPRO": 5.662
+    },
+    {
+      "month": "1933-09",
+      "INDPRO": 5.343
+    },
+    {
+      "month": "1933-10",
+      "INDPRO": 5.077
+    },
+    {
+      "month": "1933-11",
+      "INDPRO": 4.785
+    },
+    {
+      "month": "1933-12",
+      "INDPRO": 4.812
+    },
+    {
+      "month": "1934-01",
+      "INDPRO": 4.971
+    },
+    {
+      "month": "1934-02",
+      "INDPRO": 5.21
+    },
+    {
+      "month": "1934-03",
+      "INDPRO": 5.45
+    },
+    {
+      "month": "1934-04",
+      "INDPRO": 5.45
+    },
+    {
+      "month": "1934-05",
+      "INDPRO": 5.556
+    },
+    {
+      "month": "1934-06",
+      "INDPRO": 5.45
+    },
+    {
+      "month": "1934-07",
+      "INDPRO": 5.077
+    },
+    {
+      "month": "1934-08",
+      "INDPRO": 5.024
+    },
+    {
+      "month": "1934-09",
+      "INDPRO": 4.732
+    },
+    {
+      "month": "1934-10",
+      "INDPRO": 4.944
+    },
+    {
+      "month": "1934-11",
+      "INDPRO": 4.998
+    },
+    {
+      "month": "1934-12",
+      "INDPRO": 5.317
+    },
+    {
+      "month": "1935-01",
+      "INDPRO": 5.742
+    },
+    {
+      "month": "1935-02",
+      "INDPRO": 5.848
+    },
+    {
+      "month": "1935-03",
+      "INDPRO": 5.822
+    },
+    {
+      "month": "1935-04",
+      "INDPRO": 5.715
+    },
+    {
+      "month": "1935-05",
+      "INDPRO": 5.715
+    },
+    {
+      "month": "1935-06",
+      "INDPRO": 5.795
+    },
+    {
+      "month": "1935-07",
+      "INDPRO": 5.795
+    },
+    {
+      "month": "1935-08",
+      "INDPRO": 6.008
+    },
+    {
+      "month": "1935-09",
+      "INDPRO": 6.167
+    },
+    {
+      "month": "1935-10",
+      "INDPRO": 6.353
+    },
+    {
+      "month": "1935-11",
+      "INDPRO": 6.486
+    },
+    {
+      "month": "1935-12",
+      "INDPRO": 6.566
+    },
+    {
+      "month": "1936-01",
+      "INDPRO": 6.46
+    },
+    {
+      "month": "1936-02",
+      "INDPRO": 6.3
+    },
+    {
+      "month": "1936-03",
+      "INDPRO": 6.38
+    },
+    {
+      "month": "1936-04",
+      "INDPRO": 6.779
+    },
+    {
+      "month": "1936-05",
+      "INDPRO": 6.912
+    },
+    {
+      "month": "1936-06",
+      "INDPRO": 7.044
+    },
+    {
+      "month": "1936-07",
+      "INDPRO": 7.177
+    },
+    {
+      "month": "1936-08",
+      "INDPRO": 7.284
+    },
+    {
+      "month": "1936-09",
+      "INDPRO": 7.417
+    },
+    {
+      "month": "1936-10",
+      "INDPRO": 7.523
+    },
+    {
+      "month": "1936-11",
+      "INDPRO": 7.736
+    },
+    {
+      "month": "1936-12",
+      "INDPRO": 7.975
+    },
+    {
+      "month": "1937-01",
+      "INDPRO": 7.948
+    },
+    {
+      "month": "1937-02",
+      "INDPRO": 8.055
+    },
+    {
+      "month": "1937-03",
+      "INDPRO": 8.241
+    },
+    {
+      "month": "1937-04",
+      "INDPRO": 8.241
+    },
+    {
+      "month": "1937-05",
+      "INDPRO": 8.267
+    },
+    {
+      "month": "1937-06",
+      "INDPRO": 8.161
+    },
+    {
+      "month": "1937-07",
+      "INDPRO": 8.214
+    },
+    {
+      "month": "1937-08",
+      "INDPRO": 8.161
+    },
+    {
+      "month": "1937-09",
+      "INDPRO": 7.895
+    },
+    {
+      "month": "1937-10",
+      "INDPRO": 7.31
+    },
+    {
+      "month": "1937-11",
+      "INDPRO": 6.593
+    },
+    {
+      "month": "1937-12",
+      "INDPRO": 6.008
+    },
+    {
+      "month": "1938-01",
+      "INDPRO": 5.875
+    },
+    {
+      "month": "1938-02",
+      "INDPRO": 5.822
+    },
+    {
+      "month": "1938-03",
+      "INDPRO": 5.822
+    },
+    {
+      "month": "1938-04",
+      "INDPRO": 5.715
+    },
+    {
+      "month": "1938-05",
+      "INDPRO": 5.582
+    },
+    {
+      "month": "1938-06",
+      "INDPRO": 5.636
+    },
+    {
+      "month": "1938-07",
+      "INDPRO": 5.955
+    },
+    {
+      "month": "1938-08",
+      "INDPRO": 6.274
+    },
+    {
+      "month": "1938-09",
+      "INDPRO": 6.46
+    },
+    {
+      "month": "1938-10",
+      "INDPRO": 6.619
+    },
+    {
+      "month": "1938-11",
+      "INDPRO": 6.885
+    },
+    {
+      "month": "1938-12",
+      "INDPRO": 6.965
+    },
+    {
+      "month": "1939-01",
+      "INDPRO": 6.965
+    },
+    {
+      "month": "1939-02",
+      "INDPRO": 7.018
+    },
+    {
+      "month": "1939-03",
+      "INDPRO": 7.044
+    },
+    {
+      "month": "1939-04",
+      "INDPRO": 7.018
+    },
+    {
+      "month": "1939-05",
+      "INDPRO": 6.991
+    },
+    {
+      "month": "1939-06",
+      "INDPRO": 7.151
+    },
+    {
+      "month": "1939-07",
+      "INDPRO": 7.363
+    },
+    {
+      "month": "1939-08",
+      "INDPRO": 7.47
+    },
+    {
+      "month": "1939-09",
+      "INDPRO": 7.922
+    },
+    {
+      "month": "1939-10",
+      "INDPRO": 8.32
+    },
+    {
+      "month": "1939-11",
+      "INDPRO": 8.533
+    },
+    {
+      "month": "1939-12",
+      "INDPRO": 8.533
+    },
+    {
+      "month": "1940-01",
+      "INDPRO": 8.427
+    },
+    {
+      "month": "1940-02",
+      "INDPRO": 8.161
+    },
+    {
+      "month": "1940-03",
+      "INDPRO": 7.975
+    },
+    {
+      "month": "1940-04",
+      "INDPRO": 8.134
+    },
+    {
+      "month": "1940-05",
+      "INDPRO": 8.374
+    },
+    {
+      "month": "1940-06",
+      "INDPRO": 8.639
+    },
+    {
+      "month": "1940-07",
+      "INDPRO": 8.746
+    },
+    {
+      "month": "1940-08",
+      "INDPRO": 8.799
+    },
+    {
+      "month": "1940-09",
+      "INDPRO": 8.985
+    },
+    {
+      "month": "1940-10",
+      "INDPRO": 9.118
+    },
+    {
+      "month": "1940-11",
+      "INDPRO": 9.331
+    },
+    {
+      "month": "1940-12",
+      "INDPRO": 9.65
+    },
+    {
+      "month": "1941-01",
+      "INDPRO": 9.889
+    },
+    {
+      "month": "1941-02",
+      "INDPRO": 10.181
+    },
+    {
+      "month": "1941-03",
+      "INDPRO": 10.5
+    },
+    {
+      "month": "1941-04",
+      "INDPRO": 10.527
+    },
+    {
+      "month": "1941-05",
+      "INDPRO": 11.005
+    },
+    {
+      "month": "1941-06",
+      "INDPRO": 11.085
+    },
+    {
+      "month": "1941-07",
+      "INDPRO": 11.218
+    },
+    {
+      "month": "1941-08",
+      "INDPRO": 11.351
+    },
+    {
+      "month": "1941-09",
+      "INDPRO": 11.351
+    },
+    {
+      "month": "1941-10",
+      "INDPRO": 11.457
+    },
+    {
+      "month": "1941-11",
+      "INDPRO": 11.51
+    },
+    {
+      "month": "1941-12",
+      "INDPRO": 11.696
+    },
+    {
+      "month": "1942-01",
+      "INDPRO": 11.936
+    },
+    {
+      "month": "1942-02",
+      "INDPRO": 12.148
+    },
+    {
+      "month": "1942-03",
+      "INDPRO": 12.281
+    },
+    {
+      "month": "1942-04",
+      "INDPRO": 11.936
+    },
+    {
+      "month": "1942-05",
+      "INDPRO": 11.962
+    },
+    {
+      "month": "1942-06",
+      "INDPRO": 11.989
+    },
+    {
+      "month": "1942-07",
+      "INDPRO": 12.281
+    },
+    {
+      "month": "1942-08",
+      "INDPRO": 12.653
+    },
+    {
+      "month": "1942-09",
+      "INDPRO": 12.946
+    },
+    {
+      "month": "1942-10",
+      "INDPRO": 13.371
+    },
+    {
+      "month": "1942-11",
+      "INDPRO": 13.69
+    },
+    {
+      "month": "1942-12",
+      "INDPRO": 14.009
+    },
+    {
+      "month": "1943-01",
+      "INDPRO": 14.142
+    },
+    {
+      "month": "1943-02",
+      "INDPRO": 14.514
+    },
+    {
+      "month": "1943-03",
+      "INDPRO": 14.621
+    },
+    {
+      "month": "1943-04",
+      "INDPRO": 14.807
+    },
+    {
+      "month": "1943-05",
+      "INDPRO": 14.913
+    },
+    {
+      "month": "1943-06",
+      "INDPRO": 14.833
+    },
+    {
+      "month": "1943-07",
+      "INDPRO": 15.285
+    },
+    {
+      "month": "1943-08",
+      "INDPRO": 15.604
+    },
+    {
+      "month": "1943-09",
+      "INDPRO": 16.003
+    },
+    {
+      "month": "1943-10",
+      "INDPRO": 16.242
+    },
+    {
+      "month": "1943-11",
+      "INDPRO": 16.455
+    },
+    {
+      "month": "1943-12",
+      "INDPRO": 16.242
+    },
+    {
+      "month": "1944-01",
+      "INDPRO": 16.428
+    },
+    {
+      "month": "1944-02",
+      "INDPRO": 16.561
+    },
+    {
+      "month": "1944-03",
+      "INDPRO": 16.535
+    },
+    {
+      "month": "1944-04",
+      "INDPRO": 16.535
+    },
+    {
+      "month": "1944-05",
+      "INDPRO": 16.428
+    },
+    {
+      "month": "1944-06",
+      "INDPRO": 16.375
+    },
+    {
+      "month": "1944-07",
+      "INDPRO": 16.348
+    },
+    {
+      "month": "1944-08",
+      "INDPRO": 16.561
+    },
+    {
+      "month": "1944-09",
+      "INDPRO": 16.455
+    },
+    {
+      "month": "1944-10",
+      "INDPRO": 16.508
+    },
+    {
+      "month": "1944-11",
+      "INDPRO": 16.375
+    },
+    {
+      "month": "1944-12",
+      "INDPRO": 16.322
+    },
+    {
+      "month": "1945-01",
+      "INDPRO": 16.162
+    },
+    {
+      "month": "1945-02",
+      "INDPRO": 16.109
+    },
+    {
+      "month": "1945-03",
+      "INDPRO": 16.003
+    },
+    {
+      "month": "1945-04",
+      "INDPRO": 15.71
+    },
+    {
+      "month": "1945-05",
+      "INDPRO": 15.285
+    },
+    {
+      "month": "1945-06",
+      "INDPRO": 14.94
+    },
+    {
+      "month": "1945-07",
+      "INDPRO": 14.594
+    },
+    {
+      "month": "1945-08",
+      "INDPRO": 13.079
+    },
+    {
+      "month": "1945-09",
+      "INDPRO": 11.909
+    },
+    {
+      "month": "1945-10",
+      "INDPRO": 11.431
+    },
+    {
+      "month": "1945-11",
+      "INDPRO": 11.856
+    },
+    {
+      "month": "1945-12",
+      "INDPRO": 11.909
+    },
+    {
+      "month": "1946-01",
+      "INDPRO": 11.245
+    },
+    {
+      "month": "1946-02",
+      "INDPRO": 10.686
+    },
+    {
+      "month": "1946-03",
+      "INDPRO": 11.803
+    },
+    {
+      "month": "1946-04",
+      "INDPRO": 11.59
+    },
+    {
+      "month": "1946-05",
+      "INDPRO": 11.165
+    },
+    {
+      "month": "1946-06",
+      "INDPRO": 11.856
+    },
+    {
+      "month": "1946-07",
+      "INDPRO": 12.255
+    },
+    {
+      "month": "1946-08",
+      "INDPRO": 12.707
+    },
+    {
+      "month": "1946-09",
+      "INDPRO": 12.946
+    },
+    {
+      "month": "1946-10",
+      "INDPRO": 13.185
+    },
+    {
+      "month": "1946-11",
+      "INDPRO": 13.265
+    },
+    {
+      "month": "1946-12",
+      "INDPRO": 13.345
+    },
+    {
+      "month": "1947-01",
+      "INDPRO": 13.504
+    },
+    {
+      "month": "1947-02",
+      "INDPRO": 13.584
+    },
+    {
+      "month": "1947-03",
+      "INDPRO": 13.664
+    },
+    {
+      "month": "1947-04",
+      "INDPRO": 13.557
+    },
+    {
+      "month": "1947-05",
+      "INDPRO": 13.61
+    },
+    {
+      "month": "1947-06",
+      "INDPRO": 13.61
+    },
+    {
+      "month": "1947-07",
+      "INDPRO": 13.531
+    },
+    {
+      "month": "1947-08",
+      "INDPRO": 13.61
+    },
+    {
+      "month": "1947-09",
+      "INDPRO": 13.717
+    },
+    {
+      "month": "1947-10",
+      "INDPRO": 13.85
+    },
+    {
+      "month": "1947-11",
+      "INDPRO": 14.036
+    },
+    {
+      "month": "1947-12",
+      "INDPRO": 14.089
+    },
+    {
+      "month": "1948-01",
+      "INDPRO": 14.169
+    },
+    {
+      "month": "1948-02",
+      "INDPRO": 14.195
+    },
+    {
+      "month": "1948-03",
+      "INDPRO": 14.036
+    },
+    {
+      "month": "1948-04",
+      "INDPRO": 14.062
+    },
+    {
+      "month": "1948-05",
+      "INDPRO": 14.302
+    },
+    {
+      "month": "1948-06",
+      "INDPRO": 14.488
+    },
+    {
+      "month": "1948-07",
+      "INDPRO": 14.488
+    },
+    {
+      "month": "1948-08",
+      "INDPRO": 14.435
+    },
+    {
+      "month": "1948-09",
+      "INDPRO": 14.328
+    },
+    {
+      "month": "1948-10",
+      "INDPRO": 14.435
+    },
+    {
+      "month": "1948-11",
+      "INDPRO": 14.248
+    },
+    {
+      "month": "1948-12",
+      "INDPRO": 14.116
+    },
+    {
+      "month": "1949-01",
+      "INDPRO": 13.983
+    },
+    {
+      "month": "1949-02",
+      "INDPRO": 13.85
+    },
+    {
+      "month": "1949-03",
+      "INDPRO": 13.584
+    },
+    {
+      "month": "1949-04",
+      "INDPRO": 13.504
+    },
+    {
+      "month": "1949-05",
+      "INDPRO": 13.318
+    },
+    {
+      "month": "1949-06",
+      "INDPRO": 13.291
+    },
+    {
+      "month": "1949-07",
+      "INDPRO": 13.265
+    },
+    {
+      "month": "1949-08",
+      "INDPRO": 13.398
+    },
+    {
+      "month": "1949-09",
+      "INDPRO": 13.531
+    },
+    {
+      "month": "1949-10",
+      "INDPRO": 13.026
+    },
+    {
+      "month": "1949-11",
+      "INDPRO": 13.371
+    },
+    {
+      "month": "1949-12",
+      "INDPRO": 13.61
+    },
+    {
+      "month": "1950-01",
+      "INDPRO": 13.85
+    },
+    {
+      "month": "1950-02",
+      "INDPRO": 13.903
+    },
+    {
+      "month": "1950-03",
+      "INDPRO": 14.355
+    },
+    {
+      "month": "1950-04",
+      "INDPRO": 14.833
+    },
+    {
+      "month": "1950-05",
+      "INDPRO": 15.179
+    },
+    {
+      "month": "1950-06",
+      "INDPRO": 15.631
+    },
+    {
+      "month": "1950-07",
+      "INDPRO": 16.136
+    },
+    {
+      "month": "1950-08",
+      "INDPRO": 16.641
+    },
+    {
+      "month": "1950-09",
+      "INDPRO": 16.535
+    },
+    {
+      "month": "1950-10",
+      "INDPRO": 16.641
+    },
+    {
+      "month": "1950-11",
+      "INDPRO": 16.614
+    },
+    {
+      "month": "1950-12",
+      "INDPRO": 16.907
+    },
+    {
+      "month": "1951-01",
+      "INDPRO": 16.96
+    },
+    {
+      "month": "1951-02",
+      "INDPRO": 17.066
+    },
+    {
+      "month": "1951-03",
+      "INDPRO": 17.146
+    },
+    {
+      "month": "1951-04",
+      "INDPRO": 17.173
+    },
+    {
+      "month": "1951-05",
+      "INDPRO": 17.119
+    },
+    {
+      "month": "1951-06",
+      "INDPRO": 17.04
+    },
+    {
+      "month": "1951-07",
+      "INDPRO": 16.774
+    },
+    {
+      "month": "1951-08",
+      "INDPRO": 16.614
+    },
+    {
+      "month": "1951-09",
+      "INDPRO": 16.721
+    },
+    {
+      "month": "1951-10",
+      "INDPRO": 16.694
+    },
+    {
+      "month": "1951-11",
+      "INDPRO": 16.827
+    },
+    {
+      "month": "1951-12",
+      "INDPRO": 16.933
+    },
+    {
+      "month": "1952-01",
+      "INDPRO": 17.119
+    },
+    {
+      "month": "1952-02",
+      "INDPRO": 17.226
+    },
+    {
+      "month": "1952-03",
+      "INDPRO": 17.279
+    },
+    {
+      "month": "1952-04",
+      "INDPRO": 17.119
+    },
+    {
+      "month": "1952-05",
+      "INDPRO": 16.96
+    },
+    {
+      "month": "1952-06",
+      "INDPRO": 16.8
+    },
+    {
+      "month": "1952-07",
+      "INDPRO": 16.535
+    },
+    {
+      "month": "1952-08",
+      "INDPRO": 17.598
+    },
+    {
+      "month": "1952-09",
+      "INDPRO": 18.236
+    },
+    {
+      "month": "1952-10",
+      "INDPRO": 18.422
+    },
+    {
+      "month": "1952-11",
+      "UMCSENT": 86.2,
+      "INDPRO": 18.794
+    },
+    {
+      "month": "1952-12",
+      "UMCSENT": 0,
+      "INDPRO": 18.9
+    },
+    {
+      "month": "1953-01",
+      "UMCSENT": 0,
+      "INDPRO": 18.954
+    },
+    {
+      "month": "1953-02",
+      "UMCSENT": 90.7,
+      "INDPRO": 19.06
+    },
+    {
+      "month": "1953-03",
+      "UMCSENT": 0,
+      "INDPRO": 19.219
+    },
+    {
+      "month": "1953-04",
+      "UMCSENT": 0,
+      "INDPRO": 19.299
+    },
+    {
+      "month": "1953-05",
+      "UMCSENT": 0,
+      "INDPRO": 19.405
+    },
+    {
+      "month": "1953-06",
+      "UMCSENT": 0,
+      "INDPRO": 19.326
+    },
+    {
+      "month": "1953-07",
+      "UMCSENT": 0,
+      "INDPRO": 19.565
+    },
+    {
+      "month": "1953-08",
+      "UMCSENT": 80.8,
+      "INDPRO": 19.459
+    },
+    {
+      "month": "1953-09",
+      "UMCSENT": 0,
+      "INDPRO": 19.06
+    },
+    {
+      "month": "1953-10",
+      "UMCSENT": 0,
+      "INDPRO": 18.9
+    },
+    {
+      "month": "1953-11",
+      "UMCSENT": 80.7,
+      "INDPRO": 18.449
+    },
+    {
+      "month": "1953-12",
+      "UMCSENT": 0,
+      "INDPRO": 17.997
+    },
+    {
+      "month": "1954-01",
+      "UMCSENT": 0,
+      "INDPRO": 17.864
+    },
+    {
+      "month": "1954-02",
+      "UMCSENT": 82,
+      "INDPRO": 17.917
+    },
+    {
+      "month": "1954-03",
+      "UMCSENT": 0,
+      "INDPRO": 17.811
+    },
+    {
+      "month": "1954-04",
+      "UMCSENT": 0,
+      "INDPRO": 17.704
+    },
+    {
+      "month": "1954-05",
+      "UMCSENT": 82.9,
+      "INDPRO": 17.811
+    },
+    {
+      "month": "1954-06",
+      "UMCSENT": 0,
+      "INDPRO": 17.864
+    },
+    {
+      "month": "1954-07",
+      "UMCSENT": 0,
+      "INDPRO": 17.89
+    },
+    {
+      "month": "1954-08",
+      "UMCSENT": 0,
+      "INDPRO": 17.864
+    },
+    {
+      "month": "1954-09",
+      "UMCSENT": 0,
+      "INDPRO": 17.89
+    },
+    {
+      "month": "1954-10",
+      "UMCSENT": 0,
+      "INDPRO": 18.103
+    },
+    {
+      "month": "1954-11",
+      "UMCSENT": 87,
+      "INDPRO": 18.395
+    },
+    {
+      "month": "1954-12",
+      "UMCSENT": 0,
+      "INDPRO": 18.635
+    },
+    {
+      "month": "1955-01",
+      "UMCSENT": 0,
+      "INDPRO": 19.06
+    },
+    {
+      "month": "1955-02",
+      "UMCSENT": 95.9,
+      "INDPRO": 19.299
+    },
+    {
+      "month": "1955-03",
+      "UMCSENT": 0,
+      "INDPRO": 19.751
+    },
+    {
+      "month": "1955-04",
+      "UMCSENT": 0,
+      "INDPRO": 19.99
+    },
+    {
+      "month": "1955-05",
+      "UMCSENT": 99.1,
+      "INDPRO": 20.309
+    },
+    {
+      "month": "1955-06",
+      "UMCSENT": 0,
+      "INDPRO": 20.336
+    },
+    {
+      "month": "1955-07",
+      "UMCSENT": 0,
+      "INDPRO": 20.495
+    },
+    {
+      "month": "1955-08",
+      "UMCSENT": 0,
+      "INDPRO": 20.469
+    },
+    {
+      "month": "1955-09",
+      "UMCSENT": 0,
+      "INDPRO": 20.602
+    },
+    {
+      "month": "1955-10",
+      "UMCSENT": 0,
+      "INDPRO": 20.947
+    },
+    {
+      "month": "1955-11",
+      "UMCSENT": 99.7,
+      "INDPRO": 21
+    },
+    {
+      "month": "1955-12",
+      "UMCSENT": 0,
+      "INDPRO": 21.08
+    },
+    {
+      "month": "1956-01",
+      "UMCSENT": 0,
+      "INDPRO": 21.213
+    },
+    {
+      "month": "1956-02",
+      "UMCSENT": 0,
+      "INDPRO": 21.027
+    },
+    {
+      "month": "1956-03",
+      "UMCSENT": 0,
+      "INDPRO": 21.027
+    },
+    {
+      "month": "1956-04",
+      "UMCSENT": 0,
+      "INDPRO": 21.187
+    },
+    {
+      "month": "1956-05",
+      "UMCSENT": 98.2,
+      "INDPRO": 21
+    },
+    {
+      "month": "1956-06",
+      "UMCSENT": 0,
+      "INDPRO": 20.814
+    },
+    {
+      "month": "1956-07",
+      "UMCSENT": 0,
+      "INDPRO": 20.176
+    },
+    {
+      "month": "1956-08",
+      "UMCSENT": 99.9,
+      "INDPRO": 21
+    },
+    {
+      "month": "1956-09",
+      "UMCSENT": 0,
+      "INDPRO": 21.479
+    },
+    {
+      "month": "1956-10",
+      "UMCSENT": 0,
+      "INDPRO": 21.665
+    },
+    {
+      "month": "1956-11",
+      "UMCSENT": 100.2,
+      "INDPRO": 21.479
+    },
+    {
+      "month": "1956-12",
+      "UMCSENT": 0,
+      "INDPRO": 21.798
+    },
+    {
+      "month": "1957-01",
+      "UMCSENT": 0,
+      "INDPRO": 21.718
+    },
+    {
+      "month": "1957-02",
+      "UMCSENT": 0,
+      "INDPRO": 21.931
+    },
+    {
+      "month": "1957-03",
+      "UMCSENT": 0,
+      "INDPRO": 21.904
+    },
+    {
+      "month": "1957-04",
+      "UMCSENT": 0,
+      "INDPRO": 21.612
+    },
+    {
+      "month": "1957-05",
+      "UMCSENT": 92.9,
+      "INDPRO": 21.532
+    },
+    {
+      "month": "1957-06",
+      "UMCSENT": 0,
+      "INDPRO": 21.585
+    },
+    {
+      "month": "1957-07",
+      "UMCSENT": 0,
+      "INDPRO": 21.718
+    },
+    {
+      "month": "1957-08",
+      "UMCSENT": 0,
+      "INDPRO": 21.718
+    },
+    {
+      "month": "1957-09",
+      "UMCSENT": 0,
+      "INDPRO": 21.532
+    },
+    {
+      "month": "1957-10",
+      "UMCSENT": 0,
+      "INDPRO": 21.213
+    },
+    {
+      "month": "1957-11",
+      "UMCSENT": 83.7,
+      "INDPRO": 20.708
+    },
+    {
+      "month": "1957-12",
+      "UMCSENT": 0,
+      "INDPRO": 20.309
+    },
+    {
+      "month": "1958-01",
+      "UMCSENT": 0,
+      "INDPRO": 19.937
+    },
+    {
+      "month": "1958-02",
+      "UMCSENT": 78.5,
+      "INDPRO": 19.512
+    },
+    {
+      "month": "1958-03",
+      "UMCSENT": 0,
+      "INDPRO": 19.273
+    },
+    {
+      "month": "1958-04",
+      "UMCSENT": 0,
+      "INDPRO": 18.954
+    },
+    {
+      "month": "1958-05",
+      "UMCSENT": 80.9,
+      "INDPRO": 19.14
+    },
+    {
+      "month": "1958-06",
+      "UMCSENT": 0,
+      "INDPRO": 19.645
+    },
+    {
+      "month": "1958-07",
+      "UMCSENT": 0,
+      "INDPRO": 19.937
+    },
+    {
+      "month": "1958-08",
+      "UMCSENT": 0,
+      "INDPRO": 20.336
+    },
+    {
+      "month": "1958-09",
+      "UMCSENT": 0,
+      "INDPRO": 20.522
+    },
+    {
+      "month": "1958-10",
+      "UMCSENT": 0,
+      "INDPRO": 20.761
+    },
+    {
+      "month": "1958-11",
+      "UMCSENT": 90.8,
+      "INDPRO": 21.373
+    },
+    {
+      "month": "1958-12",
+      "UMCSENT": 0,
+      "INDPRO": 21.399
+    },
+    {
+      "month": "1959-01",
+      "UMCSENT": 0,
+      "INDPRO": 21.718
+    },
+    {
+      "month": "1959-02",
+      "UMCSENT": 0,
+      "INDPRO": 22.144
+    },
+    {
+      "month": "1959-03",
+      "UMCSENT": 0,
+      "INDPRO": 22.463
+    },
+    {
+      "month": "1959-04",
+      "UMCSENT": 0,
+      "INDPRO": 22.941
+    },
+    {
+      "month": "1959-05",
+      "UMCSENT": 95.3,
+      "INDPRO": 23.287
+    },
+    {
+      "month": "1959-06",
+      "UMCSENT": 0,
+      "INDPRO": 23.313
+    },
+    {
+      "month": "1959-07",
+      "UMCSENT": 0,
+      "INDPRO": 22.755
+    },
+    {
+      "month": "1959-08",
+      "UMCSENT": 0,
+      "INDPRO": 21.984
+    },
+    {
+      "month": "1959-09",
+      "UMCSENT": 0,
+      "INDPRO": 21.957
+    },
+    {
+      "month": "1959-10",
+      "UMCSENT": 0,
+      "INDPRO": 21.798
+    },
+    {
+      "month": "1959-11",
+      "UMCSENT": 93.8,
+      "INDPRO": 21.931
+    },
+    {
+      "month": "1959-12",
+      "UMCSENT": 0,
+      "INDPRO": 23.287
+    },
+    {
+      "month": "1960-01",
+      "UMCSENT": 0,
+      "INDPRO": 23.898
+    },
+    {
+      "month": "1960-02",
+      "UMCSENT": 100,
+      "INDPRO": 23.685
+    },
+    {
+      "month": "1960-03",
+      "UMCSENT": 0,
+      "INDPRO": 23.473
+    },
+    {
+      "month": "1960-04",
+      "UMCSENT": 0,
+      "INDPRO": 23.287
+    },
+    {
+      "month": "1960-05",
+      "UMCSENT": 93.3,
+      "INDPRO": 23.26
+    },
+    {
+      "month": "1960-06",
+      "UMCSENT": 0,
+      "INDPRO": 22.968
+    },
+    {
+      "month": "1960-07",
+      "UMCSENT": 0,
+      "INDPRO": 22.888
+    },
+    {
+      "month": "1960-08",
+      "UMCSENT": 97.2,
+      "INDPRO": 22.861
+    },
+    {
+      "month": "1960-09",
+      "UMCSENT": 0,
+      "INDPRO": 22.622
+    },
+    {
+      "month": "1960-10",
+      "UMCSENT": 0,
+      "INDPRO": 22.595
+    },
+    {
+      "month": "1960-11",
+      "UMCSENT": 90.1,
+      "INDPRO": 22.276
+    },
+    {
+      "month": "1960-12",
+      "UMCSENT": 0,
+      "INDPRO": 21.851
+    },
+    {
+      "month": "1961-01",
+      "UMCSENT": 0,
+      "INDPRO": 21.878
+    },
+    {
+      "month": "1961-02",
+      "UMCSENT": 91.6,
+      "INDPRO": 21.851
+    },
+    {
+      "month": "1961-03",
+      "UMCSENT": 0,
+      "INDPRO": 21.984
+    },
+    {
+      "month": "1961-04",
+      "UMCSENT": 0,
+      "INDPRO": 22.436
+    },
+    {
+      "month": "1961-05",
+      "UMCSENT": 92.5,
+      "INDPRO": 22.782
+    },
+    {
+      "month": "1961-06",
+      "UMCSENT": 0,
+      "INDPRO": 23.101
+    },
+    {
+      "month": "1961-07",
+      "UMCSENT": 0,
+      "INDPRO": 23.366
+    },
+    {
+      "month": "1961-08",
+      "UMCSENT": 99.2,
+      "INDPRO": 23.579
+    },
+    {
+      "month": "1961-09",
+      "UMCSENT": 0,
+      "INDPRO": 23.552
+    },
+    {
+      "month": "1961-10",
+      "UMCSENT": 0,
+      "INDPRO": 24.004
+    },
+    {
+      "month": "1961-11",
+      "UMCSENT": 93,
+      "INDPRO": 24.376
+    },
+    {
+      "month": "1961-12",
+      "UMCSENT": 0,
+      "INDPRO": 24.589
+    },
+    {
+      "month": "1962-01",
+      "UMCSENT": 0,
+      "INDPRO": 24.376
+    },
+    {
+      "month": "1962-02",
+      "UMCSENT": 99.9,
+      "INDPRO": 24.775
+    },
+    {
+      "month": "1962-03",
+      "UMCSENT": 0,
+      "INDPRO": 24.908
+    },
+    {
+      "month": "1962-04",
+      "UMCSENT": 0,
+      "INDPRO": 24.961
+    },
+    {
+      "month": "1962-05",
+      "UMCSENT": 95.4,
+      "INDPRO": 24.935
+    },
+    {
+      "month": "1962-06",
+      "UMCSENT": 0,
+      "INDPRO": 24.882
+    },
+    {
+      "month": "1962-07",
+      "UMCSENT": 0,
+      "INDPRO": 25.121
+    },
+    {
+      "month": "1962-08",
+      "UMCSENT": 91.6,
+      "INDPRO": 25.147
+    },
+    {
+      "month": "1962-09",
+      "UMCSENT": 0,
+      "INDPRO": 25.307
+    },
+    {
+      "month": "1962-10",
+      "UMCSENT": 0,
+      "INDPRO": 25.333
+    },
+    {
+      "month": "1962-11",
+      "UMCSENT": 95,
+      "INDPRO": 25.44
+    },
+    {
+      "month": "1962-12",
+      "UMCSENT": 0,
+      "INDPRO": 25.44
+    },
+    {
+      "month": "1963-01",
+      "UMCSENT": 0,
+      "INDPRO": 25.626
+    },
+    {
+      "month": "1963-02",
+      "UMCSENT": 98.4,
+      "INDPRO": 25.918
+    },
+    {
+      "month": "1963-03",
+      "UMCSENT": 0,
+      "INDPRO": 26.078
+    },
+    {
+      "month": "1963-04",
+      "UMCSENT": 0,
+      "INDPRO": 26.317
+    },
+    {
+      "month": "1963-05",
+      "UMCSENT": 91.7,
+      "INDPRO": 26.636
+    },
+    {
+      "month": "1963-06",
+      "UMCSENT": 0,
+      "INDPRO": 26.716
+    },
+    {
+      "month": "1963-07",
+      "UMCSENT": 0,
+      "INDPRO": 26.609
+    },
+    {
+      "month": "1963-08",
+      "UMCSENT": 96.4,
+      "INDPRO": 26.663
+    },
+    {
+      "month": "1963-09",
+      "UMCSENT": 0,
+      "INDPRO": 26.928
+    },
+    {
+      "month": "1963-10",
+      "UMCSENT": 0,
+      "INDPRO": 27.115
+    },
+    {
+      "month": "1963-11",
+      "UMCSENT": 94.4,
+      "INDPRO": 27.247
+    },
+    {
+      "month": "1963-12",
+      "UMCSENT": 0,
+      "INDPRO": 27.194
+    },
+    {
+      "month": "1964-01",
+      "UMCSENT": 0,
+      "INDPRO": 27.433
+    },
+    {
+      "month": "1964-02",
+      "UMCSENT": 99.5,
+      "INDPRO": 27.62
+    },
+    {
+      "month": "1964-03",
+      "UMCSENT": 0,
+      "INDPRO": 27.62
+    },
+    {
+      "month": "1964-04",
+      "UMCSENT": 0,
+      "INDPRO": 28.071
+    },
+    {
+      "month": "1964-05",
+      "UMCSENT": 98.5,
+      "INDPRO": 28.231
+    },
+    {
+      "month": "1964-06",
+      "UMCSENT": 0,
+      "INDPRO": 28.311
+    },
+    {
+      "month": "1964-07",
+      "UMCSENT": 0,
+      "INDPRO": 28.497
+    },
+    {
+      "month": "1964-08",
+      "UMCSENT": 100.6,
+      "INDPRO": 28.683
+    },
+    {
+      "month": "1964-09",
+      "UMCSENT": 0,
+      "INDPRO": 28.789
+    },
+    {
+      "month": "1964-10",
+      "UMCSENT": 0,
+      "INDPRO": 28.39
+    },
+    {
+      "month": "1964-11",
+      "UMCSENT": 99.9,
+      "INDPRO": 29.268
+    },
+    {
+      "month": "1964-12",
+      "UMCSENT": 0,
+      "INDPRO": 29.613
+    },
+    {
+      "month": "1965-01",
+      "UMCSENT": 0,
+      "INDPRO": 29.932
+    },
+    {
+      "month": "1965-02",
+      "UMCSENT": 102,
+      "INDPRO": 30.118
+    },
+    {
+      "month": "1965-03",
+      "UMCSENT": 0,
+      "INDPRO": 30.517
+    },
+    {
+      "month": "1965-04",
+      "UMCSENT": 0,
+      "INDPRO": 30.65
+    },
+    {
+      "month": "1965-05",
+      "UMCSENT": 105.4,
+      "INDPRO": 30.889
+    },
+    {
+      "month": "1965-06",
+      "UMCSENT": 0,
+      "INDPRO": 31.129
+    },
+    {
+      "month": "1965-07",
+      "UMCSENT": 0,
+      "INDPRO": 31.421
+    },
+    {
+      "month": "1965-08",
+      "UMCSENT": 103.4,
+      "INDPRO": 31.554
+    },
+    {
+      "month": "1965-09",
+      "UMCSENT": 0,
+      "INDPRO": 31.634
+    },
+    {
+      "month": "1965-10",
+      "UMCSENT": 0,
+      "INDPRO": 31.953
+    },
+    {
+      "month": "1965-11",
+      "UMCSENT": 102.9,
+      "INDPRO": 32.086
+    },
+    {
+      "month": "1965-12",
+      "UMCSENT": 0,
+      "INDPRO": 32.484
+    },
+    {
+      "month": "1966-01",
+      "UMCSENT": 0,
+      "INDPRO": 32.803
+    },
+    {
+      "month": "1966-02",
+      "UMCSENT": 100,
+      "INDPRO": 33.016
+    },
+    {
+      "month": "1966-03",
+      "UMCSENT": 0,
+      "INDPRO": 33.468
+    },
+    {
+      "month": "1966-04",
+      "UMCSENT": 0,
+      "INDPRO": 33.521
+    },
+    {
+      "month": "1966-05",
+      "UMCSENT": 95.7,
+      "INDPRO": 33.84
+    },
+    {
+      "month": "1966-06",
+      "UMCSENT": 0,
+      "INDPRO": 33.999
+    },
+    {
+      "month": "1966-07",
+      "UMCSENT": 0,
+      "INDPRO": 34.186
+    },
+    {
+      "month": "1966-08",
+      "UMCSENT": 91.2,
+      "INDPRO": 34.212
+    },
+    {
+      "month": "1966-09",
+      "UMCSENT": 0,
+      "INDPRO": 34.531
+    },
+    {
+      "month": "1966-10",
+      "UMCSENT": 0,
+      "INDPRO": 34.77
+    },
+    {
+      "month": "1966-11",
+      "UMCSENT": 88.3,
+      "INDPRO": 34.531
+    },
+    {
+      "month": "1966-12",
+      "UMCSENT": 0,
+      "INDPRO": 34.611
+    },
+    {
+      "month": "1967-01",
+      "UMCSENT": 0,
+      "INDPRO": 34.774
+    },
+    {
+      "month": "1967-02",
+      "UMCSENT": 94.1,
+      "INDPRO": 34.38
+    },
+    {
+      "month": "1967-03",
+      "UMCSENT": 0,
+      "INDPRO": 34.186
+    },
+    {
+      "month": "1967-04",
+      "UMCSENT": 0,
+      "INDPRO": 34.508
+    },
+    {
+      "month": "1967-05",
+      "UMCSENT": 95.9,
+      "INDPRO": 34.207
+    },
+    {
+      "month": "1967-06",
+      "UMCSENT": 0,
+      "INDPRO": 34.203
+    },
+    {
+      "month": "1967-07",
+      "UMCSENT": 0,
+      "INDPRO": 34.125
+    },
+    {
+      "month": "1967-08",
+      "UMCSENT": 97,
+      "INDPRO": 34.779
+    },
+    {
+      "month": "1967-09",
+      "UMCSENT": 0,
+      "INDPRO": 34.722
+    },
+    {
+      "month": "1967-10",
+      "UMCSENT": 0,
+      "INDPRO": 35.005
+    },
+    {
+      "month": "1967-11",
+      "UMCSENT": 92.9,
+      "INDPRO": 35.506
+    },
+    {
+      "month": "1967-12",
+      "UMCSENT": 0,
+      "INDPRO": 35.888
+    },
+    {
+      "month": "1968-01",
+      "UMCSENT": 0,
+      "INDPRO": 35.85
+    },
+    {
+      "month": "1968-02",
+      "UMCSENT": 97.2,
+      "INDPRO": 35.978
+    },
+    {
+      "month": "1968-03",
+      "UMCSENT": 0,
+      "INDPRO": 36.09
+    },
+    {
+      "month": "1968-04",
+      "UMCSENT": 0,
+      "INDPRO": 36.143
+    },
+    {
+      "month": "1968-05",
+      "UMCSENT": 92.4,
+      "INDPRO": 36.548
+    },
+    {
+      "month": "1968-06",
+      "UMCSENT": 0,
+      "INDPRO": 36.682
+    },
+    {
+      "month": "1968-07",
+      "UMCSENT": 0,
+      "INDPRO": 36.626
+    },
+    {
+      "month": "1968-08",
+      "UMCSENT": 92.4,
+      "INDPRO": 36.728
+    },
+    {
+      "month": "1968-09",
+      "UMCSENT": 0,
+      "INDPRO": 36.867
+    },
+    {
+      "month": "1968-10",
+      "UMCSENT": 0,
+      "INDPRO": 36.941
+    },
+    {
+      "month": "1968-11",
+      "UMCSENT": 91.7,
+      "INDPRO": 37.418
+    },
+    {
+      "month": "1968-12",
+      "UMCSENT": 0,
+      "INDPRO": 37.537
+    },
+    {
+      "month": "1969-01",
+      "UMCSENT": 0,
+      "INDPRO": 37.764
+    },
+    {
+      "month": "1969-02",
+      "UMCSENT": 98.2,
+      "INDPRO": 38.005
+    },
+    {
+      "month": "1969-03",
+      "UMCSENT": 0,
+      "INDPRO": 38.303
+    },
+    {
+      "month": "1969-04",
+      "UMCSENT": 0,
+      "INDPRO": 38.162
+    },
+    {
+      "month": "1969-05",
+      "UMCSENT": 91.5,
+      "INDPRO": 38.018
+    },
+    {
+      "month": "1969-06",
+      "UMCSENT": 0,
+      "INDPRO": 38.39
+    },
+    {
+      "month": "1969-07",
+      "UMCSENT": 0,
+      "INDPRO": 38.592
+    },
+    {
+      "month": "1969-08",
+      "UMCSENT": 86.4,
+      "INDPRO": 38.681
+    },
+    {
+      "month": "1969-09",
+      "UMCSENT": 0,
+      "INDPRO": 38.672
+    },
+    {
+      "month": "1969-10",
+      "UMCSENT": 0,
+      "INDPRO": 38.684
+    },
+    {
+      "month": "1969-11",
+      "UMCSENT": 79.7,
+      "INDPRO": 38.319
+    },
+    {
+      "month": "1969-12",
+      "UMCSENT": 0,
+      "INDPRO": 38.216
+    },
+    {
+      "month": "1970-01",
+      "UMCSENT": 0,
+      "INDPRO": 37.508
+    },
+    {
+      "month": "1970-02",
+      "UMCSENT": 78.1,
+      "INDPRO": 37.484
+    },
+    {
+      "month": "1970-03",
+      "UMCSENT": 0,
+      "INDPRO": 37.435
+    },
+    {
+      "month": "1970-04",
+      "UMCSENT": 0,
+      "INDPRO": 37.339
+    },
+    {
+      "month": "1970-05",
+      "UMCSENT": 75.4,
+      "INDPRO": 37.295
+    },
+    {
+      "month": "1970-06",
+      "UMCSENT": 0,
+      "INDPRO": 37.175
+    },
+    {
+      "month": "1970-07",
+      "UMCSENT": 0,
+      "INDPRO": 37.266
+    },
+    {
+      "month": "1970-08",
+      "UMCSENT": 77.6,
+      "INDPRO": 37.199
+    },
+    {
+      "month": "1970-09",
+      "UMCSENT": 0,
+      "INDPRO": 36.943
+    },
+    {
+      "month": "1970-10",
+      "UMCSENT": 0,
+      "INDPRO": 36.204
+    },
+    {
+      "month": "1970-11",
+      "UMCSENT": 72.4,
+      "INDPRO": 35.985
+    },
+    {
+      "month": "1970-12",
+      "UMCSENT": 0,
+      "INDPRO": 36.811
+    },
+    {
+      "month": "1971-01",
+      "UMCSENT": 0,
+      "INDPRO": 37.094
+    },
+    {
+      "month": "1971-02",
+      "UMCSENT": 78.1,
+      "INDPRO": 37.024
+    },
+    {
+      "month": "1971-03",
+      "UMCSENT": 0,
+      "INDPRO": 36.984
+    },
+    {
+      "month": "1971-04",
+      "UMCSENT": 0,
+      "INDPRO": 37.191
+    },
+    {
+      "month": "1971-05",
+      "UMCSENT": 80.2,
+      "INDPRO": 37.38
+    },
+    {
+      "month": "1971-06",
+      "UMCSENT": 0,
+      "INDPRO": 37.537
+    },
+    {
+      "month": "1971-07",
+      "UMCSENT": 0,
+      "INDPRO": 37.428
+    },
+    {
+      "month": "1971-08",
+      "UMCSENT": 82.1,
+      "INDPRO": 37.211
+    },
+    {
+      "month": "1971-09",
+      "UMCSENT": 0,
+      "INDPRO": 37.815
+    },
+    {
+      "month": "1971-10",
+      "UMCSENT": 0,
+      "INDPRO": 38.098
+    },
+    {
+      "month": "1971-11",
+      "UMCSENT": 82,
+      "INDPRO": 38.26
+    },
+    {
+      "month": "1971-12",
+      "UMCSENT": 0,
+      "INDPRO": 38.702
+    },
+    {
+      "month": "1972-01",
+      "UMCSENT": 0,
+      "INDPRO": 39.624
+    },
+    {
+      "month": "1972-02",
+      "UMCSENT": 92.8,
+      "INDPRO": 40.023
+    },
+    {
+      "month": "1972-03",
+      "UMCSENT": 0,
+      "INDPRO": 40.307
+    },
+    {
+      "month": "1972-04",
+      "UMCSENT": 0,
+      "INDPRO": 40.716
+    },
+    {
+      "month": "1972-05",
+      "UMCSENT": 88.6,
+      "INDPRO": 40.715
+    },
+    {
+      "month": "1972-06",
+      "UMCSENT": 0,
+      "INDPRO": 40.814
+    },
+    {
+      "month": "1972-07",
+      "UMCSENT": 0,
+      "INDPRO": 40.762
+    },
+    {
+      "month": "1972-08",
+      "UMCSENT": 95.2,
+      "INDPRO": 41.332
+    },
+    {
+      "month": "1972-09",
+      "UMCSENT": 0,
+      "INDPRO": 41.672
+    },
+    {
+      "month": "1972-10",
+      "UMCSENT": 0,
+      "INDPRO": 42.214
+    },
+    {
+      "month": "1972-11",
+      "UMCSENT": 90.7,
+      "INDPRO": 42.71
+    },
+    {
+      "month": "1972-12",
+      "UMCSENT": 0,
+      "INDPRO": 43.18
+    },
+    {
+      "month": "1973-01",
+      "UMCSENT": 0,
+      "INDPRO": 43.48
+    },
+    {
+      "month": "1973-02",
+      "UMCSENT": 81.9,
+      "INDPRO": 44.101
+    },
+    {
+      "month": "1973-03",
+      "UMCSENT": 0,
+      "INDPRO": 44.134
+    },
+    {
+      "month": "1973-04",
+      "UMCSENT": 0,
+      "INDPRO": 44.077
+    },
+    {
+      "month": "1973-05",
+      "UMCSENT": 77,
+      "INDPRO": 44.374
+    },
+    {
+      "month": "1973-06",
+      "UMCSENT": 0,
+      "INDPRO": 44.428
+    },
+    {
+      "month": "1973-07",
+      "UMCSENT": 0,
+      "INDPRO": 44.578
+    },
+    {
+      "month": "1973-08",
+      "UMCSENT": 72,
+      "INDPRO": 44.518
+    },
+    {
+      "month": "1973-09",
+      "UMCSENT": 0,
+      "INDPRO": 44.877
+    },
+    {
+      "month": "1973-10",
+      "UMCSENT": 0,
+      "INDPRO": 45.264
+    },
+    {
+      "month": "1973-11",
+      "UMCSENT": 76.5,
+      "INDPRO": 45.472
+    },
+    {
+      "month": "1973-12",
+      "UMCSENT": 0,
+      "INDPRO": 45.332
+    },
+    {
+      "month": "1974-01",
+      "UMCSENT": 0,
+      "INDPRO": 45.027
+    },
+    {
+      "month": "1974-02",
+      "UMCSENT": 61.8,
+      "INDPRO": 44.88
+    },
+    {
+      "month": "1974-03",
+      "UMCSENT": 0,
+      "INDPRO": 44.892
+    },
+    {
+      "month": "1974-04",
+      "UMCSENT": 0,
+      "INDPRO": 44.762
+    },
+    {
+      "month": "1974-05",
+      "UMCSENT": 72.1,
+      "INDPRO": 45.124
+    },
+    {
+      "month": "1974-06",
+      "UMCSENT": 0,
+      "INDPRO": 45.035
+    },
+    {
+      "month": "1974-07",
+      "UMCSENT": 0,
+      "INDPRO": 45.126
+    },
+    {
+      "month": "1974-08",
+      "UMCSENT": 64.4,
+      "INDPRO": 44.653
+    },
+    {
+      "month": "1974-09",
+      "UMCSENT": 0,
+      "INDPRO": 44.659
+    },
+    {
+      "month": "1974-10",
+      "UMCSENT": 0,
+      "INDPRO": 44.548
+    },
+    {
+      "month": "1974-11",
+      "UMCSENT": 59.5,
+      "INDPRO": 43.085
+    },
+    {
+      "month": "1974-12",
+      "UMCSENT": 0,
+      "INDPRO": 41.519
+    },
+    {
+      "month": "1975-01",
+      "UMCSENT": 0,
+      "INDPRO": 40.927
+    },
+    {
+      "month": "1975-02",
+      "UMCSENT": 57.6,
+      "INDPRO": 39.985
+    },
+    {
+      "month": "1975-03",
+      "UMCSENT": 0,
+      "INDPRO": 39.548
+    },
+    {
+      "month": "1975-04",
+      "UMCSENT": 0,
+      "INDPRO": 39.652
+    },
+    {
+      "month": "1975-05",
+      "UMCSENT": 72.8,
+      "INDPRO": 39.521
+    },
+    {
+      "month": "1975-06",
+      "UMCSENT": 0,
+      "INDPRO": 39.759
+    },
+    {
+      "month": "1975-07",
+      "UMCSENT": 0,
+      "INDPRO": 40.173
+    },
+    {
+      "month": "1975-08",
+      "UMCSENT": 75.7,
+      "INDPRO": 40.57
+    },
+    {
+      "month": "1975-09",
+      "UMCSENT": 0,
+      "INDPRO": 41.099
+    },
+    {
+      "month": "1975-10",
+      "UMCSENT": 0,
+      "INDPRO": 41.285
+    },
+    {
+      "month": "1975-11",
+      "UMCSENT": 75.6,
+      "INDPRO": 41.34
+    },
+    {
+      "month": "1975-12",
+      "UMCSENT": 0,
+      "INDPRO": 41.902
+    },
+    {
+      "month": "1976-01",
+      "UMCSENT": 0,
+      "INDPRO": 42.446
+    },
+    {
+      "month": "1976-02",
+      "UMCSENT": 84.6,
+      "INDPRO": 42.861
+    },
+    {
+      "month": "1976-03",
+      "UMCSENT": 0,
+      "INDPRO": 42.962
+    },
+    {
+      "month": "1976-04",
+      "UMCSENT": 0,
+      "INDPRO": 43.171
+    },
+    {
+      "month": "1976-05",
+      "UMCSENT": 83.3,
+      "INDPRO": 43.359
+    },
+    {
+      "month": "1976-06",
+      "UMCSENT": 0,
+      "INDPRO": 43.398
+    },
+    {
+      "month": "1976-07",
+      "UMCSENT": 0,
+      "INDPRO": 43.637
+    },
+    {
+      "month": "1976-08",
+      "UMCSENT": 89.7,
+      "INDPRO": 43.937
+    },
+    {
+      "month": "1976-09",
+      "UMCSENT": 0,
+      "INDPRO": 44.098
+    },
+    {
+      "month": "1976-10",
+      "UMCSENT": 0,
+      "INDPRO": 44.1
+    },
+    {
+      "month": "1976-11",
+      "UMCSENT": 87,
+      "INDPRO": 44.766
+    },
+    {
+      "month": "1976-12",
+      "UMCSENT": 0,
+      "INDPRO": 45.243
+    },
+    {
+      "month": "1977-01",
+      "UMCSENT": 0,
+      "INDPRO": 44.916
+    },
+    {
+      "month": "1977-02",
+      "UMCSENT": 87.1,
+      "INDPRO": 45.627
+    },
+    {
+      "month": "1977-03",
+      "UMCSENT": 0,
+      "INDPRO": 46.22
+    },
+    {
+      "month": "1977-04",
+      "UMCSENT": 0,
+      "INDPRO": 46.665
+    },
+    {
+      "month": "1977-05",
+      "UMCSENT": 90.2,
+      "INDPRO": 47.035
+    },
+    {
+      "month": "1977-06",
+      "UMCSENT": 0,
+      "INDPRO": 47.391
+    },
+    {
+      "month": "1977-07",
+      "UMCSENT": 0,
+      "INDPRO": 47.45
+    },
+    {
+      "month": "1977-08",
+      "UMCSENT": 89,
+      "INDPRO": 47.493
+    },
+    {
+      "month": "1977-09",
+      "UMCSENT": 0,
+      "INDPRO": 47.7
+    },
+    {
+      "month": "1977-10",
+      "UMCSENT": 0,
+      "INDPRO": 47.778
+    },
+    {
+      "month": "1977-11",
+      "UMCSENT": 84.4,
+      "INDPRO": 47.865
+    },
+    {
+      "month": "1977-12",
+      "UMCSENT": 0,
+      "INDPRO": 47.941
+    },
+    {
+      "month": "1978-01",
+      "UMCSENT": 83.7,
+      "INDPRO": 47.231
+    },
+    {
+      "month": "1978-02",
+      "UMCSENT": 84.3,
+      "INDPRO": 47.481
+    },
+    {
+      "month": "1978-03",
+      "UMCSENT": 78.8,
+      "INDPRO": 48.403
+    },
+    {
+      "month": "1978-04",
+      "UMCSENT": 81.6,
+      "INDPRO": 49.391
+    },
+    {
+      "month": "1978-05",
+      "UMCSENT": 82.9,
+      "INDPRO": 49.616
+    },
+    {
+      "month": "1978-06",
+      "UMCSENT": 80,
+      "INDPRO": 49.926
+    },
+    {
+      "month": "1978-07",
+      "UMCSENT": 82.4,
+      "INDPRO": 49.878
+    },
+    {
+      "month": "1978-08",
+      "UMCSENT": 78.4,
+      "INDPRO": 50.079
+    },
+    {
+      "month": "1978-09",
+      "UMCSENT": 80.4,
+      "INDPRO": 50.214
+    },
+    {
+      "month": "1978-10",
+      "UMCSENT": 79.3,
+      "INDPRO": 50.603
+    },
+    {
+      "month": "1978-11",
+      "UMCSENT": 75,
+      "INDPRO": 50.998
+    },
+    {
+      "month": "1978-12",
+      "UMCSENT": 66.1,
+      "INDPRO": 51.245
+    },
+    {
+      "month": "1979-01",
+      "UMCSENT": 72.1,
+      "INDPRO": 50.959
+    },
+    {
+      "month": "1979-02",
+      "UMCSENT": 73.9,
+      "INDPRO": 51.201
+    },
+    {
+      "month": "1979-03",
+      "UMCSENT": 68.4,
+      "INDPRO": 51.378
+    },
+    {
+      "month": "1979-04",
+      "UMCSENT": 66,
+      "INDPRO": 50.763
+    },
+    {
+      "month": "1979-05",
+      "UMCSENT": 68.1,
+      "INDPRO": 51.222
+    },
+    {
+      "month": "1979-06",
+      "UMCSENT": 65.8,
+      "INDPRO": 51.222
+    },
+    {
+      "month": "1979-07",
+      "UMCSENT": 60.4,
+      "INDPRO": 51.135
+    },
+    {
+      "month": "1979-08",
+      "UMCSENT": 64.5,
+      "INDPRO": 50.805
+    },
+    {
+      "month": "1979-09",
+      "UMCSENT": 66.7,
+      "INDPRO": 50.802
+    },
+    {
+      "month": "1979-10",
+      "UMCSENT": 62.1,
+      "INDPRO": 51.179
+    },
+    {
+      "month": "1979-11",
+      "UMCSENT": 63.3,
+      "INDPRO": 51.101
+    },
+    {
+      "month": "1979-12",
+      "UMCSENT": 61,
+      "INDPRO": 51.122
+    },
+    {
+      "month": "1980-01",
+      "UMCSENT": 67,
+      "INDPRO": 51.395
+    },
+    {
+      "month": "1980-02",
+      "UMCSENT": 66.9,
+      "INDPRO": 51.407
+    },
+    {
+      "month": "1980-03",
+      "UMCSENT": 56.5,
+      "INDPRO": 51.203
+    },
+    {
+      "month": "1980-04",
+      "UMCSENT": 52.7,
+      "INDPRO": 50.193
+    },
+    {
+      "month": "1980-05",
+      "UMCSENT": 51.7,
+      "INDPRO": 48.956
+    },
+    {
+      "month": "1980-06",
+      "UMCSENT": 58.7,
+      "INDPRO": 48.31
+    },
+    {
+      "month": "1980-07",
+      "UMCSENT": 62.3,
+      "INDPRO": 47.972
+    },
+    {
+      "month": "1980-08",
+      "UMCSENT": 67.3,
+      "INDPRO": 48.128
+    },
+    {
+      "month": "1980-09",
+      "UMCSENT": 73.7,
+      "INDPRO": 48.927
+    },
+    {
+      "month": "1980-10",
+      "UMCSENT": 75,
+      "INDPRO": 49.552
+    },
+    {
+      "month": "1980-11",
+      "UMCSENT": 76.7,
+      "INDPRO": 50.385
+    },
+    {
+      "month": "1980-12",
+      "UMCSENT": 64.5,
+      "INDPRO": 50.716
+    },
+    {
+      "month": "1981-01",
+      "UMCSENT": 71.4,
+      "INDPRO": 50.387
+    },
+    {
+      "month": "1981-02",
+      "UMCSENT": 66.9,
+      "INDPRO": 50.169
+    },
+    {
+      "month": "1981-03",
+      "UMCSENT": 66.5,
+      "INDPRO": 50.433
+    },
+    {
+      "month": "1981-04",
+      "UMCSENT": 72.4,
+      "INDPRO": 50.209
+    },
+    {
+      "month": "1981-05",
+      "UMCSENT": 76.3,
+      "INDPRO": 50.498
+    },
+    {
+      "month": "1981-06",
+      "UMCSENT": 73.1,
+      "INDPRO": 50.746
+    },
+    {
+      "month": "1981-07",
+      "UMCSENT": 74.1,
+      "INDPRO": 51.076
+    },
+    {
+      "month": "1981-08",
+      "UMCSENT": 77.2,
+      "INDPRO": 51.009
+    },
+    {
+      "month": "1981-09",
+      "UMCSENT": 73.1,
+      "INDPRO": 50.771
+    },
+    {
+      "month": "1981-10",
+      "UMCSENT": 70.3,
+      "INDPRO": 50.375
+    },
+    {
+      "month": "1981-11",
+      "UMCSENT": 62.5,
+      "INDPRO": 49.792
+    },
+    {
+      "month": "1981-12",
+      "UMCSENT": 64.3,
+      "INDPRO": 49.26
+    },
+    {
+      "month": "1982-01",
+      "UMCSENT": 71,
+      "INDPRO": 48.24
+    },
+    {
+      "month": "1982-02",
+      "UMCSENT": 66.5,
+      "INDPRO": 49.219
+    },
+    {
+      "month": "1982-03",
+      "UMCSENT": 62,
+      "INDPRO": 48.9
+    },
+    {
+      "month": "1982-04",
+      "UMCSENT": 65.5,
+      "INDPRO": 48.447
+    },
+    {
+      "month": "1982-05",
+      "UMCSENT": 67.5,
+      "INDPRO": 48.124
+    },
+    {
+      "month": "1982-06",
+      "UMCSENT": 65.7,
+      "INDPRO": 47.991
+    },
+    {
+      "month": "1982-07",
+      "UMCSENT": 65.4,
+      "INDPRO": 47.831
+    },
+    {
+      "month": "1982-08",
+      "UMCSENT": 65.4,
+      "INDPRO": 47.393
+    },
+    {
+      "month": "1982-09",
+      "UMCSENT": 69.3,
+      "INDPRO": 47.284
+    },
+    {
+      "month": "1982-10",
+      "UMCSENT": 73.4,
+      "INDPRO": 46.842
+    },
+    {
+      "month": "1982-11",
+      "UMCSENT": 72.1,
+      "INDPRO": 46.684
+    },
+    {
+      "month": "1982-12",
+      "UMCSENT": 71.9,
+      "INDPRO": 46.345
+    },
+    {
+      "month": "1983-01",
+      "UMCSENT": 70.4,
+      "INDPRO": 47.199
+    },
+    {
+      "month": "1983-02",
+      "UMCSENT": 74.6,
+      "INDPRO": 46.901
+    },
+    {
+      "month": "1983-03",
+      "UMCSENT": 80.8,
+      "INDPRO": 47.305
+    },
+    {
+      "month": "1983-04",
+      "UMCSENT": 89.1,
+      "INDPRO": 47.904
+    },
+    {
+      "month": "1983-05",
+      "UMCSENT": 93.3,
+      "INDPRO": 48.189
+    },
+    {
+      "month": "1983-06",
+      "UMCSENT": 92.2,
+      "INDPRO": 48.47
+    },
+    {
+      "month": "1983-07",
+      "UMCSENT": 92.8,
+      "INDPRO": 49.189
+    },
+    {
+      "month": "1983-08",
+      "UMCSENT": 90.9,
+      "INDPRO": 49.763
+    },
+    {
+      "month": "1983-09",
+      "UMCSENT": 89.9,
+      "INDPRO": 50.498
+    },
+    {
+      "month": "1983-10",
+      "UMCSENT": 89.3,
+      "INDPRO": 50.894
+    },
+    {
+      "month": "1983-11",
+      "UMCSENT": 91.1,
+      "INDPRO": 51.119
+    },
+    {
+      "month": "1983-12",
+      "UMCSENT": 94.2,
+      "INDPRO": 51.358
+    },
+    {
+      "month": "1984-01",
+      "UMCSENT": 100.1,
+      "INDPRO": 52.376
+    },
+    {
+      "month": "1984-02",
+      "UMCSENT": 97.4,
+      "INDPRO": 52.605
+    },
+    {
+      "month": "1984-03",
+      "UMCSENT": 101,
+      "INDPRO": 52.871
+    },
+    {
+      "month": "1984-04",
+      "UMCSENT": 96.1,
+      "INDPRO": 53.188
+    },
+    {
+      "month": "1984-05",
+      "UMCSENT": 98.1,
+      "INDPRO": 53.472
+    },
+    {
+      "month": "1984-06",
+      "UMCSENT": 95.5,
+      "INDPRO": 53.658
+    },
+    {
+      "month": "1984-07",
+      "UMCSENT": 96.6,
+      "INDPRO": 53.804
+    },
+    {
+      "month": "1984-08",
+      "UMCSENT": 99.1,
+      "INDPRO": 53.865
+    },
+    {
+      "month": "1984-09",
+      "UMCSENT": 100.9,
+      "INDPRO": 53.712
+    },
+    {
+      "month": "1984-10",
+      "UMCSENT": 96.3,
+      "INDPRO": 53.715
+    },
+    {
+      "month": "1984-11",
+      "UMCSENT": 95.7,
+      "INDPRO": 53.895
+    },
+    {
+      "month": "1984-12",
+      "UMCSENT": 92.9,
+      "INDPRO": 53.894
+    },
+    {
+      "month": "1985-01",
+      "UMCSENT": 96,
+      "INDPRO": 53.876
+    },
+    {
+      "month": "1985-02",
+      "UMCSENT": 93.7,
+      "INDPRO": 54.025
+    },
+    {
+      "month": "1985-03",
+      "UMCSENT": 93.7,
+      "INDPRO": 54.115
+    },
+    {
+      "month": "1985-04",
+      "UMCSENT": 94.6,
+      "INDPRO": 54
+    },
+    {
+      "month": "1985-05",
+      "UMCSENT": 91.8,
+      "INDPRO": 54.079
+    },
+    {
+      "month": "1985-06",
+      "UMCSENT": 96.5,
+      "INDPRO": 54.035
+    },
+    {
+      "month": "1985-07",
+      "UMCSENT": 94,
+      "INDPRO": 53.769
+    },
+    {
+      "month": "1985-08",
+      "UMCSENT": 92.4,
+      "INDPRO": 53.932
+    },
+    {
+      "month": "1985-09",
+      "UMCSENT": 92.1,
+      "INDPRO": 54.119
+    },
+    {
+      "month": "1985-10",
+      "UMCSENT": 88.4,
+      "INDPRO": 53.957
+    },
+    {
+      "month": "1985-11",
+      "UMCSENT": 90.9,
+      "INDPRO": 54.141
+    },
+    {
+      "month": "1985-12",
+      "UMCSENT": 93.9,
+      "INDPRO": 54.639
+    },
+    {
+      "month": "1986-01",
+      "UMCSENT": 95.6,
+      "INDPRO": 54.926
+    },
+    {
+      "month": "1986-02",
+      "UMCSENT": 95.9,
+      "INDPRO": 54.536
+    },
+    {
+      "month": "1986-03",
+      "UMCSENT": 95.1,
+      "INDPRO": 54.155
+    },
+    {
+      "month": "1986-04",
+      "UMCSENT": 96.2,
+      "INDPRO": 54.247
+    },
+    {
+      "month": "1986-05",
+      "UMCSENT": 94.8,
+      "INDPRO": 54.323
+    },
+    {
+      "month": "1986-06",
+      "UMCSENT": 99.3,
+      "INDPRO": 54.089
+    },
+    {
+      "month": "1986-07",
+      "UMCSENT": 97.7,
+      "INDPRO": 54.447
+    },
+    {
+      "month": "1986-08",
+      "UMCSENT": 94.9,
+      "INDPRO": 54.358
+    },
+    {
+      "month": "1986-09",
+      "UMCSENT": 91.9,
+      "INDPRO": 54.517
+    },
+    {
+      "month": "1986-10",
+      "UMCSENT": 95.6,
+      "INDPRO": 54.763
+    },
+    {
+      "month": "1986-11",
+      "UMCSENT": 91.4,
+      "INDPRO": 54.993
+    },
+    {
+      "month": "1986-12",
+      "UMCSENT": 89.1,
+      "INDPRO": 55.516
+    },
+    {
+      "month": "1987-01",
+      "UMCSENT": 90.4,
+      "INDPRO": 55.325
+    },
+    {
+      "month": "1987-02",
+      "UMCSENT": 90.2,
+      "INDPRO": 56.068
+    },
+    {
+      "month": "1987-03",
+      "UMCSENT": 90.8,
+      "INDPRO": 56.174
+    },
+    {
+      "month": "1987-04",
+      "UMCSENT": 92.8,
+      "INDPRO": 56.542
+    },
+    {
+      "month": "1987-05",
+      "UMCSENT": 91.1,
+      "INDPRO": 56.909
+    },
+    {
+      "month": "1987-06",
+      "UMCSENT": 91.5,
+      "INDPRO": 57.203
+    },
+    {
+      "month": "1987-07",
+      "UMCSENT": 93.7,
+      "INDPRO": 57.596
+    },
+    {
+      "month": "1987-08",
+      "UMCSENT": 94.4,
+      "INDPRO": 58.028
+    },
+    {
+      "month": "1987-09",
+      "UMCSENT": 93.6,
+      "INDPRO": 58.274
+    },
+    {
+      "month": "1987-10",
+      "UMCSENT": 89.3,
+      "INDPRO": 59.056
+    },
+    {
+      "month": "1987-11",
+      "UMCSENT": 83.1,
+      "INDPRO": 59.341
+    },
+    {
+      "month": "1987-12",
+      "UMCSENT": 86.8,
+      "INDPRO": 59.658
+    },
+    {
+      "month": "1988-01",
+      "UMCSENT": 90.8,
+      "INDPRO": 59.632
+    },
+    {
+      "month": "1988-02",
+      "UMCSENT": 91.6,
+      "INDPRO": 59.928
+    },
+    {
+      "month": "1988-03",
+      "UMCSENT": 94.6,
+      "INDPRO": 60.081
+    },
+    {
+      "month": "1988-04",
+      "UMCSENT": 91.2,
+      "INDPRO": 60.429
+    },
+    {
+      "month": "1988-05",
+      "UMCSENT": 94.8,
+      "INDPRO": 60.297
+    },
+    {
+      "month": "1988-06",
+      "UMCSENT": 94.7,
+      "INDPRO": 60.457
+    },
+    {
+      "month": "1988-07",
+      "UMCSENT": 93.4,
+      "INDPRO": 60.464
+    },
+    {
+      "month": "1988-08",
+      "UMCSENT": 97.4,
+      "INDPRO": 60.764
+    },
+    {
+      "month": "1988-09",
+      "UMCSENT": 97.3,
+      "INDPRO": 60.588
+    },
+    {
+      "month": "1988-10",
+      "UMCSENT": 94.1,
+      "INDPRO": 60.863
+    },
+    {
+      "month": "1988-11",
+      "UMCSENT": 93,
+      "INDPRO": 61.006
+    },
+    {
+      "month": "1988-12",
+      "UMCSENT": 91.9,
+      "INDPRO": 61.259
+    },
+    {
+      "month": "1989-01",
+      "UMCSENT": 97.9,
+      "INDPRO": 61.433
+    },
+    {
+      "month": "1989-02",
+      "UMCSENT": 95.4,
+      "INDPRO": 61.171
+    },
+    {
+      "month": "1989-03",
+      "UMCSENT": 94.3,
+      "INDPRO": 61.33
+    },
+    {
+      "month": "1989-04",
+      "UMCSENT": 91.5,
+      "INDPRO": 61.33
+    },
+    {
+      "month": "1989-05",
+      "UMCSENT": 90.7,
+      "INDPRO": 60.971
+    },
+    {
+      "month": "1989-06",
+      "UMCSENT": 90.6,
+      "INDPRO": 60.957
+    },
+    {
+      "month": "1989-07",
+      "UMCSENT": 92,
+      "INDPRO": 60.363
+    },
+    {
+      "month": "1989-08",
+      "UMCSENT": 89.6,
+      "INDPRO": 60.952
+    },
+    {
+      "month": "1989-09",
+      "UMCSENT": 95.8,
+      "INDPRO": 60.779
+    },
+    {
+      "month": "1989-10",
+      "UMCSENT": 93.9,
+      "INDPRO": 60.711
+    },
+    {
+      "month": "1989-11",
+      "UMCSENT": 90.9,
+      "INDPRO": 60.909
+    },
+    {
+      "month": "1989-12",
+      "UMCSENT": 90.5,
+      "INDPRO": 61.229
+    },
+    {
+      "month": "1990-01",
+      "UMCSENT": 93,
+      "INDPRO": 60.902
+    },
+    {
+      "month": "1990-02",
+      "UMCSENT": 89.5,
+      "INDPRO": 61.462
+    },
+    {
+      "month": "1990-03",
+      "UMCSENT": 91.3,
+      "INDPRO": 61.768
+    },
+    {
+      "month": "1990-04",
+      "UMCSENT": 93.9,
+      "INDPRO": 61.612
+    },
+    {
+      "month": "1990-05",
+      "UMCSENT": 90.6,
+      "INDPRO": 61.797
+    },
+    {
+      "month": "1990-06",
+      "UMCSENT": 88.3,
+      "INDPRO": 61.997
+    },
+    {
+      "month": "1990-07",
+      "UMCSENT": 88.2,
+      "INDPRO": 61.882
+    },
+    {
+      "month": "1990-08",
+      "UMCSENT": 76.4,
+      "INDPRO": 62.103
+    },
+    {
+      "month": "1990-09",
+      "UMCSENT": 72.8,
+      "INDPRO": 62.123
+    },
+    {
+      "month": "1990-10",
+      "UMCSENT": 63.9,
+      "INDPRO": 61.771
+    },
+    {
+      "month": "1990-11",
+      "UMCSENT": 66,
+      "INDPRO": 60.985
+    },
+    {
+      "month": "1990-12",
+      "UMCSENT": 65.5,
+      "INDPRO": 60.523
+    },
+    {
+      "month": "1991-01",
+      "UMCSENT": 66.8,
+      "INDPRO": 60.317
+    },
+    {
+      "month": "1991-02",
+      "UMCSENT": 70.4,
+      "INDPRO": 59.876
+    },
+    {
+      "month": "1991-03",
+      "UMCSENT": 87.7,
+      "INDPRO": 59.538
+    },
+    {
+      "month": "1991-04",
+      "UMCSENT": 81.8,
+      "INDPRO": 59.711
+    },
+    {
+      "month": "1991-05",
+      "UMCSENT": 78.3,
+      "INDPRO": 60.276
+    },
+    {
+      "month": "1991-06",
+      "UMCSENT": 82.1,
+      "INDPRO": 60.763
+    },
+    {
+      "month": "1991-07",
+      "UMCSENT": 82.9,
+      "INDPRO": 60.94
+    },
+    {
+      "month": "1991-08",
+      "UMCSENT": 82,
+      "INDPRO": 60.956
+    },
+    {
+      "month": "1991-09",
+      "UMCSENT": 83,
+      "INDPRO": 61.466
+    },
+    {
+      "month": "1991-10",
+      "UMCSENT": 78.3,
+      "INDPRO": 61.456
+    },
+    {
+      "month": "1991-11",
+      "UMCSENT": 69.1,
+      "INDPRO": 61.363
+    },
+    {
+      "month": "1991-12",
+      "UMCSENT": 68.2,
+      "INDPRO": 61.055
+    },
+    {
+      "month": "1992-01",
+      "UMCSENT": 67.5,
+      "INDPRO": 60.73
+    },
+    {
+      "month": "1992-02",
+      "UMCSENT": 68.8,
+      "INDPRO": 61.165
+    },
+    {
+      "month": "1992-03",
+      "UMCSENT": 76,
+      "INDPRO": 61.703
+    },
+    {
+      "month": "1992-04",
+      "UMCSENT": 77.2,
+      "INDPRO": 62.18
+    },
+    {
+      "month": "1992-05",
+      "UMCSENT": 79.2,
+      "INDPRO": 62.394
+    },
+    {
+      "month": "1992-06",
+      "UMCSENT": 80.4,
+      "INDPRO": 62.422
+    },
+    {
+      "month": "1992-07",
+      "UMCSENT": 76.6,
+      "INDPRO": 62.998
+    },
+    {
+      "month": "1992-08",
+      "UMCSENT": 76.1,
+      "INDPRO": 62.646
+    },
+    {
+      "month": "1992-09",
+      "UMCSENT": 75.6,
+      "INDPRO": 62.868
+    },
+    {
+      "month": "1992-10",
+      "UMCSENT": 73.3,
+      "INDPRO": 63.303
+    },
+    {
+      "month": "1992-11",
+      "UMCSENT": 85.3,
+      "INDPRO": 63.538
+    },
+    {
+      "month": "1992-12",
+      "UMCSENT": 91,
+      "INDPRO": 63.631
+    },
+    {
+      "month": "1993-01",
+      "UMCSENT": 89.3,
+      "INDPRO": 63.872
+    },
+    {
+      "month": "1993-02",
+      "UMCSENT": 86.6,
+      "INDPRO": 64.171
+    },
+    {
+      "month": "1993-03",
+      "UMCSENT": 85.9,
+      "INDPRO": 64.125
+    },
+    {
+      "month": "1993-04",
+      "UMCSENT": 85.6,
+      "INDPRO": 64.291
+    },
+    {
+      "month": "1993-05",
+      "UMCSENT": 80.3,
+      "INDPRO": 64.05
+    },
+    {
+      "month": "1993-06",
+      "UMCSENT": 81.5,
+      "INDPRO": 64.185
+    },
+    {
+      "month": "1993-07",
+      "UMCSENT": 77,
+      "INDPRO": 64.347
+    },
+    {
+      "month": "1993-08",
+      "UMCSENT": 77.3,
+      "INDPRO": 64.269
+    },
+    {
+      "month": "1993-09",
+      "UMCSENT": 77.9,
+      "INDPRO": 64.622
+    },
+    {
+      "month": "1993-10",
+      "UMCSENT": 82.7,
+      "INDPRO": 65.122
+    },
+    {
+      "month": "1993-11",
+      "UMCSENT": 81.2,
+      "INDPRO": 65.416
+    },
+    {
+      "month": "1993-12",
+      "UMCSENT": 88.2,
+      "INDPRO": 65.792
+    },
+    {
+      "month": "1994-01",
+      "UMCSENT": 94.3,
+      "INDPRO": 65.978
+    },
+    {
+      "month": "1994-02",
+      "UMCSENT": 93.2,
+      "INDPRO": 66.018
+    },
+    {
+      "month": "1994-03",
+      "UMCSENT": 91.5,
+      "INDPRO": 66.701
+    },
+    {
+      "month": "1994-04",
+      "UMCSENT": 92.6,
+      "INDPRO": 67.089
+    },
+    {
+      "month": "1994-05",
+      "UMCSENT": 92.8,
+      "INDPRO": 67.399
+    },
+    {
+      "month": "1994-06",
+      "UMCSENT": 91.2,
+      "INDPRO": 67.846
+    },
+    {
+      "month": "1994-07",
+      "UMCSENT": 89,
+      "INDPRO": 67.936
+    },
+    {
+      "month": "1994-08",
+      "UMCSENT": 91.7,
+      "INDPRO": 68.387
+    },
+    {
+      "month": "1994-09",
+      "UMCSENT": 91.5,
+      "INDPRO": 68.617
+    },
+    {
+      "month": "1994-10",
+      "UMCSENT": 92.7,
+      "INDPRO": 69.19
+    },
+    {
+      "month": "1994-11",
+      "UMCSENT": 91.6,
+      "INDPRO": 69.66
+    },
+    {
+      "month": "1994-12",
+      "UMCSENT": 95.1,
+      "INDPRO": 70.351
+    },
+    {
+      "month": "1995-01",
+      "UMCSENT": 97.6,
+      "INDPRO": 70.46
+    },
+    {
+      "month": "1995-02",
+      "UMCSENT": 95.1,
+      "INDPRO": 70.369
+    },
+    {
+      "month": "1995-03",
+      "UMCSENT": 90.3,
+      "INDPRO": 70.489
+    },
+    {
+      "month": "1995-04",
+      "UMCSENT": 92.5,
+      "INDPRO": 70.363
+    },
+    {
+      "month": "1995-05",
+      "UMCSENT": 89.8,
+      "INDPRO": 70.707
+    },
+    {
+      "month": "1995-06",
+      "UMCSENT": 92.7,
+      "INDPRO": 70.934
+    },
+    {
+      "month": "1995-07",
+      "UMCSENT": 94.4,
+      "INDPRO": 70.631
+    },
+    {
+      "month": "1995-08",
+      "UMCSENT": 96.2,
+      "INDPRO": 71.569
+    },
+    {
+      "month": "1995-09",
+      "UMCSENT": 88.9,
+      "INDPRO": 71.872
+    },
+    {
+      "month": "1995-10",
+      "UMCSENT": 90.2,
+      "INDPRO": 71.763
+    },
+    {
+      "month": "1995-11",
+      "UMCSENT": 88.2,
+      "INDPRO": 71.952
+    },
+    {
+      "month": "1995-12",
+      "UMCSENT": 91,
+      "INDPRO": 72.184
+    },
+    {
+      "month": "1996-01",
+      "UMCSENT": 89.3,
+      "INDPRO": 71.757
+    },
+    {
+      "month": "1996-02",
+      "UMCSENT": 88.5,
+      "INDPRO": 72.803
+    },
+    {
+      "month": "1996-03",
+      "UMCSENT": 93.7,
+      "INDPRO": 72.729
+    },
+    {
+      "month": "1996-04",
+      "UMCSENT": 92.7,
+      "INDPRO": 73.461
+    },
+    {
+      "month": "1996-05",
+      "UMCSENT": 89.4,
+      "INDPRO": 74.021
+    },
+    {
+      "month": "1996-06",
+      "UMCSENT": 92.4,
+      "INDPRO": 74.572
+    },
+    {
+      "month": "1996-07",
+      "UMCSENT": 94.7,
+      "INDPRO": 74.575
+    },
+    {
+      "month": "1996-08",
+      "UMCSENT": 95.3,
+      "INDPRO": 74.953
+    },
+    {
+      "month": "1996-09",
+      "UMCSENT": 94.7,
+      "INDPRO": 75.423
+    },
+    {
+      "month": "1996-10",
+      "UMCSENT": 96.5,
+      "INDPRO": 75.456
+    },
+    {
+      "month": "1996-11",
+      "UMCSENT": 99.2,
+      "INDPRO": 76.139
+    },
+    {
+      "month": "1996-12",
+      "UMCSENT": 96.9,
+      "INDPRO": 76.574
+    },
+    {
+      "month": "1997-01",
+      "UMCSENT": 97.4,
+      "INDPRO": 76.713
+    },
+    {
+      "month": "1997-02",
+      "UMCSENT": 99.7,
+      "INDPRO": 77.594
+    },
+    {
+      "month": "1997-03",
+      "UMCSENT": 100,
+      "INDPRO": 78.086
+    },
+    {
+      "month": "1997-04",
+      "UMCSENT": 101.4,
+      "INDPRO": 78.177
+    },
+    {
+      "month": "1997-05",
+      "UMCSENT": 103.2,
+      "INDPRO": 78.599
+    },
+    {
+      "month": "1997-06",
+      "UMCSENT": 104.5,
+      "INDPRO": 78.933
+    },
+    {
+      "month": "1997-07",
+      "UMCSENT": 107.1,
+      "INDPRO": 79.604
+    },
+    {
+      "month": "1997-08",
+      "UMCSENT": 104.4,
+      "INDPRO": 80.409
+    },
+    {
+      "month": "1997-09",
+      "UMCSENT": 106,
+      "INDPRO": 81.16
+    },
+    {
+      "month": "1997-10",
+      "UMCSENT": 105.6,
+      "INDPRO": 81.903
+    },
+    {
+      "month": "1997-11",
+      "UMCSENT": 107.2,
+      "INDPRO": 82.553
+    },
+    {
+      "month": "1997-12",
+      "UMCSENT": 102.1,
+      "INDPRO": 82.908
+    },
+    {
+      "month": "1998-01",
+      "UMCSENT": 106.6,
+      "INDPRO": 83.251
+    },
+    {
+      "month": "1998-02",
+      "UMCSENT": 110.4,
+      "INDPRO": 83.399
+    },
+    {
+      "month": "1998-03",
+      "UMCSENT": 106.5,
+      "INDPRO": 83.452
+    },
+    {
+      "month": "1998-04",
+      "UMCSENT": 108.7,
+      "INDPRO": 83.726
+    },
+    {
+      "month": "1998-05",
+      "UMCSENT": 106.5,
+      "INDPRO": 84.288
+    },
+    {
+      "month": "1998-06",
+      "UMCSENT": 105.6,
+      "INDPRO": 83.769
+    },
+    {
+      "month": "1998-07",
+      "UMCSENT": 105.2,
+      "INDPRO": 83.437
+    },
+    {
+      "month": "1998-08",
+      "UMCSENT": 104.4,
+      "INDPRO": 85.149
+    },
+    {
+      "month": "1998-09",
+      "UMCSENT": 100.9,
+      "INDPRO": 85.109
+    },
+    {
+      "month": "1998-10",
+      "UMCSENT": 97.4,
+      "INDPRO": 85.696
+    },
+    {
+      "month": "1998-11",
+      "UMCSENT": 102.7,
+      "INDPRO": 85.611
+    },
+    {
+      "month": "1998-12",
+      "UMCSENT": 100.5,
+      "INDPRO": 85.966
+    },
+    {
+      "month": "1999-01",
+      "UMCSENT": 103.9,
+      "INDPRO": 86.311
+    },
+    {
+      "month": "1999-02",
+      "UMCSENT": 108.1,
+      "INDPRO": 86.809
+    },
+    {
+      "month": "1999-03",
+      "UMCSENT": 105.7,
+      "INDPRO": 87.004
+    },
+    {
+      "month": "1999-04",
+      "UMCSENT": 104.6,
+      "INDPRO": 87.176
+    },
+    {
+      "month": "1999-05",
+      "UMCSENT": 106.8,
+      "INDPRO": 87.709
+    },
+    {
+      "month": "1999-06",
+      "UMCSENT": 107.3,
+      "INDPRO": 87.641
+    },
+    {
+      "month": "1999-07",
+      "UMCSENT": 106,
+      "INDPRO": 88.149
+    },
+    {
+      "month": "1999-08",
+      "UMCSENT": 104.5,
+      "INDPRO": 88.512
+    },
+    {
+      "month": "1999-09",
+      "UMCSENT": 107.2,
+      "INDPRO": 88.19
+    },
+    {
+      "month": "1999-10",
+      "UMCSENT": 103.2,
+      "INDPRO": 89.33
+    },
+    {
+      "month": "1999-11",
+      "UMCSENT": 107.2,
+      "INDPRO": 89.784
+    },
+    {
+      "month": "1999-12",
+      "UMCSENT": 105.4,
+      "INDPRO": 90.487
+    },
+    {
+      "month": "2000-01",
+      "UMCSENT": 112,
+      "INDPRO": 90.382
+    },
+    {
+      "month": "2000-02",
+      "UMCSENT": 111.3,
+      "INDPRO": 90.702
+    },
+    {
+      "month": "2000-03",
+      "UMCSENT": 107.1,
+      "INDPRO": 91.063
+    },
+    {
+      "month": "2000-04",
+      "UMCSENT": 109.2,
+      "INDPRO": 91.636
+    },
+    {
+      "month": "2000-05",
+      "UMCSENT": 110.7,
+      "INDPRO": 91.892
+    },
+    {
+      "month": "2000-06",
+      "UMCSENT": 106.4,
+      "INDPRO": 91.948
+    },
+    {
+      "month": "2000-07",
+      "UMCSENT": 108.3,
+      "INDPRO": 91.797
+    },
+    {
+      "month": "2000-08",
+      "UMCSENT": 107.3,
+      "INDPRO": 91.561
+    },
+    {
+      "month": "2000-09",
+      "UMCSENT": 106.8,
+      "INDPRO": 92.012
+    },
+    {
+      "month": "2000-10",
+      "UMCSENT": 105.8,
+      "INDPRO": 91.686
+    },
+    {
+      "month": "2000-11",
+      "UMCSENT": 107.6,
+      "INDPRO": 91.714
+    },
+    {
+      "month": "2000-12",
+      "UMCSENT": 98.4,
+      "INDPRO": 91.383
+    },
+    {
+      "month": "2001-01",
+      "UMCSENT": 94.7,
+      "INDPRO": 90.918
+    },
+    {
+      "month": "2001-02",
+      "UMCSENT": 90.6,
+      "INDPRO": 90.308
+    },
+    {
+      "month": "2001-03",
+      "UMCSENT": 91.5,
+      "INDPRO": 90.126
+    },
+    {
+      "month": "2001-04",
+      "UMCSENT": 88.4,
+      "INDPRO": 89.779
+    },
+    {
+      "month": "2001-05",
+      "UMCSENT": 92,
+      "INDPRO": 89.35
+    },
+    {
+      "month": "2001-06",
+      "UMCSENT": 92.6,
+      "INDPRO": 88.873
+    },
+    {
+      "month": "2001-07",
+      "UMCSENT": 92.4,
+      "INDPRO": 88.305
+    },
+    {
+      "month": "2001-08",
+      "UMCSENT": 91.5,
+      "INDPRO": 88.205
+    },
+    {
+      "month": "2001-09",
+      "UMCSENT": 81.8,
+      "INDPRO": 87.781
+    },
+    {
+      "month": "2001-10",
+      "UMCSENT": 82.7,
+      "INDPRO": 87.557
+    },
+    {
+      "month": "2001-11",
+      "UMCSENT": 83.9,
+      "INDPRO": 87.035
+    },
+    {
+      "month": "2001-12",
+      "UMCSENT": 88.8,
+      "INDPRO": 86.973
+    },
+    {
+      "month": "2002-01",
+      "UMCSENT": 93,
+      "INDPRO": 87.552
+    },
+    {
+      "month": "2002-02",
+      "UMCSENT": 90.7,
+      "INDPRO": 87.561
+    },
+    {
+      "month": "2002-03",
+      "UMCSENT": 95.7,
+      "INDPRO": 88.22
+    },
+    {
+      "month": "2002-04",
+      "UMCSENT": 93,
+      "INDPRO": 88.653
+    },
+    {
+      "month": "2002-05",
+      "UMCSENT": 96.9,
+      "INDPRO": 89.015
+    },
+    {
+      "month": "2002-06",
+      "UMCSENT": 92.4,
+      "INDPRO": 89.733
+    },
+    {
+      "month": "2002-07",
+      "UMCSENT": 88.1,
+      "INDPRO": 89.688
+    },
+    {
+      "month": "2002-08",
+      "UMCSENT": 87.6,
+      "INDPRO": 89.585
+    },
+    {
+      "month": "2002-09",
+      "UMCSENT": 86.1,
+      "INDPRO": 89.664
+    },
+    {
+      "month": "2002-10",
+      "UMCSENT": 80.6,
+      "INDPRO": 89.483
+    },
+    {
+      "month": "2002-11",
+      "UMCSENT": 84.2,
+      "INDPRO": 89.967
+    },
+    {
+      "month": "2002-12",
+      "UMCSENT": 86.7,
+      "INDPRO": 89.421
+    },
+    {
+      "month": "2003-01",
+      "UMCSENT": 82.4,
+      "INDPRO": 90.169
+    },
+    {
+      "month": "2003-02",
+      "UMCSENT": 79.9,
+      "INDPRO": 90.263
+    },
+    {
+      "month": "2003-03",
+      "UMCSENT": 77.6,
+      "INDPRO": 90.026
+    },
+    {
+      "month": "2003-04",
+      "UMCSENT": 86,
+      "INDPRO": 89.489
+    },
+    {
+      "month": "2003-05",
+      "UMCSENT": 92.1,
+      "INDPRO": 89.448
+    },
+    {
+      "month": "2003-06",
+      "UMCSENT": 89.7,
+      "INDPRO": 89.543
+    },
+    {
+      "month": "2003-07",
+      "UMCSENT": 90.9,
+      "INDPRO": 89.998
+    },
+    {
+      "month": "2003-08",
+      "UMCSENT": 89.3,
+      "INDPRO": 89.804
+    },
+    {
+      "month": "2003-09",
+      "UMCSENT": 87.7,
+      "INDPRO": 90.409
+    },
+    {
+      "month": "2003-10",
+      "UMCSENT": 89.6,
+      "INDPRO": 90.549
+    },
+    {
+      "month": "2003-11",
+      "UMCSENT": 93.7,
+      "INDPRO": 91.161
+    },
+    {
+      "month": "2003-12",
+      "UMCSENT": 92.6,
+      "INDPRO": 91.167
+    },
+    {
+      "month": "2004-01",
+      "UMCSENT": 103.8,
+      "INDPRO": 91.327
+    },
+    {
+      "month": "2004-02",
+      "UMCSENT": 94.4,
+      "INDPRO": 91.895
+    },
+    {
+      "month": "2004-03",
+      "UMCSENT": 95.8,
+      "INDPRO": 91.567
+    },
+    {
+      "month": "2004-04",
+      "UMCSENT": 94.2,
+      "INDPRO": 91.906
+    },
+    {
+      "month": "2004-05",
+      "UMCSENT": 90.2,
+      "INDPRO": 92.586
+    },
+    {
+      "month": "2004-06",
+      "UMCSENT": 95.6,
+      "INDPRO": 91.879
+    },
+    {
+      "month": "2004-07",
+      "UMCSENT": 96.7,
+      "INDPRO": 92.565
+    },
+    {
+      "month": "2004-08",
+      "UMCSENT": 95.9,
+      "INDPRO": 92.635
+    },
+    {
+      "month": "2004-09",
+      "UMCSENT": 94.2,
+      "INDPRO": 92.768
+    },
+    {
+      "month": "2004-10",
+      "UMCSENT": 91.7,
+      "INDPRO": 93.59
+    },
+    {
+      "month": "2004-11",
+      "UMCSENT": 92.8,
+      "INDPRO": 93.802
+    },
+    {
+      "month": "2004-12",
+      "UMCSENT": 97.1,
+      "INDPRO": 94.522
+    },
+    {
+      "month": "2005-01",
+      "UMCSENT": 95.5,
+      "INDPRO": 94.853
+    },
+    {
+      "month": "2005-02",
+      "UMCSENT": 94.1,
+      "INDPRO": 95.546
+    },
+    {
+      "month": "2005-03",
+      "UMCSENT": 92.6,
+      "INDPRO": 95.436
+    },
+    {
+      "month": "2005-04",
+      "UMCSENT": 87.7,
+      "INDPRO": 95.619
+    },
+    {
+      "month": "2005-05",
+      "UMCSENT": 86.9,
+      "INDPRO": 95.703
+    },
+    {
+      "month": "2005-06",
+      "UMCSENT": 96,
+      "INDPRO": 96.113
+    },
+    {
+      "month": "2005-07",
+      "UMCSENT": 96.5,
+      "INDPRO": 95.798
+    },
+    {
+      "month": "2005-08",
+      "UMCSENT": 89.1,
+      "INDPRO": 96.107
+    },
+    {
+      "month": "2005-09",
+      "UMCSENT": 76.9,
+      "INDPRO": 94.26
+    },
+    {
+      "month": "2005-10",
+      "UMCSENT": 74.2,
+      "INDPRO": 95.411
+    },
+    {
+      "month": "2005-11",
+      "UMCSENT": 81.6,
+      "INDPRO": 96.484
+    },
+    {
+      "month": "2005-12",
+      "UMCSENT": 91.5,
+      "INDPRO": 96.947
+    },
+    {
+      "month": "2006-01",
+      "UMCSENT": 91.2,
+      "INDPRO": 97.115
+    },
+    {
+      "month": "2006-02",
+      "UMCSENT": 86.7,
+      "INDPRO": 97.153
+    },
+    {
+      "month": "2006-03",
+      "UMCSENT": 88.9,
+      "INDPRO": 97.382
+    },
+    {
+      "month": "2006-04",
+      "UMCSENT": 87.4,
+      "INDPRO": 97.658
+    },
+    {
+      "month": "2006-05",
+      "UMCSENT": 79.1,
+      "INDPRO": 97.671
+    },
+    {
+      "month": "2006-06",
+      "UMCSENT": 84.9,
+      "INDPRO": 97.968
+    },
+    {
+      "month": "2006-07",
+      "UMCSENT": 84.7,
+      "INDPRO": 97.902
+    },
+    {
+      "month": "2006-08",
+      "UMCSENT": 82,
+      "INDPRO": 98.332
+    },
+    {
+      "month": "2006-09",
+      "UMCSENT": 85.4,
+      "INDPRO": 98.185
+    },
+    {
+      "month": "2006-10",
+      "UMCSENT": 93.6,
+      "INDPRO": 98.092
+    },
+    {
+      "month": "2006-11",
+      "UMCSENT": 92.1,
+      "INDPRO": 98.055
+    },
+    {
+      "month": "2006-12",
+      "UMCSENT": 91.7,
+      "INDPRO": 99.035
+    },
+    {
+      "month": "2007-01",
+      "UMCSENT": 96.9,
+      "INDPRO": 98.681
+    },
+    {
+      "month": "2007-02",
+      "UMCSENT": 91.3,
+      "INDPRO": 99.602
+    },
+    {
+      "month": "2007-03",
+      "UMCSENT": 88.4,
+      "INDPRO": 99.787
+    },
+    {
+      "month": "2007-04",
+      "UMCSENT": 87.1,
+      "INDPRO": 100.456
+    },
+    {
+      "month": "2007-05",
+      "UMCSENT": 88.3,
+      "INDPRO": 100.549
+    },
+    {
+      "month": "2007-06",
+      "UMCSENT": 85.3,
+      "INDPRO": 100.602
+    },
+    {
+      "month": "2007-07",
+      "UMCSENT": 90.4,
+      "INDPRO": 100.473
+    },
+    {
+      "month": "2007-08",
+      "UMCSENT": 83.4,
+      "INDPRO": 100.677
+    },
+    {
+      "month": "2007-09",
+      "UMCSENT": 83.4,
+      "INDPRO": 100.909
+    },
+    {
+      "month": "2007-10",
+      "UMCSENT": 80.9,
+      "INDPRO": 100.644
+    },
+    {
+      "month": "2007-11",
+      "UMCSENT": 76.1,
+      "INDPRO": 101.164
+    },
+    {
+      "month": "2007-12",
+      "UMCSENT": 75.5,
+      "INDPRO": 101.167
+    },
+    {
+      "month": "2008-01",
+      "UMCSENT": 78.4,
+      "INDPRO": 101.028
+    },
+    {
+      "month": "2008-02",
+      "UMCSENT": 70.8,
+      "INDPRO": 100.631
+    },
+    {
+      "month": "2008-03",
+      "UMCSENT": 69.5,
+      "INDPRO": 100.325
+    },
+    {
+      "month": "2008-04",
+      "UMCSENT": 62.6,
+      "INDPRO": 99.699
+    },
+    {
+      "month": "2008-05",
+      "UMCSENT": 59.8,
+      "INDPRO": 99.109
+    },
+    {
+      "month": "2008-06",
+      "UMCSENT": 56.4,
+      "INDPRO": 98.871
+    },
+    {
+      "month": "2008-07",
+      "UMCSENT": 61.2,
+      "INDPRO": 98.517
+    },
+    {
+      "month": "2008-08",
+      "UMCSENT": 63,
+      "INDPRO": 96.987
+    },
+    {
+      "month": "2008-09",
+      "UMCSENT": 70.3,
+      "INDPRO": 92.732
+    },
+    {
+      "month": "2008-10",
+      "UMCSENT": 57.6,
+      "INDPRO": 93.666
+    },
+    {
+      "month": "2008-11",
+      "UMCSENT": 55.3,
+      "INDPRO": 92.43
+    },
+    {
+      "month": "2008-12",
+      "UMCSENT": 60.1,
+      "INDPRO": 89.829
+    },
+    {
+      "month": "2009-01",
+      "UMCSENT": 61.2,
+      "INDPRO": 87.578
+    },
+    {
+      "month": "2009-02",
+      "UMCSENT": 56.3,
+      "INDPRO": 87.025
+    },
+    {
+      "month": "2009-03",
+      "UMCSENT": 57.3,
+      "INDPRO": 85.667
+    },
+    {
+      "month": "2009-04",
+      "UMCSENT": 65.1,
+      "INDPRO": 84.932
+    },
+    {
+      "month": "2009-05",
+      "UMCSENT": 68.7,
+      "INDPRO": 84.102
+    },
+    {
+      "month": "2009-06",
+      "UMCSENT": 70.8,
+      "INDPRO": 83.802
+    },
+    {
+      "month": "2009-07",
+      "UMCSENT": 66,
+      "INDPRO": 84.738
+    },
+    {
+      "month": "2009-08",
+      "UMCSENT": 65.7,
+      "INDPRO": 85.664
+    },
+    {
+      "month": "2009-09",
+      "UMCSENT": 73.5,
+      "INDPRO": 86.433
+    },
+    {
+      "month": "2009-10",
+      "UMCSENT": 70.6,
+      "INDPRO": 86.697
+    },
+    {
+      "month": "2009-11",
+      "UMCSENT": 67.4,
+      "INDPRO": 87.076
+    },
+    {
+      "month": "2009-12",
+      "UMCSENT": 72.5,
+      "INDPRO": 87.44
+    },
+    {
+      "month": "2010-01",
+      "UMCSENT": 74.4,
+      "INDPRO": 88.379
+    },
+    {
+      "month": "2010-02",
+      "UMCSENT": 73.6,
+      "INDPRO": 88.683
+    },
+    {
+      "month": "2010-03",
+      "UMCSENT": 73.6,
+      "INDPRO": 89.299
+    },
+    {
+      "month": "2010-04",
+      "UMCSENT": 72.2,
+      "INDPRO": 89.593
+    },
+    {
+      "month": "2010-05",
+      "UMCSENT": 73.6,
+      "INDPRO": 90.794
+    },
+    {
+      "month": "2010-06",
+      "UMCSENT": 76,
+      "INDPRO": 90.956
+    },
+    {
+      "month": "2010-07",
+      "UMCSENT": 67.8,
+      "INDPRO": 91.286
+    },
+    {
+      "month": "2010-08",
+      "UMCSENT": 68.9,
+      "INDPRO": 91.611
+    },
+    {
+      "month": "2010-09",
+      "UMCSENT": 68.2,
+      "INDPRO": 91.888
+    },
+    {
+      "month": "2010-10",
+      "UMCSENT": 67.7,
+      "INDPRO": 91.649
+    },
+    {
+      "month": "2010-11",
+      "UMCSENT": 71.6,
+      "INDPRO": 91.715
+    },
+    {
+      "month": "2010-12",
+      "UMCSENT": 74.5,
+      "INDPRO": 92.621
+    },
+    {
+      "month": "2011-01",
+      "UMCSENT": 74.2,
+      "INDPRO": 92.409
+    },
+    {
+      "month": "2011-02",
+      "UMCSENT": 77.5,
+      "INDPRO": 92.033
+    },
+    {
+      "month": "2011-03",
+      "UMCSENT": 67.5,
+      "INDPRO": 93.011
+    },
+    {
+      "month": "2011-04",
+      "UMCSENT": 69.8,
+      "INDPRO": 92.699
+    },
+    {
+      "month": "2011-05",
+      "UMCSENT": 74.3,
+      "INDPRO": 92.816
+    },
+    {
+      "month": "2011-06",
+      "UMCSENT": 71.5,
+      "INDPRO": 93.097
+    },
+    {
+      "month": "2011-07",
+      "UMCSENT": 63.7,
+      "INDPRO": 93.573
+    },
+    {
+      "month": "2011-08",
+      "UMCSENT": 55.8,
+      "INDPRO": 94.197
+    },
+    {
+      "month": "2011-09",
+      "UMCSENT": 59.5,
+      "INDPRO": 94.121
+    },
+    {
+      "month": "2011-10",
+      "UMCSENT": 60.8,
+      "INDPRO": 94.775
+    },
+    {
+      "month": "2011-11",
+      "UMCSENT": 63.7,
+      "INDPRO": 94.763
+    },
+    {
+      "month": "2011-12",
+      "UMCSENT": 69.9,
+      "INDPRO": 95.277
+    },
+    {
+      "month": "2012-01",
+      "UMCSENT": 75,
+      "INDPRO": 95.83
+    },
+    {
+      "month": "2012-02",
+      "UMCSENT": 75.3,
+      "INDPRO": 96.129
+    },
+    {
+      "month": "2012-03",
+      "UMCSENT": 76.2,
+      "INDPRO": 95.645
+    },
+    {
+      "month": "2012-04",
+      "UMCSENT": 76.4,
+      "INDPRO": 96.321
+    },
+    {
+      "month": "2012-05",
+      "UMCSENT": 79.3,
+      "INDPRO": 96.532
+    },
+    {
+      "month": "2012-06",
+      "UMCSENT": 73.2,
+      "INDPRO": 96.521
+    },
+    {
+      "month": "2012-07",
+      "UMCSENT": 72.3,
+      "INDPRO": 96.729
+    },
+    {
+      "month": "2012-08",
+      "UMCSENT": 74.3,
+      "INDPRO": 96.329
+    },
+    {
+      "month": "2012-09",
+      "UMCSENT": 78.3,
+      "INDPRO": 96.271
+    },
+    {
+      "month": "2012-10",
+      "UMCSENT": 82.6,
+      "INDPRO": 96.596
+    },
+    {
+      "month": "2012-11",
+      "UMCSENT": 82.7,
+      "INDPRO": 96.944
+    },
+    {
+      "month": "2012-12",
+      "UMCSENT": 72.9,
+      "INDPRO": 97.17
+    },
+    {
+      "month": "2013-01",
+      "UMCSENT": 73.8,
+      "INDPRO": 97.182
+    },
+    {
+      "month": "2013-02",
+      "UMCSENT": 77.6,
+      "INDPRO": 97.631
+    },
+    {
+      "month": "2013-03",
+      "UMCSENT": 78.6,
+      "INDPRO": 98.044
+    },
+    {
+      "month": "2013-04",
+      "UMCSENT": 76.4,
+      "INDPRO": 97.974
+    },
+    {
+      "month": "2013-05",
+      "UMCSENT": 84.5,
+      "INDPRO": 98.062
+    },
+    {
+      "month": "2013-06",
+      "UMCSENT": 84.1,
+      "INDPRO": 98.248
+    },
+    {
+      "month": "2013-07",
+      "UMCSENT": 85.1,
+      "INDPRO": 97.938
+    },
+    {
+      "month": "2013-08",
+      "UMCSENT": 82.1,
+      "INDPRO": 98.512
+    },
+    {
+      "month": "2013-09",
+      "UMCSENT": 77.5,
+      "INDPRO": 99.025
+    },
+    {
+      "month": "2013-10",
+      "UMCSENT": 73.2,
+      "INDPRO": 98.954
+    },
+    {
+      "month": "2013-11",
+      "UMCSENT": 75.1,
+      "INDPRO": 99.19
+    },
+    {
+      "month": "2013-12",
+      "UMCSENT": 82.5,
+      "INDPRO": 99.369
+    },
+    {
+      "month": "2014-01",
+      "UMCSENT": 81.2,
+      "INDPRO": 99.005
+    },
+    {
+      "month": "2014-02",
+      "UMCSENT": 81.6,
+      "INDPRO": 99.733
+    },
+    {
+      "month": "2014-03",
+      "UMCSENT": 80,
+      "INDPRO": 100.718
+    },
+    {
+      "month": "2014-04",
+      "UMCSENT": 84.1,
+      "INDPRO": 100.828
+    },
+    {
+      "month": "2014-05",
+      "UMCSENT": 81.9,
+      "INDPRO": 101.219
+    },
+    {
+      "month": "2014-06",
+      "UMCSENT": 82.5,
+      "INDPRO": 101.546
+    },
+    {
+      "month": "2014-07",
+      "UMCSENT": 81.8,
+      "INDPRO": 101.769
+    },
+    {
+      "month": "2014-08",
+      "UMCSENT": 82.5,
+      "INDPRO": 101.591
+    },
+    {
+      "month": "2014-09",
+      "UMCSENT": 84.6,
+      "INDPRO": 101.89
+    },
+    {
+      "month": "2014-10",
+      "UMCSENT": 86.9,
+      "INDPRO": 101.905
+    },
+    {
+      "month": "2014-11",
+      "UMCSENT": 88.8,
+      "INDPRO": 102.532
+    },
+    {
+      "month": "2014-12",
+      "UMCSENT": 93.6,
+      "INDPRO": 102.531
+    },
+    {
+      "month": "2015-01",
+      "UMCSENT": 98.1,
+      "INDPRO": 101.733
+    },
+    {
+      "month": "2015-02",
+      "UMCSENT": 95.4,
+      "INDPRO": 101.069
+    },
+    {
+      "month": "2015-03",
+      "UMCSENT": 93,
+      "INDPRO": 100.747
+    },
+    {
+      "month": "2015-04",
+      "UMCSENT": 95.9,
+      "INDPRO": 100.162
+    },
+    {
+      "month": "2015-05",
+      "UMCSENT": 90.7,
+      "INDPRO": 99.717
+    },
+    {
+      "month": "2015-06",
+      "UMCSENT": 96.1,
+      "INDPRO": 99.398
+    },
+    {
+      "month": "2015-07",
+      "UMCSENT": 93.1,
+      "INDPRO": 100.059
+    },
+    {
+      "month": "2015-08",
+      "UMCSENT": 91.9,
+      "INDPRO": 99.883
+    },
+    {
+      "month": "2015-09",
+      "UMCSENT": 87.2,
+      "INDPRO": 99.616
+    },
+    {
+      "month": "2015-10",
+      "UMCSENT": 90,
+      "INDPRO": 99.136
+    },
+    {
+      "month": "2015-11",
+      "UMCSENT": 91.3,
+      "INDPRO": 98.394
+    },
+    {
+      "month": "2015-12",
+      "UMCSENT": 92.6,
+      "INDPRO": 97.921
+    },
+    {
+      "month": "2016-01",
+      "UMCSENT": 92,
+      "INDPRO": 98.459
+    },
+    {
+      "month": "2016-02",
+      "UMCSENT": 91.7,
+      "INDPRO": 97.928
+    },
+    {
+      "month": "2016-03",
+      "UMCSENT": 91,
+      "INDPRO": 97.205
+    },
+    {
+      "month": "2016-04",
+      "UMCSENT": 89,
+      "INDPRO": 97.482
+    },
+    {
+      "month": "2016-05",
+      "UMCSENT": 94.7,
+      "INDPRO": 97.235
+    },
+    {
+      "month": "2016-06",
+      "UMCSENT": 93.5,
+      "INDPRO": 97.7
+    },
+    {
+      "month": "2016-07",
+      "UMCSENT": 90,
+      "INDPRO": 97.862
+    },
+    {
+      "month": "2016-08",
+      "UMCSENT": 89.8,
+      "INDPRO": 97.747
+    },
+    {
+      "month": "2016-09",
+      "UMCSENT": 91.2,
+      "INDPRO": 97.661
+    },
+    {
+      "month": "2016-10",
+      "UMCSENT": 87.2,
+      "INDPRO": 97.682
+    },
+    {
+      "month": "2016-11",
+      "UMCSENT": 93.8,
+      "INDPRO": 97.254
+    },
+    {
+      "month": "2016-12",
+      "UMCSENT": 98.2,
+      "INDPRO": 97.907
+    },
+    {
+      "month": "2017-01",
+      "UMCSENT": 98.5,
+      "INDPRO": 97.666
+    },
+    {
+      "month": "2017-02",
+      "UMCSENT": 96.3,
+      "INDPRO": 97.28
+    },
+    {
+      "month": "2017-03",
+      "UMCSENT": 96.9,
+      "INDPRO": 97.947
+    },
+    {
+      "month": "2017-04",
+      "UMCSENT": 97,
+      "INDPRO": 98.945
+    },
+    {
+      "month": "2017-05",
+      "UMCSENT": 97.1,
+      "INDPRO": 99.06
+    },
+    {
+      "month": "2017-06",
+      "UMCSENT": 95,
+      "INDPRO": 99.227
+    },
+    {
+      "month": "2017-07",
+      "UMCSENT": 93.4,
+      "INDPRO": 98.963
+    },
+    {
+      "month": "2017-08",
+      "UMCSENT": 96.8,
+      "INDPRO": 98.56
+    },
+    {
+      "month": "2017-09",
+      "UMCSENT": 95.1,
+      "INDPRO": 98.669
+    },
+    {
+      "month": "2017-10",
+      "UMCSENT": 100.7,
+      "INDPRO": 99.91
+    },
+    {
+      "month": "2017-11",
+      "UMCSENT": 98.5,
+      "INDPRO": 100.137
+    },
+    {
+      "month": "2017-12",
+      "UMCSENT": 95.9,
+      "INDPRO": 100.318
+    },
+    {
+      "month": "2018-01",
+      "UMCSENT": 95.7,
+      "INDPRO": 100.345
+    },
+    {
+      "month": "2018-02",
+      "UMCSENT": 99.7,
+      "INDPRO": 100.578
+    },
+    {
+      "month": "2018-03",
+      "UMCSENT": 101.4,
+      "INDPRO": 101.095
+    },
+    {
+      "month": "2018-04",
+      "UMCSENT": 98.8,
+      "INDPRO": 102.206
+    },
+    {
+      "month": "2018-05",
+      "UMCSENT": 98,
+      "INDPRO": 101.247
+    },
+    {
+      "month": "2018-06",
+      "UMCSENT": 98.2,
+      "INDPRO": 102.016
+    },
+    {
+      "month": "2018-07",
+      "UMCSENT": 97.9,
+      "INDPRO": 102.174
+    },
+    {
+      "month": "2018-08",
+      "UMCSENT": 96.2,
+      "INDPRO": 102.864
+    },
+    {
+      "month": "2018-09",
+      "UMCSENT": 100.1,
+      "INDPRO": 102.958
+    },
+    {
+      "month": "2018-10",
+      "UMCSENT": 98.6,
+      "INDPRO": 102.872
+    },
+    {
+      "month": "2018-11",
+      "UMCSENT": 97.5,
+      "INDPRO": 102.951
+    },
+    {
+      "month": "2018-12",
+      "UMCSENT": 98.3,
+      "INDPRO": 102.943
+    },
+    {
+      "month": "2019-01",
+      "UMCSENT": 91.2,
+      "INDPRO": 102.342
+    },
+    {
+      "month": "2019-02",
+      "UMCSENT": 93.8,
+      "INDPRO": 101.721
+    },
+    {
+      "month": "2019-03",
+      "UMCSENT": 98.4,
+      "INDPRO": 101.773
+    },
+    {
+      "month": "2019-04",
+      "UMCSENT": 97.2,
+      "INDPRO": 101.171
+    },
+    {
+      "month": "2019-05",
+      "UMCSENT": 100,
+      "INDPRO": 101.28
+    },
+    {
+      "month": "2019-06",
+      "UMCSENT": 98.2,
+      "INDPRO": 101.304
+    },
+    {
+      "month": "2019-07",
+      "UMCSENT": 98.4,
+      "INDPRO": 100.792
+    },
+    {
+      "month": "2019-08",
+      "UMCSENT": 89.8,
+      "INDPRO": 101.494
+    },
+    {
+      "month": "2019-09",
+      "UMCSENT": 93.2,
+      "INDPRO": 101.15
+    },
+    {
+      "month": "2019-10",
+      "UMCSENT": 95.5,
+      "INDPRO": 100.33
+    },
+    {
+      "month": "2019-11",
+      "UMCSENT": 96.8,
+      "INDPRO": 100.845
+    },
+    {
+      "month": "2019-12",
+      "UMCSENT": 99.3,
+      "INDPRO": 100.567
+    },
+    {
+      "month": "2020-01",
+      "UMCSENT": 99.8,
+      "INDPRO": 100.064
+    },
+    {
+      "month": "2020-02",
+      "UMCSENT": 101,
+      "INDPRO": 100.301
+    },
+    {
+      "month": "2020-03",
+      "UMCSENT": 89.1,
+      "INDPRO": 96.392
+    },
+    {
+      "month": "2020-04",
+      "UMCSENT": 71.8,
+      "INDPRO": 83.638
+    },
+    {
+      "month": "2020-05",
+      "UMCSENT": 72.3,
+      "INDPRO": 85.016
+    },
+    {
+      "month": "2020-06",
+      "UMCSENT": 78.1,
+      "INDPRO": 90.619
+    },
+    {
+      "month": "2020-07",
+      "UMCSENT": 72.5,
+      "INDPRO": 94.024
+    },
+    {
+      "month": "2020-08",
+      "UMCSENT": 74.1,
+      "INDPRO": 94.931
+    },
+    {
+      "month": "2020-09",
+      "UMCSENT": 80.4,
+      "INDPRO": 94.929
+    },
+    {
+      "month": "2020-10",
+      "UMCSENT": 81.8,
+      "INDPRO": 95.701
+    },
+    {
+      "month": "2020-11",
+      "UMCSENT": 76.9,
+      "INDPRO": 96.048
+    },
+    {
+      "month": "2020-12",
+      "UMCSENT": 80.7,
+      "INDPRO": 97.273
+    },
+    {
+      "month": "2021-01",
+      "UMCSENT": 79,
+      "INDPRO": 97.98
+    },
+    {
+      "month": "2021-02",
+      "UMCSENT": 76.8,
+      "INDPRO": 94.596
+    },
+    {
+      "month": "2021-03",
+      "UMCSENT": 84.9,
+      "INDPRO": 97.393
+    },
+    {
+      "month": "2021-04",
+      "UMCSENT": 88.3,
+      "INDPRO": 97.483
+    },
+    {
+      "month": "2021-05",
+      "UMCSENT": 82.9,
+      "INDPRO": 98.289
+    },
+    {
+      "month": "2021-06",
+      "UMCSENT": 85.5,
+      "INDPRO": 98.702
+    },
+    {
+      "month": "2021-07",
+      "UMCSENT": 81.2,
+      "INDPRO": 99.271
+    },
+    {
+      "month": "2021-08",
+      "UMCSENT": 70.3,
+      "INDPRO": 99.046
+    },
+    {
+      "month": "2021-09",
+      "UMCSENT": 72.8,
+      "INDPRO": 97.827
+    },
+    {
+      "month": "2021-10",
+      "UMCSENT": 71.7,
+      "INDPRO": 99.194
+    },
+    {
+      "month": "2021-11",
+      "UMCSENT": 67.4,
+      "INDPRO": 99.885
+    },
+    {
+      "month": "2021-12",
+      "UMCSENT": 70.6,
+      "INDPRO": 99.541
+    },
+    {
+      "month": "2022-01",
+      "UMCSENT": 67.2,
+      "INDPRO": 99.353
+    },
+    {
+      "month": "2022-02",
+      "UMCSENT": 62.8,
+      "INDPRO": 99.833
+    },
+    {
+      "month": "2022-03",
+      "UMCSENT": 59.4,
+      "INDPRO": 100.446
+    },
+    {
+      "month": "2022-04",
+      "UMCSENT": 65.2,
+      "INDPRO": 100.499
+    },
+    {
+      "month": "2022-05",
+      "UMCSENT": 58.4,
+      "INDPRO": 100.35
+    },
+    {
+      "month": "2022-06",
+      "UMCSENT": 50,
+      "INDPRO": 100.059
+    },
+    {
+      "month": "2022-07",
+      "UMCSENT": 51.5,
+      "INDPRO": 100.288
+    },
+    {
+      "month": "2022-08",
+      "UMCSENT": 58.2,
+      "INDPRO": 100.108
+    },
+    {
+      "month": "2022-09",
+      "UMCSENT": 58.6,
+      "INDPRO": 100.223
+    },
+    {
+      "month": "2022-10",
+      "UMCSENT": 59.9,
+      "INDPRO": 100.236
+    },
+    {
+      "month": "2022-11",
+      "UMCSENT": 56.7,
+      "INDPRO": 99.964
+    },
+    {
+      "month": "2022-12",
+      "UMCSENT": 59.8,
+      "INDPRO": 98.642
+    },
+    {
+      "month": "2023-01",
+      "UMCSENT": 64.9,
+      "INDPRO": 99.614
+    },
+    {
+      "month": "2023-02",
+      "UMCSENT": 66.9,
+      "INDPRO": 99.469
+    },
+    {
+      "month": "2023-03",
+      "UMCSENT": 62,
+      "INDPRO": 99.997
+    },
+    {
+      "month": "2023-04",
+      "UMCSENT": 63.7,
+      "INDPRO": 100.247
+    },
+    {
+      "month": "2023-05",
+      "UMCSENT": 59,
+      "INDPRO": 99.858
+    },
+    {
+      "month": "2023-06",
+      "UMCSENT": 64.2,
+      "INDPRO": 99.102
+    },
+    {
+      "month": "2023-07",
+      "UMCSENT": 71.5,
+      "INDPRO": 100.056
+    },
+    {
+      "month": "2023-08",
+      "UMCSENT": 69.4,
+      "INDPRO": 100.026
+    },
+    {
+      "month": "2023-09",
+      "UMCSENT": 67.8,
+      "INDPRO": 100.285
+    },
+    {
+      "month": "2023-10",
+      "UMCSENT": 63.8,
+      "INDPRO": 99.891
+    },
+    {
+      "month": "2023-11",
+      "UMCSENT": 61.3,
+      "INDPRO": 100.503
+    },
+    {
+      "month": "2023-12",
+      "UMCSENT": 69.7,
+      "INDPRO": 100.223
+    },
+    {
+      "month": "2024-01",
+      "UMCSENT": 79,
+      "INDPRO": 99.14
+    },
+    {
+      "month": "2024-02",
+      "UMCSENT": 76.9,
+      "INDPRO": 99.959
+    },
+    {
+      "month": "2024-03",
+      "UMCSENT": 79.4,
+      "INDPRO": 100.3
+    },
+    {
+      "month": "2024-04",
+      "UMCSENT": 77.2,
+      "INDPRO": 100.067
+    },
+    {
+      "month": "2024-05",
+      "UMCSENT": 69.1,
+      "INDPRO": 100.615
+    },
+    {
+      "month": "2024-06",
+      "UMCSENT": 68.2,
+      "INDPRO": 100.752
+    },
+    {
+      "month": "2024-07",
+      "UMCSENT": 66.4,
+      "INDPRO": 99.802
+    },
+    {
+      "month": "2024-08",
+      "UMCSENT": 67.9,
+      "INDPRO": 100.21
+    },
+    {
+      "month": "2024-09",
+      "UMCSENT": 70.1,
+      "INDPRO": 99.63
+    },
+    {
+      "month": "2024-10",
+      "UMCSENT": 70.5,
+      "INDPRO": 99.336
+    },
+    {
+      "month": "2024-11",
+      "UMCSENT": 71.8,
+      "INDPRO": 99.343
+    },
+    {
+      "month": "2024-12",
+      "UMCSENT": 74,
+      "INDPRO": 100.168
+    },
+    {
+      "month": "2025-01",
+      "UMCSENT": 71.7,
+      "INDPRO": 100.3
+    },
+    {
+      "month": "2025-02",
+      "UMCSENT": 64.7,
+      "INDPRO": 100.889
+    },
+    {
+      "month": "2025-03",
+      "UMCSENT": 57,
+      "INDPRO": 100.922
+    },
+    {
+      "month": "2025-04",
+      "UMCSENT": 52.2,
+      "INDPRO": 100.806
+    },
+    {
+      "month": "2025-05",
+      "UMCSENT": 52.2,
+      "INDPRO": 100.561
+    },
+    {
+      "month": "2025-06",
+      "UMCSENT": 60.7,
+      "INDPRO": 101.036
+    },
+    {
+      "month": "2025-07",
+      "UMCSENT": 61.7,
+      "INDPRO": 101.277
+    },
+    {
+      "month": "2025-08",
+      "UMCSENT": 58.2,
+      "INDPRO": 100.911
+    },
+    {
+      "month": "2025-09",
+      "UMCSENT": 55.1,
+      "INDPRO": 100.989
+    },
+    {
+      "month": "2025-10",
+      "UMCSENT": 53.6,
+      "INDPRO": 100.573
+    },
+    {
+      "month": "2025-11",
+      "UMCSENT": 51,
+      "INDPRO": 100.441
+    },
+    {
+      "month": "2025-12",
+      "UMCSENT": 52.9,
+      "INDPRO": 100.706
+    },
+    {
+      "month": "2026-01",
+      "UMCSENT": 56.4,
+      "INDPRO": 100.333
+    },
+    {
+      "month": "2026-02",
+      "UMCSENT": 56.6,
+      "INDPRO": 101.021
+    },
+    {
+      "month": "2026-03",
+      "UMCSENT": 53.3,
+      "INDPRO": 101.159
+    },
+    {
+      "month": "2026-04",
+      "UMCSENT": 49.8,
+      "INDPRO": 101.639
+    },
+    {
+      "month": "2026-05",
+      "UMCSENT": 44.8,
+      "INDPRO": 101.778
+    },
+    {
+      "month": "2026-06",
+      "UMCSENT": 49.5,
+      "INDPRO": 101.952
+    },
+    {
+      "month": "2026-07",
+      "UMCSENT": 55.2,
+      "INDPRO": 102.252
+    },
+    {
+      "month": "2026-08",
+      "UMCSENT": 51.7,
+      "INDPRO": 102.236
+    },
+    {
+      "month": "2026-09",
+      "UMCSENT": 48.1,
+      "INDPRO": 102.817
+    },
+    {
+      "month": "2026-10",
+      "UMCSENT": 48,
+      "INDPRO": 102.415
+    },
+    {
+      "month": "2026-11",
+      "UMCSENT": 51.5,
+      "INDPRO": 102.29
+    }
+  ],
+  "note": "R94 verified expansion: assembled only from the existing cleared observatory snapshot 2026-12-29 real series; no synthetic or interpolated observations."
+}

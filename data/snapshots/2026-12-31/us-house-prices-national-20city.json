@@ -1,0 +1,2288 @@
+{
+  "schemaVersion": "1",
+  "snapshotId": "2026-12-31",
+  "seriesId": "CHART-017",
+  "titleZh": "美国全国与 20 城房价指数",
+  "titleEn": "US national and 20-city house price indexes",
+  "sources": [
+    {
+      "name": "FRED 序列 CSUSHPINSA（原发布方经 FRED 引用，取数 2026-12-29）",
+      "url": "https://fred.stlouisfed.org/series/CSUSHPINSA",
+      "license": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+      "licenseUrl": ""
+    }
+  ],
+  "definition": "S&P CoreLogic Case-Shiller 全国与 20 城房价指数（月度，季调，指数口径以来源为准）；20 城指数起始较晚，缺失月份不补值。 / S&P CoreLogic Case-Shiller national and 20-city house price indexes (monthly, seasonally adjusted, index as published); the 20-city series starts later and missing months are not filled.",
+  "units": {
+    "CSUSHPINSA": "index",
+    "SPCS20RSA": "index"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "as published by source",
+  "derived": {},
+  "observationPeriod": {
+    "start": "1987-01",
+    "end": "2026-10"
+  },
+  "retrievedAt": "2026-12-31T00:00:00.000Z",
+  "license": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+  "rawFiles": [],
+  "quality": {
+    "rows": 478,
+    "series": 2,
+    "missing": 0
+  },
+  "plotSeries": [
+    {
+      "id": "CSUSHPINSA",
+      "labelZh": "Case-Shiller 全国房价指数",
+      "labelEn": "Case-Shiller national index",
+      "label": "Case-Shiller 全国房价指数",
+      "sourceUnit": "index"
+    },
+    {
+      "id": "SPCS20RSA",
+      "labelZh": "Case-Shiller 20 城指数",
+      "labelEn": "Case-Shiller 20-city index",
+      "label": "Case-Shiller 20 城指数",
+      "sourceUnit": "index"
+    }
+  ],
+  "observations": [
+    {
+      "month": "1987-01",
+      "CSUSHPINSA": 63.732
+    },
+    {
+      "month": "1987-02",
+      "CSUSHPINSA": 64.132
+    },
+    {
+      "month": "1987-03",
+      "CSUSHPINSA": 64.467
+    },
+    {
+      "month": "1987-04",
+      "CSUSHPINSA": 64.971
+    },
+    {
+      "month": "1987-05",
+      "CSUSHPINSA": 65.546
+    },
+    {
+      "month": "1987-06",
+      "CSUSHPINSA": 66.217
+    },
+    {
+      "month": "1987-07",
+      "CSUSHPINSA": 66.785
+    },
+    {
+      "month": "1987-08",
+      "CSUSHPINSA": 67.269
+    },
+    {
+      "month": "1987-09",
+      "CSUSHPINSA": 67.623
+    },
+    {
+      "month": "1987-10",
+      "CSUSHPINSA": 67.902
+    },
+    {
+      "month": "1987-11",
+      "CSUSHPINSA": 68.092
+    },
+    {
+      "month": "1987-12",
+      "CSUSHPINSA": 68.343
+    },
+    {
+      "month": "1988-01",
+      "CSUSHPINSA": 68.583
+    },
+    {
+      "month": "1988-02",
+      "CSUSHPINSA": 68.917
+    },
+    {
+      "month": "1988-03",
+      "CSUSHPINSA": 69.325
+    },
+    {
+      "month": "1988-04",
+      "CSUSHPINSA": 69.788
+    },
+    {
+      "month": "1988-05",
+      "CSUSHPINSA": 70.407
+    },
+    {
+      "month": "1988-06",
+      "CSUSHPINSA": 71.067
+    },
+    {
+      "month": "1988-07",
+      "CSUSHPINSA": 71.685
+    },
+    {
+      "month": "1988-08",
+      "CSUSHPINSA": 72.185
+    },
+    {
+      "month": "1988-09",
+      "CSUSHPINSA": 72.574
+    },
+    {
+      "month": "1988-10",
+      "CSUSHPINSA": 72.822
+    },
+    {
+      "month": "1988-11",
+      "CSUSHPINSA": 73.064
+    },
+    {
+      "month": "1988-12",
+      "CSUSHPINSA": 73.277
+    },
+    {
+      "month": "1989-01",
+      "CSUSHPINSA": 73.617
+    },
+    {
+      "month": "1989-02",
+      "CSUSHPINSA": 73.968
+    },
+    {
+      "month": "1989-03",
+      "CSUSHPINSA": 74.411
+    },
+    {
+      "month": "1989-04",
+      "CSUSHPINSA": 74.868
+    },
+    {
+      "month": "1989-05",
+      "CSUSHPINSA": 75.296
+    },
+    {
+      "month": "1989-06",
+      "CSUSHPINSA": 75.695
+    },
+    {
+      "month": "1989-07",
+      "CSUSHPINSA": 76.04
+    },
+    {
+      "month": "1989-08",
+      "CSUSHPINSA": 76.27
+    },
+    {
+      "month": "1989-09",
+      "CSUSHPINSA": 76.419
+    },
+    {
+      "month": "1989-10",
+      "CSUSHPINSA": 76.487
+    },
+    {
+      "month": "1989-11",
+      "CSUSHPINSA": 76.52
+    },
+    {
+      "month": "1989-12",
+      "CSUSHPINSA": 76.497
+    },
+    {
+      "month": "1990-01",
+      "CSUSHPINSA": 76.527
+    },
+    {
+      "month": "1990-02",
+      "CSUSHPINSA": 76.587
+    },
+    {
+      "month": "1990-03",
+      "CSUSHPINSA": 76.79
+    },
+    {
+      "month": "1990-04",
+      "CSUSHPINSA": 77.039
+    },
+    {
+      "month": "1990-05",
+      "CSUSHPINSA": 77.297
+    },
+    {
+      "month": "1990-06",
+      "CSUSHPINSA": 77.505
+    },
+    {
+      "month": "1990-07",
+      "CSUSHPINSA": 77.56
+    },
+    {
+      "month": "1990-08",
+      "CSUSHPINSA": 77.478
+    },
+    {
+      "month": "1990-09",
+      "CSUSHPINSA": 77.228
+    },
+    {
+      "month": "1990-10",
+      "CSUSHPINSA": 76.912
+    },
+    {
+      "month": "1990-11",
+      "CSUSHPINSA": 76.381
+    },
+    {
+      "month": "1990-12",
+      "CSUSHPINSA": 75.972
+    },
+    {
+      "month": "1991-01",
+      "CSUSHPINSA": 75.533
+    },
+    {
+      "month": "1991-02",
+      "CSUSHPINSA": 75.249
+    },
+    {
+      "month": "1991-03",
+      "CSUSHPINSA": 75.134
+    },
+    {
+      "month": "1991-04",
+      "CSUSHPINSA": 75.316
+    },
+    {
+      "month": "1991-05",
+      "CSUSHPINSA": 75.766
+    },
+    {
+      "month": "1991-06",
+      "CSUSHPINSA": 76.254
+    },
+    {
+      "month": "1991-07",
+      "CSUSHPINSA": 76.513
+    },
+    {
+      "month": "1991-08",
+      "CSUSHPINSA": 76.59
+    },
+    {
+      "month": "1991-09",
+      "CSUSHPINSA": 76.575
+    },
+    {
+      "month": "1991-10",
+      "CSUSHPINSA": 76.288
+    },
+    {
+      "month": "1991-11",
+      "CSUSHPINSA": 76.029
+    },
+    {
+      "month": "1991-12",
+      "CSUSHPINSA": 75.839
+    },
+    {
+      "month": "1992-01",
+      "CSUSHPINSA": 75.703
+    },
+    {
+      "month": "1992-02",
+      "CSUSHPINSA": 75.659
+    },
+    {
+      "month": "1992-03",
+      "CSUSHPINSA": 75.816
+    },
+    {
+      "month": "1992-04",
+      "CSUSHPINSA": 76.082
+    },
+    {
+      "month": "1992-05",
+      "CSUSHPINSA": 76.399
+    },
+    {
+      "month": "1992-06",
+      "CSUSHPINSA": 76.602
+    },
+    {
+      "month": "1992-07",
+      "CSUSHPINSA": 76.712
+    },
+    {
+      "month": "1992-08",
+      "CSUSHPINSA": 76.732
+    },
+    {
+      "month": "1992-09",
+      "CSUSHPINSA": 76.629
+    },
+    {
+      "month": "1992-10",
+      "CSUSHPINSA": 76.599
+    },
+    {
+      "month": "1992-11",
+      "CSUSHPINSA": 76.581
+    },
+    {
+      "month": "1992-12",
+      "CSUSHPINSA": 76.466
+    },
+    {
+      "month": "1993-01",
+      "CSUSHPINSA": 76.396
+    },
+    {
+      "month": "1993-02",
+      "CSUSHPINSA": 76.329
+    },
+    {
+      "month": "1993-03",
+      "CSUSHPINSA": 76.384
+    },
+    {
+      "month": "1993-04",
+      "CSUSHPINSA": 76.661
+    },
+    {
+      "month": "1993-05",
+      "CSUSHPINSA": 77.031
+    },
+    {
+      "month": "1993-06",
+      "CSUSHPINSA": 77.517
+    },
+    {
+      "month": "1993-07",
+      "CSUSHPINSA": 77.887
+    },
+    {
+      "month": "1993-08",
+      "CSUSHPINSA": 78.133
+    },
+    {
+      "month": "1993-09",
+      "CSUSHPINSA": 78.2
+    },
+    {
+      "month": "1993-10",
+      "CSUSHPINSA": 78.175
+    },
+    {
+      "month": "1993-11",
+      "CSUSHPINSA": 78.173
+    },
+    {
+      "month": "1993-12",
+      "CSUSHPINSA": 78.116
+    },
+    {
+      "month": "1994-01",
+      "CSUSHPINSA": 78.2
+    },
+    {
+      "month": "1994-02",
+      "CSUSHPINSA": 78.206
+    },
+    {
+      "month": "1994-03",
+      "CSUSHPINSA": 78.35
+    },
+    {
+      "month": "1994-04",
+      "CSUSHPINSA": 78.702
+    },
+    {
+      "month": "1994-05",
+      "CSUSHPINSA": 79.21
+    },
+    {
+      "month": "1994-06",
+      "CSUSHPINSA": 79.702
+    },
+    {
+      "month": "1994-07",
+      "CSUSHPINSA": 80.063
+    },
+    {
+      "month": "1994-08",
+      "CSUSHPINSA": 80.317
+    },
+    {
+      "month": "1994-09",
+      "CSUSHPINSA": 80.341
+    },
+    {
+      "month": "1994-10",
+      "CSUSHPINSA": 80.306
+    },
+    {
+      "month": "1994-11",
+      "CSUSHPINSA": 80.171
+    },
+    {
+      "month": "1994-12",
+      "CSUSHPINSA": 80.08
+    },
+    {
+      "month": "1995-01",
+      "CSUSHPINSA": 80.028
+    },
+    {
+      "month": "1995-02",
+      "CSUSHPINSA": 79.993
+    },
+    {
+      "month": "1995-03",
+      "CSUSHPINSA": 80.079
+    },
+    {
+      "month": "1995-04",
+      "CSUSHPINSA": 80.371
+    },
+    {
+      "month": "1995-05",
+      "CSUSHPINSA": 80.692
+    },
+    {
+      "month": "1995-06",
+      "CSUSHPINSA": 81.07
+    },
+    {
+      "month": "1995-07",
+      "CSUSHPINSA": 81.413
+    },
+    {
+      "month": "1995-08",
+      "CSUSHPINSA": 81.655
+    },
+    {
+      "month": "1995-09",
+      "CSUSHPINSA": 81.739
+    },
+    {
+      "month": "1995-10",
+      "CSUSHPINSA": 81.728
+    },
+    {
+      "month": "1995-11",
+      "CSUSHPINSA": 81.631
+    },
+    {
+      "month": "1995-12",
+      "CSUSHPINSA": 81.514
+    },
+    {
+      "month": "1996-01",
+      "CSUSHPINSA": 81.428
+    },
+    {
+      "month": "1996-02",
+      "CSUSHPINSA": 81.401
+    },
+    {
+      "month": "1996-03",
+      "CSUSHPINSA": 81.667
+    },
+    {
+      "month": "1996-04",
+      "CSUSHPINSA": 82.125
+    },
+    {
+      "month": "1996-05",
+      "CSUSHPINSA": 82.602
+    },
+    {
+      "month": "1996-06",
+      "CSUSHPINSA": 83.049
+    },
+    {
+      "month": "1996-07",
+      "CSUSHPINSA": 83.419
+    },
+    {
+      "month": "1996-08",
+      "CSUSHPINSA": 83.646
+    },
+    {
+      "month": "1996-09",
+      "CSUSHPINSA": 83.703
+    },
+    {
+      "month": "1996-10",
+      "CSUSHPINSA": 83.63
+    },
+    {
+      "month": "1996-11",
+      "CSUSHPINSA": 83.557
+    },
+    {
+      "month": "1996-12",
+      "CSUSHPINSA": 83.491
+    },
+    {
+      "month": "1997-01",
+      "CSUSHPINSA": 83.531
+    },
+    {
+      "month": "1997-02",
+      "CSUSHPINSA": 83.597
+    },
+    {
+      "month": "1997-03",
+      "CSUSHPINSA": 83.911
+    },
+    {
+      "month": "1997-04",
+      "CSUSHPINSA": 84.32
+    },
+    {
+      "month": "1997-05",
+      "CSUSHPINSA": 84.864
+    },
+    {
+      "month": "1997-06",
+      "CSUSHPINSA": 85.399
+    },
+    {
+      "month": "1997-07",
+      "CSUSHPINSA": 85.843
+    },
+    {
+      "month": "1997-08",
+      "CSUSHPINSA": 86.153
+    },
+    {
+      "month": "1997-09",
+      "CSUSHPINSA": 86.313
+    },
+    {
+      "month": "1997-10",
+      "CSUSHPINSA": 86.41
+    },
+    {
+      "month": "1997-11",
+      "CSUSHPINSA": 86.634
+    },
+    {
+      "month": "1997-12",
+      "CSUSHPINSA": 86.85
+    },
+    {
+      "month": "1998-01",
+      "CSUSHPINSA": 87.166
+    },
+    {
+      "month": "1998-02",
+      "CSUSHPINSA": 87.376
+    },
+    {
+      "month": "1998-03",
+      "CSUSHPINSA": 87.88
+    },
+    {
+      "month": "1998-04",
+      "CSUSHPINSA": 88.559
+    },
+    {
+      "month": "1998-05",
+      "CSUSHPINSA": 89.375
+    },
+    {
+      "month": "1998-06",
+      "CSUSHPINSA": 90.195
+    },
+    {
+      "month": "1998-07",
+      "CSUSHPINSA": 90.859
+    },
+    {
+      "month": "1998-08",
+      "CSUSHPINSA": 91.407
+    },
+    {
+      "month": "1998-09",
+      "CSUSHPINSA": 91.752
+    },
+    {
+      "month": "1998-10",
+      "CSUSHPINSA": 91.999
+    },
+    {
+      "month": "1998-11",
+      "CSUSHPINSA": 92.197
+    },
+    {
+      "month": "1998-12",
+      "CSUSHPINSA": 92.444
+    },
+    {
+      "month": "1999-01",
+      "CSUSHPINSA": 92.715
+    },
+    {
+      "month": "1999-02",
+      "CSUSHPINSA": 92.982
+    },
+    {
+      "month": "1999-03",
+      "CSUSHPINSA": 93.612
+    },
+    {
+      "month": "1999-04",
+      "CSUSHPINSA": 94.438
+    },
+    {
+      "month": "1999-05",
+      "CSUSHPINSA": 95.362
+    },
+    {
+      "month": "1999-06",
+      "CSUSHPINSA": 96.365
+    },
+    {
+      "month": "1999-07",
+      "CSUSHPINSA": 97.194
+    },
+    {
+      "month": "1999-08",
+      "CSUSHPINSA": 97.899
+    },
+    {
+      "month": "1999-09",
+      "CSUSHPINSA": 98.4
+    },
+    {
+      "month": "1999-10",
+      "CSUSHPINSA": 98.832
+    },
+    {
+      "month": "1999-11",
+      "CSUSHPINSA": 99.149
+    },
+    {
+      "month": "1999-12",
+      "CSUSHPINSA": 99.543
+    },
+    {
+      "month": "2000-01",
+      "CSUSHPINSA": 100,
+      "SPCS20RSA": 100.59
+    },
+    {
+      "month": "2000-02",
+      "CSUSHPINSA": 100.571,
+      "SPCS20RSA": 101.692
+    },
+    {
+      "month": "2000-03",
+      "CSUSHPINSA": 101.466,
+      "SPCS20RSA": 102.784
+    },
+    {
+      "month": "2000-04",
+      "CSUSHPINSA": 102.541,
+      "SPCS20RSA": 103.996
+    },
+    {
+      "month": "2000-05",
+      "CSUSHPINSA": 103.702,
+      "SPCS20RSA": 105.253
+    },
+    {
+      "month": "2000-06",
+      "CSUSHPINSA": 104.856,
+      "SPCS20RSA": 106.403
+    },
+    {
+      "month": "2000-07",
+      "CSUSHPINSA": 105.724,
+      "SPCS20RSA": 107.134
+    },
+    {
+      "month": "2000-08",
+      "CSUSHPINSA": 106.524,
+      "SPCS20RSA": 107.861
+    },
+    {
+      "month": "2000-09",
+      "CSUSHPINSA": 107.137,
+      "SPCS20RSA": 108.61
+    },
+    {
+      "month": "2000-10",
+      "CSUSHPINSA": 107.73,
+      "SPCS20RSA": 109.487
+    },
+    {
+      "month": "2000-11",
+      "CSUSHPINSA": 108.292,
+      "SPCS20RSA": 110.572
+    },
+    {
+      "month": "2000-12",
+      "CSUSHPINSA": 108.793,
+      "SPCS20RSA": 111.801
+    },
+    {
+      "month": "2001-01",
+      "CSUSHPINSA": 109.216,
+      "SPCS20RSA": 113.053
+    },
+    {
+      "month": "2001-02",
+      "CSUSHPINSA": 109.644,
+      "SPCS20RSA": 114.127
+    },
+    {
+      "month": "2001-03",
+      "CSUSHPINSA": 110.395,
+      "SPCS20RSA": 115.085
+    },
+    {
+      "month": "2001-04",
+      "CSUSHPINSA": 111.248,
+      "SPCS20RSA": 115.841
+    },
+    {
+      "month": "2001-05",
+      "CSUSHPINSA": 112.203,
+      "SPCS20RSA": 116.301
+    },
+    {
+      "month": "2001-06",
+      "CSUSHPINSA": 113.273,
+      "SPCS20RSA": 116.9
+    },
+    {
+      "month": "2001-07",
+      "CSUSHPINSA": 114.229,
+      "SPCS20RSA": 117.497
+    },
+    {
+      "month": "2001-08",
+      "CSUSHPINSA": 114.989,
+      "SPCS20RSA": 118.245
+    },
+    {
+      "month": "2001-09",
+      "CSUSHPINSA": 115.466,
+      "SPCS20RSA": 119.028
+    },
+    {
+      "month": "2001-10",
+      "CSUSHPINSA": 115.681,
+      "SPCS20RSA": 119.694
+    },
+    {
+      "month": "2001-11",
+      "CSUSHPINSA": 115.838,
+      "SPCS20RSA": 120.275
+    },
+    {
+      "month": "2001-12",
+      "CSUSHPINSA": 116.054,
+      "SPCS20RSA": 120.672
+    },
+    {
+      "month": "2002-01",
+      "CSUSHPINSA": 116.437,
+      "SPCS20RSA": 121.36
+    },
+    {
+      "month": "2002-02",
+      "CSUSHPINSA": 116.917,
+      "SPCS20RSA": 122.191
+    },
+    {
+      "month": "2002-03",
+      "CSUSHPINSA": 117.93,
+      "SPCS20RSA": 123.321
+    },
+    {
+      "month": "2002-04",
+      "CSUSHPINSA": 119.209,
+      "SPCS20RSA": 124.508
+    },
+    {
+      "month": "2002-05",
+      "CSUSHPINSA": 120.789,
+      "SPCS20RSA": 125.924
+    },
+    {
+      "month": "2002-06",
+      "CSUSHPINSA": 122.334,
+      "SPCS20RSA": 127.388
+    },
+    {
+      "month": "2002-07",
+      "CSUSHPINSA": 123.688,
+      "SPCS20RSA": 128.88
+    },
+    {
+      "month": "2002-08",
+      "CSUSHPINSA": 124.731,
+      "SPCS20RSA": 130.307
+    },
+    {
+      "month": "2002-09",
+      "CSUSHPINSA": 125.495,
+      "SPCS20RSA": 131.527
+    },
+    {
+      "month": "2002-10",
+      "CSUSHPINSA": 126.138,
+      "SPCS20RSA": 132.847
+    },
+    {
+      "month": "2002-11",
+      "CSUSHPINSA": 126.645,
+      "SPCS20RSA": 134.097
+    },
+    {
+      "month": "2002-12",
+      "CSUSHPINSA": 127.153,
+      "SPCS20RSA": 135.405
+    },
+    {
+      "month": "2003-01",
+      "CSUSHPINSA": 127.653,
+      "SPCS20RSA": 136.467
+    },
+    {
+      "month": "2003-02",
+      "CSUSHPINSA": 128.327,
+      "SPCS20RSA": 137.453
+    },
+    {
+      "month": "2003-03",
+      "CSUSHPINSA": 129.308,
+      "SPCS20RSA": 138.379
+    },
+    {
+      "month": "2003-04",
+      "CSUSHPINSA": 130.488,
+      "SPCS20RSA": 139.25
+    },
+    {
+      "month": "2003-05",
+      "CSUSHPINSA": 131.839,
+      "SPCS20RSA": 140.147
+    },
+    {
+      "month": "2003-06",
+      "CSUSHPINSA": 133.225,
+      "SPCS20RSA": 140.92
+    },
+    {
+      "month": "2003-07",
+      "CSUSHPINSA": 134.647,
+      "SPCS20RSA": 142.119
+    },
+    {
+      "month": "2003-08",
+      "CSUSHPINSA": 135.966,
+      "SPCS20RSA": 143.552
+    },
+    {
+      "month": "2003-09",
+      "CSUSHPINSA": 137.077,
+      "SPCS20RSA": 145.261
+    },
+    {
+      "month": "2003-10",
+      "CSUSHPINSA": 137.977,
+      "SPCS20RSA": 146.99
+    },
+    {
+      "month": "2003-11",
+      "CSUSHPINSA": 138.766,
+      "SPCS20RSA": 148.823
+    },
+    {
+      "month": "2003-12",
+      "CSUSHPINSA": 139.629,
+      "SPCS20RSA": 150.759
+    },
+    {
+      "month": "2004-01",
+      "CSUSHPINSA": 140.706,
+      "SPCS20RSA": 152.625
+    },
+    {
+      "month": "2004-02",
+      "CSUSHPINSA": 142.028,
+      "SPCS20RSA": 154.537
+    },
+    {
+      "month": "2004-03",
+      "CSUSHPINSA": 144.08,
+      "SPCS20RSA": 156.918
+    },
+    {
+      "month": "2004-04",
+      "CSUSHPINSA": 146.18,
+      "SPCS20RSA": 159.36
+    },
+    {
+      "month": "2004-05",
+      "CSUSHPINSA": 148.335,
+      "SPCS20RSA": 161.751
+    },
+    {
+      "month": "2004-06",
+      "CSUSHPINSA": 150.519,
+      "SPCS20RSA": 164.305
+    },
+    {
+      "month": "2004-07",
+      "CSUSHPINSA": 152.338,
+      "SPCS20RSA": 166.387
+    },
+    {
+      "month": "2004-08",
+      "CSUSHPINSA": 153.814,
+      "SPCS20RSA": 168.072
+    },
+    {
+      "month": "2004-09",
+      "CSUSHPINSA": 155.108,
+      "SPCS20RSA": 169.654
+    },
+    {
+      "month": "2004-10",
+      "CSUSHPINSA": 156.298,
+      "SPCS20RSA": 171.297
+    },
+    {
+      "month": "2004-11",
+      "CSUSHPINSA": 157.496,
+      "SPCS20RSA": 173.087
+    },
+    {
+      "month": "2004-12",
+      "CSUSHPINSA": 158.669,
+      "SPCS20RSA": 175.086
+    },
+    {
+      "month": "2005-01",
+      "CSUSHPINSA": 160.13,
+      "SPCS20RSA": 177.546
+    },
+    {
+      "month": "2005-02",
+      "CSUSHPINSA": 161.925,
+      "SPCS20RSA": 180.249
+    },
+    {
+      "month": "2005-03",
+      "CSUSHPINSA": 164.577,
+      "SPCS20RSA": 183.188
+    },
+    {
+      "month": "2005-04",
+      "CSUSHPINSA": 167.001,
+      "SPCS20RSA": 185.515
+    },
+    {
+      "month": "2005-05",
+      "CSUSHPINSA": 169.546,
+      "SPCS20RSA": 187.55
+    },
+    {
+      "month": "2005-06",
+      "CSUSHPINSA": 172.017,
+      "SPCS20RSA": 189.53
+    },
+    {
+      "month": "2005-07",
+      "CSUSHPINSA": 174.099,
+      "SPCS20RSA": 191.379
+    },
+    {
+      "month": "2005-08",
+      "CSUSHPINSA": 175.925,
+      "SPCS20RSA": 193.367
+    },
+    {
+      "month": "2005-09",
+      "CSUSHPINSA": 177.612,
+      "SPCS20RSA": 195.62
+    },
+    {
+      "month": "2005-10",
+      "CSUSHPINSA": 178.754,
+      "SPCS20RSA": 197.883
+    },
+    {
+      "month": "2005-11",
+      "CSUSHPINSA": 179.676,
+      "SPCS20RSA": 200.148
+    },
+    {
+      "month": "2005-12",
+      "CSUSHPINSA": 180.109,
+      "SPCS20RSA": 202.177
+    },
+    {
+      "month": "2006-01",
+      "CSUSHPINSA": 180.829,
+      "SPCS20RSA": 203.771
+    },
+    {
+      "month": "2006-02",
+      "CSUSHPINSA": 181.499,
+      "SPCS20RSA": 205.363
+    },
+    {
+      "month": "2006-03",
+      "CSUSHPINSA": 182.749,
+      "SPCS20RSA": 206.147
+    },
+    {
+      "month": "2006-04",
+      "CSUSHPINSA": 183.648,
+      "SPCS20RSA": 206.656
+    },
+    {
+      "month": "2006-05",
+      "CSUSHPINSA": 184.38,
+      "SPCS20RSA": 206.51
+    },
+    {
+      "month": "2006-06",
+      "CSUSHPINSA": 184.547,
+      "SPCS20RSA": 205.807
+    },
+    {
+      "month": "2006-07",
+      "CSUSHPINSA": 184.607,
+      "SPCS20RSA": 204.936
+    },
+    {
+      "month": "2006-08",
+      "CSUSHPINSA": 184.404,
+      "SPCS20RSA": 204.112
+    },
+    {
+      "month": "2006-09",
+      "CSUSHPINSA": 184.197,
+      "SPCS20RSA": 203.586
+    },
+    {
+      "month": "2006-10",
+      "CSUSHPINSA": 184.053,
+      "SPCS20RSA": 203.55
+    },
+    {
+      "month": "2006-11",
+      "CSUSHPINSA": 183.63,
+      "SPCS20RSA": 203.653
+    },
+    {
+      "month": "2006-12",
+      "CSUSHPINSA": 183.227,
+      "SPCS20RSA": 203.475
+    },
+    {
+      "month": "2007-01",
+      "CSUSHPINSA": 182.716,
+      "SPCS20RSA": 203.743
+    },
+    {
+      "month": "2007-02",
+      "CSUSHPINSA": 182.467,
+      "SPCS20RSA": 204.071
+    },
+    {
+      "month": "2007-03",
+      "CSUSHPINSA": 182.19,
+      "SPCS20RSA": 203.948
+    },
+    {
+      "month": "2007-04",
+      "CSUSHPINSA": 182.129,
+      "SPCS20RSA": 202.881
+    },
+    {
+      "month": "2007-05",
+      "CSUSHPINSA": 181.883,
+      "SPCS20RSA": 201.034
+    },
+    {
+      "month": "2007-06",
+      "CSUSHPINSA": 181.538,
+      "SPCS20RSA": 198.847
+    },
+    {
+      "month": "2007-07",
+      "CSUSHPINSA": 180.991,
+      "SPCS20RSA": 196.845
+    },
+    {
+      "month": "2007-08",
+      "CSUSHPINSA": 180.233,
+      "SPCS20RSA": 194.893
+    },
+    {
+      "month": "2007-09",
+      "CSUSHPINSA": 179.12,
+      "SPCS20RSA": 193.125
+    },
+    {
+      "month": "2007-10",
+      "CSUSHPINSA": 177.529,
+      "SPCS20RSA": 190.98
+    },
+    {
+      "month": "2007-11",
+      "CSUSHPINSA": 175.161,
+      "SPCS20RSA": 187.905
+    },
+    {
+      "month": "2007-12",
+      "CSUSHPINSA": 173.336,
+      "SPCS20RSA": 185.1
+    },
+    {
+      "month": "2008-01",
+      "CSUSHPINSA": 171.075,
+      "SPCS20RSA": 182.14
+    },
+    {
+      "month": "2008-02",
+      "CSUSHPINSA": 169.189,
+      "SPCS20RSA": 178.55
+    },
+    {
+      "month": "2008-03",
+      "CSUSHPINSA": 167.899,
+      "SPCS20RSA": 175.114
+    },
+    {
+      "month": "2008-04",
+      "CSUSHPINSA": 167.316,
+      "SPCS20RSA": 172.443
+    },
+    {
+      "month": "2008-05",
+      "CSUSHPINSA": 167.013,
+      "SPCS20RSA": 169.561
+    },
+    {
+      "month": "2008-06",
+      "CSUSHPINSA": 166.532,
+      "SPCS20RSA": 167.178
+    },
+    {
+      "month": "2008-07",
+      "CSUSHPINSA": 165.71,
+      "SPCS20RSA": 164.4
+    },
+    {
+      "month": "2008-08",
+      "CSUSHPINSA": 164.275,
+      "SPCS20RSA": 162.116
+    },
+    {
+      "month": "2008-09",
+      "CSUSHPINSA": 161.91,
+      "SPCS20RSA": 159.115
+    },
+    {
+      "month": "2008-10",
+      "CSUSHPINSA": 159.162,
+      "SPCS20RSA": 156.297
+    },
+    {
+      "month": "2008-11",
+      "CSUSHPINSA": 156.07,
+      "SPCS20RSA": 153.659
+    },
+    {
+      "month": "2008-12",
+      "CSUSHPINSA": 152.541,
+      "SPCS20RSA": 150.728
+    },
+    {
+      "month": "2009-01",
+      "CSUSHPINSA": 149.357,
+      "SPCS20RSA": 147.716
+    },
+    {
+      "month": "2009-02",
+      "CSUSHPINSA": 147.612,
+      "SPCS20RSA": 145.613
+    },
+    {
+      "month": "2009-03",
+      "CSUSHPINSA": 146.509,
+      "SPCS20RSA": 142.72
+    },
+    {
+      "month": "2009-04",
+      "CSUSHPINSA": 146.938,
+      "SPCS20RSA": 141.56
+    },
+    {
+      "month": "2009-05",
+      "CSUSHPINSA": 148.166,
+      "SPCS20RSA": 140.842
+    },
+    {
+      "month": "2009-06",
+      "CSUSHPINSA": 149.794,
+      "SPCS20RSA": 141.291
+    },
+    {
+      "month": "2009-07",
+      "CSUSHPINSA": 150.746,
+      "SPCS20RSA": 142.25
+    },
+    {
+      "month": "2009-08",
+      "CSUSHPINSA": 150.667,
+      "SPCS20RSA": 143.477
+    },
+    {
+      "month": "2009-09",
+      "CSUSHPINSA": 149.626,
+      "SPCS20RSA": 144.072
+    },
+    {
+      "month": "2009-10",
+      "CSUSHPINSA": 148.584,
+      "SPCS20RSA": 144.796
+    },
+    {
+      "month": "2009-11",
+      "CSUSHPINSA": 147.94,
+      "SPCS20RSA": 145.474
+    },
+    {
+      "month": "2009-12",
+      "CSUSHPINSA": 146.666,
+      "SPCS20RSA": 146.248
+    },
+    {
+      "month": "2010-01",
+      "CSUSHPINSA": 145.003,
+      "SPCS20RSA": 146.932
+    },
+    {
+      "month": "2010-02",
+      "CSUSHPINSA": 143.055,
+      "SPCS20RSA": 146.91
+    },
+    {
+      "month": "2010-03",
+      "CSUSHPINSA": 143.595,
+      "SPCS20RSA": 146.228
+    },
+    {
+      "month": "2010-04",
+      "CSUSHPINSA": 145.398,
+      "SPCS20RSA": 147.061
+    },
+    {
+      "month": "2010-05",
+      "CSUSHPINSA": 147.032,
+      "SPCS20RSA": 147.27
+    },
+    {
+      "month": "2010-06",
+      "CSUSHPINSA": 147.698,
+      "SPCS20RSA": 147.04
+    },
+    {
+      "month": "2010-07",
+      "CSUSHPINSA": 147.56,
+      "SPCS20RSA": 146.406
+    },
+    {
+      "month": "2010-08",
+      "CSUSHPINSA": 146.426,
+      "SPCS20RSA": 145.544
+    },
+    {
+      "month": "2010-09",
+      "CSUSHPINSA": 144.607,
+      "SPCS20RSA": 144.555
+    },
+    {
+      "month": "2010-10",
+      "CSUSHPINSA": 143.125,
+      "SPCS20RSA": 143.627
+    },
+    {
+      "month": "2010-11",
+      "CSUSHPINSA": 141.812,
+      "SPCS20RSA": 143.282
+    },
+    {
+      "month": "2010-12",
+      "CSUSHPINSA": 140.621,
+      "SPCS20RSA": 142.967
+    },
+    {
+      "month": "2011-01",
+      "CSUSHPINSA": 139.029,
+      "SPCS20RSA": 142.59
+    },
+    {
+      "month": "2011-02",
+      "CSUSHPINSA": 137.724,
+      "SPCS20RSA": 142.038
+    },
+    {
+      "month": "2011-03",
+      "CSUSHPINSA": 137.779,
+      "SPCS20RSA": 140.424
+    },
+    {
+      "month": "2011-04",
+      "CSUSHPINSA": 139.153,
+      "SPCS20RSA": 140.689
+    },
+    {
+      "month": "2011-05",
+      "CSUSHPINSA": 140.688,
+      "SPCS20RSA": 140.425
+    },
+    {
+      "month": "2011-06",
+      "CSUSHPINSA": 141.941,
+      "SPCS20RSA": 140.359
+    },
+    {
+      "month": "2011-07",
+      "CSUSHPINSA": 142.34,
+      "SPCS20RSA": 140.325
+    },
+    {
+      "month": "2011-08",
+      "CSUSHPINSA": 141.782,
+      "SPCS20RSA": 140.051
+    },
+    {
+      "month": "2011-09",
+      "CSUSHPINSA": 140.161,
+      "SPCS20RSA": 139.424
+    },
+    {
+      "month": "2011-10",
+      "CSUSHPINSA": 138.398,
+      "SPCS20RSA": 138.66
+    },
+    {
+      "month": "2011-11",
+      "CSUSHPINSA": 136.651,
+      "SPCS20RSA": 137.943
+    },
+    {
+      "month": "2011-12",
+      "CSUSHPINSA": 135.153,
+      "SPCS20RSA": 137.373
+    },
+    {
+      "month": "2012-01",
+      "CSUSHPINSA": 134.155,
+      "SPCS20RSA": 137.146
+    },
+    {
+      "month": "2012-02",
+      "CSUSHPINSA": 133.985,
+      "SPCS20RSA": 136.993
+    },
+    {
+      "month": "2012-03",
+      "CSUSHPINSA": 135.854,
+      "SPCS20RSA": 136.622
+    },
+    {
+      "month": "2012-04",
+      "CSUSHPINSA": 138.46,
+      "SPCS20RSA": 137.874
+    },
+    {
+      "month": "2012-05",
+      "CSUSHPINSA": 141.036,
+      "SPCS20RSA": 139.45
+    },
+    {
+      "month": "2012-06",
+      "CSUSHPINSA": 143.157,
+      "SPCS20RSA": 141.018
+    },
+    {
+      "month": "2012-07",
+      "CSUSHPINSA": 144.269,
+      "SPCS20RSA": 141.965
+    },
+    {
+      "month": "2012-08",
+      "CSUSHPINSA": 144.692,
+      "SPCS20RSA": 142.953
+    },
+    {
+      "month": "2012-09",
+      "CSUSHPINSA": 144.345,
+      "SPCS20RSA": 143.83
+    },
+    {
+      "month": "2012-10",
+      "CSUSHPINSA": 143.956,
+      "SPCS20RSA": 144.808
+    },
+    {
+      "month": "2012-11",
+      "CSUSHPINSA": 143.949,
+      "SPCS20RSA": 145.813
+    },
+    {
+      "month": "2012-12",
+      "CSUSHPINSA": 143.858,
+      "SPCS20RSA": 147.112
+    },
+    {
+      "month": "2013-01",
+      "CSUSHPINSA": 144.302,
+      "SPCS20RSA": 148.331
+    },
+    {
+      "month": "2013-02",
+      "CSUSHPINSA": 145.153,
+      "SPCS20RSA": 149.569
+    },
+    {
+      "month": "2013-03",
+      "CSUSHPINSA": 147.953,
+      "SPCS20RSA": 150.965
+    },
+    {
+      "month": "2013-04",
+      "CSUSHPINSA": 150.961,
+      "SPCS20RSA": 153.855
+    },
+    {
+      "month": "2013-05",
+      "CSUSHPINSA": 153.85,
+      "SPCS20RSA": 156.002
+    },
+    {
+      "month": "2013-06",
+      "CSUSHPINSA": 156.415,
+      "SPCS20RSA": 157.831
+    },
+    {
+      "month": "2013-07",
+      "CSUSHPINSA": 158.273,
+      "SPCS20RSA": 159.605
+    },
+    {
+      "month": "2013-08",
+      "CSUSHPINSA": 159.379,
+      "SPCS20RSA": 161.555
+    },
+    {
+      "month": "2013-09",
+      "CSUSHPINSA": 159.66,
+      "SPCS20RSA": 163.291
+    },
+    {
+      "month": "2013-10",
+      "CSUSHPINSA": 159.547,
+      "SPCS20RSA": 164.81
+    },
+    {
+      "month": "2013-11",
+      "CSUSHPINSA": 159.358,
+      "SPCS20RSA": 166.02
+    },
+    {
+      "month": "2013-12",
+      "CSUSHPINSA": 159.275,
+      "SPCS20RSA": 166.917
+    },
+    {
+      "month": "2014-01",
+      "CSUSHPINSA": 159.361,
+      "SPCS20RSA": 167.858
+    },
+    {
+      "month": "2014-02",
+      "CSUSHPINSA": 159.86,
+      "SPCS20RSA": 168.472
+    },
+    {
+      "month": "2014-03",
+      "CSUSHPINSA": 161.175,
+      "SPCS20RSA": 169.183
+    },
+    {
+      "month": "2014-04",
+      "CSUSHPINSA": 162.952,
+      "SPCS20RSA": 169.926
+    },
+    {
+      "month": "2014-05",
+      "CSUSHPINSA": 164.666,
+      "SPCS20RSA": 170.229
+    },
+    {
+      "month": "2014-06",
+      "CSUSHPINSA": 166.195,
+      "SPCS20RSA": 170.529
+    },
+    {
+      "month": "2014-07",
+      "CSUSHPINSA": 167.119,
+      "SPCS20RSA": 170.639
+    },
+    {
+      "month": "2014-08",
+      "CSUSHPINSA": 167.434,
+      "SPCS20RSA": 170.962
+    },
+    {
+      "month": "2014-09",
+      "CSUSHPINSA": 167.226,
+      "SPCS20RSA": 171.482
+    },
+    {
+      "month": "2014-10",
+      "CSUSHPINSA": 166.895,
+      "SPCS20RSA": 172.409
+    },
+    {
+      "month": "2014-11",
+      "CSUSHPINSA": 166.644,
+      "SPCS20RSA": 173.176
+    },
+    {
+      "month": "2014-12",
+      "CSUSHPINSA": 166.445,
+      "SPCS20RSA": 174.207
+    },
+    {
+      "month": "2015-01",
+      "CSUSHPINSA": 166.23,
+      "SPCS20RSA": 175.051
+    },
+    {
+      "month": "2015-02",
+      "CSUSHPINSA": 166.608,
+      "SPCS20RSA": 176.294
+    },
+    {
+      "month": "2015-03",
+      "CSUSHPINSA": 168.067,
+      "SPCS20RSA": 176.965
+    },
+    {
+      "month": "2015-04",
+      "CSUSHPINSA": 169.953,
+      "SPCS20RSA": 177.711
+    },
+    {
+      "month": "2015-05",
+      "CSUSHPINSA": 171.834,
+      "SPCS20RSA": 178.285
+    },
+    {
+      "month": "2015-06",
+      "CSUSHPINSA": 173.43,
+      "SPCS20RSA": 178.835
+    },
+    {
+      "month": "2015-07",
+      "CSUSHPINSA": 174.472,
+      "SPCS20RSA": 179.388
+    },
+    {
+      "month": "2015-08",
+      "CSUSHPINSA": 174.911,
+      "SPCS20RSA": 180
+    },
+    {
+      "month": "2015-09",
+      "CSUSHPINSA": 175.016,
+      "SPCS20RSA": 180.921
+    },
+    {
+      "month": "2015-10",
+      "CSUSHPINSA": 175.021,
+      "SPCS20RSA": 181.922
+    },
+    {
+      "month": "2015-11",
+      "CSUSHPINSA": 175.112,
+      "SPCS20RSA": 183.013
+    },
+    {
+      "month": "2015-12",
+      "CSUSHPINSA": 175.085,
+      "SPCS20RSA": 183.851
+    },
+    {
+      "month": "2016-01",
+      "CSUSHPINSA": 175.009,
+      "SPCS20RSA": 184.686
+    },
+    {
+      "month": "2016-02",
+      "CSUSHPINSA": 175.257,
+      "SPCS20RSA": 185.348
+    },
+    {
+      "month": "2016-03",
+      "CSUSHPINSA": 176.578,
+      "SPCS20RSA": 186.092
+    },
+    {
+      "month": "2016-04",
+      "CSUSHPINSA": 178.471,
+      "SPCS20RSA": 186.917
+    },
+    {
+      "month": "2016-05",
+      "CSUSHPINSA": 180.319,
+      "SPCS20RSA": 187.425
+    },
+    {
+      "month": "2016-06",
+      "CSUSHPINSA": 181.893,
+      "SPCS20RSA": 188.062
+    },
+    {
+      "month": "2016-07",
+      "CSUSHPINSA": 182.998,
+      "SPCS20RSA": 188.752
+    },
+    {
+      "month": "2016-08",
+      "CSUSHPINSA": 183.636,
+      "SPCS20RSA": 189.558
+    },
+    {
+      "month": "2016-09",
+      "CSUSHPINSA": 183.923,
+      "SPCS20RSA": 190.375
+    },
+    {
+      "month": "2016-10",
+      "CSUSHPINSA": 183.992,
+      "SPCS20RSA": 191.274
+    },
+    {
+      "month": "2016-11",
+      "CSUSHPINSA": 184.202,
+      "SPCS20RSA": 192.491
+    },
+    {
+      "month": "2016-12",
+      "CSUSHPINSA": 184.373,
+      "SPCS20RSA": 193.784
+    },
+    {
+      "month": "2017-01",
+      "CSUSHPINSA": 184.624,
+      "SPCS20RSA": 195.04
+    },
+    {
+      "month": "2017-02",
+      "CSUSHPINSA": 184.99,
+      "SPCS20RSA": 195.885
+    },
+    {
+      "month": "2017-03",
+      "CSUSHPINSA": 186.499,
+      "SPCS20RSA": 196.583
+    },
+    {
+      "month": "2017-04",
+      "CSUSHPINSA": 188.515,
+      "SPCS20RSA": 197.231
+    },
+    {
+      "month": "2017-05",
+      "CSUSHPINSA": 190.511,
+      "SPCS20RSA": 198.026
+    },
+    {
+      "month": "2017-06",
+      "CSUSHPINSA": 192.236,
+      "SPCS20RSA": 198.732
+    },
+    {
+      "month": "2017-07",
+      "CSUSHPINSA": 193.48,
+      "SPCS20RSA": 199.955
+    },
+    {
+      "month": "2017-08",
+      "CSUSHPINSA": 194.313,
+      "SPCS20RSA": 200.944
+    },
+    {
+      "month": "2017-09",
+      "CSUSHPINSA": 194.782,
+      "SPCS20RSA": 202.331
+    },
+    {
+      "month": "2017-10",
+      "CSUSHPINSA": 195.046,
+      "SPCS20RSA": 203.496
+    },
+    {
+      "month": "2017-11",
+      "CSUSHPINSA": 195.41,
+      "SPCS20RSA": 204.795
+    },
+    {
+      "month": "2017-12",
+      "CSUSHPINSA": 195.806,
+      "SPCS20RSA": 205.969
+    },
+    {
+      "month": "2018-01",
+      "CSUSHPINSA": 196.076,
+      "SPCS20RSA": 207.394
+    },
+    {
+      "month": "2018-02",
+      "CSUSHPINSA": 196.867,
+      "SPCS20RSA": 208.811
+    },
+    {
+      "month": "2018-03",
+      "CSUSHPINSA": 198.533,
+      "SPCS20RSA": 209.439
+    },
+    {
+      "month": "2018-04",
+      "CSUSHPINSA": 200.572,
+      "SPCS20RSA": 209.934
+    },
+    {
+      "month": "2018-05",
+      "CSUSHPINSA": 202.408,
+      "SPCS20RSA": 210.574
+    },
+    {
+      "month": "2018-06",
+      "CSUSHPINSA": 204,
+      "SPCS20RSA": 211.154
+    },
+    {
+      "month": "2018-07",
+      "CSUSHPINSA": 204.909,
+      "SPCS20RSA": 211.784
+    },
+    {
+      "month": "2018-08",
+      "CSUSHPINSA": 205.287,
+      "SPCS20RSA": 212.265
+    },
+    {
+      "month": "2018-09",
+      "CSUSHPINSA": 205.335,
+      "SPCS20RSA": 212.961
+    },
+    {
+      "month": "2018-10",
+      "CSUSHPINSA": 205.331,
+      "SPCS20RSA": 213.646
+    },
+    {
+      "month": "2018-11",
+      "CSUSHPINSA": 205.07,
+      "SPCS20RSA": 214.073
+    },
+    {
+      "month": "2018-12",
+      "CSUSHPINSA": 204.659,
+      "SPCS20RSA": 214.452
+    },
+    {
+      "month": "2019-01",
+      "CSUSHPINSA": 204.16,
+      "SPCS20RSA": 214.569
+    },
+    {
+      "month": "2019-02",
+      "CSUSHPINSA": 204.384,
+      "SPCS20RSA": 214.699
+    },
+    {
+      "month": "2019-03",
+      "CSUSHPINSA": 205.73,
+      "SPCS20RSA": 214.453
+    },
+    {
+      "month": "2019-04",
+      "CSUSHPINSA": 207.643,
+      "SPCS20RSA": 214.765
+    },
+    {
+      "month": "2019-05",
+      "CSUSHPINSA": 209.307,
+      "SPCS20RSA": 215.183
+    },
+    {
+      "month": "2019-06",
+      "CSUSHPINSA": 210.543,
+      "SPCS20RSA": 215.478
+    },
+    {
+      "month": "2019-07",
+      "CSUSHPINSA": 211.295,
+      "SPCS20RSA": 216.028
+    },
+    {
+      "month": "2019-08",
+      "CSUSHPINSA": 211.654,
+      "SPCS20RSA": 216.674
+    },
+    {
+      "month": "2019-09",
+      "CSUSHPINSA": 211.831,
+      "SPCS20RSA": 217.54
+    },
+    {
+      "month": "2019-10",
+      "CSUSHPINSA": 211.923,
+      "SPCS20RSA": 218.586
+    },
+    {
+      "month": "2019-11",
+      "CSUSHPINSA": 212.06,
+      "SPCS20RSA": 219.689
+    },
+    {
+      "month": "2019-12",
+      "CSUSHPINSA": 212.189,
+      "SPCS20RSA": 220.781
+    },
+    {
+      "month": "2020-01",
+      "CSUSHPINSA": 212.348,
+      "SPCS20RSA": 221.516
+    },
+    {
+      "month": "2020-02",
+      "CSUSHPINSA": 213.167,
+      "SPCS20RSA": 222.369
+    },
+    {
+      "month": "2020-03",
+      "CSUSHPINSA": 215.143,
+      "SPCS20RSA": 222.69
+    },
+    {
+      "month": "2020-04",
+      "CSUSHPINSA": 217.188,
+      "SPCS20RSA": 222.752
+    },
+    {
+      "month": "2020-05",
+      "CSUSHPINSA": 218.437,
+      "SPCS20RSA": 222.52
+    },
+    {
+      "month": "2020-06",
+      "CSUSHPINSA": 219.763,
+      "SPCS20RSA": 222.72
+    },
+    {
+      "month": "2020-07",
+      "CSUSHPINSA": 221.52,
+      "SPCS20RSA": 224.904
+    },
+    {
+      "month": "2020-08",
+      "CSUSHPINSA": 223.999,
+      "SPCS20RSA": 228.42
+    },
+    {
+      "month": "2020-09",
+      "CSUSHPINSA": 226.747,
+      "SPCS20RSA": 232.305
+    },
+    {
+      "month": "2020-10",
+      "CSUSHPINSA": 229.754,
+      "SPCS20RSA": 236.481
+    },
+    {
+      "month": "2020-11",
+      "CSUSHPINSA": 232.254,
+      "SPCS20RSA": 240.209
+    },
+    {
+      "month": "2020-12",
+      "CSUSHPINSA": 234.303,
+      "SPCS20RSA": 243.656
+    },
+    {
+      "month": "2021-01",
+      "CSUSHPINSA": 236.378,
+      "SPCS20RSA": 246.732
+    },
+    {
+      "month": "2021-02",
+      "CSUSHPINSA": 239.16,
+      "SPCS20RSA": 249.58
+    },
+    {
+      "month": "2021-03",
+      "CSUSHPINSA": 244.158,
+      "SPCS20RSA": 252.738
+    },
+    {
+      "month": "2021-04",
+      "CSUSHPINSA": 249.766,
+      "SPCS20RSA": 256.248
+    },
+    {
+      "month": "2021-05",
+      "CSUSHPINSA": 255.388,
+      "SPCS20RSA": 260.442
+    },
+    {
+      "month": "2021-06",
+      "CSUSHPINSA": 261.102,
+      "SPCS20RSA": 265.059
+    },
+    {
+      "month": "2021-07",
+      "CSUSHPINSA": 265.426,
+      "SPCS20RSA": 269.643
+    },
+    {
+      "month": "2021-08",
+      "CSUSHPINSA": 268.693,
+      "SPCS20RSA": 273.314
+    },
+    {
+      "month": "2021-09",
+      "CSUSHPINSA": 271.346,
+      "SPCS20RSA": 276.823
+    },
+    {
+      "month": "2021-10",
+      "CSUSHPINSA": 273.557,
+      "SPCS20RSA": 280.415
+    },
+    {
+      "month": "2021-11",
+      "CSUSHPINSA": 275.927,
+      "SPCS20RSA": 284.418
+    },
+    {
+      "month": "2021-12",
+      "CSUSHPINSA": 278.499,
+      "SPCS20RSA": 289.095
+    },
+    {
+      "month": "2022-01",
+      "CSUSHPINSA": 281.871,
+      "SPCS20RSA": 294.009
+    },
+    {
+      "month": "2022-02",
+      "CSUSHPINSA": 287.083,
+      "SPCS20RSA": 300.494
+    },
+    {
+      "month": "2022-03",
+      "CSUSHPINSA": 294.872,
+      "SPCS20RSA": 306.357
+    },
+    {
+      "month": "2022-04",
+      "CSUSHPINSA": 301.485,
+      "SPCS20RSA": 310.502
+    },
+    {
+      "month": "2022-05",
+      "CSUSHPINSA": 306.245,
+      "SPCS20RSA": 313.39
+    },
+    {
+      "month": "2022-06",
+      "CSUSHPINSA": 308.039,
+      "SPCS20RSA": 314.078
+    },
+    {
+      "month": "2022-07",
+      "CSUSHPINSA": 306.872,
+      "SPCS20RSA": 312.573
+    },
+    {
+      "month": "2022-08",
+      "CSUSHPINSA": 303.448,
+      "SPCS20RSA": 309.191
+    },
+    {
+      "month": "2022-09",
+      "CSUSHPINSA": 300.28,
+      "SPCS20RSA": 306.147
+    },
+    {
+      "month": "2022-10",
+      "CSUSHPINSA": 298.496,
+      "SPCS20RSA": 305.276
+    },
+    {
+      "month": "2022-11",
+      "CSUSHPINSA": 296.68,
+      "SPCS20RSA": 304.443
+    },
+    {
+      "month": "2022-12",
+      "CSUSHPINSA": 294.171,
+      "SPCS20RSA": 303.235
+    },
+    {
+      "month": "2023-01",
+      "CSUSHPINSA": 292.659,
+      "SPCS20RSA": 302.434
+    },
+    {
+      "month": "2023-02",
+      "CSUSHPINSA": 293.448,
+      "SPCS20RSA": 302.423
+    },
+    {
+      "month": "2023-03",
+      "CSUSHPINSA": 297.369,
+      "SPCS20RSA": 303.488
+    },
+    {
+      "month": "2023-04",
+      "CSUSHPINSA": 301.484,
+      "SPCS20RSA": 305.428
+    },
+    {
+      "month": "2023-05",
+      "CSUSHPINSA": 305.346,
+      "SPCS20RSA": 307.744
+    },
+    {
+      "month": "2023-06",
+      "CSUSHPINSA": 308.293,
+      "SPCS20RSA": 310.097
+    },
+    {
+      "month": "2023-07",
+      "CSUSHPINSA": 310.204,
+      "SPCS20RSA": 312.973
+    },
+    {
+      "month": "2023-08",
+      "CSUSHPINSA": 311.562,
+      "SPCS20RSA": 316.058
+    },
+    {
+      "month": "2023-09",
+      "CSUSHPINSA": 312.42,
+      "SPCS20RSA": 318.657
+    },
+    {
+      "month": "2023-10",
+      "CSUSHPINSA": 312.773,
+      "SPCS20RSA": 320.826
+    },
+    {
+      "month": "2023-11",
+      "CSUSHPINSA": 312.015,
+      "SPCS20RSA": 321.676
+    },
+    {
+      "month": "2023-12",
+      "CSUSHPINSA": 310.829,
+      "SPCS20RSA": 322.629
+    },
+    {
+      "month": "2024-01",
+      "CSUSHPINSA": 310.686,
+      "SPCS20RSA": 323.237
+    },
+    {
+      "month": "2024-02",
+      "CSUSHPINSA": 312.595,
+      "SPCS20RSA": 325.085
+    },
+    {
+      "month": "2024-03",
+      "CSUSHPINSA": 316.779,
+      "SPCS20RSA": 326.273
+    },
+    {
+      "month": "2024-04",
+      "CSUSHPINSA": 320.725,
+      "SPCS20RSA": 327.552
+    },
+    {
+      "month": "2024-05",
+      "CSUSHPINSA": 323.675,
+      "SPCS20RSA": 328.763
+    },
+    {
+      "month": "2024-06",
+      "CSUSHPINSA": 325.233,
+      "SPCS20RSA": 330.246
+    },
+    {
+      "month": "2024-07",
+      "CSUSHPINSA": 325.539,
+      "SPCS20RSA": 331.354
+    },
+    {
+      "month": "2024-08",
+      "CSUSHPINSA": 324.974,
+      "SPCS20RSA": 332.385
+    },
+    {
+      "month": "2024-09",
+      "CSUSHPINSA": 324.596,
+      "SPCS20RSA": 333.416
+    },
+    {
+      "month": "2024-10",
+      "CSUSHPINSA": 323.919,
+      "SPCS20RSA": 334.528
+    },
+    {
+      "month": "2024-11",
+      "CSUSHPINSA": 323.641,
+      "SPCS20RSA": 335.754
+    },
+    {
+      "month": "2024-12",
+      "CSUSHPINSA": 323.255,
+      "SPCS20RSA": 337.238
+    },
+    {
+      "month": "2025-01",
+      "CSUSHPINSA": 323.601,
+      "SPCS20RSA": 338.535
+    },
+    {
+      "month": "2025-02",
+      "CSUSHPINSA": 325.06,
+      "SPCS20RSA": 339.723
+    },
+    {
+      "month": "2025-03",
+      "CSUSHPINSA": 327.654,
+      "SPCS20RSA": 339.614
+    },
+    {
+      "month": "2025-04",
+      "CSUSHPINSA": 329.803,
+      "SPCS20RSA": 338.846
+    },
+    {
+      "month": "2025-05",
+      "CSUSHPINSA": 331.324,
+      "SPCS20RSA": 337.929
+    },
+    {
+      "month": "2025-06",
+      "CSUSHPINSA": 331.524,
+      "SPCS20RSA": 337.292
+    },
+    {
+      "month": "2025-07",
+      "CSUSHPINSA": 330.894,
+      "SPCS20RSA": 337.266
+    },
+    {
+      "month": "2025-08",
+      "CSUSHPINSA": 329.818,
+      "SPCS20RSA": 337.53
+    },
+    {
+      "month": "2025-09",
+      "CSUSHPINSA": 328.852,
+      "SPCS20RSA": 338.113
+    },
+    {
+      "month": "2025-10",
+      "CSUSHPINSA": 328.209,
+      "SPCS20RSA": 339.057
+    },
+    {
+      "month": "2025-11",
+      "CSUSHPINSA": 327.838,
+      "SPCS20RSA": 340.699
+    },
+    {
+      "month": "2025-12",
+      "CSUSHPINSA": 327.022,
+      "SPCS20RSA": 342.212
+    },
+    {
+      "month": "2026-01",
+      "CSUSHPINSA": 326.776,
+      "SPCS20RSA": 342.853
+    },
+    {
+      "month": "2026-02",
+      "CSUSHPINSA": 327.816,
+      "SPCS20RSA": 343.09
+    },
+    {
+      "month": "2026-03",
+      "CSUSHPINSA": 330.464,
+      "SPCS20RSA": 342.92
+    },
+    {
+      "month": "2026-04",
+      "CSUSHPINSA": 333.241,
+      "SPCS20RSA": 343.06
+    },
+    {
+      "month": "2026-05",
+      "CSUSHPINSA": 335.588,
+      "SPCS20RSA": 343.837
+    },
+    {
+      "month": "2026-06",
+      "CSUSHPINSA": 336.932,
+      "SPCS20RSA": 344.677
+    },
+    {
+      "month": "2026-07",
+      "CSUSHPINSA": 337.306,
+      "SPCS20RSA": 345.59
+    },
+    {
+      "month": "2026-08",
+      "CSUSHPINSA": 336.804,
+      "SPCS20RSA": 346.353
+    },
+    {
+      "month": "2026-09",
+      "CSUSHPINSA": 335.715,
+      "SPCS20RSA": 346.779
+    },
+    {
+      "month": "2026-10",
+      "CSUSHPINSA": 334.498,
+      "SPCS20RSA": 347.364
+    }
+  ],
+  "note": "R94 verified expansion: assembled only from the existing cleared observatory snapshot 2026-12-29 real series; no synthetic or interpolated observations."
+}

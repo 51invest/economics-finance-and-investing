@@ -1,0 +1,5221 @@
+{
+  "schemaVersion": "1",
+  "snapshotId": "2026-12-31",
+  "seriesId": "CHART-015",
+  "titleZh": "美国非农就业与失业率",
+  "titleEn": "US nonfarm payrolls and unemployment rate",
+  "sources": [
+    {
+      "name": "FRED 序列 PAYEMS（原发布方经 FRED 引用，取数 2026-12-29）",
+      "url": "https://fred.stlouisfed.org/series/PAYEMS",
+      "license": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+      "licenseUrl": ""
+    }
+  ],
+  "definition": "美国非农就业人数（千人）与失业率（%），均为月度序列并按月份对齐；两项指标单位不同，页面同时给出各自单位，不据此做同轴数量比较。 / US nonfarm payrolls (thousand) and unemployment rate (%) aligned by month; units differ and are shown separately; no same-axis magnitude comparison is implied.",
+  "units": {
+    "PAYEMS": "非农就业人数（千人）",
+    "UNRATE": "失业率（%）"
+  },
+  "frequency": "monthly",
+  "seasonalAdjustment": "as published by source",
+  "derived": {},
+  "observationPeriod": {
+    "start": "1939-01",
+    "end": "2026-11"
+  },
+  "retrievedAt": "2026-12-31T00:00:00.000Z",
+  "license": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+  "rawFiles": [],
+  "quality": {
+    "rows": 1055,
+    "series": 2,
+    "missing": 0
+  },
+  "plotSeries": [
+    {
+      "id": "PAYEMS",
+      "labelZh": "非农就业人数（千人）",
+      "labelEn": "Nonfarm payrolls (thousand)",
+      "label": "非农就业人数（千人）",
+      "sourceUnit": "非农就业人数（千人）"
+    },
+    {
+      "id": "UNRATE",
+      "labelZh": "失业率（%）",
+      "labelEn": "Unemployment rate (%)",
+      "label": "失业率（%）",
+      "sourceUnit": "失业率（%）"
+    }
+  ],
+  "observations": [
+    {
+      "month": "1939-01",
+      "PAYEMS": 29923
+    },
+    {
+      "month": "1939-02",
+      "PAYEMS": 30100
+    },
+    {
+      "month": "1939-03",
+      "PAYEMS": 30280
+    },
+    {
+      "month": "1939-04",
+      "PAYEMS": 30094
+    },
+    {
+      "month": "1939-05",
+      "PAYEMS": 30299
+    },
+    {
+      "month": "1939-06",
+      "PAYEMS": 30502
+    },
+    {
+      "month": "1939-07",
+      "PAYEMS": 30419
+    },
+    {
+      "month": "1939-08",
+      "PAYEMS": 30663
+    },
+    {
+      "month": "1939-09",
+      "PAYEMS": 31031
+    },
+    {
+      "month": "1939-10",
+      "PAYEMS": 31411
+    },
+    {
+      "month": "1939-11",
+      "PAYEMS": 31470
+    },
+    {
+      "month": "1939-12",
+      "PAYEMS": 31542
+    },
+    {
+      "month": "1940-01",
+      "PAYEMS": 31603
+    },
+    {
+      "month": "1940-02",
+      "PAYEMS": 31715
+    },
+    {
+      "month": "1940-03",
+      "PAYEMS": 31825
+    },
+    {
+      "month": "1940-04",
+      "PAYEMS": 31701
+    },
+    {
+      "month": "1940-05",
+      "PAYEMS": 31879
+    },
+    {
+      "month": "1940-06",
+      "PAYEMS": 31977
+    },
+    {
+      "month": "1940-07",
+      "PAYEMS": 31942
+    },
+    {
+      "month": "1940-08",
+      "PAYEMS": 32352
+    },
+    {
+      "month": "1940-09",
+      "PAYEMS": 32810
+    },
+    {
+      "month": "1940-10",
+      "PAYEMS": 33267
+    },
+    {
+      "month": "1940-11",
+      "PAYEMS": 33669
+    },
+    {
+      "month": "1940-12",
+      "PAYEMS": 34174
+    },
+    {
+      "month": "1941-01",
+      "PAYEMS": 34481
+    },
+    {
+      "month": "1941-02",
+      "PAYEMS": 34843
+    },
+    {
+      "month": "1941-03",
+      "PAYEMS": 35092
+    },
+    {
+      "month": "1941-04",
+      "PAYEMS": 35468
+    },
+    {
+      "month": "1941-05",
+      "PAYEMS": 36182
+    },
+    {
+      "month": "1941-06",
+      "PAYEMS": 36650
+    },
+    {
+      "month": "1941-07",
+      "PAYEMS": 37137
+    },
+    {
+      "month": "1941-08",
+      "PAYEMS": 37544
+    },
+    {
+      "month": "1941-09",
+      "PAYEMS": 37835
+    },
+    {
+      "month": "1941-10",
+      "PAYEMS": 37949
+    },
+    {
+      "month": "1941-11",
+      "PAYEMS": 38024
+    },
+    {
+      "month": "1941-12",
+      "PAYEMS": 38104
+    },
+    {
+      "month": "1942-01",
+      "PAYEMS": 38347
+    },
+    {
+      "month": "1942-02",
+      "PAYEMS": 38512
+    },
+    {
+      "month": "1942-03",
+      "PAYEMS": 38935
+    },
+    {
+      "month": "1942-04",
+      "PAYEMS": 39352
+    },
+    {
+      "month": "1942-05",
+      "PAYEMS": 39771
+    },
+    {
+      "month": "1942-06",
+      "PAYEMS": 40029
+    },
+    {
+      "month": "1942-07",
+      "PAYEMS": 40472
+    },
+    {
+      "month": "1942-08",
+      "PAYEMS": 40988
+    },
+    {
+      "month": "1942-09",
+      "PAYEMS": 41259
+    },
+    {
+      "month": "1942-10",
+      "PAYEMS": 41515
+    },
+    {
+      "month": "1942-11",
+      "PAYEMS": 41674
+    },
+    {
+      "month": "1942-12",
+      "PAYEMS": 41915
+    },
+    {
+      "month": "1943-01",
+      "PAYEMS": 42172
+    },
+    {
+      "month": "1943-02",
+      "PAYEMS": 42393
+    },
+    {
+      "month": "1943-03",
+      "PAYEMS": 42552
+    },
+    {
+      "month": "1943-04",
+      "PAYEMS": 42647
+    },
+    {
+      "month": "1943-05",
+      "PAYEMS": 42596
+    },
+    {
+      "month": "1943-06",
+      "PAYEMS": 42781
+    },
+    {
+      "month": "1943-07",
+      "PAYEMS": 42700
+    },
+    {
+      "month": "1943-08",
+      "PAYEMS": 42546
+    },
+    {
+      "month": "1943-09",
+      "PAYEMS": 42492
+    },
+    {
+      "month": "1943-10",
+      "PAYEMS": 42675
+    },
+    {
+      "month": "1943-11",
+      "PAYEMS": 42821
+    },
+    {
+      "month": "1943-12",
+      "PAYEMS": 42746
+    },
+    {
+      "month": "1944-01",
+      "PAYEMS": 42654
+    },
+    {
+      "month": "1944-02",
+      "PAYEMS": 42538
+    },
+    {
+      "month": "1944-03",
+      "PAYEMS": 42294
+    },
+    {
+      "month": "1944-04",
+      "PAYEMS": 42063
+    },
+    {
+      "month": "1944-05",
+      "PAYEMS": 41985
+    },
+    {
+      "month": "1944-06",
+      "PAYEMS": 41947
+    },
+    {
+      "month": "1944-07",
+      "PAYEMS": 41904
+    },
+    {
+      "month": "1944-08",
+      "PAYEMS": 41850
+    },
+    {
+      "month": "1944-09",
+      "PAYEMS": 41679
+    },
+    {
+      "month": "1944-10",
+      "PAYEMS": 41708
+    },
+    {
+      "month": "1944-11",
+      "PAYEMS": 41711
+    },
+    {
+      "month": "1944-12",
+      "PAYEMS": 41860
+    },
+    {
+      "month": "1945-01",
+      "PAYEMS": 41895
+    },
+    {
+      "month": "1945-02",
+      "PAYEMS": 41897
+    },
+    {
+      "month": "1945-03",
+      "PAYEMS": 41798
+    },
+    {
+      "month": "1945-04",
+      "PAYEMS": 41446
+    },
+    {
+      "month": "1945-05",
+      "PAYEMS": 41304
+    },
+    {
+      "month": "1945-06",
+      "PAYEMS": 41149
+    },
+    {
+      "month": "1945-07",
+      "PAYEMS": 40874
+    },
+    {
+      "month": "1945-08",
+      "PAYEMS": 40466
+    },
+    {
+      "month": "1945-09",
+      "PAYEMS": 38507
+    },
+    {
+      "month": "1945-10",
+      "PAYEMS": 38600
+    },
+    {
+      "month": "1945-11",
+      "PAYEMS": 38996
+    },
+    {
+      "month": "1945-12",
+      "PAYEMS": 39110
+    },
+    {
+      "month": "1946-01",
+      "PAYEMS": 39829
+    },
+    {
+      "month": "1946-02",
+      "PAYEMS": 39244
+    },
+    {
+      "month": "1946-03",
+      "PAYEMS": 40195
+    },
+    {
+      "month": "1946-04",
+      "PAYEMS": 40913
+    },
+    {
+      "month": "1946-05",
+      "PAYEMS": 41349
+    },
+    {
+      "month": "1946-06",
+      "PAYEMS": 41735
+    },
+    {
+      "month": "1946-07",
+      "PAYEMS": 42153
+    },
+    {
+      "month": "1946-08",
+      "PAYEMS": 42642
+    },
+    {
+      "month": "1946-09",
+      "PAYEMS": 42915
+    },
+    {
+      "month": "1946-10",
+      "PAYEMS": 43093
+    },
+    {
+      "month": "1946-11",
+      "PAYEMS": 43395
+    },
+    {
+      "month": "1946-12",
+      "PAYEMS": 43379
+    },
+    {
+      "month": "1947-01",
+      "PAYEMS": 43535
+    },
+    {
+      "month": "1947-02",
+      "PAYEMS": 43557
+    },
+    {
+      "month": "1947-03",
+      "PAYEMS": 43607
+    },
+    {
+      "month": "1947-04",
+      "PAYEMS": 43499
+    },
+    {
+      "month": "1947-05",
+      "PAYEMS": 43638
+    },
+    {
+      "month": "1947-06",
+      "PAYEMS": 43810
+    },
+    {
+      "month": "1947-07",
+      "PAYEMS": 43743
+    },
+    {
+      "month": "1947-08",
+      "PAYEMS": 43960
+    },
+    {
+      "month": "1947-09",
+      "PAYEMS": 44203
+    },
+    {
+      "month": "1947-10",
+      "PAYEMS": 44411
+    },
+    {
+      "month": "1947-11",
+      "PAYEMS": 44484
+    },
+    {
+      "month": "1947-12",
+      "PAYEMS": 44581
+    },
+    {
+      "month": "1948-01",
+      "PAYEMS": 44679,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1948-02",
+      "PAYEMS": 44533,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1948-03",
+      "PAYEMS": 44683,
+      "UNRATE": 4
+    },
+    {
+      "month": "1948-04",
+      "PAYEMS": 44379,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1948-05",
+      "PAYEMS": 44796,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1948-06",
+      "PAYEMS": 45034,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "1948-07",
+      "PAYEMS": 45160,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "1948-08",
+      "PAYEMS": 45178,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1948-09",
+      "PAYEMS": 45294,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1948-10",
+      "PAYEMS": 45245,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1948-11",
+      "PAYEMS": 45192,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1948-12",
+      "PAYEMS": 45032,
+      "UNRATE": 4
+    },
+    {
+      "month": "1949-01",
+      "PAYEMS": 44668,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1949-02",
+      "PAYEMS": 44497,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "1949-03",
+      "PAYEMS": 44240,
+      "UNRATE": 5
+    },
+    {
+      "month": "1949-04",
+      "PAYEMS": 44236,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1949-05",
+      "PAYEMS": 43984,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1949-06",
+      "PAYEMS": 43739,
+      "UNRATE": 6.2
+    },
+    {
+      "month": "1949-07",
+      "PAYEMS": 43531,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "1949-08",
+      "PAYEMS": 43624,
+      "UNRATE": 6.8
+    },
+    {
+      "month": "1949-09",
+      "PAYEMS": 43780,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1949-10",
+      "PAYEMS": 42942,
+      "UNRATE": 7.9
+    },
+    {
+      "month": "1949-11",
+      "PAYEMS": 43242,
+      "UNRATE": 6.4
+    },
+    {
+      "month": "1949-12",
+      "PAYEMS": 43522,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1950-01",
+      "PAYEMS": 43526,
+      "UNRATE": 6.5
+    },
+    {
+      "month": "1950-02",
+      "PAYEMS": 43297,
+      "UNRATE": 6.4
+    },
+    {
+      "month": "1950-03",
+      "PAYEMS": 43954,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "1950-04",
+      "PAYEMS": 44382,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1950-05",
+      "PAYEMS": 44718,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1950-06",
+      "PAYEMS": 45083,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1950-07",
+      "PAYEMS": 45454,
+      "UNRATE": 5
+    },
+    {
+      "month": "1950-08",
+      "PAYEMS": 46192,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "1950-09",
+      "PAYEMS": 46438,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "1950-10",
+      "PAYEMS": 46706,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1950-11",
+      "PAYEMS": 46776,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1950-12",
+      "PAYEMS": 46861,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1951-01",
+      "PAYEMS": 47288,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1951-02",
+      "PAYEMS": 47577,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1951-03",
+      "PAYEMS": 47873,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1951-04",
+      "PAYEMS": 47861,
+      "UNRATE": 3.1
+    },
+    {
+      "month": "1951-05",
+      "PAYEMS": 47952,
+      "UNRATE": 3
+    },
+    {
+      "month": "1951-06",
+      "PAYEMS": 48064,
+      "UNRATE": 3.2
+    },
+    {
+      "month": "1951-07",
+      "PAYEMS": 48061,
+      "UNRATE": 3.1
+    },
+    {
+      "month": "1951-08",
+      "PAYEMS": 48012,
+      "UNRATE": 3.1
+    },
+    {
+      "month": "1951-09",
+      "PAYEMS": 47954,
+      "UNRATE": 3.3
+    },
+    {
+      "month": "1951-10",
+      "PAYEMS": 48006,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1951-11",
+      "PAYEMS": 48147,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1951-12",
+      "PAYEMS": 48314,
+      "UNRATE": 3.1
+    },
+    {
+      "month": "1952-01",
+      "PAYEMS": 48296,
+      "UNRATE": 3.2
+    },
+    {
+      "month": "1952-02",
+      "PAYEMS": 48522,
+      "UNRATE": 3.1
+    },
+    {
+      "month": "1952-03",
+      "PAYEMS": 48504,
+      "UNRATE": 2.9
+    },
+    {
+      "month": "1952-04",
+      "PAYEMS": 48620,
+      "UNRATE": 2.9
+    },
+    {
+      "month": "1952-05",
+      "PAYEMS": 48642,
+      "UNRATE": 3
+    },
+    {
+      "month": "1952-06",
+      "PAYEMS": 48282,
+      "UNRATE": 3
+    },
+    {
+      "month": "1952-07",
+      "PAYEMS": 48143,
+      "UNRATE": 3.2
+    },
+    {
+      "month": "1952-08",
+      "PAYEMS": 48924,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1952-09",
+      "PAYEMS": 49320,
+      "UNRATE": 3.1
+    },
+    {
+      "month": "1952-10",
+      "PAYEMS": 49597,
+      "UNRATE": 3
+    },
+    {
+      "month": "1952-11",
+      "PAYEMS": 49816,
+      "UNRATE": 2.8
+    },
+    {
+      "month": "1952-12",
+      "PAYEMS": 50166,
+      "UNRATE": 2.7
+    },
+    {
+      "month": "1953-01",
+      "PAYEMS": 50144,
+      "UNRATE": 2.9
+    },
+    {
+      "month": "1953-02",
+      "PAYEMS": 50339,
+      "UNRATE": 2.6
+    },
+    {
+      "month": "1953-03",
+      "PAYEMS": 50473,
+      "UNRATE": 2.6
+    },
+    {
+      "month": "1953-04",
+      "PAYEMS": 50435,
+      "UNRATE": 2.7
+    },
+    {
+      "month": "1953-05",
+      "PAYEMS": 50490,
+      "UNRATE": 2.5
+    },
+    {
+      "month": "1953-06",
+      "PAYEMS": 50519,
+      "UNRATE": 2.5
+    },
+    {
+      "month": "1953-07",
+      "PAYEMS": 50536,
+      "UNRATE": 2.6
+    },
+    {
+      "month": "1953-08",
+      "PAYEMS": 50489,
+      "UNRATE": 2.7
+    },
+    {
+      "month": "1953-09",
+      "PAYEMS": 50368,
+      "UNRATE": 2.9
+    },
+    {
+      "month": "1953-10",
+      "PAYEMS": 50240,
+      "UNRATE": 3.1
+    },
+    {
+      "month": "1953-11",
+      "PAYEMS": 49908,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1953-12",
+      "PAYEMS": 49703,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "1954-01",
+      "PAYEMS": 49469,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1954-02",
+      "PAYEMS": 49382,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1954-03",
+      "PAYEMS": 49157,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1954-04",
+      "PAYEMS": 49179,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1954-05",
+      "PAYEMS": 48965,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1954-06",
+      "PAYEMS": 48895,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1954-07",
+      "PAYEMS": 48835,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1954-08",
+      "PAYEMS": 48826,
+      "UNRATE": 6
+    },
+    {
+      "month": "1954-09",
+      "PAYEMS": 48886,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1954-10",
+      "PAYEMS": 48942,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1954-11",
+      "PAYEMS": 49180,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1954-12",
+      "PAYEMS": 49331,
+      "UNRATE": 5
+    },
+    {
+      "month": "1955-01",
+      "PAYEMS": 49496,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1955-02",
+      "PAYEMS": 49644,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "1955-03",
+      "PAYEMS": 49962,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "1955-04",
+      "PAYEMS": 50248,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "1955-05",
+      "PAYEMS": 50512,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1955-06",
+      "PAYEMS": 50790,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1955-07",
+      "PAYEMS": 50987,
+      "UNRATE": 4
+    },
+    {
+      "month": "1955-08",
+      "PAYEMS": 51111,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1955-09",
+      "PAYEMS": 51266,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "1955-10",
+      "PAYEMS": 51429,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1955-11",
+      "PAYEMS": 51592,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1955-12",
+      "PAYEMS": 51805,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1956-01",
+      "PAYEMS": 51975,
+      "UNRATE": 4
+    },
+    {
+      "month": "1956-02",
+      "PAYEMS": 52167,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1956-03",
+      "PAYEMS": 52294,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1956-04",
+      "PAYEMS": 52375,
+      "UNRATE": 4
+    },
+    {
+      "month": "1956-05",
+      "PAYEMS": 52506,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1956-06",
+      "PAYEMS": 52586,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1956-07",
+      "PAYEMS": 51955,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "1956-08",
+      "PAYEMS": 52631,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "1956-09",
+      "PAYEMS": 52604,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1956-10",
+      "PAYEMS": 52777,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1956-11",
+      "PAYEMS": 52821,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1956-12",
+      "PAYEMS": 52929,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1957-01",
+      "PAYEMS": 52887,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1957-02",
+      "PAYEMS": 53097,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1957-03",
+      "PAYEMS": 53156,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1957-04",
+      "PAYEMS": 53238,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1957-05",
+      "PAYEMS": 53150,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "1957-06",
+      "PAYEMS": 53067,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1957-07",
+      "PAYEMS": 53123,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1957-08",
+      "PAYEMS": 53128,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "1957-09",
+      "PAYEMS": 52934,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "1957-10",
+      "PAYEMS": 52763,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "1957-11",
+      "PAYEMS": 52558,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1957-12",
+      "PAYEMS": 52384,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1958-01",
+      "PAYEMS": 52076,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1958-02",
+      "PAYEMS": 51576,
+      "UNRATE": 6.4
+    },
+    {
+      "month": "1958-03",
+      "PAYEMS": 51299,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "1958-04",
+      "PAYEMS": 51027,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1958-05",
+      "PAYEMS": 50914,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1958-06",
+      "PAYEMS": 50914,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "1958-07",
+      "PAYEMS": 51039,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1958-08",
+      "PAYEMS": 51233,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1958-09",
+      "PAYEMS": 51506,
+      "UNRATE": 7.1
+    },
+    {
+      "month": "1958-10",
+      "PAYEMS": 51485,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "1958-11",
+      "PAYEMS": 51944,
+      "UNRATE": 6.2
+    },
+    {
+      "month": "1958-12",
+      "PAYEMS": 52085,
+      "UNRATE": 6.2
+    },
+    {
+      "month": "1959-01",
+      "PAYEMS": 52478,
+      "UNRATE": 6
+    },
+    {
+      "month": "1959-02",
+      "PAYEMS": 52688,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1959-03",
+      "PAYEMS": 53014,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1959-04",
+      "PAYEMS": 53321,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1959-05",
+      "PAYEMS": 53550,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1959-06",
+      "PAYEMS": 53681,
+      "UNRATE": 5
+    },
+    {
+      "month": "1959-07",
+      "PAYEMS": 53804,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1959-08",
+      "PAYEMS": 53336,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1959-09",
+      "PAYEMS": 53428,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1959-10",
+      "PAYEMS": 53358,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1959-11",
+      "PAYEMS": 53634,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1959-12",
+      "PAYEMS": 54174,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1960-01",
+      "PAYEMS": 54274,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1960-02",
+      "PAYEMS": 54513,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "1960-03",
+      "PAYEMS": 54454,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1960-04",
+      "PAYEMS": 54813,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1960-05",
+      "PAYEMS": 54475,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1960-06",
+      "PAYEMS": 54348,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1960-07",
+      "PAYEMS": 54306,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1960-08",
+      "PAYEMS": 54272,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1960-09",
+      "PAYEMS": 54227,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1960-10",
+      "PAYEMS": 54142,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1960-11",
+      "PAYEMS": 53961,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1960-12",
+      "PAYEMS": 53742,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1961-01",
+      "PAYEMS": 53683,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1961-02",
+      "PAYEMS": 53557,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1961-03",
+      "PAYEMS": 53659,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1961-04",
+      "PAYEMS": 53627,
+      "UNRATE": 7
+    },
+    {
+      "month": "1961-05",
+      "PAYEMS": 53786,
+      "UNRATE": 7.1
+    },
+    {
+      "month": "1961-06",
+      "PAYEMS": 53977,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1961-07",
+      "PAYEMS": 54123,
+      "UNRATE": 7
+    },
+    {
+      "month": "1961-08",
+      "PAYEMS": 54298,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1961-09",
+      "PAYEMS": 54388,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "1961-10",
+      "PAYEMS": 54522,
+      "UNRATE": 6.5
+    },
+    {
+      "month": "1961-11",
+      "PAYEMS": 54742,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1961-12",
+      "PAYEMS": 54872,
+      "UNRATE": 6
+    },
+    {
+      "month": "1962-01",
+      "PAYEMS": 54891,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1962-02",
+      "PAYEMS": 55188,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1962-03",
+      "PAYEMS": 55275,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1962-04",
+      "PAYEMS": 55602,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1962-05",
+      "PAYEMS": 55628,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1962-06",
+      "PAYEMS": 55644,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1962-07",
+      "PAYEMS": 55746,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1962-08",
+      "PAYEMS": 55838,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1962-09",
+      "PAYEMS": 55978,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1962-10",
+      "PAYEMS": 56041,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1962-11",
+      "PAYEMS": 56056,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1962-12",
+      "PAYEMS": 56028,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1963-01",
+      "PAYEMS": 56115,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1963-02",
+      "PAYEMS": 56230,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1963-03",
+      "PAYEMS": 56320,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1963-04",
+      "PAYEMS": 56580,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1963-05",
+      "PAYEMS": 56616,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1963-06",
+      "PAYEMS": 56659,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1963-07",
+      "PAYEMS": 56794,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1963-08",
+      "PAYEMS": 56910,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1963-09",
+      "PAYEMS": 57078,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1963-10",
+      "PAYEMS": 57283,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1963-11",
+      "PAYEMS": 57255,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1963-12",
+      "PAYEMS": 57361,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1964-01",
+      "PAYEMS": 57487,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1964-02",
+      "PAYEMS": 57753,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1964-03",
+      "PAYEMS": 57897,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1964-04",
+      "PAYEMS": 57922,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1964-05",
+      "PAYEMS": 58089,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1964-06",
+      "PAYEMS": 58219,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1964-07",
+      "PAYEMS": 58412,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1964-08",
+      "PAYEMS": 58619,
+      "UNRATE": 5
+    },
+    {
+      "month": "1964-09",
+      "PAYEMS": 58903,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1964-10",
+      "PAYEMS": 58793,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1964-11",
+      "PAYEMS": 59218,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "1964-12",
+      "PAYEMS": 59421,
+      "UNRATE": 5
+    },
+    {
+      "month": "1965-01",
+      "PAYEMS": 59582,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1965-02",
+      "PAYEMS": 59800,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1965-03",
+      "PAYEMS": 60003,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "1965-04",
+      "PAYEMS": 60259,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "1965-05",
+      "PAYEMS": 60491,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "1965-06",
+      "PAYEMS": 60690,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "1965-07",
+      "PAYEMS": 60965,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "1965-08",
+      "PAYEMS": 61228,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "1965-09",
+      "PAYEMS": 61490,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1965-10",
+      "PAYEMS": 61719,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1965-11",
+      "PAYEMS": 61996,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "1965-12",
+      "PAYEMS": 62322,
+      "UNRATE": 4
+    },
+    {
+      "month": "1966-01",
+      "PAYEMS": 62529,
+      "UNRATE": 4
+    },
+    {
+      "month": "1966-02",
+      "PAYEMS": 62796,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1966-03",
+      "PAYEMS": 63192,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1966-04",
+      "PAYEMS": 63437,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1966-05",
+      "PAYEMS": 63712,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1966-06",
+      "PAYEMS": 64111,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1966-07",
+      "PAYEMS": 64301,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1966-08",
+      "PAYEMS": 64507,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1966-09",
+      "PAYEMS": 64643,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1966-10",
+      "PAYEMS": 64854,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1966-11",
+      "PAYEMS": 65019,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "1966-12",
+      "PAYEMS": 65199,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1967-01",
+      "PAYEMS": 65407,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1967-02",
+      "PAYEMS": 65429,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1967-03",
+      "PAYEMS": 65530,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1967-04",
+      "PAYEMS": 65466,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1967-05",
+      "PAYEMS": 65620,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1967-06",
+      "PAYEMS": 65750,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1967-07",
+      "PAYEMS": 65888,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1967-08",
+      "PAYEMS": 66143,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1967-09",
+      "PAYEMS": 66164,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1967-10",
+      "PAYEMS": 66225,
+      "UNRATE": 4
+    },
+    {
+      "month": "1967-11",
+      "PAYEMS": 66703,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1967-12",
+      "PAYEMS": 66900,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1968-01",
+      "PAYEMS": 66804,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1968-02",
+      "PAYEMS": 67215,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "1968-03",
+      "PAYEMS": 67295,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1968-04",
+      "PAYEMS": 67556,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1968-05",
+      "PAYEMS": 67652,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1968-06",
+      "PAYEMS": 67905,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1968-07",
+      "PAYEMS": 68126,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1968-08",
+      "PAYEMS": 68330,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1968-09",
+      "PAYEMS": 68484,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1968-10",
+      "PAYEMS": 68721,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1968-11",
+      "PAYEMS": 68984,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1968-12",
+      "PAYEMS": 69248,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1969-01",
+      "PAYEMS": 69439,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1969-02",
+      "PAYEMS": 69699,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1969-03",
+      "PAYEMS": 69905,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1969-04",
+      "PAYEMS": 70072,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1969-05",
+      "PAYEMS": 70328,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "1969-06",
+      "PAYEMS": 70636,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1969-07",
+      "PAYEMS": 70729,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1969-08",
+      "PAYEMS": 71008,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1969-09",
+      "PAYEMS": 70914,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1969-10",
+      "PAYEMS": 71121,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "1969-11",
+      "PAYEMS": 71086,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1969-12",
+      "PAYEMS": 71241,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "1970-01",
+      "PAYEMS": 71176,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "1970-02",
+      "PAYEMS": 71305,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1970-03",
+      "PAYEMS": 71451,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "1970-04",
+      "PAYEMS": 71348,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "1970-05",
+      "PAYEMS": 71124,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "1970-06",
+      "PAYEMS": 71029,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1970-07",
+      "PAYEMS": 71053,
+      "UNRATE": 5
+    },
+    {
+      "month": "1970-08",
+      "PAYEMS": 70937,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1970-09",
+      "PAYEMS": 70944,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1970-10",
+      "PAYEMS": 70521,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1970-11",
+      "PAYEMS": 70409,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1970-12",
+      "PAYEMS": 70792,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1971-01",
+      "PAYEMS": 70865,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1971-02",
+      "PAYEMS": 70807,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1971-03",
+      "PAYEMS": 70860,
+      "UNRATE": 6
+    },
+    {
+      "month": "1971-04",
+      "PAYEMS": 71036,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1971-05",
+      "PAYEMS": 71247,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1971-06",
+      "PAYEMS": 71254,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1971-07",
+      "PAYEMS": 71315,
+      "UNRATE": 6
+    },
+    {
+      "month": "1971-08",
+      "PAYEMS": 71373,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1971-09",
+      "PAYEMS": 71614,
+      "UNRATE": 6
+    },
+    {
+      "month": "1971-10",
+      "PAYEMS": 71642,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1971-11",
+      "PAYEMS": 71847,
+      "UNRATE": 6
+    },
+    {
+      "month": "1971-12",
+      "PAYEMS": 72109,
+      "UNRATE": 6
+    },
+    {
+      "month": "1972-01",
+      "PAYEMS": 72441,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1972-02",
+      "PAYEMS": 72648,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1972-03",
+      "PAYEMS": 72944,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1972-04",
+      "PAYEMS": 73162,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1972-05",
+      "PAYEMS": 73469,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1972-06",
+      "PAYEMS": 73758,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1972-07",
+      "PAYEMS": 73709,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1972-08",
+      "PAYEMS": 74141,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1972-09",
+      "PAYEMS": 74264,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1972-10",
+      "PAYEMS": 74674,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1972-11",
+      "PAYEMS": 74973,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1972-12",
+      "PAYEMS": 75268,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1973-01",
+      "PAYEMS": 75617,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1973-02",
+      "PAYEMS": 76014,
+      "UNRATE": 5
+    },
+    {
+      "month": "1973-03",
+      "PAYEMS": 76284,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1973-04",
+      "PAYEMS": 76455,
+      "UNRATE": 5
+    },
+    {
+      "month": "1973-05",
+      "PAYEMS": 76648,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1973-06",
+      "PAYEMS": 76887,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1973-07",
+      "PAYEMS": 76913,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "1973-08",
+      "PAYEMS": 77168,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "1973-09",
+      "PAYEMS": 77276,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "1973-10",
+      "PAYEMS": 77607,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "1973-11",
+      "PAYEMS": 77920,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "1973-12",
+      "PAYEMS": 78031,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1974-01",
+      "PAYEMS": 78100,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1974-02",
+      "PAYEMS": 78254,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1974-03",
+      "PAYEMS": 78296,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1974-04",
+      "PAYEMS": 78382,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1974-05",
+      "PAYEMS": 78549,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1974-06",
+      "PAYEMS": 78604,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1974-07",
+      "PAYEMS": 78636,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1974-08",
+      "PAYEMS": 78619,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1974-09",
+      "PAYEMS": 78610,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1974-10",
+      "PAYEMS": 78630,
+      "UNRATE": 6
+    },
+    {
+      "month": "1974-11",
+      "PAYEMS": 78265,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1974-12",
+      "PAYEMS": 77652,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1975-01",
+      "PAYEMS": 77293,
+      "UNRATE": 8.1
+    },
+    {
+      "month": "1975-02",
+      "PAYEMS": 76918,
+      "UNRATE": 8.1
+    },
+    {
+      "month": "1975-03",
+      "PAYEMS": 76648,
+      "UNRATE": 8.6
+    },
+    {
+      "month": "1975-04",
+      "PAYEMS": 76460,
+      "UNRATE": 8.8
+    },
+    {
+      "month": "1975-05",
+      "PAYEMS": 76624,
+      "UNRATE": 9
+    },
+    {
+      "month": "1975-06",
+      "PAYEMS": 76521,
+      "UNRATE": 8.8
+    },
+    {
+      "month": "1975-07",
+      "PAYEMS": 76770,
+      "UNRATE": 8.6
+    },
+    {
+      "month": "1975-08",
+      "PAYEMS": 77153,
+      "UNRATE": 8.4
+    },
+    {
+      "month": "1975-09",
+      "PAYEMS": 77228,
+      "UNRATE": 8.4
+    },
+    {
+      "month": "1975-10",
+      "PAYEMS": 77540,
+      "UNRATE": 8.4
+    },
+    {
+      "month": "1975-11",
+      "PAYEMS": 77685,
+      "UNRATE": 8.3
+    },
+    {
+      "month": "1975-12",
+      "PAYEMS": 78017,
+      "UNRATE": 8.2
+    },
+    {
+      "month": "1976-01",
+      "PAYEMS": 78503,
+      "UNRATE": 7.9
+    },
+    {
+      "month": "1976-02",
+      "PAYEMS": 78816,
+      "UNRATE": 7.7
+    },
+    {
+      "month": "1976-03",
+      "PAYEMS": 79048,
+      "UNRATE": 7.6
+    },
+    {
+      "month": "1976-04",
+      "PAYEMS": 79292,
+      "UNRATE": 7.7
+    },
+    {
+      "month": "1976-05",
+      "PAYEMS": 79312,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1976-06",
+      "PAYEMS": 79376,
+      "UNRATE": 7.6
+    },
+    {
+      "month": "1976-07",
+      "PAYEMS": 79547,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "1976-08",
+      "PAYEMS": 79704,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "1976-09",
+      "PAYEMS": 79892,
+      "UNRATE": 7.6
+    },
+    {
+      "month": "1976-10",
+      "PAYEMS": 79911,
+      "UNRATE": 7.7
+    },
+    {
+      "month": "1976-11",
+      "PAYEMS": 80240,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "1976-12",
+      "PAYEMS": 80448,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "1977-01",
+      "PAYEMS": 80690,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1977-02",
+      "PAYEMS": 80988,
+      "UNRATE": 7.6
+    },
+    {
+      "month": "1977-03",
+      "PAYEMS": 81391,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1977-04",
+      "PAYEMS": 81728,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1977-05",
+      "PAYEMS": 82088,
+      "UNRATE": 7
+    },
+    {
+      "month": "1977-06",
+      "PAYEMS": 82488,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1977-07",
+      "PAYEMS": 82834,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1977-08",
+      "PAYEMS": 83075,
+      "UNRATE": 7
+    },
+    {
+      "month": "1977-09",
+      "PAYEMS": 83532,
+      "UNRATE": 6.8
+    },
+    {
+      "month": "1977-10",
+      "PAYEMS": 83800,
+      "UNRATE": 6.8
+    },
+    {
+      "month": "1977-11",
+      "PAYEMS": 84173,
+      "UNRATE": 6.8
+    },
+    {
+      "month": "1977-12",
+      "PAYEMS": 84410,
+      "UNRATE": 6.4
+    },
+    {
+      "month": "1978-01",
+      "PAYEMS": 84594,
+      "UNRATE": 6.4
+    },
+    {
+      "month": "1978-02",
+      "PAYEMS": 84948,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "1978-03",
+      "PAYEMS": 85460,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "1978-04",
+      "PAYEMS": 86162,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1978-05",
+      "PAYEMS": 86509,
+      "UNRATE": 6
+    },
+    {
+      "month": "1978-06",
+      "PAYEMS": 86950,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1978-07",
+      "PAYEMS": 87204,
+      "UNRATE": 6.2
+    },
+    {
+      "month": "1978-08",
+      "PAYEMS": 87483,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1978-09",
+      "PAYEMS": 87621,
+      "UNRATE": 6
+    },
+    {
+      "month": "1978-10",
+      "PAYEMS": 87956,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1978-11",
+      "PAYEMS": 88391,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1978-12",
+      "PAYEMS": 88671,
+      "UNRATE": 6
+    },
+    {
+      "month": "1979-01",
+      "PAYEMS": 88808,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1979-02",
+      "PAYEMS": 89055,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1979-03",
+      "PAYEMS": 89479,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1979-04",
+      "PAYEMS": 89417,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1979-05",
+      "PAYEMS": 89789,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1979-06",
+      "PAYEMS": 90108,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1979-07",
+      "PAYEMS": 90217,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1979-08",
+      "PAYEMS": 90300,
+      "UNRATE": 6
+    },
+    {
+      "month": "1979-09",
+      "PAYEMS": 90327,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1979-10",
+      "PAYEMS": 90481,
+      "UNRATE": 6
+    },
+    {
+      "month": "1979-11",
+      "PAYEMS": 90573,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1979-12",
+      "PAYEMS": 90672,
+      "UNRATE": 6
+    },
+    {
+      "month": "1980-01",
+      "PAYEMS": 90800,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "1980-02",
+      "PAYEMS": 90883,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "1980-03",
+      "PAYEMS": 90994,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "1980-04",
+      "PAYEMS": 90849,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1980-05",
+      "PAYEMS": 90420,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1980-06",
+      "PAYEMS": 90101,
+      "UNRATE": 7.6
+    },
+    {
+      "month": "1980-07",
+      "PAYEMS": 89840,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "1980-08",
+      "PAYEMS": 90099,
+      "UNRATE": 7.7
+    },
+    {
+      "month": "1980-09",
+      "PAYEMS": 90213,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1980-10",
+      "PAYEMS": 90490,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1980-11",
+      "PAYEMS": 90747,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1980-12",
+      "PAYEMS": 90943,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1981-01",
+      "PAYEMS": 91033,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1981-02",
+      "PAYEMS": 91105,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1981-03",
+      "PAYEMS": 91210,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1981-04",
+      "PAYEMS": 91283,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1981-05",
+      "PAYEMS": 91296,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1981-06",
+      "PAYEMS": 91490,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1981-07",
+      "PAYEMS": 91601,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1981-08",
+      "PAYEMS": 91565,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1981-09",
+      "PAYEMS": 91477,
+      "UNRATE": 7.6
+    },
+    {
+      "month": "1981-10",
+      "PAYEMS": 91380,
+      "UNRATE": 7.9
+    },
+    {
+      "month": "1981-11",
+      "PAYEMS": 91171,
+      "UNRATE": 8.3
+    },
+    {
+      "month": "1981-12",
+      "PAYEMS": 90895,
+      "UNRATE": 8.5
+    },
+    {
+      "month": "1982-01",
+      "PAYEMS": 90565,
+      "UNRATE": 8.6
+    },
+    {
+      "month": "1982-02",
+      "PAYEMS": 90563,
+      "UNRATE": 8.9
+    },
+    {
+      "month": "1982-03",
+      "PAYEMS": 90434,
+      "UNRATE": 9
+    },
+    {
+      "month": "1982-04",
+      "PAYEMS": 90150,
+      "UNRATE": 9.3
+    },
+    {
+      "month": "1982-05",
+      "PAYEMS": 90107,
+      "UNRATE": 9.4
+    },
+    {
+      "month": "1982-06",
+      "PAYEMS": 89865,
+      "UNRATE": 9.6
+    },
+    {
+      "month": "1982-07",
+      "PAYEMS": 89521,
+      "UNRATE": 9.8
+    },
+    {
+      "month": "1982-08",
+      "PAYEMS": 89363,
+      "UNRATE": 9.8
+    },
+    {
+      "month": "1982-09",
+      "PAYEMS": 89183,
+      "UNRATE": 10.1
+    },
+    {
+      "month": "1982-10",
+      "PAYEMS": 88907,
+      "UNRATE": 10.4
+    },
+    {
+      "month": "1982-11",
+      "PAYEMS": 88786,
+      "UNRATE": 10.8
+    },
+    {
+      "month": "1982-12",
+      "PAYEMS": 88771,
+      "UNRATE": 10.8
+    },
+    {
+      "month": "1983-01",
+      "PAYEMS": 88990,
+      "UNRATE": 10.4
+    },
+    {
+      "month": "1983-02",
+      "PAYEMS": 88917,
+      "UNRATE": 10.4
+    },
+    {
+      "month": "1983-03",
+      "PAYEMS": 89090,
+      "UNRATE": 10.3
+    },
+    {
+      "month": "1983-04",
+      "PAYEMS": 89364,
+      "UNRATE": 10.2
+    },
+    {
+      "month": "1983-05",
+      "PAYEMS": 89644,
+      "UNRATE": 10.1
+    },
+    {
+      "month": "1983-06",
+      "PAYEMS": 90021,
+      "UNRATE": 10.1
+    },
+    {
+      "month": "1983-07",
+      "PAYEMS": 90437,
+      "UNRATE": 9.4
+    },
+    {
+      "month": "1983-08",
+      "PAYEMS": 90129,
+      "UNRATE": 9.5
+    },
+    {
+      "month": "1983-09",
+      "PAYEMS": 91247,
+      "UNRATE": 9.2
+    },
+    {
+      "month": "1983-10",
+      "PAYEMS": 91520,
+      "UNRATE": 8.8
+    },
+    {
+      "month": "1983-11",
+      "PAYEMS": 91875,
+      "UNRATE": 8.5
+    },
+    {
+      "month": "1983-12",
+      "PAYEMS": 92230,
+      "UNRATE": 8.3
+    },
+    {
+      "month": "1984-01",
+      "PAYEMS": 92673,
+      "UNRATE": 8
+    },
+    {
+      "month": "1984-02",
+      "PAYEMS": 93157,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "1984-03",
+      "PAYEMS": 93429,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "1984-04",
+      "PAYEMS": 93792,
+      "UNRATE": 7.7
+    },
+    {
+      "month": "1984-05",
+      "PAYEMS": 94098,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1984-06",
+      "PAYEMS": 94479,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1984-07",
+      "PAYEMS": 94789,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1984-08",
+      "PAYEMS": 95032,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "1984-09",
+      "PAYEMS": 95344,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "1984-10",
+      "PAYEMS": 95629,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1984-11",
+      "PAYEMS": 95982,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1984-12",
+      "PAYEMS": 96107,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "1985-01",
+      "PAYEMS": 96372,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "1985-02",
+      "PAYEMS": 96503,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1985-03",
+      "PAYEMS": 96842,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1985-04",
+      "PAYEMS": 97038,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "1985-05",
+      "PAYEMS": 97312,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1985-06",
+      "PAYEMS": 97459,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1985-07",
+      "PAYEMS": 97648,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1985-08",
+      "PAYEMS": 97840,
+      "UNRATE": 7.1
+    },
+    {
+      "month": "1985-09",
+      "PAYEMS": 98045,
+      "UNRATE": 7.1
+    },
+    {
+      "month": "1985-10",
+      "PAYEMS": 98233,
+      "UNRATE": 7.1
+    },
+    {
+      "month": "1985-11",
+      "PAYEMS": 98443,
+      "UNRATE": 7
+    },
+    {
+      "month": "1985-12",
+      "PAYEMS": 98609,
+      "UNRATE": 7
+    },
+    {
+      "month": "1986-01",
+      "PAYEMS": 98732,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "1986-02",
+      "PAYEMS": 98847,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1986-03",
+      "PAYEMS": 98934,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1986-04",
+      "PAYEMS": 99121,
+      "UNRATE": 7.1
+    },
+    {
+      "month": "1986-05",
+      "PAYEMS": 99248,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1986-06",
+      "PAYEMS": 99155,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "1986-07",
+      "PAYEMS": 99473,
+      "UNRATE": 7
+    },
+    {
+      "month": "1986-08",
+      "PAYEMS": 99588,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1986-09",
+      "PAYEMS": 99934,
+      "UNRATE": 7
+    },
+    {
+      "month": "1986-10",
+      "PAYEMS": 100121,
+      "UNRATE": 7
+    },
+    {
+      "month": "1986-11",
+      "PAYEMS": 100308,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1986-12",
+      "PAYEMS": 100509,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1987-01",
+      "PAYEMS": 100678,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1987-02",
+      "PAYEMS": 100919,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1987-03",
+      "PAYEMS": 101164,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1987-04",
+      "PAYEMS": 101499,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "1987-05",
+      "PAYEMS": 101728,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "1987-06",
+      "PAYEMS": 101900,
+      "UNRATE": 6.2
+    },
+    {
+      "month": "1987-07",
+      "PAYEMS": 102247,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1987-08",
+      "PAYEMS": 102420,
+      "UNRATE": 6
+    },
+    {
+      "month": "1987-09",
+      "PAYEMS": 102647,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1987-10",
+      "PAYEMS": 103138,
+      "UNRATE": 6
+    },
+    {
+      "month": "1987-11",
+      "PAYEMS": 103372,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1987-12",
+      "PAYEMS": 103661,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1988-01",
+      "PAYEMS": 103753,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1988-02",
+      "PAYEMS": 104214,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1988-03",
+      "PAYEMS": 104489,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1988-04",
+      "PAYEMS": 104732,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1988-05",
+      "PAYEMS": 104962,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1988-06",
+      "PAYEMS": 105326,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1988-07",
+      "PAYEMS": 105550,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1988-08",
+      "PAYEMS": 105674,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1988-09",
+      "PAYEMS": 106013,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1988-10",
+      "PAYEMS": 106276,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1988-11",
+      "PAYEMS": 106617,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1988-12",
+      "PAYEMS": 106898,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1989-01",
+      "PAYEMS": 107161,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1989-02",
+      "PAYEMS": 107427,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1989-03",
+      "PAYEMS": 107621,
+      "UNRATE": 5
+    },
+    {
+      "month": "1989-04",
+      "PAYEMS": 107791,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1989-05",
+      "PAYEMS": 107913,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1989-06",
+      "PAYEMS": 108027,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1989-07",
+      "PAYEMS": 108069,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1989-08",
+      "PAYEMS": 108120,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1989-09",
+      "PAYEMS": 108369,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1989-10",
+      "PAYEMS": 108476,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1989-11",
+      "PAYEMS": 108752,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1989-12",
+      "PAYEMS": 108836,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1990-01",
+      "PAYEMS": 109196,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1990-02",
+      "PAYEMS": 109436,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1990-03",
+      "PAYEMS": 109640,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1990-04",
+      "PAYEMS": 109674,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1990-05",
+      "PAYEMS": 109828,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1990-06",
+      "PAYEMS": 109850,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1990-07",
+      "PAYEMS": 109815,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1990-08",
+      "PAYEMS": 109607,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1990-09",
+      "PAYEMS": 109522,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1990-10",
+      "PAYEMS": 109377,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1990-11",
+      "PAYEMS": 109222,
+      "UNRATE": 6.2
+    },
+    {
+      "month": "1990-12",
+      "PAYEMS": 109168,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "1991-01",
+      "PAYEMS": 109058,
+      "UNRATE": 6.4
+    },
+    {
+      "month": "1991-02",
+      "PAYEMS": 108735,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1991-03",
+      "PAYEMS": 108568,
+      "UNRATE": 6.8
+    },
+    {
+      "month": "1991-04",
+      "PAYEMS": 108350,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "1991-05",
+      "PAYEMS": 108253,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1991-06",
+      "PAYEMS": 108330,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1991-07",
+      "PAYEMS": 108290,
+      "UNRATE": 6.8
+    },
+    {
+      "month": "1991-08",
+      "PAYEMS": 108300,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1991-09",
+      "PAYEMS": 108335,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1991-10",
+      "PAYEMS": 108361,
+      "UNRATE": 7
+    },
+    {
+      "month": "1991-11",
+      "PAYEMS": 108300,
+      "UNRATE": 7
+    },
+    {
+      "month": "1991-12",
+      "PAYEMS": 108330,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "1992-01",
+      "PAYEMS": 108365,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "1992-02",
+      "PAYEMS": 108312,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1992-03",
+      "PAYEMS": 108367,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1992-04",
+      "PAYEMS": 108516,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1992-05",
+      "PAYEMS": 108646,
+      "UNRATE": 7.6
+    },
+    {
+      "month": "1992-06",
+      "PAYEMS": 108706,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "1992-07",
+      "PAYEMS": 108793,
+      "UNRATE": 7.7
+    },
+    {
+      "month": "1992-08",
+      "PAYEMS": 108916,
+      "UNRATE": 7.6
+    },
+    {
+      "month": "1992-09",
+      "PAYEMS": 108951,
+      "UNRATE": 7.6
+    },
+    {
+      "month": "1992-10",
+      "PAYEMS": 109139,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "1992-11",
+      "PAYEMS": 109283,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1992-12",
+      "PAYEMS": 109502,
+      "UNRATE": 7.4
+    },
+    {
+      "month": "1993-01",
+      "PAYEMS": 109790,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "1993-02",
+      "PAYEMS": 110047,
+      "UNRATE": 7.1
+    },
+    {
+      "month": "1993-03",
+      "PAYEMS": 110004,
+      "UNRATE": 7
+    },
+    {
+      "month": "1993-04",
+      "PAYEMS": 110300,
+      "UNRATE": 7.1
+    },
+    {
+      "month": "1993-05",
+      "PAYEMS": 110571,
+      "UNRATE": 7.1
+    },
+    {
+      "month": "1993-06",
+      "PAYEMS": 110742,
+      "UNRATE": 7
+    },
+    {
+      "month": "1993-07",
+      "PAYEMS": 111054,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "1993-08",
+      "PAYEMS": 111200,
+      "UNRATE": 6.8
+    },
+    {
+      "month": "1993-09",
+      "PAYEMS": 111448,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "1993-10",
+      "PAYEMS": 111734,
+      "UNRATE": 6.8
+    },
+    {
+      "month": "1993-11",
+      "PAYEMS": 111987,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1993-12",
+      "PAYEMS": 112325,
+      "UNRATE": 6.5
+    },
+    {
+      "month": "1994-01",
+      "PAYEMS": 112601,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1994-02",
+      "PAYEMS": 112782,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "1994-03",
+      "PAYEMS": 113245,
+      "UNRATE": 6.5
+    },
+    {
+      "month": "1994-04",
+      "PAYEMS": 113589,
+      "UNRATE": 6.4
+    },
+    {
+      "month": "1994-05",
+      "PAYEMS": 113922,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1994-06",
+      "PAYEMS": 114239,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1994-07",
+      "PAYEMS": 114608,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "1994-08",
+      "PAYEMS": 114902,
+      "UNRATE": 6
+    },
+    {
+      "month": "1994-09",
+      "PAYEMS": 115246,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "1994-10",
+      "PAYEMS": 115457,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1994-11",
+      "PAYEMS": 115867,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1994-12",
+      "PAYEMS": 116174,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1995-01",
+      "PAYEMS": 116505,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1995-02",
+      "PAYEMS": 116694,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1995-03",
+      "PAYEMS": 116908,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1995-04",
+      "PAYEMS": 117066,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "1995-05",
+      "PAYEMS": 117046,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1995-06",
+      "PAYEMS": 117291,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1995-07",
+      "PAYEMS": 117382,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1995-08",
+      "PAYEMS": 117646,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "1995-09",
+      "PAYEMS": 117873,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1995-10",
+      "PAYEMS": 118026,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1995-11",
+      "PAYEMS": 118165,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1995-12",
+      "PAYEMS": 118325,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1996-01",
+      "PAYEMS": 118317,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1996-02",
+      "PAYEMS": 118738,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1996-03",
+      "PAYEMS": 118992,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1996-04",
+      "PAYEMS": 119158,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1996-05",
+      "PAYEMS": 119497,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "1996-06",
+      "PAYEMS": 119770,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1996-07",
+      "PAYEMS": 120019,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "1996-08",
+      "PAYEMS": 120198,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1996-09",
+      "PAYEMS": 120400,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1996-10",
+      "PAYEMS": 120665,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1996-11",
+      "PAYEMS": 120947,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1996-12",
+      "PAYEMS": 121143,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "1997-01",
+      "PAYEMS": 121356,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "1997-02",
+      "PAYEMS": 121673,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1997-03",
+      "PAYEMS": 121991,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "1997-04",
+      "PAYEMS": 122289,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "1997-05",
+      "PAYEMS": 122560,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1997-06",
+      "PAYEMS": 122816,
+      "UNRATE": 5
+    },
+    {
+      "month": "1997-07",
+      "PAYEMS": 123114,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1997-08",
+      "PAYEMS": 123087,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "1997-09",
+      "PAYEMS": 123575,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "1997-10",
+      "PAYEMS": 123924,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "1997-11",
+      "PAYEMS": 124225,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "1997-12",
+      "PAYEMS": 124549,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "1998-01",
+      "PAYEMS": 124806,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "1998-02",
+      "PAYEMS": 125017,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "1998-03",
+      "PAYEMS": 125165,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "1998-04",
+      "PAYEMS": 125445,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1998-05",
+      "PAYEMS": 125845,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "1998-06",
+      "PAYEMS": 126076,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "1998-07",
+      "PAYEMS": 126212,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "1998-08",
+      "PAYEMS": 126546,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "1998-09",
+      "PAYEMS": 126744,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "1998-10",
+      "PAYEMS": 126949,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "1998-11",
+      "PAYEMS": 127222,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "1998-12",
+      "PAYEMS": 127595,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "1999-01",
+      "PAYEMS": 127699,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1999-02",
+      "PAYEMS": 128117,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "1999-03",
+      "PAYEMS": 128234,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1999-04",
+      "PAYEMS": 128595,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1999-05",
+      "PAYEMS": 128813,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1999-06",
+      "PAYEMS": 129084,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1999-07",
+      "PAYEMS": 129422,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "1999-08",
+      "PAYEMS": 129572,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1999-09",
+      "PAYEMS": 129771,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "1999-10",
+      "PAYEMS": 130178,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "1999-11",
+      "PAYEMS": 130466,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "1999-12",
+      "PAYEMS": 130783,
+      "UNRATE": 4
+    },
+    {
+      "month": "2000-01",
+      "PAYEMS": 131011,
+      "UNRATE": 4
+    },
+    {
+      "month": "2000-02",
+      "PAYEMS": 131120,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2000-03",
+      "PAYEMS": 131604,
+      "UNRATE": 4
+    },
+    {
+      "month": "2000-04",
+      "PAYEMS": 131884,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "2000-05",
+      "PAYEMS": 132105,
+      "UNRATE": 4
+    },
+    {
+      "month": "2000-06",
+      "PAYEMS": 132063,
+      "UNRATE": 4
+    },
+    {
+      "month": "2000-07",
+      "PAYEMS": 132228,
+      "UNRATE": 4
+    },
+    {
+      "month": "2000-08",
+      "PAYEMS": 132234,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2000-09",
+      "PAYEMS": 132337,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2000-10",
+      "PAYEMS": 132352,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2000-11",
+      "PAYEMS": 132556,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2000-12",
+      "PAYEMS": 132716,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2001-01",
+      "PAYEMS": 132703,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2001-02",
+      "PAYEMS": 132788,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2001-03",
+      "PAYEMS": 132751,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2001-04",
+      "PAYEMS": 132458,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2001-05",
+      "PAYEMS": 132408,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2001-06",
+      "PAYEMS": 132300,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "2001-07",
+      "PAYEMS": 132172,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "2001-08",
+      "PAYEMS": 132021,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "2001-09",
+      "PAYEMS": 131763,
+      "UNRATE": 5
+    },
+    {
+      "month": "2001-10",
+      "PAYEMS": 131452,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "2001-11",
+      "PAYEMS": 131144,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "2001-12",
+      "PAYEMS": 130983,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2002-01",
+      "PAYEMS": 130859,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2002-02",
+      "PAYEMS": 130737,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2002-03",
+      "PAYEMS": 130722,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2002-04",
+      "PAYEMS": 130616,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "2002-05",
+      "PAYEMS": 130632,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "2002-06",
+      "PAYEMS": 130674,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "2002-07",
+      "PAYEMS": 130584,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "2002-08",
+      "PAYEMS": 130581,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2002-09",
+      "PAYEMS": 130502,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2002-10",
+      "PAYEMS": 130617,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2002-11",
+      "PAYEMS": 130616,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "2002-12",
+      "PAYEMS": 130465,
+      "UNRATE": 6
+    },
+    {
+      "month": "2003-01",
+      "PAYEMS": 130573,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "2003-02",
+      "PAYEMS": 130441,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "2003-03",
+      "PAYEMS": 130235,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "2003-04",
+      "PAYEMS": 130173,
+      "UNRATE": 6
+    },
+    {
+      "month": "2003-05",
+      "PAYEMS": 130197,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "2003-06",
+      "PAYEMS": 130186,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "2003-07",
+      "PAYEMS": 130184,
+      "UNRATE": 6.2
+    },
+    {
+      "month": "2003-08",
+      "PAYEMS": 130153,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "2003-09",
+      "PAYEMS": 130252,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "2003-10",
+      "PAYEMS": 130439,
+      "UNRATE": 6
+    },
+    {
+      "month": "2003-11",
+      "PAYEMS": 130480,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "2003-12",
+      "PAYEMS": 130589,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2004-01",
+      "PAYEMS": 130756,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2004-02",
+      "PAYEMS": 130821,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "2004-03",
+      "PAYEMS": 131140,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "2004-04",
+      "PAYEMS": 131412,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "2004-05",
+      "PAYEMS": 131697,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "2004-06",
+      "PAYEMS": 131794,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "2004-07",
+      "PAYEMS": 131854,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "2004-08",
+      "PAYEMS": 131939,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "2004-09",
+      "PAYEMS": 132089,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "2004-10",
+      "PAYEMS": 132429,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "2004-11",
+      "PAYEMS": 132503,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "2004-12",
+      "PAYEMS": 132630,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "2005-01",
+      "PAYEMS": 132781,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "2005-02",
+      "PAYEMS": 133034,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "2005-03",
+      "PAYEMS": 133154,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "2005-04",
+      "PAYEMS": 133520,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "2005-05",
+      "PAYEMS": 133689,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "2005-06",
+      "PAYEMS": 133948,
+      "UNRATE": 5
+    },
+    {
+      "month": "2005-07",
+      "PAYEMS": 134300,
+      "UNRATE": 5
+    },
+    {
+      "month": "2005-08",
+      "PAYEMS": 134502,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "2005-09",
+      "PAYEMS": 134552,
+      "UNRATE": 5
+    },
+    {
+      "month": "2005-10",
+      "PAYEMS": 134641,
+      "UNRATE": 5
+    },
+    {
+      "month": "2005-11",
+      "PAYEMS": 134997,
+      "UNRATE": 5
+    },
+    {
+      "month": "2005-12",
+      "PAYEMS": 135159,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "2006-01",
+      "PAYEMS": 135427,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2006-02",
+      "PAYEMS": 135733,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "2006-03",
+      "PAYEMS": 136038,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2006-04",
+      "PAYEMS": 136210,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2006-05",
+      "PAYEMS": 136249,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "2006-06",
+      "PAYEMS": 136337,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "2006-07",
+      "PAYEMS": 136529,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2006-08",
+      "PAYEMS": 136692,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2006-09",
+      "PAYEMS": 136826,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "2006-10",
+      "PAYEMS": 136843,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2006-11",
+      "PAYEMS": 137060,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "2006-12",
+      "PAYEMS": 137249,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2007-01",
+      "PAYEMS": 137472,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "2007-02",
+      "PAYEMS": 137560,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "2007-03",
+      "PAYEMS": 137784,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2007-04",
+      "PAYEMS": 137847,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "2007-05",
+      "PAYEMS": 137992,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2007-06",
+      "PAYEMS": 138070,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "2007-07",
+      "PAYEMS": 138044,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2007-08",
+      "PAYEMS": 138013,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "2007-09",
+      "PAYEMS": 138099,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2007-10",
+      "PAYEMS": 138175,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2007-11",
+      "PAYEMS": 138290,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2007-12",
+      "PAYEMS": 138395,
+      "UNRATE": 5
+    },
+    {
+      "month": "2008-01",
+      "PAYEMS": 138391,
+      "UNRATE": 5
+    },
+    {
+      "month": "2008-02",
+      "PAYEMS": 138329,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "2008-03",
+      "PAYEMS": 138259,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "2008-04",
+      "PAYEMS": 138040,
+      "UNRATE": 5
+    },
+    {
+      "month": "2008-05",
+      "PAYEMS": 137851,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "2008-06",
+      "PAYEMS": 137700,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "2008-07",
+      "PAYEMS": 137497,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "2008-08",
+      "PAYEMS": 137211,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "2008-09",
+      "PAYEMS": 136760,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "2008-10",
+      "PAYEMS": 136291,
+      "UNRATE": 6.5
+    },
+    {
+      "month": "2008-11",
+      "PAYEMS": 135541,
+      "UNRATE": 6.8
+    },
+    {
+      "month": "2008-12",
+      "PAYEMS": 134847,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "2009-01",
+      "PAYEMS": 134079,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "2009-02",
+      "PAYEMS": 133318,
+      "UNRATE": 8.3
+    },
+    {
+      "month": "2009-03",
+      "PAYEMS": 132494,
+      "UNRATE": 8.7
+    },
+    {
+      "month": "2009-04",
+      "PAYEMS": 131822,
+      "UNRATE": 9
+    },
+    {
+      "month": "2009-05",
+      "PAYEMS": 131466,
+      "UNRATE": 9.4
+    },
+    {
+      "month": "2009-06",
+      "PAYEMS": 131008,
+      "UNRATE": 9.5
+    },
+    {
+      "month": "2009-07",
+      "PAYEMS": 130662,
+      "UNRATE": 9.5
+    },
+    {
+      "month": "2009-08",
+      "PAYEMS": 130472,
+      "UNRATE": 9.6
+    },
+    {
+      "month": "2009-09",
+      "PAYEMS": 130246,
+      "UNRATE": 9.8
+    },
+    {
+      "month": "2009-10",
+      "PAYEMS": 130061,
+      "UNRATE": 10
+    },
+    {
+      "month": "2009-11",
+      "PAYEMS": 130057,
+      "UNRATE": 9.9
+    },
+    {
+      "month": "2009-12",
+      "PAYEMS": 129808,
+      "UNRATE": 9.9
+    },
+    {
+      "month": "2010-01",
+      "PAYEMS": 129802,
+      "UNRATE": 9.8
+    },
+    {
+      "month": "2010-02",
+      "PAYEMS": 129706,
+      "UNRATE": 9.8
+    },
+    {
+      "month": "2010-03",
+      "PAYEMS": 129866,
+      "UNRATE": 9.9
+    },
+    {
+      "month": "2010-04",
+      "PAYEMS": 130120,
+      "UNRATE": 9.9
+    },
+    {
+      "month": "2010-05",
+      "PAYEMS": 130642,
+      "UNRATE": 9.6
+    },
+    {
+      "month": "2010-06",
+      "PAYEMS": 130510,
+      "UNRATE": 9.4
+    },
+    {
+      "month": "2010-07",
+      "PAYEMS": 130415,
+      "UNRATE": 9.4
+    },
+    {
+      "month": "2010-08",
+      "PAYEMS": 130415,
+      "UNRATE": 9.5
+    },
+    {
+      "month": "2010-09",
+      "PAYEMS": 130341,
+      "UNRATE": 9.5
+    },
+    {
+      "month": "2010-10",
+      "PAYEMS": 130620,
+      "UNRATE": 9.4
+    },
+    {
+      "month": "2010-11",
+      "PAYEMS": 130749,
+      "UNRATE": 9.8
+    },
+    {
+      "month": "2010-12",
+      "PAYEMS": 130830,
+      "UNRATE": 9.3
+    },
+    {
+      "month": "2011-01",
+      "PAYEMS": 130837,
+      "UNRATE": 9.1
+    },
+    {
+      "month": "2011-02",
+      "PAYEMS": 131057,
+      "UNRATE": 9
+    },
+    {
+      "month": "2011-03",
+      "PAYEMS": 131283,
+      "UNRATE": 9
+    },
+    {
+      "month": "2011-04",
+      "PAYEMS": 131597,
+      "UNRATE": 9.1
+    },
+    {
+      "month": "2011-05",
+      "PAYEMS": 131703,
+      "UNRATE": 9
+    },
+    {
+      "month": "2011-06",
+      "PAYEMS": 131931,
+      "UNRATE": 9.1
+    },
+    {
+      "month": "2011-07",
+      "PAYEMS": 131992,
+      "UNRATE": 9
+    },
+    {
+      "month": "2011-08",
+      "PAYEMS": 132125,
+      "UNRATE": 9
+    },
+    {
+      "month": "2011-09",
+      "PAYEMS": 132344,
+      "UNRATE": 9
+    },
+    {
+      "month": "2011-10",
+      "PAYEMS": 132553,
+      "UNRATE": 8.8
+    },
+    {
+      "month": "2011-11",
+      "PAYEMS": 132690,
+      "UNRATE": 8.6
+    },
+    {
+      "month": "2011-12",
+      "PAYEMS": 132888,
+      "UNRATE": 8.5
+    },
+    {
+      "month": "2012-01",
+      "PAYEMS": 133246,
+      "UNRATE": 8.3
+    },
+    {
+      "month": "2012-02",
+      "PAYEMS": 133509,
+      "UNRATE": 8.3
+    },
+    {
+      "month": "2012-03",
+      "PAYEMS": 133748,
+      "UNRATE": 8.2
+    },
+    {
+      "month": "2012-04",
+      "PAYEMS": 133825,
+      "UNRATE": 8.2
+    },
+    {
+      "month": "2012-05",
+      "PAYEMS": 133932,
+      "UNRATE": 8.2
+    },
+    {
+      "month": "2012-06",
+      "PAYEMS": 134013,
+      "UNRATE": 8.2
+    },
+    {
+      "month": "2012-07",
+      "PAYEMS": 134157,
+      "UNRATE": 8.2
+    },
+    {
+      "month": "2012-08",
+      "PAYEMS": 134339,
+      "UNRATE": 8.1
+    },
+    {
+      "month": "2012-09",
+      "PAYEMS": 134517,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "2012-10",
+      "PAYEMS": 134669,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "2012-11",
+      "PAYEMS": 134825,
+      "UNRATE": 7.7
+    },
+    {
+      "month": "2012-12",
+      "PAYEMS": 135074,
+      "UNRATE": 7.9
+    },
+    {
+      "month": "2013-01",
+      "PAYEMS": 135257,
+      "UNRATE": 8
+    },
+    {
+      "month": "2013-02",
+      "PAYEMS": 135546,
+      "UNRATE": 7.7
+    },
+    {
+      "month": "2013-03",
+      "PAYEMS": 135689,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "2013-04",
+      "PAYEMS": 135873,
+      "UNRATE": 7.6
+    },
+    {
+      "month": "2013-05",
+      "PAYEMS": 136096,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "2013-06",
+      "PAYEMS": 136279,
+      "UNRATE": 7.5
+    },
+    {
+      "month": "2013-07",
+      "PAYEMS": 136391,
+      "UNRATE": 7.3
+    },
+    {
+      "month": "2013-08",
+      "PAYEMS": 136646,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "2013-09",
+      "PAYEMS": 136821,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "2013-10",
+      "PAYEMS": 137041,
+      "UNRATE": 7.2
+    },
+    {
+      "month": "2013-11",
+      "PAYEMS": 137317,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "2013-12",
+      "PAYEMS": 137372,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "2014-01",
+      "PAYEMS": 137561,
+      "UNRATE": 6.6
+    },
+    {
+      "month": "2014-02",
+      "PAYEMS": 137712,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "2014-03",
+      "PAYEMS": 137985,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "2014-04",
+      "PAYEMS": 138298,
+      "UNRATE": 6.2
+    },
+    {
+      "month": "2014-05",
+      "PAYEMS": 138513,
+      "UNRATE": 6.3
+    },
+    {
+      "month": "2014-06",
+      "PAYEMS": 138849,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "2014-07",
+      "PAYEMS": 139072,
+      "UNRATE": 6.2
+    },
+    {
+      "month": "2014-08",
+      "PAYEMS": 139269,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "2014-09",
+      "PAYEMS": 139563,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "2014-10",
+      "PAYEMS": 139798,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2014-11",
+      "PAYEMS": 140089,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "2014-12",
+      "PAYEMS": 140364,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "2015-01",
+      "PAYEMS": 140568,
+      "UNRATE": 5.7
+    },
+    {
+      "month": "2015-02",
+      "PAYEMS": 140827,
+      "UNRATE": 5.5
+    },
+    {
+      "month": "2015-03",
+      "PAYEMS": 140923,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "2015-04",
+      "PAYEMS": 141196,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "2015-05",
+      "PAYEMS": 141538,
+      "UNRATE": 5.6
+    },
+    {
+      "month": "2015-06",
+      "PAYEMS": 141709,
+      "UNRATE": 5.3
+    },
+    {
+      "month": "2015-07",
+      "PAYEMS": 141991,
+      "UNRATE": 5.2
+    },
+    {
+      "month": "2015-08",
+      "PAYEMS": 142125,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "2015-09",
+      "PAYEMS": 142275,
+      "UNRATE": 5
+    },
+    {
+      "month": "2015-10",
+      "PAYEMS": 142579,
+      "UNRATE": 5
+    },
+    {
+      "month": "2015-11",
+      "PAYEMS": 142808,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "2015-12",
+      "PAYEMS": 143077,
+      "UNRATE": 5
+    },
+    {
+      "month": "2016-01",
+      "PAYEMS": 143210,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "2016-02",
+      "PAYEMS": 143406,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "2016-03",
+      "PAYEMS": 143662,
+      "UNRATE": 5
+    },
+    {
+      "month": "2016-04",
+      "PAYEMS": 143854,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "2016-05",
+      "PAYEMS": 143900,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "2016-06",
+      "PAYEMS": 144147,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "2016-07",
+      "PAYEMS": 144520,
+      "UNRATE": 4.8
+    },
+    {
+      "month": "2016-08",
+      "PAYEMS": 144661,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "2016-09",
+      "PAYEMS": 144967,
+      "UNRATE": 5
+    },
+    {
+      "month": "2016-10",
+      "PAYEMS": 145065,
+      "UNRATE": 4.9
+    },
+    {
+      "month": "2016-11",
+      "PAYEMS": 145183,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2016-12",
+      "PAYEMS": 145408,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2017-01",
+      "PAYEMS": 145628,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2017-02",
+      "PAYEMS": 145846,
+      "UNRATE": 4.6
+    },
+    {
+      "month": "2017-03",
+      "PAYEMS": 145970,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2017-04",
+      "PAYEMS": 146175,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2017-05",
+      "PAYEMS": 146380,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2017-06",
+      "PAYEMS": 146583,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2017-07",
+      "PAYEMS": 146772,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2017-08",
+      "PAYEMS": 146919,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2017-09",
+      "PAYEMS": 147008,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2017-10",
+      "PAYEMS": 147149,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2017-11",
+      "PAYEMS": 147372,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2017-12",
+      "PAYEMS": 147523,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2018-01",
+      "PAYEMS": 147660,
+      "UNRATE": 4
+    },
+    {
+      "month": "2018-02",
+      "PAYEMS": 148054,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2018-03",
+      "PAYEMS": 148280,
+      "UNRATE": 4
+    },
+    {
+      "month": "2018-04",
+      "PAYEMS": 148420,
+      "UNRATE": 4
+    },
+    {
+      "month": "2018-05",
+      "PAYEMS": 148742,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "2018-06",
+      "PAYEMS": 148960,
+      "UNRATE": 4
+    },
+    {
+      "month": "2018-07",
+      "PAYEMS": 149020,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "2018-08",
+      "PAYEMS": 149277,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "2018-09",
+      "PAYEMS": 149358,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "2018-10",
+      "PAYEMS": 149527,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "2018-11",
+      "PAYEMS": 149617,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "2018-12",
+      "PAYEMS": 149809,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2019-01",
+      "PAYEMS": 150060,
+      "UNRATE": 4
+    },
+    {
+      "month": "2019-02",
+      "PAYEMS": 150067,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "2019-03",
+      "PAYEMS": 150295,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "2019-04",
+      "PAYEMS": 150591,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "2019-05",
+      "PAYEMS": 150618,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2019-06",
+      "PAYEMS": 150838,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2019-07",
+      "PAYEMS": 150937,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "2019-08",
+      "PAYEMS": 151169,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2019-09",
+      "PAYEMS": 151365,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "2019-10",
+      "PAYEMS": 151460,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2019-11",
+      "PAYEMS": 151667,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2019-12",
+      "PAYEMS": 151794,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2020-01",
+      "PAYEMS": 152031,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2020-02",
+      "PAYEMS": 152293,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "2020-03",
+      "PAYEMS": 150895,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2020-04",
+      "PAYEMS": 130426,
+      "UNRATE": 14.8
+    },
+    {
+      "month": "2020-05",
+      "PAYEMS": 133040,
+      "UNRATE": 13.2
+    },
+    {
+      "month": "2020-06",
+      "PAYEMS": 137671,
+      "UNRATE": 11
+    },
+    {
+      "month": "2020-07",
+      "PAYEMS": 139255,
+      "UNRATE": 10.2
+    },
+    {
+      "month": "2020-08",
+      "PAYEMS": 140821,
+      "UNRATE": 8.4
+    },
+    {
+      "month": "2020-09",
+      "PAYEMS": 141770,
+      "UNRATE": 7.8
+    },
+    {
+      "month": "2020-10",
+      "PAYEMS": 142460,
+      "UNRATE": 6.9
+    },
+    {
+      "month": "2020-11",
+      "PAYEMS": 142733,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "2020-12",
+      "PAYEMS": 142548,
+      "UNRATE": 6.7
+    },
+    {
+      "month": "2021-01",
+      "PAYEMS": 142863,
+      "UNRATE": 6.4
+    },
+    {
+      "month": "2021-02",
+      "PAYEMS": 143380,
+      "UNRATE": 6.2
+    },
+    {
+      "month": "2021-03",
+      "PAYEMS": 144232,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "2021-04",
+      "PAYEMS": 144587,
+      "UNRATE": 6.1
+    },
+    {
+      "month": "2021-05",
+      "PAYEMS": 145065,
+      "UNRATE": 5.8
+    },
+    {
+      "month": "2021-06",
+      "PAYEMS": 145820,
+      "UNRATE": 5.9
+    },
+    {
+      "month": "2021-07",
+      "PAYEMS": 146762,
+      "UNRATE": 5.4
+    },
+    {
+      "month": "2021-08",
+      "PAYEMS": 147314,
+      "UNRATE": 5.1
+    },
+    {
+      "month": "2021-09",
+      "PAYEMS": 147771,
+      "UNRATE": 4.7
+    },
+    {
+      "month": "2021-10",
+      "PAYEMS": 148572,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "2021-11",
+      "PAYEMS": 149230,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2021-12",
+      "PAYEMS": 149816,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2022-01",
+      "PAYEMS": 150006,
+      "UNRATE": 4
+    },
+    {
+      "month": "2022-02",
+      "PAYEMS": 150825,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2022-03",
+      "PAYEMS": 151315,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "2022-04",
+      "PAYEMS": 151623,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "2022-05",
+      "PAYEMS": 151924,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2022-06",
+      "PAYEMS": 152358,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2022-07",
+      "PAYEMS": 153072,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "2022-08",
+      "PAYEMS": 153362,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2022-09",
+      "PAYEMS": 153582,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "2022-10",
+      "PAYEMS": 153939,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2022-11",
+      "PAYEMS": 154242,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2022-12",
+      "PAYEMS": 154342,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "2023-01",
+      "PAYEMS": 154776,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "2023-02",
+      "PAYEMS": 155066,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2023-03",
+      "PAYEMS": 155134,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "2023-04",
+      "PAYEMS": 155375,
+      "UNRATE": 3.4
+    },
+    {
+      "month": "2023-05",
+      "PAYEMS": 155655,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2023-06",
+      "PAYEMS": 155880,
+      "UNRATE": 3.6
+    },
+    {
+      "month": "2023-07",
+      "PAYEMS": 156043,
+      "UNRATE": 3.5
+    },
+    {
+      "month": "2023-08",
+      "PAYEMS": 156261,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "2023-09",
+      "PAYEMS": 156417,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "2023-10",
+      "PAYEMS": 156576,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2023-11",
+      "PAYEMS": 156703,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "2023-12",
+      "PAYEMS": 156857,
+      "UNRATE": 3.8
+    },
+    {
+      "month": "2024-01",
+      "PAYEMS": 157032,
+      "UNRATE": 3.7
+    },
+    {
+      "month": "2024-02",
+      "PAYEMS": 157238,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2024-03",
+      "PAYEMS": 157466,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2024-04",
+      "PAYEMS": 157530,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2024-05",
+      "PAYEMS": 157608,
+      "UNRATE": 3.9
+    },
+    {
+      "month": "2024-06",
+      "PAYEMS": 157695,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2024-07",
+      "PAYEMS": 157748,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2024-08",
+      "PAYEMS": 157757,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2024-09",
+      "PAYEMS": 157912,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2024-10",
+      "PAYEMS": 157945,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2024-11",
+      "PAYEMS": 158079,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2024-12",
+      "PAYEMS": 158316,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2025-01",
+      "PAYEMS": 158268,
+      "UNRATE": 4
+    },
+    {
+      "month": "2025-02",
+      "PAYEMS": 158310,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2025-03",
+      "PAYEMS": 158377,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2025-04",
+      "PAYEMS": 158485,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2025-05",
+      "PAYEMS": 158498,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2025-06",
+      "PAYEMS": 158478,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2025-07",
+      "PAYEMS": 158542,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2025-08",
+      "PAYEMS": 158472,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2025-09",
+      "PAYEMS": 158548,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2025-10",
+      "PAYEMS": 158408,
+      "UNRATE": 0
+    },
+    {
+      "month": "2025-11",
+      "PAYEMS": 158449,
+      "UNRATE": 4.5
+    },
+    {
+      "month": "2025-12",
+      "PAYEMS": 158432,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2026-01",
+      "PAYEMS": 158592,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2026-02",
+      "PAYEMS": 158436,
+      "UNRATE": 4.4
+    },
+    {
+      "month": "2026-03",
+      "PAYEMS": 158650,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2026-04",
+      "PAYEMS": 158798,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2026-05",
+      "PAYEMS": 158861,
+      "UNRATE": 4.3
+    },
+    {
+      "month": "2026-06",
+      "PAYEMS": 158892,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2026-07",
+      "PAYEMS": 158882,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2026-08",
+      "PAYEMS": 159068,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2026-09",
+      "PAYEMS": 159071,
+      "UNRATE": 4.2
+    },
+    {
+      "month": "2026-10",
+      "PAYEMS": 159215,
+      "UNRATE": 4.1
+    },
+    {
+      "month": "2026-11",
+      "PAYEMS": 159209,
+      "UNRATE": 4
+    }
+  ],
+  "note": "R94 verified expansion: assembled only from the existing cleared observatory snapshot 2026-12-29 real series; no synthetic or interpolated observations."
+}

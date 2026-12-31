@@ -1251,7 +1251,1039 @@
         "method": "Official source re-fetch + script recomputation + verify-data + preview re-render",
         "humanSignoff": "pending"
       }
+    },
+    {
+      "id": "CHART-013",
+      "titleZh": "美国 M1 与 M2 货币供应",
+      "titleEn": "US M1 and M2 money supply",
+      "datasetIds": [
+        "FRED_M1SL",
+        "FRED_M2SL"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/us-m1-m2-money-supply.json",
+        "licenseRecord": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；815 个观测、2 条序列、1959-01 至 2026-11；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，815 个观测、2 条序列，首期 1959-01、末期 2026-11；无插值或合成。",
+          "单位与频率检查：十亿美元，月度对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "美国 M1 与 M2 货币供应：用 2 条真实序列（1959-01 至 2026-11，共 815 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "US M1 and M2 money supply: shows historical movement with 2 real series (1959-01 to 2026-11, 815 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），815 个观测，首期 1959-01、末期 2026-11；首序列范围 138.9 至 20735（USD bn）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 815 observations from 1959-01 to 2026-11; first series ranges 138.9 to 20735 (USD bn); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按月份对齐2条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by month (2 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “US M1 and M2 money supply”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “US M1 and M2 money supply”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/us-m1-m2-money-supply.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-014",
+      "titleZh": "美国 PCE 与核心 PCE 物价指数",
+      "titleEn": "US PCE and core PCE price indexes",
+      "datasetIds": [
+        "FRED_PCEPI",
+        "FRED_PCEPILFE"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/us-pce-headline-core.json",
+        "licenseRecord": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；815 个观测、2 条序列、1959-01 至 2026-11；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，815 个观测、2 条序列，首期 1959-01、末期 2026-11；无插值或合成。",
+          "单位与频率检查：指数，月度对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "美国 PCE 与核心 PCE 物价指数：用 2 条真实序列（1959-01 至 2026-11，共 815 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "US PCE and core PCE price indexes: shows historical movement with 2 real series (1959-01 to 2026-11, 815 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），815 个观测，首期 1959-01、末期 2026-11；首序列范围 15.164 至 132.847（index）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 815 observations from 1959-01 to 2026-11; first series ranges 15.164 to 132.847 (index); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按月份对齐2条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by month (2 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “US PCE and core PCE price indexes”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “US PCE and core PCE price indexes”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/us-pce-headline-core.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-015",
+      "titleZh": "美国非农就业与失业率",
+      "titleEn": "US nonfarm payrolls and unemployment rate",
+      "datasetIds": [
+        "FRED_PAYEMS",
+        "FRED_UNRATE"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/us-payrolls-unemployment.json",
+        "licenseRecord": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；1055 个观测、2 条序列、1939-01 至 2026-11；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，1055 个观测、2 条序列，首期 1939-01、末期 2026-11；无插值或合成。",
+          "单位与频率检查：千人 / %，月度对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "美国非农就业与失业率：用 2 条真实序列（1939-01 至 2026-11，共 1055 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "US nonfarm payrolls and unemployment rate: shows historical movement with 2 real series (1939-01 to 2026-11, 1055 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），1055 个观测，首期 1939-01、末期 2026-11；首序列范围 29923 至 159215（thousand）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 1055 observations from 1939-01 to 2026-11; first series ranges 29923 to 159215 (thousand); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按月份对齐2条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by month (2 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “US nonfarm payrolls and unemployment rate”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “US nonfarm payrolls and unemployment rate”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "非农就业人数与失业率单位不同，页面不把它们放在同一数量尺度上直接比较。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Payrolls and unemployment use different units; the page does not compare their magnitudes on one scale."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/us-payrolls-unemployment.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-016",
+      "titleZh": "美国消费者信心与工业生产",
+      "titleEn": "US consumer sentiment and industrial production",
+      "datasetIds": [
+        "FRED_UMCSENT",
+        "FRED_INDPRO"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/us-sentiment-industrial.json",
+        "licenseRecord": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；1295 个观测、2 条序列、1919-01 至 2026-11；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，1295 个观测、2 条序列，首期 1919-01、末期 2026-11；无插值或合成。",
+          "单位与频率检查：指数，月度对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "美国消费者信心与工业生产：用 2 条真实序列（1919-01 至 2026-11，共 1295 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "US consumer sentiment and industrial production: shows historical movement with 2 real series (1919-01 to 2026-11, 1295 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），1295 个观测，首期 1919-01、末期 2026-11；首序列范围 0 至 112（index）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 1295 observations from 1919-01 to 2026-11; first series ranges 0 to 112 (index); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按月份对齐2条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by month (2 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “US consumer sentiment and industrial production”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “US consumer sentiment and industrial production”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/us-sentiment-industrial.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-017",
+      "titleZh": "美国全国与 20 城房价指数",
+      "titleEn": "US national and 20-city house price indexes",
+      "datasetIds": [
+        "FRED_CSUSHPINSA",
+        "FRED_SPCS20RSA"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/us-house-prices-national-20city.json",
+        "licenseRecord": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；478 个观测、2 条序列、1987-01 至 2026-10；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，478 个观测、2 条序列，首期 1987-01、末期 2026-10；无插值或合成。",
+          "单位与频率检查：指数，月度对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "美国全国与 20 城房价指数：用 2 条真实序列（1987-01 至 2026-10，共 478 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "US national and 20-city house price indexes: shows historical movement with 2 real series (1987-01 to 2026-10, 478 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），478 个观测，首期 1987-01、末期 2026-10；首序列范围 63.732 至 337.306（index）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 478 observations from 1987-01 to 2026-10; first series ranges 63.732 to 337.306 (index); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按月份对齐2条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by month (2 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “US national and 20-city house price indexes”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “US national and 20-city house price indexes”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/us-house-prices-national-20city.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-018",
+      "titleZh": "美国 5 年与 10 年盈亏平衡通胀率",
+      "titleEn": "US 5-year and 10-year breakeven inflation rates",
+      "datasetIds": [
+        "FRED_T5YIE",
+        "FRED_T10YIE"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/us-breakeven-inflation-5y-10y.json",
+        "licenseRecord": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；288 个观测、2 条序列、2003-01 至 2026-12；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，288 个观测、2 条序列，首期 2003-01、末期 2026-12；无插值或合成。",
+          "单位与频率检查：%，月度对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "美国 5 年与 10 年盈亏平衡通胀率：用 2 条真实序列（2003-01 至 2026-12，共 288 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "US 5-year and 10-year breakeven inflation rates: shows historical movement with 2 real series (2003-01 to 2026-12, 288 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），288 个观测，首期 2003-01、末期 2026-12；首序列范围 -2.24 至 3.34（%）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 288 observations from 2003-01 to 2026-12; first series ranges -2.24 to 3.34 (%); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按月份对齐2条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by month (2 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “US 5-year and 10-year breakeven inflation rates”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “US 5-year and 10-year breakeven inflation rates”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/us-breakeven-inflation-5y-10y.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-019",
+      "titleZh": "美国 2 年期与 30 年期国债收益率",
+      "titleEn": "US 2-year and 30-year Treasury yields",
+      "datasetIds": [
+        "FRED_DGS2",
+        "FRED_DGS30"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/us-treasury-yields-2y-30y.json",
+        "licenseRecord": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；607 个观测、2 条序列、1976-06 至 2026-12；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，607 个观测、2 条序列，首期 1976-06、末期 2026-12；无插值或合成。",
+          "单位与频率检查：%，月度对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "美国 2 年期与 30 年期国债收益率：用 2 条真实序列（1976-06 至 2026-12，共 607 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "US 2-year and 30-year Treasury yields: shows historical movement with 2 real series (1976-06 to 2026-12, 607 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），607 个观测，首期 1976-06、末期 2026-12；首序列范围 0 至 16.73（%）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 607 observations from 1976-06 to 2026-12; first series ranges 0 to 16.73 (%); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按月份对齐2条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by month (2 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “US 2-year and 30-year Treasury yields”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “US 2-year and 30-year Treasury yields”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/us-treasury-yields-2y-30y.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-020",
+      "titleZh": "标普 500 与纳斯达克综合指数",
+      "titleEn": "S&P 500 and Nasdaq Composite",
+      "datasetIds": [
+        "FRED_SP500",
+        "FRED_NASDAQCOM"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/us-sp500-nasdaq.json",
+        "licenseRecord": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；671 个观测、2 条序列、1971-02 至 2026-12；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，671 个观测、2 条序列，首期 1971-02、末期 2026-12；无插值或合成。",
+          "单位与频率检查：指数点，月度对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "标普 500 与纳斯达克综合指数：用 2 条真实序列（1971-02 至 2026-12，共 671 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "S&P 500 and Nasdaq Composite: shows historical movement with 2 real series (1971-02 to 2026-12, 671 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），671 个观测，首期 1971-02、末期 2026-12；首序列范围 0 至 7686.14（index）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 671 observations from 1971-02 to 2026-12; first series ranges 0 to 7686.14 (index); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按月份对齐2条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by month (2 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “S&P 500 and Nasdaq Composite”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “S&P 500 and Nasdaq Composite”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/us-sp500-nasdaq.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-021",
+      "titleZh": "美国个人消费支出与个人收入",
+      "titleEn": "US personal consumption expenditures and personal income",
+      "datasetIds": [
+        "FRED_PCE",
+        "FRED_PI"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/us-consumption-income.json",
+        "licenseRecord": "FRED 引用条款；原始序列版权归各自发布方，非商业展示并署名。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；815 个观测、2 条序列、1959-01 至 2026-11；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，815 个观测、2 条序列，首期 1959-01、末期 2026-11；无插值或合成。",
+          "单位与频率检查：十亿美元，月度对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "美国个人消费支出与个人收入：用 2 条真实序列（1959-01 至 2026-11，共 815 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "US personal consumption expenditures and personal income: shows historical movement with 2 real series (1959-01 to 2026-11, 815 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），815 个观测，首期 1959-01、末期 2026-11；首序列范围 306.1 至 22632.8（USD bn）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 815 observations from 1959-01 to 2026-11; first series ranges 306.1 to 22632.8 (USD bn); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按月份对齐2条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by month (2 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “US personal consumption expenditures and personal income”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “US personal consumption expenditures and personal income”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/us-consumption-income.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-022",
+      "titleZh": "人口规模：中国、印度、美国与欧盟",
+      "titleEn": "Population size: China, India, US and EU",
+      "datasetIds": [
+        "WB_POP_WLD",
+        "WB_POP_CHN"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/world-population-major.json",
+        "licenseRecord": "World Bank Open Data，CC BY 4.0（署名 World Bank；可展示与再分发，须注明是否修改）。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；66 个观测、4 条序列、1960-01 至 2025-01；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，66 个观测、4 条序列，首期 1960-01、末期 2025-01；无插值或合成。",
+          "单位与频率检查：人，年度（按每年 1 月记）对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "人口规模：中国、印度、美国与欧盟：用 4 条真实序列（1960-01 至 2025-01，共 66 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "Population size: China, India, US and EU: shows historical movement with 4 real series (1960-01 to 2025-01, 66 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），66 个观测，首期 1960-01、末期 2025-01；首序列范围 660330000 至 1412360000（人）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 66 observations from 1960-01 to 2025-01; first series ranges 660330000 to 1412360000 (people); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按年份对齐4条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by year (4 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “Population size: China, India, US and EU”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “Population size: China, India, US and EU”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/world-population-major.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-023",
+      "titleZh": "预期寿命：世界与主要经济体",
+      "titleEn": "Life expectancy: world and major economies",
+      "datasetIds": [
+        "WB_LIFE_WLD",
+        "WB_LIFE_CHN"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/life-expectancy-major.json",
+        "licenseRecord": "World Bank Open Data，CC BY 4.0（署名 World Bank；可展示与再分发，须注明是否修改）。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；65 个观测、5 条序列、1960-01 至 2024-01；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，65 个观测、5 条序列，首期 1960-01、末期 2024-01；无插值或合成。",
+          "单位与频率检查：岁，年度（按每年 1 月记）对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "预期寿命：世界与主要经济体：用 5 条真实序列（1960-01 至 2024-01，共 65 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "Life expectancy: world and major economies: shows historical movement with 5 real series (1960-01 to 2024-01, 65 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），65 个观测，首期 1960-01、末期 2024-01；首序列范围 50.9 至 73.5（岁）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 65 observations from 1960-01 to 2024-01; first series ranges 50.9 to 73.5 (years); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按年份对齐5条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by year (5 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “Life expectancy: world and major economies”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “Life expectancy: world and major economies”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/life-expectancy-major.json"
+        }
+      },
+      "articleIds": []
+    },
+    {
+      "id": "CHART-024",
+      "titleZh": "贸易开放度：主要经济体",
+      "titleEn": "Trade openness: major economies",
+      "datasetIds": [
+        "WB_TRADE_WLD",
+        "WB_TRADE_CHN"
+      ],
+      "status": "published",
+      "dataVerification": {
+        "status": "source-verified",
+        "snapshot": "data/snapshots/2026-12-31/trade-openness-major.json",
+        "licenseRecord": "World Bank Open Data，CC BY 4.0（署名 World Bank；可展示与再分发，须注明是否修改）。",
+        "verifiedAt": "2026-12-31",
+        "note": "R94 将已 cleared 真实快照 2026-12-29 中的指标重新整理为核验图表；66 个观测、5 条序列、1960-01 至 2025-01；无合成/插值。AI-only 复核 2026-12-31；无人工签字。"
+      },
+      "researchReview": {
+        "reviewer": "ai-assisted",
+        "checkedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "state": "passed",
+        "historical": true,
+        "supersededBy": "aiResearchReview",
+        "notes": [
+          "历史机器复核留存：本图由 2026-12-29 已 cleared 天文台真实快照整理而来，66 个观测、5 条序列，首期 1960-01、末期 2025-01；无插值或合成。",
+          "单位与频率检查：% of GDP，年度（按每年 1 月记）对齐；多序列图例与来源已逐条标注，不把不同单位的数量直接比较。",
+          "发布口径改由 aiResearchReview 接管；本历史字段仅保留机器复核轨迹，humanSignoff 保持 pending，不代表真人签字或外部同行评议。"
+        ]
+      },
+      "designRuling": {
+        "decidedBy": "ai-assisted",
+        "decidedAt": "2026-12-31",
+        "humanSignoff": "pending",
+        "layout": "shared-month-axis",
+        "unitGroups": 1,
+        "rationale": "按共同月份轴并排展示同图序列；不同单位序列在各自图例与数据表中给出单位，页面不据此做数量级或因果比较。"
+      },
+      "aiResearchReview": {
+        "mode": "ai-only",
+        "reviewer": "Doubao (AI)",
+        "reviewedAt": "2026-12-31",
+        "protocol": "docs/11-ai-only-review.md 的四类实质复核 + docs/07-production-contracts.md 的图表与无障碍契约（R94 第三轮）",
+        "verdict": "passed",
+        "summaryZh": "贸易开放度：主要经济体：用 5 条真实序列（1960-01 至 2025-01，共 66 个观测）呈现历史走势；口径与单位按来源标注，不做预测或因果推断。",
+        "summaryEn": "Trade openness: major economies: shows historical movement with 5 real series (1960-01 to 2025-01, 66 observations); definitions and units follow the sources; no forecast or causal claim.",
+        "checks": [
+          {
+            "kind": "data",
+            "state": "passed",
+            "noteZh": "数据来自已清权的 2026-12-29 天文台快照（非新抓取），66 个观测，首期 1960-01、末期 2025-01；首序列范围 25.7 至 69.7（% GDP）；无合成值、无插值。",
+            "noteEn": "Data come from the cleared 2026-12-29 observatory snapshot (no new fetch): 66 observations from 1960-01 to 2025-01; first series ranges 25.7 to 69.7 (% of GDP); no synthetic values or interpolation."
+          },
+          {
+            "kind": "method",
+            "state": "passed",
+            "noteZh": "按年份对齐5条序列；不同单位的指标在各自图例/来源中标注，不据此下因果或预测结论。",
+            "noteEn": "Series are aligned by year (5 series); units are labelled in the legend/source and no causal or forecast claim is made."
+          },
+          {
+            "kind": "presentation",
+            "state": "passed",
+            "noteZh": "页面显示完整标题、单位、来源与截至日期；核验图表沿用图表站 SVG/配色与移动端单列布局。",
+            "noteEn": "The page shows the full title, units, source and data-through date; the verified chart reuses the charts-site SVG/colour system and mobile single-column layout."
+          },
+          {
+            "kind": "english",
+            "state": "passed",
+            "noteZh": "英文标题为 “Trade openness: major economies”；英文图例与来源采用来源英文名，不混用中英文序列名。",
+            "noteEn": "English title is “Trade openness: major economies”; English legend and source labels use the source English names."
+          }
+        ],
+        "residualRisksZh": [
+          "历史读数的修订会随未来快照更新；本图不构成预测或投资建议。",
+          "不同来源口径或基期可能随发布方调整，比较前请核对来源说明。"
+        ],
+        "residualRisksEn": [
+          "Historical readings can be revised in later snapshots; this chart is not a forecast or investment advice.",
+          "Source definitions or base periods can change; check the source note before comparing."
+        ],
+        "evidence": {
+          "report": ".preview/verified-chart-review-r94c.json",
+          "snapshot": "data/snapshots/2026-12-31/trade-openness-major.json"
+        }
+      },
+      "articleIds": []
     }
   ],
-  "updatedAt": "2026-11-24"
+  "updatedAt": "2026-12-31"
 }
