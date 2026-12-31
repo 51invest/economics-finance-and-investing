@@ -35,7 +35,10 @@
     "ECO-005",
     "ECO-006",
     "ECO-007",
-    "ECO-008"
+    "ECO-008",
+    "ECO-061",
+    "ECO-068",
+    "ECO-102"
   ],
   "topics": [
     {
@@ -466,7 +469,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "da7b0742418ca9d263b8de9bd46ffa49f33a719cb4c2bab3db09263944bae8b6"
+      "contentDigest": "8d6993adeefabad228069338f710a75ab7c812534c419145efa44c04e7f310ca"
     }
   },
   "publishedAt": "2026-11-23",

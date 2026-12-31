@@ -162,6 +162,7 @@ This module registers 5 knowledge points: wages and prices; unemployment; inflat
 
 ## Related
 
+- Continue with: Inflation Expectations and Policy Credibility: Anchoring, Indexation and Wage–Price Spirals (ECO-081).
 - Prerequisites: GDP and National Accounts (ECO-011), nominal and real values (ECO-012).
 - Read on: real returns and purchasing power (INV-003), indexing, logarithms and growth rates (RES-006).
 - The glossary points the definition of "consumer price index (CPI)" to this article; the distinction between an index level and an inflation rate is covered under "Common mistakes" above.

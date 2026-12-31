@@ -189,6 +189,7 @@ This module registers 4 knowledge points: balance of payments; capital flows; ex
 
 ## Related
 
+- Continue with: Exchange-Rate Regimes and the Trilemma: Capital Mobility, Monetary Independence and Fixed Rates (ECO-089).
 - Prerequisite: GDP and national accounts (ECO-011).
 - Related: exchange-rate regimes and the open economy (ECO-022); nominal and real values (ECO-012).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

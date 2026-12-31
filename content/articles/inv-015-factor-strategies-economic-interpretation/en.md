@@ -181,6 +181,7 @@ For each point below, record the definition source, its link to neighbouring poi
 
 ## Related
 
+- Continue with: Economic Interpretation of Factor Strategies: Advanced Topic on "Value, Growth, Quality and Dividend" and "Momentum" (INV-059), Factor Construction and Data Mining: Standardisation, Orthogonalisation and Multiple Testing (INV-069), Momentum and Crash Risk: Trend Persistence, Reversals and Tail Management (INV-070).
 - Required prerequisite: Return, Risk and Cost Trade-offs (INV-002).
 - Related reading: Return, Risk and Cost Trade-offs (INV-002), Diversification and Common Risk (INV-017), Covariance and Correlation (RES-010), Hypothesis Testing and Practical Significance (RES-012).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

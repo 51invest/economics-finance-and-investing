@@ -124,6 +124,7 @@ Finally, put the indicator back into its institutional and cost constraints: tra
 
 ## Related
 
+- Continue with: Out-of-sample testing of technical signals: Trend, volume and cost (INV-045), Trend, Price and Volume: Case Study on "Candlesticks" and "Trend" (INV-058), Technical Analysis and Its Limits: Trends, Support/Resistance and False Precision (INV-068).
 - Required prerequisite: Trend, Price and Volume (INV-013).
 - Related reading: Trend, Price and Volume (INV-013), Building an Investment Research Process (INV-005), Covariance and Correlation (RES-010).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

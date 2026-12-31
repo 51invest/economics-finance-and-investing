@@ -237,6 +237,7 @@ This module registers 5 knowledge points: diversification; efficient frontier; r
 
 ## Related
 
+- Continue with: The 60/40 portfolio in 2022: the correlation ledger of a joint drawdown (INV-053), Diversification and Correlation: Tail Dependence, Concentration and the Illusion of Diversification (INV-073), Scenario-Based Position Sizing and Kelly Constraints: From Hit Rate to Survival Probability (INV-083).
 - Required prerequisite: Return, Risk and Cost Trade-offs (INV-002).
 - Related reading: Writing Investment Goals and Constraints (INV-001), Covariance and Correlation (RES-010), Risk Premium (FIN-013).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

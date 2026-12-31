@@ -122,6 +122,7 @@ Capital formation also depends on composition and efficiency. The same 500 milli
 
 ## Related
 
+- Continue with: Consumption and Saving: Advanced Topic on "Consumption and Saving" and "Capital Formation" (ECO-080), Business Cycles and Output Gaps: Potential Output, Sticky Prices and Policy Lags (ECO-086).
 - Prerequisites: GDP and National Accounts (ECO-011), consumption and saving (ECO-015).
 - Read on: growth and productivity (ECO-017), cost of capital (FIN-016).
 - Related conventions: nominal and real values (ECO-012), stocks and flows (RES-002).

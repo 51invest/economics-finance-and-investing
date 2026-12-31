@@ -34,7 +34,10 @@
   "recommendedReading": [
     "INV-013",
     "INV-005",
-    "RES-010"
+    "RES-010",
+    "INV-045",
+    "INV-058",
+    "INV-068"
   ],
   "topics": [
     {
@@ -423,7 +426,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "56b6565b4ab65ac747a6b3dae9f2721c4204350f13768c8fc5ce88795ad19ca4"
+      "contentDigest": "47b478def8108ad94c7a96a961e68ca3630152992f51da46795e4fdbc8609c9a"
     }
   },
   "publishedAt": "2026-11-23",

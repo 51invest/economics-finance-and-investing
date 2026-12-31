@@ -36,7 +36,10 @@
   "recommendedReading": [
     "RES-013",
     "RES-032",
-    "RES-033"
+    "RES-033",
+    "RES-064",
+    "RES-065",
+    "RES-079"
   ],
   "topics": [
     {
@@ -371,7 +374,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "7e44efa9ffe42c65bf4ed39aed9d43c23ccd7c0921310267e5b67e14f72ca423"
+      "contentDigest": "8457ea50186323e8a680473bb911e657ce74878bf5ec2c985aba563e398d0ec4"
     }
   },
   "title": "回归与计量：系数、标准误与因果",

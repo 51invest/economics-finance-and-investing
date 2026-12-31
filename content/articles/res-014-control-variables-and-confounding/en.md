@@ -231,6 +231,7 @@ This module registers 6 knowledge points: causal graphs; confounding; randomised
 
 ## Related
 
+- Continue with: Instrumental Variables and Weak Instruments: Exclusion, Relevance and Overidentification (RES-066), Regression Discontinuity (RDD): Thresholds, Bandwidths and Manipulation Checks (RES-067), Difference-in-Differences (DID): Parallel Trends, Treatment Timing and Heterogeneous Effects (RES-068).
 - Required prerequisite: Introduction to Linear Regression (RES-013).
 - Related reading: Hypothesis Testing and Practical Significance (RES-012), Introduction to Linear Regression (RES-013), Causality and Identification (RES-015).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

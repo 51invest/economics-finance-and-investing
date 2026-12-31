@@ -205,6 +205,7 @@ Responsible investment must also state who defines the preference. Clients, bene
 
 ## Related
 
+- Continue with: Stewardship, Proxy Voting and Engagement Evidence: From Policy to Verifiable Influence (INV-089).
 - Relationship to **INV-026 Responsible Investing and Professional Practice**:The parent article gives the module's overall frame; this article isolates “how ESG preferences become portfolio rules and how ethics constrain sales” and turns it into a worked example and explicit conditions.
 - Relationship to **INV-025 Investment Strategies**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how ESG preferences become portfolio rules and how ethics constrain sales”.
 - Relationship to **INV-033 Performance Attribution: Where the Return Came From**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how ESG preferences become portfolio rules and how ethics constrain sales”.

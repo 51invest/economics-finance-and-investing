@@ -182,6 +182,7 @@ This module registers 6 knowledge points: copper, aluminium, zinc, lead, nickel 
 
 ## Related
 
+- Continue with: Critical Minerals: Lithium, Cobalt and Supply-Chain Bottlenecks (MKT-071).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Assets and Instruments (MKT-001), Silver's Industrial and Investment Roles (MKT-010), The Steel Supply Chain (MKT-012).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

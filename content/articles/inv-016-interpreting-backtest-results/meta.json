@@ -35,7 +35,8 @@
     "INV-015",
     "INV-017",
     "RES-012",
-    "RES-013"
+    "RES-013",
+    "INV-084"
   ],
   "topics": [
     {
@@ -419,7 +420,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "dbc67b39b7f1308d229f51073fc54cd0f301380d1a2f674e52b0fa235cef7b17"
+      "contentDigest": "7a9978c569cb1cc7c1bbb5d0dc3be6bc2774a82d6734bfe346c7de4314a59ac1"
     }
   },
   "publishedAt": "2026-11-23",

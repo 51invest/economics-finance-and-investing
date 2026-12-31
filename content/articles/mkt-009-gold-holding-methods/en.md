@@ -214,6 +214,7 @@ The boundary is storage, insurance, bid-ask spread and tax; physical gold gives 
 
 ## Related
 
+- Continue with: Gold holding costs: leasing, warehousing and the futures curve (MKT-051), Comparing Ways to Hold Gold: Advanced Topic on "Gold" and "Silver" (MKT-077).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Silver's Industrial and Investment Roles (MKT-010), Futures Contracts and Margin (MKT-018), Diversification and Common Risk (INV-017).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

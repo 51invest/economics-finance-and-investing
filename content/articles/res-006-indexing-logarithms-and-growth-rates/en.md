@@ -137,6 +137,7 @@ Growth comparisons also require consistent conventions. Nominal versus real, ari
 
 ## Related
 
+- Continue with: Units and Dimensions: Scale Traps in Charts (RES-038), Axes, Dual Axes and Misleading Charts: Case Study on "Coordinates" and "Dual Axes" (RES-054), Chart Integrity: Dual Axes, Log Scales, Truncated Y-Axes and Misleading Risks (RES-062).
 - Required prerequisite: Data Units and Statistical Definitions (RES-001).
 - Related reading: Frequency and Time Alignment (RES-003), Axes, Dual Axes and Misleading Charts (RES-005).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

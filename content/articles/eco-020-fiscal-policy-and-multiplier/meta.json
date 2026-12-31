@@ -40,7 +40,10 @@
   "recommendedReading": [
     "ECO-019",
     "INV-006",
-    "ECO-015"
+    "ECO-015",
+    "ECO-065",
+    "ECO-088",
+    "ECO-099"
   ],
   "topics": [
     {
@@ -426,7 +429,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "2c31f8ed5d219b649a77898eb6161830f13318444d130b4b0f77e439d93e6c4a"
+      "contentDigest": "2385bef1843e276bb9cc521a1b85ecaa39ace7cf8cfd3d2f6c3686f100992ee1"
     },
     "residualRisks": [
       "IMF 页面支持乘数可小于 1 甚至为负，但不提供某一国家的具体乘数；文中 2.5、−1.5、1.0 与练习数值均为教学假设。",

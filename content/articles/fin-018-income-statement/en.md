@@ -184,6 +184,7 @@ This module registers 5 knowledge points: balance sheet; income statement; cash-
 
 ## Related
 
+- Continue with: Three-Statement Articulation: Balance Sheet, Income Statement and Cash Flow (FIN-045), Revenue Recognition and Cash Conversion: Accruals, Contract Liabilities and Earnings Quality (FIN-075).
 Prerequisite: The accounting equation (FIN-017). Follow-ups: The cash-flow statement (FIN-019), Accrual accounting (FIN-020) and earnings-quality analysis (INV-008).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.
 

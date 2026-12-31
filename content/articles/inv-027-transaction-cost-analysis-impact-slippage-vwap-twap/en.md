@@ -53,6 +53,7 @@ Also keep reproducible intermediate records and scripts.
 
 ## Related
 
+- Continue with: Execution Algorithms, Market Impact and Transaction Cost Analysis (INV-085).
 - INV-022 Trade Execution and Slippage: adjacent main article; read it before this supplement.
 - INV-019 Position Sizing and Rebalancing: adjacent main article; read it before this supplement.
 - INV-021 Performance Evaluation and Attribution: adjacent main article; read it before this supplement.

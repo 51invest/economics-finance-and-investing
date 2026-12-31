@@ -251,6 +251,7 @@ This module registers 7 knowledge points: common and preferred shares; dual-clas
 
 ## Related
 
+- Continue with: Equity registration, voting and borrowing: how to enforce rights (MKT-047), Common and Preferred Shares: Case Study on "Common and Preferred Shares" and "Dual-Class Voting Rights" (MKT-073).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Bond Rights and Cash Flows (MKT-004), Fund Structures (MKT-006), Return, Risk and Cost Trade-offs (INV-002).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

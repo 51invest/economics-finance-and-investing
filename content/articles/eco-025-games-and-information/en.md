@@ -204,6 +204,7 @@ The boundary is the quoting rule, information structure and verifiability; a pay
 
 ## Related
 
+- Continue with: Auctions and Matching: Testable Benefits of Mechanism Design (ECO-062), Games and Information: Case Study on "Strategies" and "Equilibrium" (ECO-077).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | ECO-004 | Margin and Incentives | Prerequisite |

@@ -248,6 +248,7 @@ This module registers 6 knowledge points: prediction tasks; baselines; training,
 
 ## Related
 
+- Continue with: Feature Leakage and Cross-Validation: Common Pitfalls in Time-Series Machine Learning (RES-070).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | RES-017 | Leads, Lags and Forecasting | Prerequisite |

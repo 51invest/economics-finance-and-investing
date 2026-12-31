@@ -220,6 +220,7 @@ The boundary is grade, protein/moisture, freight and delivery warehouse; basis i
 
 ## Related
 
+- Continue with: Weather, USDA Reports and Basis: How to Price Output Shocks (MKT-055), Grain Stocks, Weather Shocks and Basis Risk: From Farm Gate to Delivery (MKT-093).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Assets and Instruments (MKT-001), Soft Commodities and Livestock (MKT-016).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

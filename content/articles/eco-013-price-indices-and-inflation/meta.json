@@ -41,7 +41,8 @@
     "INV-003",
     "RES-006",
     "ECO-011",
-    "ECO-012"
+    "ECO-012",
+    "ECO-081"
   ],
   "topics": [
     {
@@ -466,7 +467,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "c026ac15b85aa941f442fa7d526bf23ef628913995bd300fbc46a3468e30ec2a"
+      "contentDigest": "5dc71a1888dec2812581cefeef6bd770789674416233f309c89b806a6847d5de"
     }
   },
   "publishedAt": "2026-11-23",

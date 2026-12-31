@@ -200,6 +200,7 @@ INV-031: How to use the source: see the full citation at the end of the article.
 
 ## Related
 
+- Continue with: Value vs Growth Styles: Valuation, Duration and Style Rotation (INV-071).
 - Relationship to **INV-025 Investment Strategies**:The parent article gives the module's overall frame; this article isolates “how to separate beta, factors and alpha, and judge capacity constraints” and turns it into a worked example and explicit conditions.
 - Relationship to **INV-006 Macro Scenario Analysis**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how to separate beta, factors and alpha, and judge capacity constraints”.
 - Relationship to **INV-020 Hedging: Purpose and Cost**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how to separate beta, factors and alpha, and judge capacity constraints”.

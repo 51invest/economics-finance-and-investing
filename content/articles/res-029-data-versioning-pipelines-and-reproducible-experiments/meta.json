@@ -35,7 +35,8 @@
   },
   "recommendedReading": [
     "RES-003",
-    "RES-004"
+    "RES-004",
+    "RES-081"
   ],
   "topics": [
     {
@@ -451,7 +452,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "918f892b306addfc1f294f7b2583b49a16b661a81d9a821787821cc79acd6898"
+      "contentDigest": "ad58896a6a4dcc325071550502f684da14fdacad8432e75fb1804492ffaea76b"
     }
   },
   "title": "数据版本、管道与复现实验",

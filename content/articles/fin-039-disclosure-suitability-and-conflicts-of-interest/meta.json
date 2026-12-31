@@ -36,7 +36,8 @@
   "recommendedReading": [
     "FIN-031",
     "FIN-030",
-    "FIN-029"
+    "FIN-029",
+    "FIN-087"
   ],
   "topics": [
     {
@@ -402,7 +403,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "9e757afa5af5e2f0cf79e25d9776481e312166c7da6b9d072b6ad971c8b53869"
+      "contentDigest": "300ffdcd3198911712b121a15e84f07bdc9de9eb715b6d6eb65b4471a568bbba"
     }
   },
   "title": "披露、适当性与利益冲突：监管的三本账",

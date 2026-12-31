@@ -42,7 +42,10 @@
     "INV-018",
     "FIN-009",
     "INV-019",
-    "INV-003"
+    "INV-003",
+    "INV-049",
+    "INV-077",
+    "INV-078"
   ],
   "topics": [
     {
@@ -485,7 +488,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "d19996cbcf51b799eab4e5643a512edb16683bc89fdf746ab8bc718d2e009b2d"
+      "contentDigest": "139a219bc44af0416f57384680ff6c86a815168309eb105d44b5c472e4ab463f"
     }
   },
   "numericParityReview": {

@@ -109,6 +109,7 @@ Governance also depends on information flow and incentives. Whether independent 
 
 ## Related
 
+- Continue with: Buybacks versus Dividends: Same Cash Return, Different Signals (FIN-046), Dividends, Buybacks and Shareholder Returns: Signalling, Taxes and Capital Allocation (FIN-077).
 Prerequisite: Capital structure (FIN-022). Follow-ups: Dividends and buybacks (FIN-023), The income statement (FIN-018) and The accounting equation (FIN-017).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.
 

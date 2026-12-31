@@ -221,6 +221,7 @@ This module registers 5 knowledge points: benchmarks; money-weighted and time-we
 
 ## Related
 
+- Continue with: Performance Attribution and Benchmark Choice: Separating Allocation, Selection and Luck (INV-075), Performance Attribution: Separating Allocation, Selection and Currency (INV-086).
 - Required prerequisite: Asset Allocation and Risk Budgeting (INV-018).
 - Related reading: Choosing an Investment Benchmark (INV-004), Asset Allocation and Risk Budgeting (INV-018), Covariance and Correlation (RES-010), Trade Execution and Slippage (INV-022).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

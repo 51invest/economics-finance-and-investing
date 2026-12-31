@@ -76,6 +76,7 @@ MKT-030: How to use the source: see the full citation at the end of the article.
 
 ## Related
 
+- Continue with: Collectibles Price Index: Repeat Transactions, Survivorship Bias, and Authenticity (MKT-064), Art and Collectibles Pricing: Auction Records, Transaction Costs and Price Indices (MKT-097), Wine, Watches and Scarcity Assets: Storage, Authenticity and Liquidity Discounts (MKT-098).
 - MKT-028 Collectibles and Other Alternatives: adjacent main article; read it before this supplement.
 - MKT-021 Real Estate and REITs: adjacent main article; read it before this supplement.
 - MKT-022 Private Equity, Private Credit and Hedge Funds: adjacent main article; read it before this supplement.

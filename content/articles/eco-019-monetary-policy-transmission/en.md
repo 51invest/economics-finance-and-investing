@@ -218,6 +218,7 @@ This module registers 5 knowledge points: interest-rate channel; credit channel;
 
 ## Related
 
+- Continue with: Monetary Policy Transmission: Interest-Rate, Credit, Asset-Price and Expectations Channels (ECO-087).
 - Required prerequisite: GDP and National Accounts (ECO-011), Price Indices and Inflation (ECO-013), The Business Cycle (ECO-018).
 - Related reading: Central Bank Balance Sheets (FIN-005), Fiscal Policy and the Multiplier (ECO-020).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

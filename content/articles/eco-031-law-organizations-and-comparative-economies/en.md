@@ -172,6 +172,7 @@ For each point below, record the definition source, its link to neighbouring poi
 
 ## Related
 
+- Continue with: Law Enforcement and Market Trust: The Testable Part of Comparative Institutions (ECO-058), Property Rights, Contract Enforcement and Investment Incentives (ECO-094), Platform Antitrust and Enforcement Boundaries: Market Definition, Network Effects and Remedy Design (ECO-095).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | ECO-009 | Competition and Monopoly | Prerequisite |

@@ -198,6 +198,7 @@ This module registers 6 knowledge points: research question; literature review; 
 
 ## Related
 
+- Continue with: Evidence Synthesis and Meta-Analysis (RES-049), Meta-Analysis and Research Synthesis: Effect Size, Heterogeneity and Publication Bias (RES-050), Research Reproducibility: Auditing Code, Data and Computational Environments (RES-061).
 - Required prerequisite: Causality and Identification (RES-015), Multiple Testing and Data Snooping (RES-023).
 - Related reading: A Reproducible Research Workflow (RES-008), Causality and Identification (RES-015), Multiple Testing and Data Snooping (RES-023).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

@@ -36,7 +36,10 @@
   "recommendedReading": [
     "FIN-012",
     "FIN-025",
-    "FIN-030"
+    "FIN-030",
+    "FIN-043",
+    "FIN-065",
+    "FIN-073"
   ],
   "topics": [
     {
@@ -442,7 +445,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "7180c08474a0b36e7c775e321529455bd77617ea03c827cebd251a56c7d9107a"
+      "contentDigest": "1f40eae6288f0a6641cf628fc090d083d5378ffc1731e46d5be0a705d6cd3978"
     }
   },
   "title": "利率口径与利差：同一笔资金价格的不同标签",

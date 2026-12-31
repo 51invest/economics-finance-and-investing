@@ -182,6 +182,7 @@ This module registers 7 knowledge points: functions; ratios and proportions; log
 
 ## Related
 
+- Continue with: Numerical stability: condition numbers, matrix inversion, and floating point errors (RES-036), Mathematical Foundations: Case Study on "Functions" and "Ratios" (RES-051).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | RES-001 | Data Units and Statistical Definitions | Prerequisite |

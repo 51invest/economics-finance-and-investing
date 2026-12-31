@@ -237,6 +237,7 @@ All numbers are teaching assumptions, not model results.
 
 ## Related
 
+- Continue with: Rolling windows and structural mutations: when does a model fail? (RES-041), Forecasting and Machine Learning: Advanced Topic on "Forecasting Tasks" and "Baselines" (RES-056), Forecast Evaluation: Proper Scoring Rules, Baselines and Probability Calibration (RES-058).
 - Relationship to **RES-026 Forecasting and Machine Learning**:The parent article gives the module's overall frame; this article isolates “how out-of-sample error, baselines and overfitting determine model value” and turns it into a worked example and explicit conditions.
 - Relationship to **RES-031 Regression and Econometrics: Coefficients, Standard Errors and Causality**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how out-of-sample error, baselines and overfitting determine model value”.
 - Relationship to **RES-033 Alternative Data and Complex Systems: Signal, Noise and Networks**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how out-of-sample error, baselines and overfitting determine model value”.

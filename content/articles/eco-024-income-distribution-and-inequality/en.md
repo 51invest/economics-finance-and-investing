@@ -189,6 +189,7 @@ This module registers 6 knowledge points: poverty; inequality; property rights; 
 
 ## Related
 
+- Continue with: Korea and Argentina: institutional divergence under the same external shock (ECO-071), Inequality, Wealth Accounting and Intergenerational Mobility (ECO-072).
 - Prerequisites: GDP and national accounts (ECO-011); employment and unemployment (ECO-014).
 - Related: price indices and inflation (ECO-013); consumption and saving (ECO-015).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

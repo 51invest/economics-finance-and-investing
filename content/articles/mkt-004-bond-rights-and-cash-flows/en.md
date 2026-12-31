@@ -320,6 +320,7 @@ This module registers 7 knowledge points: sovereign and government bonds; munici
 
 ## Related
 
+- Continue with: Credit Spread Decomposition: Defaults, Liquidity and Risk Appetite (MKT-049), Bond Rights and Cash Flows: Case Study on "Sovereign and Government Bonds" and "Local and Municipal Bonds" (MKT-075), Bond Convexity and Duration Gaps: Price–Yield Non-linearity, Immunisation and Limits (MKT-078).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: The Time Value of Money (FIN-009), Present Value and Discounted Cash Flows (FIN-011), Assets and Instruments (MKT-001).
 - Background entry points: [10][11]; for finding official data and rules on the topic, not a substitute for evidence in the body.

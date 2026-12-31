@@ -190,6 +190,7 @@ This module registers 7 knowledge points: preferences; utility; budget constrain
 
 ## Related
 
+- Continue with: Supply, Demand and Equilibrium: Case Study on "Preferences" and "Utility" (ECO-075).
 - Related reading (this article sets no required prerequisites): What economics studies (ECO-001), Scarcity and choice (ECO-002), Opportunity Cost and Sunk Cost (ECO-003), and Margin and incentives (ECO-004).
 - Applications: elasticity, consumer and producer surplus, price controls, tax incidence and international trade.
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

@@ -202,6 +202,7 @@ All numbers are teaching assumptions, not a hedging plan.
 
 ## Related
 
+- Continue with: Portfolio Stress Testing: Joint Liquidity, Rate, Credit and FX Shocks (INV-090).
 - Relationship to **INV-020 Hedging: Purpose and Cost**:The parent article gives the module's overall frame; this article isolates “the cost of protection, hedge ratios and residual risk in extreme scenarios” and turns it into a worked example and explicit conditions.
 - Relationship to **INV-021 Performance Evaluation and Attribution**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “the cost of protection, hedge ratios and residual risk in extreme scenarios”.
 - Relationship to **INV-031 Where Strategy Returns Come From: Beta, Factors and Capacity**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “the cost of protection, hedge ratios and residual risk in extreme scenarios”.

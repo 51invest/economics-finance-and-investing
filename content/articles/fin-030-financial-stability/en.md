@@ -185,6 +185,7 @@ For each point below, record the definition source, its link to neighbouring poi
 
 ## Related
 
+- Continue with: The 2022 UK LDI Crisis: Margin Spirals and Pensions (FIN-058), Deposit Insurance, Bank Runs and the Lender of Last Resort: Coordination Failure, Moral Hazard and Resolution (FIN-068), Shadow Banking and Non-Bank Leverage: Maturity Mismatch and Regulatory Boundaries (FIN-090).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | FIN-006 | Reserves and Liquidity | Prerequisite |

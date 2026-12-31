@@ -33,7 +33,9 @@
   },
   "recommendedReading": [
     "MKT-001",
-    "MKT-016"
+    "MKT-016",
+    "MKT-055",
+    "MKT-093"
   ],
   "topics": [
     {
@@ -459,7 +461,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "9d8a0d6945bbcf547cc88aa098fde0b9931f24bb6b093139f251edb6eb879e7c"
+      "contentDigest": "3674cf4267278cd7d6c17445999297705427f05400e92c25d507eddcd165edbf"
     }
   },
   "publishedAt": "2026-11-23",

@@ -215,6 +215,7 @@ The boundary is maturity transformation, leverage and regulation; the same activ
 
 ## Related
 
+- Continue with: Bank ALM: HTM securities, uninsured deposits and interest rate shocks (FIN-054), SVB 2023: HTM Securities, Uninsured Deposits and a Rate Shock (FIN-055).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | FIN-003 | Bank Balance Sheets | Prerequisite |

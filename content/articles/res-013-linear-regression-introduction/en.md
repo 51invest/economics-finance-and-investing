@@ -193,6 +193,7 @@ This module registers 6 knowledge points: control variables; estimation diagnost
 
 ## Related
 
+- Continue with: Clustered standard errors and panels: the illusion of significance (RES-039), Anscombe’s quartet and the malt tax: regression specification errors (RES-045), Heteroskedasticity and Robust Standard Errors: When Conventional OLS Standard Errors Fail (RES-063).
 - Required prerequisite: Covariance and Correlation (RES-010), Sampling and Confidence Intervals (RES-011).
 - Related reading: Covariance and Correlation (RES-010), Sampling and Confidence Intervals (RES-011), Hypothesis Testing and Practical Significance (RES-012).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

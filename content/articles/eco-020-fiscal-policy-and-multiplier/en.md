@@ -225,6 +225,7 @@ This module registers 6 knowledge points: taxation; government spending; multipl
 
 ## Related
 
+- Continue with: Automatic stabilizers and local finance: institutional boundaries of multipliers (ECO-065), Automatic Stabilisers and Debt Sustainability: Deficits, Growth and Interest-Rate Dynamics (ECO-088), Fiscal–Monetary Interaction and Debt Sustainability: The Interest–Growth–Inflation Triangle (ECO-099).
 - Required prerequisite: GDP and National Accounts (ECO-011), The Business Cycle (ECO-018).
 - Related reading: Monetary Policy Transmission (ECO-019), Macro Scenario Analysis (INV-006), Consumption and Saving (ECO-015).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

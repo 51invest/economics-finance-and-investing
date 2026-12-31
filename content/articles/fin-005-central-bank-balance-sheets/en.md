@@ -178,6 +178,7 @@ This module registers 5 knowledge points: central bank balance sheet; reserves; 
 
 ## Related
 
+- Continue with: Ample Reserves and the Floor System: How the Corridor Works (FIN-042), Central Bank Balance Sheets: Case Study on "Central Bank Balance Sheets" and "Reserves" (FIN-064), Central Bank Balance Sheets and Quantitative Easing: Reserves, Term Premia and Exit (FIN-071).
 - Prerequisite: Bank balance sheets (FIN-003).
 - Follow-up: Reserves and liquidity (FIN-006); Payment, clearing and settlement (FIN-007).
 - Tool: The accounting equation (FIN-017); the topic connects to interest rates, bond prices and macroeconomic policy analysis.

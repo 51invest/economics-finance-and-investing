@@ -193,6 +193,7 @@ This module registers 5 knowledge points: financial rights; disclosure; market i
 
 ## Related
 
+- Continue with: Client Asset Custody: Segregation, Rehypothecation and Institution Failure (FIN-051), Basel Capital Regulation: Risk-Weighted Assets, Leverage Ratios and Procyclicality (FIN-069), Fiduciary Duty and Suitability: Conflicts of Interest, Disclosure and Client Best Interest (FIN-080).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | FIN-024 | Corporate Governance and Conflicts of Interest | Prerequisite |

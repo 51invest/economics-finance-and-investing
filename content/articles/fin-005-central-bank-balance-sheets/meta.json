@@ -36,7 +36,10 @@
     "FIN-006",
     "FIN-007",
     "FIN-003",
-    "FIN-017"
+    "FIN-017",
+    "FIN-042",
+    "FIN-064",
+    "FIN-071"
   ],
   "topics": [
     {
@@ -450,7 +453,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "daf61af5ef11316cc84a2f1437742fa86564c3fef5e2274a71413daf517b62e7"
+      "contentDigest": "7512cec7e3d6ab01e105aa41a969ad9734ec30e2da7d7c438552cd1282e08d40"
     }
   },
   "numericParityReview": {

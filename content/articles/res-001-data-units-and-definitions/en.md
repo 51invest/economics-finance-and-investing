@@ -210,6 +210,7 @@ This module registers 8 knowledge points: units; currencies; stocks and flows; d
 
 ## Related
 
+- Continue with: Data Revisions, Vintages and Real-Time Information Sets (RES-080).
 - Related reading (this article sets no required prerequisites): Stocks and Flows (RES-002), Frequency and Time Alignment (RES-003), Seasonal Adjustment and Revisions (RES-004).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.
 

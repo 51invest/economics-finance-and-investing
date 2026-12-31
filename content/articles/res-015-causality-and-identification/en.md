@@ -217,6 +217,7 @@ Write the three results into a three-line table: indicator, source, difference. 
 
 ## Related
 
+- Continue with: Identification strategy comparison: DID, IV and breakpoints (RES-040), Control Variables and Confounding: Advanced Topic on "Causal Diagrams" and "Confounding" (RES-055), External Validity and Transportability: From Experimental Samples to Target Populations (RES-057).
 - Required prerequisite: Control Variables and Confounding (RES-014).
 - Related reading: Introduction to Linear Regression (RES-013), Control Variables and Confounding (RES-014), Trends, Nonstationarity and Spurious Regression (RES-016).
 

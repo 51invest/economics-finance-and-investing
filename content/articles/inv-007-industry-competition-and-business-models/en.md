@@ -182,6 +182,7 @@ For each point below, record the definition source, its link to neighbouring poi
 
 ## Related
 
+- Continue with: Industry Map: A Diligence Checklist from Value Chain to Capital Returns (INV-039), Industry Competition and Business Models: Case Study on "Industry Structure" and "Business Models" (INV-057), Industry Structure and Moats: Five Forces, Entry Barriers and Sustainable Returns on Capital (INV-065).
 - Required prerequisite: Building an Investment Research Process (INV-005).
 - Related reading: The Accounting Equation (FIN-017), Choosing an Investment Benchmark (INV-004), Data Units and Statistical Definitions (RES-001).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

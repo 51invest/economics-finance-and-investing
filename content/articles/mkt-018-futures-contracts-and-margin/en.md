@@ -272,6 +272,7 @@ End with a self-test: explain "futures contracts" in 100 words, including one un
 
 ## Related
 
+- Continue with: Delivery logistics: storage capacity, freight and warehouse receipts (MKT-057), WTI Negative Prices in April 2020: Delivery, Storage and Margin (MKT-065), Order Books, Market Making and Futures Basis (MKT-069).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Assets and Instruments (MKT-001), FX Quotes and Trading Instruments (MKT-017).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

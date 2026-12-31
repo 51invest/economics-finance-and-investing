@@ -209,6 +209,7 @@ This module registers 7 knowledge points: trend stationarity; differencing; lags
 
 ## Related
 
+- Continue with: The 2008 Oregon Medicaid Lottery: Random Assignment and Policy Evaluation (RES-046), Structural Breaks, Rolling Windows and Spurious Regression: A Testing Workflow for Non-stationary Data (RES-059).
 - Required prerequisite: Introduction to Linear Regression (RES-013).
 - Related reading: Indexing, Logarithms and Growth Rates (RES-006), Introduction to Linear Regression (RES-013), Causality and Identification (RES-015).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

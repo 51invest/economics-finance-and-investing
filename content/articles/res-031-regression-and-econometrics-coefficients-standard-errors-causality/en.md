@@ -291,6 +291,7 @@ This is the house style: checkable facts first, conditional judgement second, an
 <!-- flagship-topup-2026-11-25 -->
 ## Related
 
+- Continue with: Autocorrelation and HAC Inference: Time-Series Standard Errors, Lags and Unit Roots (RES-064), Panel Models: Fixed Effects, Random Effects and Unobserved Heterogeneity (RES-065), Measurement Error, Attenuation Bias and Instrumental Variables (RES-079).
 - Relationship to **RES-013 Introduction to Linear Regression**:The parent article gives the module's overall frame; this article isolates “the relationship between coefficients, standard errors and causal identification” and turns it into a worked example and explicit conditions.
 - Relationship to **RES-032 Forecasting and Machine Learning: Out-of-Sample, Overfitting and Baselines**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “the relationship between coefficients, standard errors and causal identification”.
 - Relationship to **RES-033 Alternative Data and Complex Systems: Signal, Noise and Networks**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “the relationship between coefficients, standard errors and causal identification”.

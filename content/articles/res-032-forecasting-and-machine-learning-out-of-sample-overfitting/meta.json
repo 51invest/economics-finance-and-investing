@@ -36,7 +36,10 @@
   "recommendedReading": [
     "RES-026",
     "RES-031",
-    "RES-033"
+    "RES-033",
+    "RES-041",
+    "RES-056",
+    "RES-058"
   ],
   "topics": [
     {
@@ -421,7 +424,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "eab592acf05f073e00934fbcafccbe4245363acb0764e64ea6b319a7f5694231"
+      "contentDigest": "755f8ead7b5e4ae3b3f4d4047758cfee1473e0b3f64622e396d3115151d1af17"
     }
   },
   "title": "预测与机器学习：样本外、过拟合与基线",

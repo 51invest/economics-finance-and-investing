@@ -36,7 +36,8 @@
   "recommendedReading": [
     "INV-020",
     "INV-021",
-    "INV-031"
+    "INV-031",
+    "INV-090"
   ],
   "topics": [
     {
@@ -411,7 +412,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "00f7d0a55c1348f5ddf865ae6b41e6321dc23d9cb138d6f299e645cd3b6d74b8"
+      "contentDigest": "7126e4aeeda513862247427ca0563d8d3cda5b4e4e84f118fa85f1c5d52ffd5a"
     }
   },
   "title": "对冲与压力：保护的成本",

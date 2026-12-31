@@ -45,7 +45,8 @@
   },
   "recommendedReading": [
     "FIN-005",
-    "ECO-020"
+    "ECO-020",
+    "ECO-087"
   ],
   "topics": [
     {
@@ -426,7 +427,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "b314bec84b508a26927cade2a6c7cba207f5edf2b3bab81a5a8ee51c1553074d"
+      "contentDigest": "18c5f55be722e2933406b4ff4b5248533fd7f136a6534d61b2376eecd8a35a1a"
     },
     "residualRisks": [
       "美联储页面支持工具、渠道、资产购买、前瞻指引与零利率限制，但不是完整的传导模型；实际利率近似式、AD 恒等式、政策时滞、不完全传导与信贷配给仍标为本文方法论限定。",

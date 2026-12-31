@@ -181,6 +181,7 @@ This module registers 6 knowledge points: personal balance sheet; emergency fund
 
 ## Related
 
+- Continue with: Long-term care and household cash flow: The tail end of longevity risk (INV-049), Human Capital and Insurance Needs: Income Risk, Household Liabilities and Protection Gaps (INV-077), Education Funding: Horizon, Target-Date Glide Paths and 529-Style Account Assumptions (INV-078).
 - Required prerequisite: Writing Investment Goals and Constraints (INV-001), Asset Allocation and Risk Budgeting (INV-018).
 - Related reading: Writing Investment Goals and Constraints (INV-001), Asset Allocation and Risk Budgeting (INV-018), The Time Value of Money (FIN-009), Position Sizing and Rebalancing (INV-019), Real Returns and Purchasing Power (INV-003).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

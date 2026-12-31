@@ -186,6 +186,7 @@ This module registers 6 knowledge points: earnings; cash flow; assets; leverage;
 
 ## Related
 
+- Continue with: Comparison of earnings quality of three companies: accruals, cash conversion and impairment (INV-044), Wirecard 2020: Escrow Accounts, Audit Confirmation and the Supervisory Perimeter (INV-050), Accounting Red Flags: Revenue Recognition, Related Parties, Cash Flow and Audit Opinions (INV-066).
 - Required prerequisite: The Income Statement (FIN-018).
 - Related reading: The Accounting Equation (FIN-017), Building an Investment Research Process (INV-005), Data Units and Statistical Definitions (RES-001).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

@@ -190,6 +190,7 @@ This module registers 8 knowledge points: application programming interfaces; da
 
 ## Related
 
+- Continue with: Data Lineage: Revisions, Missingness, and Pipeline Audits (RES-043), FRED vintage replication: how revisions change conclusions (RES-048), Missing Data, Revisions and Point-in-Time Data: Missing Mechanisms and Availability Bias (RES-060).
 - Required prerequisite: Data Units and Statistical Definitions (RES-001).
 - Related reading: Frequency and Time Alignment (RES-003), Seasonal Adjustment and Revisions (RES-004).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

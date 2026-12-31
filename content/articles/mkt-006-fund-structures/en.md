@@ -262,6 +262,7 @@ The boundary is that fees are only one cost; subscription, redemption, tax and t
 
 ## Related
 
+- Continue with: Fund Structures: Advanced Topic on "Open-End and Closed-End Funds" and "Public and Private Funds" (MKT-076), Mutual Funds, ETFs and Closed-End Funds: Creation/Redemption, Premiums and Liquidity (MKT-085).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Bond Rights and Cash Flows (MKT-004), ETF Creation, Redemption and Premiums (MKT-007), Diversification and Common Risk (INV-017).
 - Background entry points: [11][12]; for finding official data and rules on the topic, not a substitute for evidence in the body.

@@ -36,7 +36,8 @@
   "recommendedReading": [
     "INV-026",
     "INV-025",
-    "INV-033"
+    "INV-033",
+    "INV-089"
   ],
   "topics": [
     {
@@ -397,7 +398,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "e31c02d4ebbdac1f95c988e10fff7515aaf5d39fda29704ef319a22ed95b2f08"
+      "contentDigest": "0f0a132a6ebfcd4ee2ac993f967cf289922bfae74ad884b26e2f60138a3e8888"
     }
   },
   "title": "责任投资与职业伦理：把偏好写进组合",

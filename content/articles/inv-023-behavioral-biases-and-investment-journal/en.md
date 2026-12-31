@@ -182,6 +182,7 @@ This module registers 6 knowledge points: overconfidence; loss aversion; herding
 
 ## Related
 
+- Continue with: Empirical evidence from investment logs: recording, review and decision-making improvement (INV-048), Loss Aversion and the Disposition Effect: Why Investors Sell Winners and Hold Losers (INV-076), Behavioral Pre-Mortem and Investment Journals: Designing Bias Out of the Process (INV-087).
 - Required prerequisite: Writing Investment Goals and Constraints (INV-001).
 - Related reading: Writing Investment Goals and Constraints (INV-001), Real Returns and Purchasing Power (INV-003), Performance Evaluation and Attribution (INV-021), Historical Analogies and Hindsight Bias (HIS-002).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

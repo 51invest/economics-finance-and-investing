@@ -251,6 +251,7 @@ End with a self-test: explain "chemicals" in 100 words, including one unit, one 
 
 ## Related
 
+- Continue with: Equipment maintenance and safety inventory: transmission of supply shocks (MKT-054), Petrochemical Spreads and Feedstock Cost Pass-Through: From Crude Oil to Basic Chemicals (MKT-091), Natural Rubber Supply Chains and the Tire Demand Cycle (MKT-092).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | MKT-001 | Assets and Instruments | Prerequisite |

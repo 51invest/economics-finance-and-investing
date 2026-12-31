@@ -243,6 +243,7 @@ This module registers 7 knowledge points: interest-rate basis and cross-currency
 
 ## Related
 
+- Continue with: CDS vs. Bond Basis: Relative Pricing of Credit Risk (MKT-059), Credit Default Swaps (CDS): Credit Protection, Counterparty Risk and Basis Risk (MKT-086).
 - Required prerequisite: Futures Contracts and Margin (MKT-018), Options: Rights, Obligations and Payoffs (MKT-019).
 - Related reading: Futures Contracts and Margin (MKT-018), Options: Rights, Obligations and Payoffs (MKT-019).
 - Background entry points: [14][15]; for finding official data and rules on the topic, not a substitute for evidence in the body.

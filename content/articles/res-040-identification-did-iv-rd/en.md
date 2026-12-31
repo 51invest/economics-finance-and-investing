@@ -119,6 +119,7 @@ Write the interfaces into your notes; they are more useful than memorising a con
 
 ## Related
 
+- Continue with: Difference-in-Differences with Staggered Adoption: Identification, Bias and Robust Estimation (RES-077), Synthetic Control Methods: Constructing Counterfactuals in Regional Policy Evaluation (RES-078).
 - Suggested reading: RES-014, RES-015.
 
 ## Figures

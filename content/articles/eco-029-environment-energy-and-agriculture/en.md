@@ -184,6 +184,7 @@ For each point below, record the definition source, its link to neighbouring poi
 
 ## Related
 
+- Continue with: Carbon Pricing and Energy Transition: Carbon Taxes, Cap-and-Trade and Border Adjustment (ECO-093), Climate Transition Policy Mix: Carbon Pricing, Standards and Public Investment (ECO-103).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | ECO-010 | Externalities and Public Goods | Prerequisite |

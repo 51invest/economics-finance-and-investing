@@ -42,7 +42,8 @@
     "ECO-021",
     "ECO-022",
     "ECO-002",
-    "ECO-005"
+    "ECO-005",
+    "ECO-082"
   ],
   "topics": [
     {
@@ -483,7 +484,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "5dc907b130241fc33768d444c327a6eea5e284ed816d9372263885646975de9a"
+      "contentDigest": "ff2f2508136955edb091d9e03b3f7f24305522d64b2fc39052c5ea4ad218d685"
     },
     "residualRisks": [
       "OpenStax 33.1 逐字支持“能生产更多”的绝对优势定义；本文的小时/产量数字与“同样数量只需更少资源”的等价表述是教学设定，不冒充该页逐字句。",

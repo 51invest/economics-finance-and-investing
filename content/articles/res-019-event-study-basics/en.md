@@ -246,6 +246,7 @@ This module registers 7 knowledge points: returns; price adjustment; total retur
 
 ## Related
 
+- Continue with: Event Windows and Leaks: Announcement Days, Drift and Placebo (RES-042), FDA approval event studies: windows and leakage (RES-047), Event Studies: Abnormal Returns, Estimation Windows and Leakage (RES-071).
 - Required prerequisite: Introduction to Linear Regression (RES-013).
 - Related reading: Covariance and Correlation (RES-010), Introduction to Linear Regression (RES-013), A Reproducible Research Workflow (RES-008).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

@@ -202,6 +202,7 @@ This module registers 5 knowledge points: capital budgeting; sources of finance;
 
 ## Related
 
+- Continue with: WACC and Capital Structure: Tax Shields, Distress Costs and Financing Pecking Order (FIN-076), Corporate Investment Appraisal under Uncertainty: Real Options, Scenarios and Capital Constraints (FIN-086).
 Prerequisites: Risk Premium (FIN-013) and Introduction to Asset Pricing Models (FIN-015). Follow-ups: The Income Statement (FIN-018), The Cash-Flow Statement (FIN-019) and Cash-Flow Valuation: A Research Process (INV-009). See also: The Accounting Equation (FIN-017).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.
 

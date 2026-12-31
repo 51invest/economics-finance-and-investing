@@ -249,6 +249,7 @@ For each point below, record the definition source, its link to neighbouring poi
 
 ## Related
 
+- Continue with: Risk Premium: Advanced Topic on "No Arbitrage" and "Law of One Price" (FIN-067), Credit Risk and Default Models: Probability of Default, Loss Given Default and Credit Premia (FIN-074).
 - Prerequisite: The Time Value of Money (FIN-009).
 - Applications: The Law of One Price and No-Arbitrage (FIN-014), Introduction to Asset Pricing Models (FIN-015), Cost of Capital (FIN-016), Return, Risk and Cost Trade-offs (INV-002), Bond Rights and Cash Flows (MKT-004).
 - Conventions: Interest-Rate Types and Conventions (FIN-012) covers nominal versus real, pre-tax versus after-tax and annualization conventions.

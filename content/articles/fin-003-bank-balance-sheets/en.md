@@ -254,6 +254,7 @@ This module registers 5 knowledge points: bank balance sheet; deposits and loans
 
 ## Related
 
+- Continue with: Constraints on Credit Creation: Capital, Liquidity and Loan Demand (FIN-041), Bank Balance Sheets: Case Study on "Bank Balance Sheets" and "Deposits and Loans" (FIN-063), Bank Liquidity Risk and Deposit Runs: Asset Fire Sales, Funding Structure and Lender-of-Last-Resort Support (FIN-085).
 - Prerequisite: Credit relationships (FIN-002).
 - Follow-up: Deposits, lending and credit creation (FIN-004) and The Time Value of Money (FIN-009).
 - Tool: The accounting equation (FIN-017) supplies the bookkeeping rule.

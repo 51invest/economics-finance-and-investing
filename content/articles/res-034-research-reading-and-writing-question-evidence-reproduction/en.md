@@ -232,6 +232,7 @@ All numbers are teaching assumptions, not research results.
 
 ## Related
 
+- Continue with: Reading Abstracts and a Replication Checklist: Question, Identification, Effect Size and Limits (RES-072), External Validity, Transportability and Heterogeneous Treatment Effects (RES-082).
 - Relationship to **RES-024 Evidence Hierarchies and Research Reports**:The parent article gives the module's overall frame; this article isolates “how to judge questions, evidence and boundaries, and make writing reproducible” and turns it into a worked example and explicit conditions.
 - Relationship to **RES-031 Regression and Econometrics: Coefficients, Standard Errors and Causality**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how to judge questions, evidence and boundaries, and make writing reproducible”.
 - Relationship to **RES-033 Alternative Data and Complex Systems: Signal, Noise and Networks**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how to judge questions, evidence and boundaries, and make writing reproducible”.

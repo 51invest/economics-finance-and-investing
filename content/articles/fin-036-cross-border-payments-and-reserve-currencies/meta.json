@@ -36,7 +36,9 @@
   "recommendedReading": [
     "FIN-028",
     "FIN-029",
-    "FIN-030"
+    "FIN-030",
+    "FIN-070",
+    "FIN-079"
   ],
   "topics": [
     {
@@ -429,7 +431,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "bf2fa1a05409c0cd7b28f8e9e655dab5688c29e59881c108ea93b6ac59e9f581"
+      "contentDigest": "cdda82563eb4e84159ffd60c80835bd2f14497e895dcc2ae9c9e5f768e421380"
     }
   },
   "title": "跨境支付与储备货币：国际金融的管道",

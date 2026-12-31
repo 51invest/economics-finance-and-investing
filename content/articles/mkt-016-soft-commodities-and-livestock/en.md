@@ -120,6 +120,7 @@ The boundary is that softs depend on origin weather and grading, livestock on bi
 
 ## Related
 
+- Continue with: Timber, Pulp and Carbon Certification Markets: Pricing Long-Cycle Assets (MKT-094).
 - Required prerequisite: Grains, Oilseeds and Agricultural Supply (MKT-015).
 - Related reading: Grains, Oilseeds and Agricultural Supply (MKT-015), Assets and Instruments (MKT-001).
 - Background entry points: [6][7]; for finding official data and rules on the topic, not a substitute for evidence in the body.

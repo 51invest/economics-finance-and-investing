@@ -186,6 +186,7 @@ For each point below, record the definition source, its link to neighbouring poi
 
 ## Related
 
+- Continue with: Withdrawal Order and Annuitisation: The Retirement Withdrawal Ledger (MKT-045), Retirement Decumulation and Sequence Risk: Safe Withdrawal Rates, Inflation and Asset Order (MKT-090).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | MKT-023 | Insurance and Retirement Products | Prerequisite |

@@ -22,7 +22,8 @@
   "recommendedReading": [
     "FIN-010",
     "FIN-011",
-    "FIN-012"
+    "FIN-012",
+    "FIN-066"
   ],
   "topics": [
     {
@@ -453,7 +454,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "21cc1f620d19e409bdf94d96e20df785afad7cfcfe757f8b5edaf873ab32d3a8"
+      "contentDigest": "545a1388fb57efda383bc9408e44913b6bcb37003972206bb62a9f4594438283"
     }
   },
   "publishedAt": "2026-11-22",

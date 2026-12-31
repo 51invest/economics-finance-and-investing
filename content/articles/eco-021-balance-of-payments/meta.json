@@ -34,7 +34,8 @@
   "recommendedReading": [
     "ECO-012",
     "ECO-022",
-    "ECO-011"
+    "ECO-011",
+    "ECO-089"
   ],
   "topics": [
     {
@@ -505,7 +506,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "1fc6d27fa5196bf42bb7c2894f6a96edd123f6afd5e403d7fd1bfa32efd156dc"
+      "contentDigest": "44f432b5f57a097c0cbf79bd682f2f3b92f28c47182c61d7ae87cc8a20bd9550"
     },
     "residualRisks": [
       "BEA 术语页支持居民原则与经常/资本/金融账户划分，但不逐字支持复式记账、市值估值、数据修订、储备归属与净误差项；这些保留为本文方法说明。",

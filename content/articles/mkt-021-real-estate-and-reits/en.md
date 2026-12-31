@@ -190,6 +190,7 @@ This module registers 6 knowledge points: residential, commercial, industrial, l
 
 ## Related
 
+- Continue with: REITs and the 2022 rate shock: NOI, cap rates and refinancing (MKT-068), Infrastructure Valuation: Cash-Flow Stability, Regulation and Demand Risk (MKT-087).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Assets and Instruments (MKT-001).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

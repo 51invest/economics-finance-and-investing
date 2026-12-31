@@ -34,7 +34,9 @@
   "recommendedReading": [
     "ECO-005",
     "ECO-009",
-    "ECO-023"
+    "ECO-023",
+    "ECO-062",
+    "ECO-077"
   ],
   "topics": [
     {
@@ -379,7 +381,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "5b081775cd14709ab9692ec4625ad7c2186600c9ac41535a18deaa1ccc2dcd5b"
+      "contentDigest": "6253e39fb5f22894e92811a1c0c57fb750ba37cd577d0adbd1451e9e61326100"
     },
     "residualRisks": [
       "OpenStax 10.2 支持博弈论、收益矩阵、占优策略与囚徒困境，但没有纳什均衡的正式定义；正文按标准教科书陈述并把存在性/精炼等列入边界。",

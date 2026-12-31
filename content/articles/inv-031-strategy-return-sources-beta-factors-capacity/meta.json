@@ -36,7 +36,8 @@
   "recommendedReading": [
     "INV-025",
     "INV-006",
-    "INV-020"
+    "INV-020",
+    "INV-071"
   ],
   "topics": [
     {
@@ -381,7 +382,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "891a698e023b6015a049226d4a3676245247ff19ad0e2d29690bb58f950b69ef"
+      "contentDigest": "e8bd64d21b5949cd158f67ff064475d8204a434f09c8a852301b91bed046f797"
     }
   },
   "title": "策略的收益来源：beta、因子与容量",

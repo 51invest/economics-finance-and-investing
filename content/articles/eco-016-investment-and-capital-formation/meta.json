@@ -43,7 +43,9 @@
     "ECO-011",
     "ECO-015",
     "ECO-012",
-    "RES-002"
+    "RES-002",
+    "ECO-080",
+    "ECO-086"
   ],
   "topics": [
     {
@@ -454,7 +456,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "9a5c141b29c1b6b68b07454d0f8f1957b31d259c26853860d79f7f2eadca337c"
+      "contentDigest": "97c1db949f5993eadb10074fa9235844b30e28b6c9cc3e8110a0109c9be455a7"
     }
   },
   "numericParityReview": {

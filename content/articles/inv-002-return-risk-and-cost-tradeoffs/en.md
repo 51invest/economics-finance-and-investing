@@ -233,6 +233,7 @@ This module registers 4 knowledge points: holding period and compound return; re
 
 ## Related
 
+- Continue with: Return, Risk and Cost Trade-offs: Case Study on "Holding Period and Compound Returns" and "Real Purchasing Power" (INV-055), Fees and Compounding Drag: How Management Fees, Trading Costs and Taxes Eat Long-Run Returns (INV-062), Taxes and Asset Allocation: After-Tax Returns, Asset Location and Tax-Loss Harvesting (INV-063).
 - Required prerequisite: Writing Investment Goals and Constraints (INV-001).
 - Related reading: Real Returns and Purchasing Power (INV-003), Diversification and Common Risk (INV-017), Covariance and Correlation (RES-010).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

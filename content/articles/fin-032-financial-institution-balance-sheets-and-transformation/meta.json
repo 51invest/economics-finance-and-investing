@@ -36,7 +36,8 @@
   "recommendedReading": [
     "FIN-004",
     "FIN-005",
-    "FIN-007"
+    "FIN-007",
+    "FIN-072"
   ],
   "topics": [
     {
@@ -448,7 +449,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "639bc94e2c311adad1e52ab6db4610087307a8d822cddef06ca1380c97e2e4b8"
+      "contentDigest": "5175729897ca6681ed670b3489c1aa9b98e73ecbbdfefe4b5377a5bf97a0aa0d"
     }
   },
   "title": "金融机构资产负债表与期限/信用转换",

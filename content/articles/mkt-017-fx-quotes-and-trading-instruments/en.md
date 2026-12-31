@@ -234,6 +234,7 @@ This module registers 8 knowledge points: spot FX; cross rates; FX forwards; non
 
 ## Related
 
+- Continue with: Purchasing Power Parity, Real Exchange Rates and Carry Trades: Three Tests and Failure Conditions (MKT-079), FX Options and the Volatility Smile: Strikes, Skew and Tail Risk (MKT-081), FX Carry, Hedging Costs and Deviations from Interest Parity (MKT-100).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Assets and Instruments (MKT-001), Futures Contracts and Margin (MKT-018).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

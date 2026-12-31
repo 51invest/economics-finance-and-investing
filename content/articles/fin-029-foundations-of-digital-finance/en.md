@@ -182,6 +182,7 @@ This module registers 5 knowledge points: payment innovation; e-money; central b
 
 ## Related
 
+- Continue with: Stablecoins, Tokenised Deposits and Payment Infrastructure (FIN-083), Digital Lending and Alternative Credit Scoring: Efficiency, Fairness and Stability (FIN-084).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | FIN-007 | Payment, Clearing and Settlement | Prerequisite |

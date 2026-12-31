@@ -269,6 +269,7 @@ This module registers 7 knowledge points: order types; bid-ask spread; market im
 
 ## Related
 
+- Continue with: Opening/closing auctions: Liquidity, shocks, and execution options (INV-047), GameStop 2021: Order Flow, Short Interest and Settlement (INV-051), Execution Costs and Implementation Shortfall: Spreads, Market Impact and Timing (INV-072).
 - Required prerequisite: Return, Risk and Cost Trade-offs (INV-002).
 - Related reading: Position Sizing and Rebalancing (INV-019), Performance Evaluation and Attribution (INV-021), Indices and Investment Benchmarks (MKT-005).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

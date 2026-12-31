@@ -194,6 +194,7 @@ This module registers 6 knowledge points: buy-and-hold and dollar-cost averaging
 
 ## Related
 
+- Continue with: Strategy Relevance: Are Multi-Strategy Portfolios Really Diversified? (INV-046), ARKK 2020–2022: narrative, concentration and drawdown (INV-052), Risk Budgeting and Rebalancing Policy: Target Volatility, Thresholds and Behavioural Constraints (INV-061).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | INV-002 | Return, Risk and Cost Trade-offs | Prerequisite |

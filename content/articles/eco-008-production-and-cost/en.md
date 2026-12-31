@@ -267,6 +267,7 @@ This module registers 6 knowledge points: production function; cost; economies o
 
 ## Related
 
+- Continue with: Production and Cost: Case Study on "Production Function" and "Cost" (ECO-076).
 - Prerequisite: margin and incentives (ECO-004).
 - Related: utility and the budget constraint (ECO-007), competition and monopoly (ECO-009), elasticity of demand (ECO-006).
 - See also: Supply, Demand and Equilibrium (ECO-005).

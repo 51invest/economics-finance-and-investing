@@ -180,6 +180,7 @@ This module registers 4 knowledge points: China's structure and institutions; ma
 
 ## Related
 
+- Continue with: Global Spillovers from China's Manufacturing Upgrade: Intermediates, Demand and Rules (ECO-059), China’s Export Upgrading and Positions in Global Value Chains (ECO-096), Renminbi Internationalization and Offshore Markets: Settlement, Reserves and Capital Flows (ECO-097).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | ECO-011 | GDP and National Accounts | Prerequisite |

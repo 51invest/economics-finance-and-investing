@@ -181,6 +181,7 @@ This module registers 5 knowledge points: risk pooling; insurance pricing; insur
 
 ## Related
 
+- Continue with: Annuities and Longevity Risk: Pricing, Inflation and Pension Horizon Matching (FIN-078), Insurance Solvency and Longevity Risk Transfer (FIN-089).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | FIN-002 | Credit Relationships | Prerequisite |

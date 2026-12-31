@@ -216,6 +216,7 @@ The boundary is reserve duration, custody and legal claim; algorithmic stablecoi
 
 ## Related
 
+- Continue with: On-chain settlement finality: Escrow, private keys and bankruptcy isolation (MKT-063), Crypto Market Structure: Custody, Stablecoin Settlement and Liquidity Tiers (MKT-095), Tokenisation of Funds and Real Assets: Redemptions, Valuation and Liquidity Mismatch (MKT-096).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Assets and Instruments (MKT-001).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

@@ -181,6 +181,7 @@ This module registers 5 knowledge points: externality; public goods; common-pool
 
 ## Related
 
+- Continue with: Public Goods and Common-Pool Resources: Why Voluntary Provision Fails (ECO-049), Externalities and Public Goods: Case Study on "Externalities" and "Public Goods" (ECO-078), Public Goods and Common-Pool Resources: Non-rivalry, Non-excludability and Governance Boundaries (ECO-084).
 - Prerequisites: supply, demand, and equilibrium (ECO-005); competition and monopoly (ECO-009).
 - Related: production and cost (ECO-008); GDP and national accounts (ECO-011).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

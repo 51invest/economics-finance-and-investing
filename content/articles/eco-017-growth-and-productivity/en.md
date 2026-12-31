@@ -184,6 +184,7 @@ This module registers 6 knowledge points: capital accumulation; population; tech
 
 ## Related
 
+- Continue with: Total Factor Productivity and Growth Accounting: Solow Residual, Capital Deepening and Technology Diffusion (ECO-083), Demographic Transition, Savings and Potential Growth (ECO-098).
 - Required prerequisites: GDP and National Accounts (ECO-011), Investment and Capital Formation (ECO-016).
 - Related reading: The Business Cycle (ECO-018), Price Indices and Inflation (ECO-013).
 - Investment analysis: Real Returns and Purchasing Power (INV-003).

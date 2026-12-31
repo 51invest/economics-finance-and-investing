@@ -193,6 +193,7 @@ The boundary is acceptability, legal tender and price stability; a payment instr
 
 ## Related
 
+- Continue with: Monetary Stratification and Shadow Banking: Credit Beyond M2 (FIN-052), Commercial paper in 2008 and 2020: how haircuts froze short-term funding (FIN-057).
 - Follow-up articles: Credit relationships (FIN-002), Bank balance sheets (FIN-003) and The Time Value of Money (FIN-009).
 - The topic connects to prices and money in economics, interest rates and exchange rates in markets, and monetary history.
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

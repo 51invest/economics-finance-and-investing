@@ -180,6 +180,7 @@ This module registers 4 knowledge points: ESG and climate risk application; due 
 
 ## Related
 
+- Continue with: ESG Data Conflicts: Ratings, Disclosure and Portfolio Construction (INV-043), ESG Scoring and Greenwashing: Methodology Differences, Materiality and Engagement (INV-079), Fiduciary Duty and Client Suitability: From Knowing the Client to Managing Conflicts (INV-080).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | INV-001 | Writing Investment Goals and Constraints | Prerequisite |

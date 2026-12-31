@@ -271,6 +271,7 @@ This is the house style: checkable facts first, conditional judgement second, an
 <!-- flagship-topup-2026-11-25 -->
 ## Related
 
+- Continue with: Quality of Earnings and Working-Capital Forensics: How Investors Detect Smoothing (INV-082).
 - Relationship to **INV-008 Earnings-Quality Analysis**:The parent article gives the module's overall frame; this article isolates “whether profit is validated by cash and which items distort it” and turns it into a worked example and explicit conditions.
 - Relationship to **INV-007 Industry Competition and Business Models**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “whether profit is validated by cash and which items distort it”.
 - Relationship to **INV-029 Industry and Company: Moats and Return on Capital**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “whether profit is validated by cash and which items distort it”.

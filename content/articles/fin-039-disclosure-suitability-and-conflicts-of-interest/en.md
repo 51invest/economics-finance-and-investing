@@ -230,6 +230,7 @@ FIN-039: How to use the source: see the full citation at the end of the article.
 
 ## Related
 
+- Continue with: Capital Regulation, Risk-Weighted Assets and Loss-Absorbing Capacity (FIN-087).
 - Relationship to **FIN-031 Regulation, Law and Ethics**:The parent article gives the module's overall frame; this article isolates “what each regulatory ledger solves and when it fails” and turns it into a worked example and explicit conditions.
 - Relationship to **FIN-030 Financial Stability**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “what each regulatory ledger solves and when it fails”.
 - Relationship to **FIN-029 Foundations of Digital Finance**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “what each regulatory ledger solves and when it fails”.

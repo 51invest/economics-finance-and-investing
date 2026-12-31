@@ -36,7 +36,9 @@
   "recommendedReading": [
     "RES-027",
     "RES-031",
-    "RES-032"
+    "RES-032",
+    "RES-075",
+    "RES-076"
   ],
   "topics": [
     {
@@ -414,7 +416,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "09108e7a531c3efd552e9e674e47edb49d866ec0b2ec1a81e524f89f3df09d68"
+      "contentDigest": "f9cf19c19e58b53b2771a2185eb5eb69172694c497a3b0aee0144e2e366f4710"
     }
   },
   "title": "另类数据与复杂系统：信号、噪声与网络",

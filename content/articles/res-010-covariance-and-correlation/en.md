@@ -173,6 +173,7 @@ RES-010: How to use the source: see the full citation at the end of the article.
 
 ## Related
 
+- Continue with: Tail Correlation and Copula: Why Correlation Jumps in Crisis (RES-037), Probability Distributions, Expectation and Variance: Case Study on "Random Variables" and "Distributions" (RES-052).
 - Required prerequisite: Probability Distributions, Expectation and Variance (RES-009).
 - Related reading: Data Units and Statistical Definitions (RES-001), Probability Distributions, Expectation and Variance (RES-009), Introduction to Linear Regression (RES-013).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

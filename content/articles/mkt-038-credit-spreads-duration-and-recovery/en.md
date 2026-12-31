@@ -59,6 +59,7 @@ Boundary: default is not zero recovery, and restructuring is not always default;
 
 ## Related
 
+- Continue with: Credit Spreads and Default Recovery: Expected Loss, Liquidity Premia and the Cycle (MKT-080).
 - MKT-004 Bond Rights and Cash Flows: adjacent main article; read it before this supplement.
 - FIN-009 The Time Value of Money: adjacent main article; read it before this supplement.
 - FIN-011 Present Value and Discounted Cash Flows: adjacent main article; read it before this supplement.

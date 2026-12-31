@@ -188,7 +188,7 @@ This module registers 5 knowledge points: accrual accounting; recognition and me
 
 ## Related
 
-- Continue with: The Time Value of Money (FIN-009), The Income Statement (FIN-018), and The Cash-Flow Statement (FIN-019).
+- Continue with: The Time Value of Money (FIN-009), The Income Statement (FIN-018), and The Cash-Flow Statement (FIN-019), Revenue Recognition and Cash Conversion: Bridging the Income Statement and Cash Flow (FIN-081), Accruals, Provisions and Earnings Quality: Spotting Judgment in Financial Statements (FIN-082).
 - The topic connects to accounting and reporting in finance, product analysis in markets, and earnings-quality analysis in investing.
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.
 

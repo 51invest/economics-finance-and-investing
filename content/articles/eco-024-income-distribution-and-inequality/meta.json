@@ -41,7 +41,9 @@
     "ECO-013",
     "ECO-015",
     "ECO-011",
-    "ECO-014"
+    "ECO-014",
+    "ECO-071",
+    "ECO-072"
   ],
   "topics": [
     {
@@ -426,7 +428,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "14f5821256dadcedafb2be4d8cfa2ae840106acc886eb0921bb153421dd22981"
+      "contentDigest": "147070a3022ed253a02486c6d2369ccb85f6188aead2cd3209535c2ab1e164df"
     },
     "residualRisks": [
       "OpenStax 15.4 支持五分位、洛伦兹曲线与部分成因，World Bank 支持基尼系数的 0–100 读数，但不逐字给出 `G=1−2∫L` 公式；公式在正文标为本文采用的标准公式。",

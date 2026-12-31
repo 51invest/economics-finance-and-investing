@@ -252,6 +252,7 @@ All numbers are teaching assumptions, not quotes.
 
 ## Related
 
+- Continue with: Three Messages in the Yield Curve: Expectations, Risk and Liquidity (FIN-043), Interest-Rate Types and Conventions: Case Study on "Nominal and Real Rates" and "Maturity" (FIN-065), The Yield Curve and Term Premia: Expectations Hypothesis, Segmentation and What Inversion Means (FIN-073).
 - Relationship to **FIN-012 Interest-Rate Types and Conventions**:The parent article gives the module's overall frame; this article isolates “how the same rate number changes under different conventions” and turns it into a worked example and explicit conditions.
 - Relationship to **FIN-025 Introduction to Finance**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how the same rate number changes under different conventions”.
 - Relationship to **FIN-030 Financial Stability**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how the same rate number changes under different conventions”.

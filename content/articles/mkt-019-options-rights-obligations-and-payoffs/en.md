@@ -217,6 +217,7 @@ This module registers 9 knowledge points: option underlyings; calls and puts; st
 
 ## Related
 
+- Continue with: Volatility Skewness and Term Structure: Events, Tails, and Hedging (MKT-058), Option Greeks and Implied Volatility: Delta, Gamma, Vega and Time Decay (MKT-083).
 - Required prerequisite: Futures Contracts and Margin (MKT-018).
 - Related reading: Futures Contracts and Margin (MKT-018), Swaps and Structured Products (MKT-020).
 - Background entry points: [10][11]; for finding official data and rules on the topic, not a substitute for evidence in the body.

@@ -180,6 +180,7 @@ This module registers 5 knowledge points: functions of finance; surplus and defi
 
 ## Related
 
+- Continue with: When Financial Functions Fail: Intermediation Cost Above Coordination Benefit (FIN-040), Introduction to Finance: Case Study on "Functions of Finance" and "Surplus and Deficit Units" (FIN-062).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | FIN-001 | Functions of Money | Prerequisite |

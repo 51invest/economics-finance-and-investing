@@ -139,6 +139,7 @@ The boundaries: a cross-correlation peak is not causation, in-sample fit is not 
 
 ## Related
 
+- Continue with: Seasonality and Seasonal Adjustment: YoY, MoM and Moving Holidays (RES-069).
 - Required prerequisite: Introduction to Linear Regression (RES-013).
 - Related reading: Indexing, Logarithms and Growth Rates (RES-006), Covariance and Correlation (RES-010), Trends, Nonstationarity and Spurious Regression (RES-016).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

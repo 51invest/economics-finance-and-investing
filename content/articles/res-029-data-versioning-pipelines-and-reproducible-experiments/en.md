@@ -51,6 +51,7 @@ Also label the data licence and version.
 
 ## Related
 
+- Continue with: Pre-Registration, Replication Packages and Reproducibility Checks (RES-081).
 - RES-008 A Reproducible Research Workflow: adjacent main article; read it before this supplement.
 - RES-003 Frequency and Time Alignment: adjacent main article; read it before this supplement.
 - RES-004 Seasonal Adjustment and Revisions: adjacent main article; read it before this supplement.

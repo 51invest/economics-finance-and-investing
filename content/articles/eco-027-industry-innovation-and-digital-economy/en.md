@@ -182,6 +182,7 @@ This module registers 5 knowledge points: competition policy; research and devel
 
 ## Related
 
+- Continue with: Industrial Policy and Competition: Selective Subsidies, Entry Barriers and Government Failure (ECO-091), Industrial Policy and Global Supply-Chain Reconfiguration: Subsidies, Resilience and Efficiency Trade-offs (ECO-100).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | ECO-009 | Competition and Monopoly | Prerequisite |

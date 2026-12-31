@@ -53,6 +53,7 @@ Also keep reproducible intermediate records and scripts.
 
 ## Related
 
+- Continue with: Commodity Futures Curves: Contango, Backwardation, Roll Yield and Inventory Cycles (MKT-082).
 - MKT-018 Futures Contracts and Margin: adjacent main article; read it before this supplement.
 - MKT-001 Assets and Instruments: adjacent main article; read it before this supplement.
 - MKT-017 FX Quotes and Trading Instruments: adjacent main article; read it before this supplement.

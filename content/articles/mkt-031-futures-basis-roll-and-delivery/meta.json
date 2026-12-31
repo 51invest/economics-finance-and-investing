@@ -35,7 +35,8 @@
   },
   "recommendedReading": [
     "MKT-001",
-    "MKT-017"
+    "MKT-017",
+    "MKT-082"
   ],
   "topics": [
     {
@@ -438,7 +439,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "326aeed521a6872b81dcc1ab75ca7a3fd91a6e0c1a43e4ca979cc43d5b3998ce"
+      "contentDigest": "b6e684954dcf14a43a7bf119893b61f12765a02748aa4a392ff9aba423d91bf1"
     }
   },
   "title": "基差、展期与交割",

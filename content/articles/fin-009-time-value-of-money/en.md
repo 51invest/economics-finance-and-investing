@@ -213,6 +213,7 @@ This module registers 4 knowledge points: simple and compound interest; present 
 
 ## Related
 
+- Continue with: The Time Value of Money: Advanced Topic on "Simple and Compound Interest" and "Present and Future Value" (FIN-066).
 The present-value mechanics are defined in "Present Value and Discounted Cash Flows" (FIN-011); the simple-versus-compound conversion is in "Simple and Compound Interest" (FIN-010); the nominal-versus-real, pre-tax-versus-after-tax and annualization conventions are in Interest-Rate Types and Conventions (FIN-012). All three share the same hypothetical teaching assumptions.
 - Background: [5] CFA Institute; used only to check the concept and institutional convention, not to replace numbers in the body.
 - Background entry points: [6][7]; for finding official data and rules on the topic, not a substitute for evidence in the body.

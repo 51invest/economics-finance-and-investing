@@ -176,6 +176,7 @@ This module registers 5 knowledge points: agglomeration; housing and land; trans
 
 ## Related
 
+- Continue with: Housing Affordability: Land, Commuting and Zoning (ECO-055), Agglomeration and Urban Economics: Scale Effects, Commuting Costs and Housing Supply (ECO-092).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | ECO-005 | Supply, Demand and Equilibrium | Prerequisite |

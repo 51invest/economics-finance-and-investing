@@ -182,6 +182,7 @@ For each point below, record the definition source, its link to neighbouring poi
 
 ## Related
 
+- Continue with: Macro Scenario Analysis: Case Study on "Growth and Inflation" and "Policy Credibility" (INV-056), Macro Scenarios and Asset Allocation: Growth, Inflation and Interest-Rate Quadrants (INV-064).
 - Required prerequisite: Building an Investment Research Process (INV-005).
 - Related reading: Return, Risk and Cost Trade-offs (INV-002), Frequency and Time Alignment (RES-003), Seasonal Adjustment and Revisions (RES-004).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

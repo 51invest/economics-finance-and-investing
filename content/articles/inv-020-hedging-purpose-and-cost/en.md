@@ -186,6 +186,7 @@ This module registers 5 knowledge points: risk exposures; instrument selection; 
 
 ## Related
 
+- Continue with: Hedge Ratio: Minimum Variance, Basis Risk and Tail Protection (INV-041), Hedging: Advanced Topic on "Risk Exposure" and "Instrument Choice" (INV-060), Tail Hedging Costs and Trade-Offs: Option Insurance, Trend Strategies and Cash Buffers (INV-074).
 - Required prerequisite: Diversification and Common Risk (INV-017).
 - Related reading: Diversification and Common Risk (INV-017), Asset Allocation and Risk Budgeting (INV-018), The Law of One Price and No-Arbitrage (FIN-014), Introduction to Asset Pricing Models (FIN-015).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

@@ -127,6 +127,7 @@ A backtest should also report trading frequency, capacity and extreme months. A 
 
 ## Related
 
+- Continue with: Factor Crowding, Capacity and Strategy Decay (INV-084).
 - Required prerequisite: Economic Interpretation of Factor Strategies (INV-015).
 - Related reading: Economic Interpretation of Factor Strategies (INV-015), Diversification and Common Risk (INV-017), Hypothesis Testing and Practical Significance (RES-012), Introduction to Linear Regression (RES-013).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

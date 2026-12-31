@@ -197,6 +197,7 @@ This module registers 7 knowledge points: labour supply and demand; wages; match
 
 ## Related
 
+- Continue with: Pension incentives and labor participation: The marginal account of early retirement (ECO-066), Human Capital and Returns to Education: Signalling, Skills and Externalities (ECO-090), Inequality of Opportunity and Intergenerational Mobility: Measurement, Mechanisms and Policy (ECO-101).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | ECO-001 | What Economics Studies | Prerequisite |

@@ -212,6 +212,7 @@ This module registers 5 knowledge points: comparative advantage; scale and trade
 
 ## Related
 
+- Continue with: Trade Adjustment and Compensation: Winners, Losers and Policy Tools under Comparative Advantage (ECO-082).
 - Prerequisites: scarcity and choice (ECO-002); supply, demand, and equilibrium (ECO-005).
 - Related: the balance of payments (ECO-021); exchange-rate regimes and the open economy (ECO-022); growth and productivity (ECO-017).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

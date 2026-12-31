@@ -93,6 +93,7 @@ Insurance is suited to transferring low-probability, high-loss event risk; retir
 
 ## Related
 
+- Continue with: Insurance Liability Duration: How Interest Rate Changes Change Annuities (MKT-062), Bank Asset–Liability Management: Interest-Rate Risk, Duration Gaps and Liquidity Buffers (MKT-089).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Assets and Instruments (MKT-001).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

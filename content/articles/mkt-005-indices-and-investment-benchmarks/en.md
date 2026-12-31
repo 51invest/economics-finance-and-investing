@@ -190,6 +190,7 @@ The boundary is index rules, weights, rebalancing and FX; an index is not a hold
 
 ## Related
 
+- Continue with: Tracking Error: Replication, Sampling, and Fees (MKT-048), Indices and Investment Benchmarks: Case Study on "Broad-Market Indices" and "Sector Indices" (MKT-074), Index Methodology: Free-Float Adjustment, Inclusion Rules and Rebalancing Effects (MKT-084).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Fund Structures (MKT-006), ETF Creation, Redemption and Premiums (MKT-007), Return, Risk and Cost Trade-offs (INV-002).
 - Background entry points: [9][10]; for finding official data and rules on the topic, not a substitute for evidence in the body.

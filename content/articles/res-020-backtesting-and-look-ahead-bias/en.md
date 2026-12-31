@@ -199,6 +199,7 @@ This module registers 7 knowledge points: look-ahead bias; survivorship bias; da
 
 ## Related
 
+- Continue with: Walk-Forward Optimization and Parameter Stability: Reducing Ex-Post Fitting in Backtests (RES-073), Multiple Testing, Deflated Sharpe Ratios and False Discovery (RES-074).
 - Required prerequisite: Rolling Analysis and Structural Change (RES-018).
 - Related reading: Leads, Lags and Forecasting (RES-017), Rolling Analysis and Structural Change (RES-018), A Reproducible Research Workflow (RES-008).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

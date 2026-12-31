@@ -295,6 +295,7 @@ This is the house style: checkable facts first, conditional judgement second, an
 <!-- flagship-topup-2026-11-25 -->
 ## Related
 
+- Continue with: Retirement Decumulation and Sequence-of-Returns Risk: Moving from Accumulation to Spending (INV-088).
 - Relationship to **INV-024 Household Wealth and Retirement Planning**:The parent article gives the module's overall frame; this article isolates “how human capital, housing and pensions jointly determine household risk” and turns it into a worked example and explicit conditions.
 - Relationship to **INV-023 Behavioral Biases and an Investment Journal**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how human capital, housing and pensions jointly determine household risk”.
 - Relationship to **INV-034 Behavioral Biases and Investment Discipline: Knowing Is Not Doing**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how human capital, housing and pensions jointly determine household risk”.

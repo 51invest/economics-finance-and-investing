@@ -220,6 +220,7 @@ This module registers 5 knowledge points: return objective; risk tolerance and c
 
 ## Related
 
+- Continue with: Investment Governance: Policy, Delegation and Rebalancing (INV-054).
 - Related reading (this article sets no required prerequisites): Diversification and Common Risk (INV-017), The Time Value of Money (FIN-009), Data Units and Statistical Definitions (RES-001).
 - Background entry points: [3][5]; for finding official data and rules on the topic, not a substitute for evidence in the body.
 

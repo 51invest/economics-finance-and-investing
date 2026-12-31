@@ -269,6 +269,7 @@ This module registers 7 knowledge points: discounted cash flow; dividend discoun
 
 ## Related
 
+- Continue with: Valuation Sensitivity and Scenarios (INV-012), DCF Terminal-Value Assumptions: Perpetual Growth, Exit Multiples and Reinvestment (INV-067), Valuation Is Not a Number: Growth, Discount Rates and Reflexivity (INV-081).
 - Required prerequisite: Earnings-Quality Analysis (INV-008).
 - Related reading: The Time Value of Money (FIN-009), Building an Investment Research Process (INV-005), Earnings-Quality Analysis (INV-008).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

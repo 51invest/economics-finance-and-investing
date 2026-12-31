@@ -35,7 +35,9 @@
     "FIN-019",
     "FIN-020",
     "INV-008",
-    "FIN-017"
+    "FIN-017",
+    "FIN-045",
+    "FIN-075"
   ],
   "topics": [
     {
@@ -401,7 +403,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "019459a51a85f08343924db99a62326688c81d0f0a480f479e195e2b5c570527"
+      "contentDigest": "1db4b8d37e298e0a3be3203b42a8109c7f44f3b157c759ac06b273d03c3eb744"
     }
   },
   "numericParityReview": {

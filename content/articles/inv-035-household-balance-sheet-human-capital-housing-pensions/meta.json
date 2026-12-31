@@ -36,7 +36,8 @@
   "recommendedReading": [
     "INV-024",
     "INV-023",
-    "INV-034"
+    "INV-034",
+    "INV-088"
   ],
   "topics": [
     {
@@ -429,7 +430,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "d5b8b28d3ef983bd2835fc9bc8192be5e4c2a9da80374b0f354428977175b1d8"
+      "contentDigest": "ee9d3ccf5cbe9eb6159e5039ee65af783f95f4228c74c2875f29a3f777a29fb6"
     }
   },
   "title": "家庭资产负债表：人力资本、住房与养老",

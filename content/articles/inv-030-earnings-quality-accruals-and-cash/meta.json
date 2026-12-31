@@ -36,7 +36,8 @@
   "recommendedReading": [
     "INV-008",
     "INV-007",
-    "INV-029"
+    "INV-029",
+    "INV-082"
   ],
   "topics": [
     {
@@ -379,7 +380,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "57c19e8a02c11be972725cfa54d422ef00f708452de024edbb190cd85c202f3c"
+      "contentDigest": "0fd9055501b64a134b758669e29cc810a3f83b6e26d9758dafd35504ef1281c3"
     }
   },
   "title": "财报质量：利润、现金与应计",

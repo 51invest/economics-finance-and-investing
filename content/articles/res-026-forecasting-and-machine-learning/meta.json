@@ -34,7 +34,8 @@
   "recommendedReading": [
     "RES-013",
     "RES-020",
-    "RES-022"
+    "RES-022",
+    "RES-070"
   ],
   "topics": [
     {
@@ -435,7 +436,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "50750cc41452b3a5d5aeb7cde912c717f89dd7d36530808a5e173cb714c662f9"
+      "contentDigest": "0ade250d05f8d8da82b98669ba0208da6cbf75015d334097dd90fa14a09df9c1"
     }
   },
   "publishedAt": "2026-11-23",

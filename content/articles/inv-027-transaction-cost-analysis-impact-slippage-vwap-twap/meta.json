@@ -36,7 +36,8 @@
   "recommendedReading": [
     "INV-019",
     "INV-021",
-    "MKT-005"
+    "MKT-005",
+    "INV-085"
   ],
   "topics": [
     {
@@ -429,7 +430,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "337edcbe954a340ad2ad1d637ccc5c89167be2b4c272faef77d510d613d7097d"
+      "contentDigest": "c3e212a6e5c47a8804c9cf473a8690238d81dd9551af3cb6d28a50989bed6214"
     }
   },
   "title": "交易成本分析：冲击、滑点与 VWAP/TWAP",

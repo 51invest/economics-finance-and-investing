@@ -40,7 +40,9 @@
   "recommendedReading": [
     "ECO-018",
     "INV-003",
-    "ECO-013"
+    "ECO-013",
+    "ECO-083",
+    "ECO-098"
   ],
   "topics": [
     {
@@ -467,7 +469,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "ec13fbfe25e03ea236669244fe369bcd6c941b45425f91f4d5247ff31a514840"
+      "contentDigest": "b56395b62c1487d8bb51b34e95a57e069e87d76af801c294be9ac66a43fe6caa"
     }
   },
   "publishedAt": "2026-11-23",

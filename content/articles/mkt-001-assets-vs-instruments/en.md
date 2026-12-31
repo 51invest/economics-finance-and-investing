@@ -99,6 +99,7 @@ ETFs also carry tracking error, management fees and premiums or discounts; physi
 
 ## Related
 
+- Continue with: Liquidity stratification of money funds: retail, institutional and redemption (MKT-046), Cash and Money-Market Instruments: Case Study on "Demand and Time Deposits" and "Certificates of Deposit" (MKT-072).
 - Related reading (this article sets no required prerequisites): Cash and Money-Market Instruments (MKT-002), Bond Rights and Cash Flows (MKT-004), Comparing Ways to Hold Gold (MKT-009).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.
 

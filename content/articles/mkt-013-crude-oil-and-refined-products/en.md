@@ -257,6 +257,7 @@ The boundary is crude quality, refinery configuration and product specification;
 
 ## Related
 
+- Continue with: Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices (MKT-053), European gas in 2022: TTF, storage and substitution (MKT-066), Power Purchase Agreements and Electricity Hedging: Baseload, Peak and Renewables (MKT-099).
 - Required prerequisite: Assets and Instruments (MKT-001).
 - Related reading: Assets and Instruments (MKT-001), Natural Gas and Electricity Markets (MKT-014).
 - Background entry points: [14][15]; for finding official data and rules on the topic, not a substitute for evidence in the body.

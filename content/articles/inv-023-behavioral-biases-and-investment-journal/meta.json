@@ -35,7 +35,10 @@
     "INV-001",
     "INV-003",
     "INV-021",
-    "HIS-002"
+    "HIS-002",
+    "INV-048",
+    "INV-076",
+    "INV-087"
   ],
   "topics": [
     {
@@ -409,7 +412,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "62a187066c2f52f6444c989f2022358de10715ae57661ce2292a2f2d786b2d33"
+      "contentDigest": "b568c6899e458f30e6c100b5f401a608f57d363be08158c10118fee98b315916"
     }
   },
   "publishedAt": "2026-11-23",

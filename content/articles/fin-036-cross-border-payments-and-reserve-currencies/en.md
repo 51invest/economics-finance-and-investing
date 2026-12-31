@@ -252,6 +252,7 @@ FIN-036: How to use the source: see the full citation at the end of the article.
 
 ## Related
 
+- Continue with: The Triffin Dilemma and Reserve Currency Systems: Liquidity Supply, Confidence and External Constraints (FIN-070), FX Reserves and Currency Mismatch: Self-Insurance, Sterilisation and External Fragility (FIN-079).
 - Relationship to **FIN-028 The International Financial System**:The parent article gives the module's overall frame; this article isolates “how a cross-border payment is booked and how reserves cover an external gap” and turns it into a worked example and explicit conditions.
 - Relationship to **FIN-029 Foundations of Digital Finance**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how a cross-border payment is booked and how reserves cover an external gap”.
 - Relationship to **FIN-030 Financial Stability**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how a cross-border payment is booked and how reserves cover an external gap”.

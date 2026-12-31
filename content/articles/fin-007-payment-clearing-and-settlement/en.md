@@ -181,6 +181,7 @@ This module registers 6 knowledge points: payment instruction; clearing; settlem
 
 ## Related
 
+- Continue with: T+1 and intraday liquidity: chain ledger of settlement cycle (FIN-053), The US move to T+1 in 2024: the chain reaction of a shorter settlement cycle (FIN-056), Payment Clearing, Settlement Lags and Intraday Liquidity (FIN-088).
 - Prerequisite: Credit Relationships (FIN-002).
 - Related: Bank Balance Sheets (FIN-003); Central Bank Balance Sheets (FIN-005); Reserves and Liquidity (FIN-006); Cash and Money-Market Instruments (MKT-002).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

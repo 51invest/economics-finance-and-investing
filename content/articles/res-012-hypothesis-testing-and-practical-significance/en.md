@@ -139,6 +139,7 @@ The boundaries: report α, the number of tests, sample size, and the economic th
 
 ## Related
 
+- Continue with: Sampling and Confidence Intervals: Case Study on "Confidence Intervals" and "Hypothesis Testing" (RES-053).
 - Required prerequisite: Sampling and Confidence Intervals (RES-011).
 - Related reading: Probability Distributions, Expectation and Variance (RES-009), Sampling and Confidence Intervals (RES-011), Introduction to Linear Regression (RES-013).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

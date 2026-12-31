@@ -209,6 +209,7 @@ All numbers are teaching assumptions, not a data product.
 
 ## Related
 
+- Continue with: Alternative-Data Provenance, Entity Linking and Survivorship Bias (RES-075), Network Spillovers and Systemic Risk Measurement: Connections, Centrality and Contagion (RES-076).
 - Relationship to **RES-027 Alternative Data and Complex Systems**:The parent article gives the module's overall frame; this article isolates “representativeness, signal-to-noise and network contagion in new data” and turns it into a worked example and explicit conditions.
 - Relationship to **RES-031 Regression and Econometrics: Coefficients, Standard Errors and Causality**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “representativeness, signal-to-noise and network contagion in new data”.
 - Relationship to **RES-032 Forecasting and Machine Learning: Out-of-Sample, Overfitting and Baselines**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “representativeness, signal-to-noise and network contagion in new data”.

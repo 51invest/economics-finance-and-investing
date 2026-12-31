@@ -189,6 +189,7 @@ This module registers 6 knowledge points: perfect competition; monopoly; monopol
 
 ## Related
 
+- Continue with: Concentration Accounting for Merger Review: HHI, CR4 and Remedies (ECO-061), Platform mergers and foreclosure: the concentration ledger of a merger review (ECO-068), Digital Platforms, Network Effects and Market Power (ECO-102).
 - Prerequisite: production and cost (ECO-008).
 - Related: Supply, Demand and Equilibrium (ECO-005), elasticity of demand (ECO-006), utility and the budget constraint (ECO-007).
 - Background entry points: [6][7]; for finding official data and rules on the topic, not a substitute for evidence in the body.

@@ -36,7 +36,9 @@
   "recommendedReading": [
     "RES-024",
     "RES-031",
-    "RES-033"
+    "RES-033",
+    "RES-072",
+    "RES-082"
   ],
   "topics": [
     {
@@ -425,7 +427,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "680dd4505595123750b525f5d974b5454bd1a0f977c9ffd8fdae1b85723411f9"
+      "contentDigest": "cf12d898663ed8195a36cd4b10f2e2038591fb847edc2fa7327b2ac3fc3fd05e"
     }
   },
   "title": "研究阅读与写作：问题、证据与复现",

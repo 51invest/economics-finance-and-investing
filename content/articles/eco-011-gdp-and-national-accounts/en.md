@@ -251,6 +251,7 @@ For replication, give one person the raw numbers and assumptions and ask them to
 <!-- flagship-topup-2026-11-25 -->
 ## Related
 
+- Continue with: GDP Revisions and Quarterly Noise: Initial Values, Final Values ​​and Revision Bias (ECO-063), GDP and National Accounts: Advanced Topic on "GDP" and "Income and Expenditure" (ECO-079), GDP Accounting and the Digital Economy: Production Boundaries, Free Services and Quality Adjustment (ECO-085).
 - Prerequisites: none.
 - Related: nominal and real values (ECO-012); stocks and flows (RES-002).
 

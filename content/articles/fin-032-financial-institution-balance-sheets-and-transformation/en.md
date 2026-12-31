@@ -79,6 +79,7 @@ FIN-032: How to use the source: see the full citation at the end of the article.
 
 ## Related
 
+- Continue with: Bank ROE and Capital Structure: Leverage, Spreads, Costs and Regulatory Constraints (FIN-072).
 - FIN-026 Financial Institutions: adjacent main article; read it before this supplement.
 - FIN-004 Deposits, Lending and Credit Creation: adjacent main article; read it before this supplement.
 - FIN-005 Central Bank Balance Sheets: adjacent main article; read it before this supplement.

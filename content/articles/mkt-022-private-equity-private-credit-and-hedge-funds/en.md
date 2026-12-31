@@ -197,6 +197,7 @@ This module registers 6 knowledge points: venture, growth and buyout; special si
 
 ## Related
 
+- Continue with: Private equity performance persistence: survivor bias and net worth smoothing (MKT-061), Hedge Fund Fee Structures: Management Fees, Performance Fees, High-Water Marks and Liquidity Terms (MKT-088).
 - Required prerequisite: Fund Structures (MKT-006).
 - Related reading: Fund Structures (MKT-006).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

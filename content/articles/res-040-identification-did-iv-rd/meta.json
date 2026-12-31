@@ -35,7 +35,9 @@
   },
   "recommendedReading": [
     "RES-014",
-    "RES-015"
+    "RES-015",
+    "RES-077",
+    "RES-078"
   ],
   "topics": [
     {
@@ -373,7 +375,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "b584527fe705ede1d14e75d5d3b5e04aa029691047022c4d65333f11bac94c24"
+      "contentDigest": "af99996af2d542ae9df83e88ea120bdd0ef6d4352a242a48a23363f4549caa3d"
     }
   },
   "title": "识别策略比较：DID、IV 与断点",
