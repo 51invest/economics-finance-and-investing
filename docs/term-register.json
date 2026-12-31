@@ -3968,6 +3968,906 @@
         "RES-009",
         "RES-010"
       ]
+    },
+    {
+      "id": "TERM-SUBSTITUTION-EFFECT",
+      "zh": "替代效应",
+      "en": "substitution effect",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-005",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "相对价格变化使消费者转向更便宜替代品；与收入效应分开列示。",
+      "exampleZh": "替代效应描述相对价格变化改变消费组合，而效用水平保持不变时的一种分解。",
+      "exampleEn": "The substitution effect describes how a relative price change alters the consumption bundle while holding utility constant.",
+      "relatedArticleIds": [
+        "ECO-005",
+        "ECO-001"
+      ]
+    },
+    {
+      "id": "TERM-INCOME-EFFECT",
+      "zh": "收入效应",
+      "en": "income effect",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-005",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "价格变化改变实际购买力所带来的需求变化；不等于收入本身增加。",
+      "exampleZh": "当价格下降提高实际购买力时，正常品的收入效应会进一步增加需求量。",
+      "exampleEn": "When a price cut raises real purchasing power, the income effect for a normal good further increases quantity demanded.",
+      "relatedArticleIds": [
+        "ECO-005",
+        "ECO-075"
+      ]
+    },
+    {
+      "id": "TERM-NORMAL-GOOD",
+      "zh": "正常品",
+      "en": "normal good",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-005",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "收入上升时需求量增加的物品；与劣等品相对。",
+      "exampleZh": "正常品的需求量通常随收入上升而增加，但增速可以不同。",
+      "exampleEn": "Demand for a normal good typically rises with income, though the sensitivity can differ across goods.",
+      "relatedArticleIds": [
+        "ECO-005",
+        "ECO-075"
+      ]
+    },
+    {
+      "id": "TERM-INFERIOR-GOOD",
+      "zh": "劣等品",
+      "en": "inferior good",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-005",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "收入上升时需求量下降的物品；不等于质量差。",
+      "exampleZh": "劣等品不是质量差的商品，而是收入提高后消费者可能减少购买的物品。",
+      "exampleEn": "An inferior good is not necessarily low quality; it is a good whose demand may fall as income rises.",
+      "relatedArticleIds": [
+        "ECO-005",
+        "ECO-001"
+      ]
+    },
+    {
+      "id": "TERM-PRICE-CEILING",
+      "zh": "价格上限",
+      "en": "price ceiling",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-038",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "法定最高价格；只有低于均衡价格时才形成约束。",
+      "exampleZh": "当价格上限低于市场均衡价格时，可能出现短缺与排队配给。",
+      "exampleEn": "A binding price ceiling below the equilibrium price can create shortages and non-price rationing.",
+      "relatedArticleIds": [
+        "ECO-038",
+        "ECO-045"
+      ]
+    },
+    {
+      "id": "TERM-PRICE-FLOOR",
+      "zh": "价格下限",
+      "en": "price floor",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-038",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "法定最低价格；只有高于均衡价格时才形成约束。",
+      "exampleZh": "高于均衡价格的价格下限可能带来过剩，需要额外机制消化。",
+      "exampleEn": "A price floor above equilibrium can create a surplus that requires another mechanism to absorb.",
+      "relatedArticleIds": [
+        "ECO-038",
+        "ECO-045"
+      ]
+    },
+    {
+      "id": "TERM-TAX-INCIDENCE",
+      "zh": "税收归宿",
+      "en": "tax incidence",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-006",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "税负最终由谁承担，取决于供需弹性而非仅由法定纳税人决定。",
+      "exampleZh": "税收归宿分析谁最终承担税负，而不是谁向税务机关缴纳税款。",
+      "exampleEn": "Tax incidence asks who ultimately bears a tax, not merely who remits it to the tax authority.",
+      "relatedArticleIds": [
+        "ECO-006",
+        "ECO-005"
+      ]
+    },
+    {
+      "id": "TERM-PRODUCER-SURPLUS",
+      "zh": "生产者剩余",
+      "en": "producer surplus",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-005",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "卖者实际所得与最低可接受价格之间的差额；不等于利润。",
+      "exampleZh": "生产者剩余衡量卖者从交易中获得的净收益，但不能直接等同于会计利润。",
+      "exampleEn": "Producer surplus measures the net gain sellers obtain from a transaction and is not the same as accounting profit.",
+      "relatedArticleIds": [
+        "ECO-005",
+        "ECO-082"
+      ]
+    },
+    {
+      "id": "TERM-DEMAND-CURVE",
+      "zh": "需求曲线",
+      "en": "demand curve",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-005",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "其他条件不变时价格与需求量的关系；价格变化表现为沿曲线移动。",
+      "exampleZh": "需求曲线向右下方倾斜，收入或偏好变化会使整条曲线移动。",
+      "exampleEn": "A demand curve slopes downward; changes in income or preferences shift the whole curve.",
+      "relatedArticleIds": [
+        "ECO-005",
+        "ECO-006"
+      ]
+    },
+    {
+      "id": "TERM-SUPPLY-CURVE",
+      "zh": "供给曲线",
+      "en": "supply curve",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-005",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "其他条件不变时价格与供给量的关系；与需求曲线共同决定均衡。",
+      "exampleZh": "供给曲线与需求曲线的交点给出市场均衡价格与数量。",
+      "exampleEn": "The intersection of the supply and demand curves gives the market equilibrium price and quantity.",
+      "relatedArticleIds": [
+        "ECO-005",
+        "ECO-001"
+      ]
+    },
+    {
+      "id": "TERM-DIMINISHING-RETURNS",
+      "zh": "边际报酬递减",
+      "en": "diminishing returns",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-017",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "其他投入不变时，连续增加一种投入最终使边际产出下降。",
+      "exampleZh": "边际报酬递减描述短期生产中固定投入约束下的边际产出变化。",
+      "exampleEn": "Diminishing returns describe how marginal output eventually falls when one input rises while others stay fixed.",
+      "relatedArticleIds": [
+        "ECO-017",
+        "ECO-083"
+      ]
+    },
+    {
+      "id": "TERM-TRANSACTION-COST",
+      "zh": "交易成本",
+      "en": "transaction cost",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-008",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "搜寻、谈判、履约与执行的成本；不同于生产成本。",
+      "exampleZh": "交易成本包括搜寻、议价、签约与执行合同所耗费的资源。",
+      "exampleEn": "Transaction costs include the resources spent searching, bargaining, contracting and enforcing agreements.",
+      "relatedArticleIds": [
+        "ECO-008",
+        "ECO-010"
+      ]
+    },
+    {
+      "id": "TERM-PROPERTY-RIGHTS",
+      "zh": "产权",
+      "en": "property rights",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-010",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "对资源使用、收益与转让的权利束；不是仅指所有权名义。",
+      "exampleZh": "清晰的产权有助于界定谁有权使用资源并承担相应后果。",
+      "exampleEn": "Clear property rights help define who may use a resource and who bears the consequences.",
+      "relatedArticleIds": [
+        "ECO-010",
+        "ECO-024"
+      ]
+    },
+    {
+      "id": "TERM-PRISONERS-DILEMMA",
+      "zh": "囚徒困境",
+      "en": "prisoner's dilemma",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-025",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "个体理性选择导致集体更差结果的博弈结构；不是所有合作失败。",
+      "exampleZh": "囚徒困境中，每一方都有占优策略，但共同结果可能比合作更差。",
+      "exampleEn": "In a prisoner's dilemma each side has a dominant strategy, yet the joint outcome can be worse than cooperation.",
+      "relatedArticleIds": [
+        "ECO-025",
+        "ECO-001"
+      ]
+    },
+    {
+      "id": "TERM-DOMINANT-STRATEGY",
+      "zh": "占优策略",
+      "en": "dominant strategy",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-025",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "无论对手如何选择都最优的策略；并非每个博弈都存在。",
+      "exampleZh": "若一个策略在对手各种选择下都优于其他策略，它就是占优策略。",
+      "exampleEn": "A strategy is dominant when it outperforms alternatives regardless of what the other player does.",
+      "relatedArticleIds": [
+        "ECO-025",
+        "ECO-001"
+      ]
+    },
+    {
+      "id": "TERM-REPEATED-GAME",
+      "zh": "重复博弈",
+      "en": "repeated game",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-025",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "同一博弈反复进行；声誉与惩罚机制可能改变合作结果。",
+      "exampleZh": "在重复博弈中，参与者可能因为未来惩罚而选择合作。",
+      "exampleEn": "In a repeated game, participants may cooperate because of future punishment and reputation effects.",
+      "relatedArticleIds": [
+        "ECO-025",
+        "ECO-001"
+      ]
+    },
+    {
+      "id": "TERM-FREE-RIDING",
+      "zh": "搭便车",
+      "en": "free riding",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-010",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "享受公共品收益却不承担成本；与公共品非排他性相关。",
+      "exampleZh": "当公共品无法排除非付费者时，搭便车会使自愿供给不足。",
+      "exampleEn": "When a public good cannot exclude non-payers, free riding can make voluntary provision fall short.",
+      "relatedArticleIds": [
+        "ECO-010",
+        "ECO-049"
+      ]
+    },
+    {
+      "id": "TERM-PUBLIC-CHOICE",
+      "zh": "公共选择",
+      "en": "public choice",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-020",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "用经济学方法分析政治与官僚行为；不假设政府天然代表公共利益。",
+      "exampleZh": "公共选择理论把选民、政治家与官僚视为受激励约束的行动者。",
+      "exampleEn": "Public choice theory treats voters, politicians and bureaucrats as actors responding to incentives.",
+      "relatedArticleIds": [
+        "ECO-020",
+        "ECO-078"
+      ]
+    },
+    {
+      "id": "TERM-NATURAL-MONOPOLY",
+      "zh": "自然垄断",
+      "en": "natural monopoly",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-009",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "由于规模经济或网络成本使单一供给更便宜；不等于所有垄断都自然。",
+      "exampleZh": "自然垄断源于成本结构，而非仅由法律排他权造成。",
+      "exampleEn": "A natural monopoly arises from cost structure, not merely from a legal exclusivity right.",
+      "relatedArticleIds": [
+        "ECO-009",
+        "ECO-027"
+      ]
+    },
+    {
+      "id": "TERM-PIGOUVIAN-TAX",
+      "zh": "庇古税",
+      "en": "Pigouvian tax",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-010",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "按外部成本征收的纠正性税收；与一般财政税不同。",
+      "exampleZh": "庇古税试图让污染者承担边际外部成本，从而纠正负外部性。",
+      "exampleEn": "A Pigouvian tax aims to make polluters bear the marginal external cost and thereby correct a negative externality.",
+      "relatedArticleIds": [
+        "ECO-010",
+        "ECO-029"
+      ]
+    },
+    {
+      "id": "TERM-AGGREGATE-DEMAND",
+      "zh": "总需求",
+      "en": "aggregate demand",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-014",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "价格水平与总支出需求量的关系；不等于单个市场需求。",
+      "exampleZh": "总需求曲线描述经济总体在不同价格水平下的计划支出。",
+      "exampleEn": "Aggregate demand describes planned total spending at different economy-wide price levels.",
+      "relatedArticleIds": [
+        "ECO-014",
+        "ECO-015"
+      ]
+    },
+    {
+      "id": "TERM-AGGREGATE-SUPPLY",
+      "zh": "总供给",
+      "en": "aggregate supply",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-015",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "价格水平与总产出供给量的关系；短期与长期形状不同。",
+      "exampleZh": "短期总供给可能向上倾斜，而长期总供给更受要素与生产率约束。",
+      "exampleEn": "Short-run aggregate supply may slope upward, while long-run supply is constrained more by inputs and productivity.",
+      "relatedArticleIds": [
+        "ECO-015",
+        "ECO-001"
+      ]
+    },
+    {
+      "id": "TERM-MULTIPLIER",
+      "zh": "乘数",
+      "en": "multiplier",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-015",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "初始支出变化引起的总收入变化倍数；受漏出与产能约束。",
+      "exampleZh": "支出乘数衡量初始需求冲击经过多轮收入与消费后的总效应。",
+      "exampleEn": "The spending multiplier measures the total effect of an initial demand shock after rounds of income and spending.",
+      "relatedArticleIds": [
+        "ECO-015",
+        "ECO-011"
+      ]
+    },
+    {
+      "id": "TERM-STAGFLATION",
+      "zh": "滞胀",
+      "en": "stagflation",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-013",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "增长停滞或衰退与通胀上升并存；不是普通需求拉动通胀。",
+      "exampleZh": "滞胀指经济停滞与高通胀同时出现，使传统政策权衡更困难。",
+      "exampleEn": "Stagflation refers to stagnant growth combined with high inflation, complicating conventional policy trade-offs.",
+      "relatedArticleIds": [
+        "ECO-013",
+        "ECO-050"
+      ]
+    },
+    {
+      "id": "TERM-FORWARD-GUIDANCE",
+      "zh": "前瞻指引",
+      "en": "forward guidance",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-019",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "央行对未来政策路径的沟通；不等于承诺固定利率。",
+      "exampleZh": "前瞻指引通过沟通未来政策反应函数来影响预期与利率。",
+      "exampleEn": "Forward guidance communicates the future policy reaction function to shape expectations and interest rates.",
+      "relatedArticleIds": [
+        "ECO-019",
+        "FIN-071"
+      ]
+    },
+    {
+      "id": "TERM-RATIONAL-EXPECTATIONS",
+      "zh": "理性预期",
+      "en": "rational expectations",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-015",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "经济主体利用可得信息形成预期，不犯系统性错误；不是完美预见。",
+      "exampleZh": "理性预期假设人们利用可得信息，不意味着每个人都能准确预测未来。",
+      "exampleEn": "Rational expectations assume people use available information; it does not imply perfect foresight.",
+      "relatedArticleIds": [
+        "ECO-015",
+        "HIS-008"
+      ]
+    },
+    {
+      "id": "TERM-ADAPTIVE-EXPECTATIONS",
+      "zh": "适应性预期",
+      "en": "adaptive expectations",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-015",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "根据过去通胀误差逐步修正预期；与前瞻性预期不同。",
+      "exampleZh": "适应性预期用过去的预测误差来调整下一期预期。",
+      "exampleEn": "Adaptive expectations update the next-period forecast based on past forecast errors.",
+      "relatedArticleIds": [
+        "ECO-015",
+        "ECO-001"
+      ]
+    },
+    {
+      "id": "TERM-CAPITAL-DEEPENING",
+      "zh": "资本深化",
+      "en": "capital deepening",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-017",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "人均资本存量上升；不同于全要素生产率提高。",
+      "exampleZh": "资本深化可以解释部分劳动生产率增长，但不能等同于技术进步。",
+      "exampleEn": "Capital deepening can explain part of labor productivity growth but is not the same as technological progress.",
+      "relatedArticleIds": [
+        "ECO-017",
+        "ECO-037"
+      ]
+    },
+    {
+      "id": "TERM-RESOURCE-CURSE",
+      "zh": "资源诅咒",
+      "en": "resource curse",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-029",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "资源丰裕未必带来更好增长；通过治理、汇率与制度渠道影响。",
+      "exampleZh": "资源诅咒描述资源丰裕经济体在增长与治理上反而面临挑战。",
+      "exampleEn": "The resource curse describes how resource-rich economies can face growth and governance challenges.",
+      "relatedArticleIds": [
+        "ECO-029",
+        "HIS-025"
+      ]
+    },
+    {
+      "id": "TERM-DUTCH-DISEASE",
+      "zh": "荷兰病",
+      "en": "Dutch disease",
+      "abbreviation": null,
+      "definitionArticleId": "HIS-040",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "资源出口繁荣导致本币升值与制造业竞争力下降的机制。",
+      "exampleZh": "荷兰病描述资源部门繁荣通过汇率与要素再配置挤压其他部门。",
+      "exampleEn": "Dutch disease describes how a resource boom can squeeze other sectors through exchange-rate and factor reallocation effects.",
+      "relatedArticleIds": [
+        "HIS-040",
+        "ECO-001"
+      ]
+    },
+    {
+      "id": "TERM-TERMS-OF-TRADE",
+      "zh": "贸易条件",
+      "en": "terms of trade",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-022",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "出口价格与进口价格之比；改善不等于福利必然增加。",
+      "exampleZh": "贸易条件衡量一单位出口能换取多少进口，价格变化会改变实际收入。",
+      "exampleEn": "Terms of trade measure how much imports one unit of exports can buy, changing real income.",
+      "relatedArticleIds": [
+        "ECO-022",
+        "ECO-023"
+      ]
+    },
+    {
+      "id": "TERM-NON-TARIFF-BARRIER",
+      "zh": "非关税壁垒",
+      "en": "non-tariff barrier",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-041",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "关税以外的贸易限制，如配额、标准与许可；形式多样。",
+      "exampleZh": "配额、技术标准与许可要求都属于非关税壁垒。",
+      "exampleEn": "Quotas, technical standards and licensing requirements are examples of non-tariff barriers.",
+      "relatedArticleIds": [
+        "ECO-041",
+        "HIS-016"
+      ]
+    },
+    {
+      "id": "TERM-GLOBAL-VALUE-CHAIN",
+      "zh": "全球价值链",
+      "en": "global value chain",
+      "abbreviation": null,
+      "definitionArticleId": "ECO-023",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "产品跨境多阶段分工与增值的网络；不同于最终品贸易。",
+      "exampleZh": "全球价值链把研发、零部件、组装与销售分布在不同经济体。",
+      "exampleEn": "A global value chain spreads R&D, components, assembly and sales across economies.",
+      "relatedArticleIds": [
+        "ECO-023",
+        "ECO-032"
+      ]
+    },
+    {
+      "id": "TERM-COUPON-RATE",
+      "zh": "票面利率",
+      "en": "coupon rate",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-012",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "债券按面值支付的年票息率；不等于到期收益率。",
+      "exampleZh": "票面利率决定定期票息，但债券价格变化会使到期收益率偏离票面利率。",
+      "exampleEn": "The coupon rate sets periodic interest payments, but price changes make yield to maturity differ from it.",
+      "relatedArticleIds": [
+        "FIN-012",
+        "FIN-016"
+      ]
+    },
+    {
+      "id": "TERM-CONVEXITY",
+      "zh": "凸性",
+      "en": "convexity",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-043",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "债券价格对收益率变化的二阶敏感度；与久期配合使用。",
+      "exampleZh": "凸性衡量久期无法解释的弯曲部分，收益率大幅变化时更重要。",
+      "exampleEn": "Convexity captures the curvature that duration misses, especially for large yield changes.",
+      "relatedArticleIds": [
+        "FIN-043",
+        "INV-070"
+      ]
+    },
+    {
+      "id": "TERM-CREDIT-RISK",
+      "zh": "信用风险",
+      "en": "credit risk",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-002",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "交易对手不能履约造成损失的风险；与市场风险不同。",
+      "exampleZh": "信用风险来自借款人或交易对手未能按约偿付。",
+      "exampleEn": "Credit risk arises when a borrower or counterparty fails to pay as agreed.",
+      "relatedArticleIds": [
+        "FIN-002",
+        "ECO-019"
+      ]
+    },
+    {
+      "id": "TERM-CREDIT-RATING",
+      "zh": "信用评级",
+      "en": "credit rating",
+      "abbreviation": null,
+      "definitionArticleId": "MKT-002",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "对发行人偿债能力与违约风险的独立评估；评级不是投资建议，也不保证准确。",
+      "exampleZh": "信用评级反映发行人的偿债能力，但会调整且不能替代独立分析。",
+      "exampleEn": "A credit rating reflects an issuer's ability to repay debt, can be revised and does not replace independent analysis.",
+      "relatedArticleIds": [
+        "MKT-002",
+        "MKT-004"
+      ]
+    },
+    {
+      "id": "TERM-OPERATIONAL-RISK",
+      "zh": "操作风险",
+      "en": "operational risk",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-029",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "由流程、人员、系统或外部事件损失引起的风险。",
+      "exampleZh": "操作风险包括流程失误、系统故障与舞弊等非市场非信用损失。",
+      "exampleEn": "Operational risk includes losses from failed processes, systems and fraud, distinct from market or credit risk.",
+      "relatedArticleIds": [
+        "FIN-029",
+        "FIN-056"
+      ]
+    },
+    {
+      "id": "TERM-LIQUIDITY-PREMIUM",
+      "zh": "流动性溢价",
+      "en": "liquidity premium",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-012",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "投资者持有难变现资产要求的额外收益；与信用溢价区分。",
+      "exampleZh": "流动性溢价补偿资产在压力时期难以快速变现的风险。",
+      "exampleEn": "A liquidity premium compensates investors for the risk of not being able to sell an asset quickly in stress.",
+      "relatedArticleIds": [
+        "FIN-012",
+        "FIN-034"
+      ]
+    },
+    {
+      "id": "TERM-TERM-STRUCTURE",
+      "zh": "期限结构",
+      "en": "term structure",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-011",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "不同期限利率之间的关系；不等于单一收益率曲线形态。",
+      "exampleZh": "期限结构描绘不同到期期限的利率，并受预期与期限溢价影响。",
+      "exampleEn": "The term structure describes interest rates across maturities and reflects expectations and term premia.",
+      "relatedArticleIds": [
+        "FIN-011",
+        "FIN-012"
+      ]
+    },
+    {
+      "id": "TERM-DISCOUNT-RATE",
+      "zh": "贴现率",
+      "en": "discount rate",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-009",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "把未来现金流折算为现值的利率；也指央行贴现窗口利率。",
+      "exampleZh": "贴现率提高会降低未来现金流的现值，需与具体语境区分。",
+      "exampleEn": "A higher discount rate lowers the present value of future cash flows; context matters because central banks also use the term.",
+      "relatedArticleIds": [
+        "FIN-009",
+        "ECO-033"
+      ]
+    },
+    {
+      "id": "TERM-COST-OF-CAPITAL",
+      "zh": "资本成本",
+      "en": "cost of capital",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-016",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "企业为投资项目融资所要求的机会成本；不只是借款利率。",
+      "exampleZh": "资本成本反映股权与债权投资者的机会成本，是资本预算的基准。",
+      "exampleEn": "The cost of capital reflects equity and debt investors' opportunity costs and serves as a capital-budgeting hurdle.",
+      "relatedArticleIds": [
+        "FIN-016",
+        "ECO-016"
+      ]
+    },
+    {
+      "id": "TERM-WACC",
+      "zh": "加权平均资本成本",
+      "en": "weighted average cost of capital",
+      "abbreviation": "WACC",
+      "definitionArticleId": "FIN-016",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "按资本结构加权的债务与股权成本；不是历史融资成本。",
+      "exampleZh": "加权平均资本成本把税后债务成本与股权成本按目标资本结构加权。",
+      "exampleEn": "The weighted average cost of capital weights after-tax debt and equity costs by the target capital structure.",
+      "relatedArticleIds": [
+        "FIN-016",
+        "FIN-022"
+      ]
+    },
+    {
+      "id": "TERM-CAPITAL-BUDGETING",
+      "zh": "资本预算",
+      "en": "capital budgeting",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-009",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "评估长期投资项目的流程；使用增量现金流与折现。",
+      "exampleZh": "资本预算应使用增量税后现金流，而不是会计利润。",
+      "exampleEn": "Capital budgeting should use incremental after-tax cash flows rather than accounting profit.",
+      "relatedArticleIds": [
+        "FIN-009",
+        "FIN-016"
+      ]
+    },
+    {
+      "id": "TERM-IRR",
+      "zh": "内部收益率",
+      "en": "internal rate of return",
+      "abbreviation": "IRR",
+      "definitionArticleId": "FIN-009",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "使项目净现值为零的折现率；非常规现金流可能有多个解。",
+      "exampleZh": "内部收益率是使净现值为零的利率，但不能单独取代净现值判断。",
+      "exampleEn": "The internal rate of return sets net present value to zero but cannot replace net present value as the sole decision rule.",
+      "relatedArticleIds": [
+        "FIN-009",
+        "MKT-022"
+      ]
+    },
+    {
+      "id": "TERM-DDM",
+      "zh": "股利折现模型",
+      "en": "dividend discount model",
+      "abbreviation": "DDM",
+      "definitionArticleId": "FIN-046",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "以预期未来股利现值估算股权价值；假设股利与折现率稳定。",
+      "exampleZh": "股利折现模型把股票价值视为未来股利的现值之和。",
+      "exampleEn": "The dividend discount model values a stock as the present value of expected future dividends.",
+      "relatedArticleIds": [
+        "FIN-046",
+        "INV-009"
+      ]
+    },
+    {
+      "id": "TERM-RELATIVE-VALUATION",
+      "zh": "相对估值",
+      "en": "relative valuation",
+      "abbreviation": null,
+      "definitionArticleId": "INV-009",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "用可比公司或行业倍数估值；依赖可比性与会计口径。",
+      "exampleZh": "相对估值通过可比倍数判断价格高低，但不能脱离基本面与口径。",
+      "exampleEn": "Relative valuation compares multiples with peers, but comparability and accounting definitions remain critical.",
+      "relatedArticleIds": [
+        "INV-009",
+        "FIN-015"
+      ]
+    },
+    {
+      "id": "TERM-ENTERPRISE-VALUE",
+      "zh": "企业价值",
+      "en": "enterprise value",
+      "abbreviation": null,
+      "definitionArticleId": "INV-009",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "股权价值加净债务等对全体资本提供者的价值；不等于市值。",
+      "exampleZh": "企业价值包括股权与债务等资本索取权，应与 EV 倍数配套使用。",
+      "exampleEn": "Enterprise value covers claims of both equity and debt holders and pairs with EV-based multiples.",
+      "relatedArticleIds": [
+        "INV-009",
+        "INV-010"
+      ]
+    },
+    {
+      "id": "TERM-WORKING-CAPITAL",
+      "zh": "营运资本",
+      "en": "working capital",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-018",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "流动资产减流动负债的净额；不是现金余额本身。",
+      "exampleZh": "营运资本增加会占用现金，分析现金流时需要扣除其变动。",
+      "exampleEn": "An increase in working capital absorbs cash, so cash-flow analysis must subtract its change.",
+      "relatedArticleIds": [
+        "FIN-018",
+        "FIN-019"
+      ]
+    },
+    {
+      "id": "TERM-CURRENT-RATIO",
+      "zh": "流动比率",
+      "en": "current ratio",
+      "abbreviation": null,
+      "definitionArticleId": "FIN-018",
+      "aliases": {
+        "zh-CN": [],
+        "en": []
+      },
+      "disambiguation": "流动资产除以流动负债；比率高不一定代表流动性好。",
+      "exampleZh": "流动比率衡量短期偿债覆盖，但存货质量与周转速度同样重要。",
+      "exampleEn": "The current ratio measures short-term coverage, but inventory quality and turnover also matter.",
+      "relatedArticleIds": [
+        "FIN-018",
+        "ECO-001"
+      ]
     }
   ],
   "updatedAt": "2026-12-31"
